@@ -4,6 +4,8 @@ integrity (P(no bad item | all accepted) at or above 0.99), and a persuasion ref
 The test modules written before the ruling exercise the checks themselves (what each check raises), so they run under
 the old compile rule: no integrity threshold, and persuasion refusals as errors (check(persuasion="gate")). The new
 rule is tested in test_conf.py, which runs with the shipped defaults. Nothing here touches the real-case runs.
+(9 December 2026, lane GATE: the shipped default no longer gates on the estimate; with the threshold None the old
+modules also get no integrity-estimate-low advisories.)
 """
 from __future__ import annotations
 

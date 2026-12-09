@@ -741,7 +741,20 @@ def _confidence_note(report) -> dict:
     ikeep = keep + ("expected_undetected_defects", "prior_bad", "prior_bad_status", "measured_status",
                     "allowance_classes", "catch_all_if_all_bad")
     sc = getattr(report, "scores", {}) or {}
-    return {"note": c.get("note", ""), "gate": c.get("gate"),
+    g = c.get("gate") or {}
+    est = g.get("estimate") or {}
+
+    def fig(x):
+        return {k: (x or {}).get(k) for k in ("all_correct", "floor", "judgments", "measured", "assumed")}
+    # lane GATE (ruling 9 Dec 2026): the integrity estimate per rejection, other matters and whole paper, with what
+    # its threshold is for, so the document cannot be read as gated by it when it was not
+    estimate = {"role": g.get("estimate_role"), "ruling": g.get("ruling"), "threshold": g.get("threshold"),
+                "threshold_for": est.get("threshold_for"), "whole": fig(est.get("whole")),
+                "rejections": {rid: fig(x) for rid, x in (est.get("rejections") or {}).items()},
+                "other": fig(est.get("other")),
+                "advisories": [{k: a.get(k) for k in ("code", "bucket", "all_correct", "threshold")}
+                               for a in g.get("advisories") or []]} if g else None
+    return {"note": c.get("note", ""), "gate": c.get("gate"), "integrity_estimate": estimate,
             "scores": {k: ({"score": v.get("score"), "status": v.get("status", "estimate"), "label": v.get("label")}
                            if isinstance(v, dict) else v) for k, v in sc.items()},
             "integrity": {**{k: i.get(k) for k in ikeep}, "exact_checks": c.get("exact_checks"),

@@ -1,5 +1,8 @@
 """Lane CONF (8 December 2026): two confidence figures, never multiplied together; integrity gates compiling;
 persuasion is scored advice; the integrity figure is P(no bad item | all accepted) (ET1); facts are quotations.
+Lane GATE (ruling of 9 December 2026): integrity refusals still block, but the estimate is figured per rejection,
+for other matters and for the whole paper, and a figure under 0.99 is advice (integrity-estimate-low) unless
+check(enforce_estimate=True) restores the whole-paper gate.
 
 Operator: "there needs to be two different confidence levels. There is a confidence that all citations are good and
 that we did not characterize our own specification or claims. Then there is the confidence that the arguments will
@@ -205,31 +208,97 @@ def test_prior_bad_per_source_moves_the_figure(m):
         r.set_prior_bad(2)
 
 
-def test_gate_on_q_refuses_below_threshold_and_names_the_costliest(m):
+def test_enforced_gate_on_q_refuses_below_threshold_and_names_the_costliest(m):
+    # the 8 Dec rule, kept behind check(enforce_estimate=True) for when rates are measured (lane GATE)
     use_judge(yes, assume={k: 0.2 for k in judge.KINDS})
     r = m.respond(lambda r: good(m, r)).set_prior_bad(0.5)
-    rep = r.check()
+    rep = r.check(enforce_estimate=True)
     hit = [i for i in rep.errors if i.code == "integrity-below-threshold"]
     assert len(hit) == 1 and hit[0].figure == I and rep.errors == hit, str(rep)
     assert "below 0.99" in hit[0].message and "absent 1 x q" in hit[0].message
     assert rep.confidence["gate"]["compared"] == "integrity P(no bad item | all accepted)"
-    assert "NOT MET" in str(rep)
-    assert r.check(integrity_threshold=0.5).ok and r.check(integrity_threshold=None).ok
+    assert rep.confidence["gate"]["enforced"] and rep.confidence["gate"]["estimate_role"] == "gate"
+    assert "ENFORCED" in str(rep) and "below the enforced threshold" in str(rep).splitlines()[0]
+    assert R.ESTIMATE_LOW not in rep.codes()  # enforced: the error, not the advisory
+    assert r.check(integrity_threshold=0.5, enforce_estimate=True).ok
+    assert r.check(integrity_threshold=None, enforce_estimate=True).ok
     with pytest.raises(lexpile.patentprosecution.officeaction.DoesNotCompile):
-        r.compile()
+        r.compile(enforce_estimate=True)
+    cert = r.certificate("draft", enforce_estimate=True)
+    assert not cert["compiles"] and "(enforced)" in cert["gate"]["rule"]
+
+
+def test_estimate_under_threshold_is_advice_per_bucket_not_an_error(m):
+    # operator ruling 9 Dec 2026: the estimate is figured per rejection, for other matters and for the whole paper;
+    # a figure under 0.99 is advice with a stable code, and compiling is not blocked by it
+    use_judge(yes, assume={k: 0.2 for k in judge.KINDS})
+    r = m.respond(lambda r: good(m, r)).set_prior_bad(0.5)
+    rep = r.check()
+    assert rep.ok and not rep.errors, str(rep)
+    assert "integrity-below-threshold" not in rep.codes()
+    low = rep.estimate_advisories
+    assert low and all(i.severity == "advice" and i.figure == I for i in low)
+    g = rep.confidence["gate"]
+    assert g["enforced"] is False and g["estimate_role"] == "advisory" and "2026-12-09" in g["ruling"]
+    est = g["estimate"]
+    assert set(est["rejections"]) == {"rej-102", "rej-103"} and "other" in est and est["whole"]["all_correct"] < 0.99
+    assert est["rejections"]["rej-102"]["by_kind"]["absent"] == {"n": 1, "basis": "assumed"}
+    buckets = {a["bucket"] for a in g["advisories"]}
+    assert "whole" in buckets and "rej-102" in buckets
+    a = next(a for a in g["advisories"] if a["bucket"] == "rej-102")
+    assert a["code"] == R.ESTIMATE_LOW and a["threshold"] == 0.99 and a["counts"]["assumed"] >= 1
+    rej_issue = next(i for i in low if i.rejection == "rej-102")
+    assert "advisory, not a compile condition" in rej_issue.message and "absent 1 assumed" in rej_issue.message
+    head = str(rep).splitlines()[0]
+    assert "compiles (integrity estimate on assumed rates: advisory, not a compile condition)" in head
+    assert f"{len(low)} integrity estimate advisory note" in head and "0 persuasion advice" in head
+    assert "INTEGRITY ESTIMATE (advisory, not a compile condition; ruling 2026-12-09)" in str(rep)
+    assert "rej-102 " in str(rep).splitlines()[1] and "other nothing estimated" in str(rep).splitlines()[1]
+    doc = r.compile()  # not refused
+    ie = doc["metadata"]["confidence"]["integrity_estimate"]
+    assert ie["role"] == "advisory" and ie["threshold"] == 0.99 and set(ie["rejections"]) == {"rej-102", "rej-103"}
+    assert ie["whole"]["all_correct"] == est["whole"]["all_correct"] and ie["advisories"]
+    cert = r.certificate("draft")
+    assert cert["compiles"] and "advisory" in cert["gate"]["rule"] and cert["gate"]["estimate_role"] == "advisory"
+    assert cert["gate"]["estimate"]["rejections"]["rej-103"]["all_correct"] is not None
+    assert not r.check(integrity_threshold=None).estimate_advisories  # no threshold, no advisory
+
+
+def test_estimate_buckets_put_amendment_support_in_other(m):
+    use_judge(yes)
+    plain = m.respond(lambda r: good(m, r)).check().confidence["gate"]["estimate"]
+    assert plain["other"]["judgments"] == 0
+
+    def s(r):
+        good(m, r)
+        r.amend(1, add="wherein the hinge defines a pivot axis",
+                support=m.spec.cite("The hinge 16 defines a pivot axis A", "[0041]"))
+    rep = m.respond(s).check()
+    est = rep.confidence["gate"]["estimate"]
+    assert est["other"]["by_kind"].get("described", {}).get("n") == 1, est["other"]
+    assert all("described" not in x["by_kind"] for x in est["rejections"].values())
+    assert sum(x["judgments"] for x in est["rejections"].values()) + est["other"]["judgments"] >= est["whole"]["judgments"]
 
 
 def test_status_wording_and_the_require_measured_switch(m):
     use_judge(yes)
     r = m.respond(lambda r: good(m, r))
     rep = r.check()
-    assert rep.ok and "compiles on assumed rates" in str(rep).splitlines()[0]
+    head = str(rep).splitlines()[0]
+    assert rep.ok and head.split(": ", 1)[1].startswith(
+        "compiles (integrity estimate on assumed rates: advisory, not a compile condition)")
     assert R.NOT_MEASURED in str(rep) and rep.confidence["gate"]["status"] == R.NOT_MEASURED
     assert "integrity-not-measured" in r.check(require_measured=True).codes()
     use_judge(yes, records=MEASURED)
     r.set_prior_bad(0.05, status="measured")
     rep = r.check(require_measured=True)
-    assert rep.ok and rep.measured and str(rep).splitlines()[0].split(": ", 1)[1].startswith("compiles (")
+    assert rep.ok and rep.measured and str(rep).splitlines()[0].split(": ", 1)[1].startswith(
+        "compiles (integrity estimate on measured rates: advisory, not a compile condition)")
+    assert str(r.check(require_measured=True, enforce_estimate=True)).splitlines()[0].split(": ", 1)[1].startswith(
+        "compiles (integrity estimate on measured rates, at or above the enforced 0.99)")
+    use_judge(None)
+    text = str(m.respond(lambda r: good(m, r)).check())
+    assert "compiles (no model judgments were made)" in text.splitlines()[0] and "INTEGRITY ESTIMATE" not in text
 
 
 def test_a_panel_uses_its_joint_rate_never_a_product():
@@ -363,7 +432,8 @@ def test_score_slots_robustness_and_assertiveness_are_deferred(m):
     assert c["scores"]["assertiveness"]["status"] == "not estimated (deferred)"
     assert c["integrity"]["measured_status"] == R.NOT_MEASURED and c["persuasion"]["combined"] is None
     row = lexpile.patentprosecution.officeaction.compare([r])[0]
-    assert {"integrity (gate)", "persuasiveness", "robustness", "assertiveness"} <= set(row)
+    assert {"integrity (estimate)", "persuasiveness", "robustness", "assertiveness"} <= set(row)
+    assert row["integrity (estimate)"].endswith("(advisory)")
     assert row["robustness"] == row["assertiveness"] == "not estimated (deferred)"
 
 

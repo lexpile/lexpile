@@ -506,8 +506,8 @@ The integrity figure takes each measured kind at the one-sided 95% upper bound (
 Clopper-Pearson) of both rates; the point estimate is kept beside it (`all_correct_point`,
 `q_point`). Report and certificate give each kind's status: measured (n bad, n sound, source)
 or assumed. The headline reads e.g. "integrity partly measured: supports, absent measured; 2
-kinds assumed (...)", and "compiles on assumed rates" stays while any integrity judgment in the
-figure is assumed.
+kinds assumed (...)", and the status line says "integrity estimate on assumed rates" (no kind
+measured) or "on partly measured rates" while any integrity judgment in the figure is assumed.
 
 **The default integrity model stays Sonnet.** Haiku passed 9 and 10 of the 300 planted
 `supports` faults in its two reads (Sonnet: 1) and refused 5 and 3 of the 60 sound absences
@@ -521,12 +521,13 @@ configuration nobody measured. `adapters.with_measured(judge)` now routes `suppo
 verdicts keep their keys. `use_judge(..., only={...})` asks only the listed kinds (the others
 are reported not judged).
 
-## Compiling: structure plus integrity (operator rulings, 8 December 2026, lane CONF)
+## Compiling: structure plus integrity (operator rulings, 8 and 9 December 2026, lanes CONF and GATE)
 
 Confidence is two figures, never multiplied together.
 
 - **Integrity**: is what the response says about the record true? Citations, quotations, support, no new
-  matter, no characterization of our own specification or claims. Integrity gates compiling.
+  matter, no characterization of our own specification or claims. An integrity refusal stops compiling; the
+  integrity estimate is advisory (see "The gate" below).
 - **Persuasion**: do the arguments carry? The examiner decides that, so a persuasion refusal is scored advice,
   not an error. `check(persuasion="gate")` restores the old rule (default off). A ground that nothing answers
   is still an error.
@@ -564,9 +565,26 @@ Open rows (the assignment is a judgement call; a measurement could move them): `
 
 ### The gate
 
-A response compiles when it is structurally sound and its integrity figure is at or above
-`integrity_threshold` (default 0.99, settable on `check()` and `compile()`). Below the threshold, with no
-integrity refusal to explain it, the report raises `integrity-below-threshold` and names the costliest kinds.
+What blocks compiling (operator ruling, 9 December 2026): a structural error, a failed code check, an integrity
+judgment the judge refused, and at file level a question left unjudged. The integrity estimate does not block.
+
+The estimate is figured per rejection (every judgment of the paper's answer to it: its arguments, their facts,
+absence-hit rechecks, what its standing rests on), for "other" matters tied to no rejection (amendment support,
+new claims, answers to findings and finality), and for the whole paper. A judgment two rejections share counts in
+both. The report line `INTEGRITY ESTIMATE (advisory, not a compile condition; ruling 2026-12-09)` gives all of
+them. Each figure under `integrity_threshold` (default 0.99, settable on `check()` and `compile()`; None means no
+threshold and no advisory) raises `integrity-estimate-low`, severity advice, naming the bucket, the figure, and the
+accepted judgments by kind and basis (measured or assumed). Report, certificate (`gate.estimate`,
+`gate.advisories`, `gate.estimate_role`, `gate.ruling`) and the compiled document
+(`metadata.confidence.integrity_estimate`) record the figures, the threshold and that it is advisory.
+
+Why: most rates are assumed, so under the earlier rule (whole paper at or above 0.99) the figure mostly counted
+statements, and drafters dropped true arguments to stay above it. In 18/792,139 the drafter left out an absence
+over Murphy and a claim 21 point because either would have taken the paper to about 0.984.
+
+`check(enforce_estimate=True)` (or `response.ENFORCE_ESTIMATE = True`) restores the 8 December rule for when the
+rates are measured: below the threshold, with no integrity refusal to explain it, the report raises
+`integrity-below-threshold` (an error) and names the costliest kinds.
 
 The integrity figure is P(no bad item | all accepted) = product of (1 - q_i) over the integrity judgments, where
 q = pi*a / (pi*a + (1 - pi)*(1 - b)): pi is the prior that an item is bad (`prior_bad`, set per source; the
@@ -603,16 +621,19 @@ same per rejection. The old product of (1 - a) is kept only as the diagnostic `c
     whole document: status `found`, class "window match, pinpoint not resolved", never verified, an error at file.
   `Pincite.exact` says which; `Pincite.code` names the failure (`quote-not-found`, `wrong-pinpoint`,
   `elision-drops-negation`). Measured by planting faults: `lanes/MECH/NOTES-MECH.md`.
-- While the rates are assumed, the gate line says "integrity NOT MEASURED: figure computed from assumed rates"
-  and the head says "compiles on assumed rates". `check(require_measured=True)` refuses instead (default off).
+- While the rates are assumed, the estimate line says "integrity NOT MEASURED: figure computed from assumed
+  rates" and the head says "compiles (integrity estimate on assumed rates: advisory, not a compile condition)".
+  `check(require_measured=True)` refuses instead (default off).
+- The absence search finds a term at the start of a word only (lane GATE): "duct" no longer hits inside
+  "product" or "conduct". The end is open, so stems ("calibrat") and plurals still match.
 - Extraction recall is 1 for a program. For a draft read by `exegize`, citation recall is not measured.
 
 **What the arithmetic implies.** With pi 0.05, a 0.02 and b 0.05 (all assumed), one text judgment has
 q of about 0.0011, so about nine accepted judgments reach 0.99 and no more. A figure judgment (a 0.05, b 0.10)
-has q of about 0.0029. A response with twenty or so integrity judgments does not compile on placeholder rates.
-That says the rates are unmeasured; it is not a finding about the response. Lowering the rates or the threshold
-to make cases pass is not allowed. The way through is measurement (`lanes/CONF/EMPIRICS-NEEDED.md`), or fewer
-judgments: a quotation needs none.
+has q of about 0.0029. A response with twenty or so integrity judgments sits under 0.99 on placeholder rates.
+That says the rates are unmeasured; it is not a finding about the response, which is why the figure is now
+advisory. Lowering the rates to make figures look better is not allowed. The way to a figure that means something
+is measurement (`lanes/CONF/EMPIRICS-NEEDED.md`); a quotation needs no judgment at all.
 
 ### Scores
 
@@ -627,7 +648,8 @@ judgment no longer zeroes the whole response; the old all-correct product is kep
 (`all_correct_product_diagnostic`). Its truth label is the examiner's next action. A base-rate slot (`Response.set_base_rate`) takes
 {p_reject_next, unit, posture: {action_type, reply_kind, after_final}, n_examiner, n_art_unit, as_of, source}.
 The combination logit(p) = c0 + c1*logit(prior) + c2*judge_score has no coefficients yet, so the prior and the
-judge score are shown side by side, uncombined. `compare()` shows integrity (gate) and the three scores.
+judge score are shown side by side, uncombined. `compare()` shows integrity (estimate, advisory or enforced) and
+the three scores.
 
 ### Quoting (operator, 8 December 2026)
 

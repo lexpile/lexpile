@@ -327,7 +327,7 @@
  "claims": [
   {
    "number": 1,
-   "text": "A radar system for improved angular resolution, comprising: a first radar on a vehicular platform, the first radar being associated with a reference location, the reference location corresponding to a set of coordinates, the first radar configured to receive first signals reflected from objects within an environment, the first signals being responsive to a first set of a plurality of signals emitted by the first radar; a second radar on the vehicular platform, the second radar being associated with a location to be determined relative to the first radar, the second radar configured to receive second signals reflected from the objects within the environment, the second signals being responsive to a second set of a plurality of signals emitted by the second radar; a computing device processor; and a memory device including instructions that, when executed by the computing device processor, enables the radar system to: receive a first pre-detected target data from the first radar based on preliminary beamforming of the first signals, the first pre-detected target data including a first location of a landmark; receive a second pre-detected target data from the second radar based on preliminary beamforming of the second signals, the second pre-detected target data including a second location of the landmark; and calibrate the first radar and the second radar, by using the reference location as a reference point, setting the first radar's location as the reference location, and calculating the second radar's location based on the reference location, by determining a geometric relationship between the first location of the landmark and the second location of the landmark, the geometric relationship defining a relative position of the second radar with respect to the first radar.",
+   "text": "A radar system for improved angular resolution, comprising: a first radar on a vehicular platform, the first radar being associated with a reference location, the reference location corresponding to a set of coordinates, the first radar configured to receive first signals reflected from objects within an environment, the first signals being responsive to a first set of a plurality of signals emitted by the first radar; a second radar on the vehicular platform, the second radar being associated with a location to be determined relative to the first radar, the second radar configured to receive second signals reflected from the objects within the environment, the second signals being responsive to a second set of a plurality of signals emitted by the second radar; a computing device processor; and a memory device including instructions that, when executed by the computing device processor, enables the radar system to: receive a first pre-detected target data from the first radar based on preliminary beamforming of the first signals, the first pre-detected target data including a first location of a landmark; receive a second pre-detected target data from the second radar based on preliminary beamforming of the second signals, the second pre-detected target data including a second location of the landmark; and calibrate the first radar and the second radar, by using the reference location as a reference point, setting the first radar's location as the reference location, and calculating the second radar's location by determining a geometric relationship between the first location of the landmark and the second location of the landmark, the geometric relationship defining a relative position of the second radar with respect to the first radar.",
    "elements": {
     "a": "A radar system for improved angular resolution, comprising",
     "b": "a first radar on a vehicular platform, the first radar being associated with a reference location, the reference location corresponding to a set of coordinates, the first radar configured to receive first signals reflected from objects within an environment, the first signals being responsive to a first set of a plurality of signals emitted by the first radar",
@@ -335,7 +335,7 @@
     "d": "a computing device processor",
     "e": "a memory device including instructions that, when executed by the computing device processor, enables the radar system to: receive a first pre-detected target data from the first radar based on preliminary beamforming of the first signals, the first pre-detected target data including a first location of a landmark",
     "f": "receive a second pre-detected target data from the second radar based on preliminary beamforming of the second signals, the second pre-detected target data including a second location of the landmark",
-    "g": "calibrate the first radar and the second radar, by using the reference location as a reference point, setting the first radar's location as the reference location, and calculating the second radar's location based on the reference location, by determining a geometric relationship between the first location of the landmark and the second location of the landmark, the geometric relationship defining a relative position of the second radar with respect to the first radar"
+    "g": "calibrate the first radar and the second radar, by using the reference location as a reference point, setting the first radar's location as the reference location, and calculating the second radar's location by determining a geometric relationship between the first location of the landmark and the second location of the landmark, the geometric relationship defining a relative position of the second radar with respect to the first radar"
    },
    "status": "allowed",
    "status_note": "The action states that claims 1-17 are allowed, with claims 2-9 allowable through dependency on claim 1 and claims 11-17 through dependency on claim 10, even though the action is also marked final and refers to a new ground of rejection.",
@@ -435,7 +435,7 @@
   },
   {
    "number": 10,
-   "text": "A computer-implemented method, comprising: receiving first signals from a first radar, the first signals reflecting objects within an environment, the first radar being associated with a reference location, the reference location corresponding to a set of coordinates; performing preliminary beamforming on the first signals to obtain a first pre- detected target data, the first pre-detected target data including a first location of a landmark, the landmark being one of the objects within the environment; receiving second signals from a second radar, the second signals reflecting the objects within the environment, the second radar being associated with a location to be determined relative to the first radar; performing preliminary beamforming on the second signals to obtain a second pre-detected target data, the second pre-detected target data including a second location of the landmark; using the reference location as a reference point to calibrate the first radar and the second radar; setting the first radar's location as the reference location; and calibrating the first radar and the second radar, by using the reference location as a reference point, setting the first radar's location as the reference location, and calculating the second radar's location by determining a geometric relationship between the first location of the landmark and the second location of the landmark, wherein the geometric relationship defines a relative position of the second radar with respect to the first radar calculating the second radar's location based on the reference location, the first location of the landmark, and the second location of the landmark .",
+   "text": "A computer-implemented method, comprising: receiving first signals from a first radar, the first signals reflecting objects within an environment, the first radar being associated with a reference location, the reference location corresponding to a set of coordinates; performing preliminary beamforming on the first signals to obtain a first pre- detected target data, the first pre-detected target data including a first location of a landmark, the landmark being one of the objects within the environment; receiving second signals from a second radar, the second signals reflecting the objects within the environment, the second radar being associated with a location to be determined relative to the first radar; performing preliminary beamforming on the second signals to obtain a second pre-detected target data, the second pre-detected target data including a second location of the landmark; using the reference location as a reference point to calibrate the first radar and the second radar; setting the first radar's location as the reference location; and calibrating the first radar and the second radar, by using the reference location as a reference point, setting the first radar's location as the reference location, and calculating the second radar's location by determining a geometric relationship between the first location of the landmark and the second location of the landmark, wherein the geometric relationship defines a relative position of the second radar with respect to the first radar.",
    "elements": {
     "a": "A computer-implemented method, comprising",
     "b": "receiving first signals from a first radar, the first signals reflecting objects within an environment, the first radar being associated with a reference location, the reference location corresponding to a set of coordinates",
@@ -444,7 +444,7 @@
     "e": "performing preliminary beamforming on the second signals to obtain a second pre-detected target data, the second pre-detected target data including a second location of the landmark",
     "f": "using the reference location as a reference point to calibrate the first radar and the second radar",
     "g": "setting the first radar's location as the reference location",
-    "h": "calibrating the first radar and the second radar, by using the reference location as a reference point, setting the first radar's location as the reference location, and calculating the second radar's location by determining a geometric relationship between the first location of the landmark and the second location of the landmark, wherein the geometric relationship defines a relative position of the second radar with respect to the first radar calculating the second radar's location based on the reference location, the first location of the landmark, and the second location of the landmark"
+    "h": "calibrating the first radar and the second radar, by using the reference location as a reference point, setting the first radar's location as the reference location, and calculating the second radar's location by determining a geometric relationship between the first location of the landmark and the second location of the landmark, wherein the geometric relationship defines a relative position of the second radar with respect to the first radar"
    },
    "status": "allowed",
    "status_note": "The action states that claims 1-17 are allowed, with claims 2-9 allowable through dependency on claim 1 and claims 11-17 through dependency on claim 10, even though the action is also marked final and refers to a new ground of rejection.",
@@ -452,11 +452,11 @@
   },
   {
    "number": 11,
-   "text": "The computer-implemented method of claim 10, wherein calculating the second radar's location comprises : expressing the first location of the landmark as a range, an azimuth angle, and an elevation angle relative to the first radar; expressing the second location of the landmark as a range, an azimuth angle, and an elevation angle relative to the second radar; and determining a relative Cartesian position of the second radar with respect to the first radar based on the expressed ranges and angles. calculating the second radar's location further comprises determining a relati ve distance and orientation bet w een the first radar and the second radar based on the first location of the landmark and the second location of the landmark, and applying the determined relative distance and orientation to calibrate the first radar and the second radar.",
+   "text": "The computer-implemented method of claim 10, wherein calculating the second radar's location comprises: expressing the first location of the landmark as a range, an azimuth angle, and an elevation angle relative to the first radar; expressing the second location of the landmark as a range, an azimuth angle, and an elevation angle relative to the second radar; and determining a relative Cartesian position of the second radar with respect to the first radar based on the expressed ranges and angles.",
    "elements": {
-    "a": "calculating the second radar's location comprises : expressing the first location of the landmark as a range, an azimuth angle, and an elevation angle relative to the first radar",
+    "a": "calculating the second radar's location comprises: expressing the first location of the landmark as a range, an azimuth angle, and an elevation angle relative to the first radar",
     "b": "expressing the second location of the landmark as a range, an azimuth angle, and an elevation angle relative to the second radar",
-    "c": "determining a relative Cartesian position of the second radar with respect to the first radar based on the expressed ranges and angles. calculating the second radar's location further comprises determining a relati ve distance and orientation bet w een the first radar and the second radar based on the first location of the landmark and the second location of the landmark, and applying the determined relative distance and orientation to calibrate the first radar and the second radar"
+    "c": "determining a relative Cartesian position of the second radar with respect to the first radar based on the expressed ranges and angles"
    },
    "depends_on": 10,
    "status": "allowed",
@@ -535,7 +535,7 @@
   },
   {
    "number": 18,
-   "text": "A non-transitory computer readable storage medium storing instructions that, when executed by at least one processor of a computing system, causes the computing system to: receive first signals from a first radar, the first signals reflecting objects within an environment, the first radar being associated with a reference location, the reference location corresponding to a set of coordinates; perform preliminary beamforming on the first signals to obtain a first pre-detected target data, the first pre-detected target data including a first location of a landmark, the landmark being one of the objects within the environment; receive second signals from a second radar, the second signals reflecting the objects within the environment, the second radar being associated with a location to be determined relative to the first radar; perform preliminary beamforming on the second signals to obtain a second pre- detected target data, the second pre-detected target data including a second location of the landmark; use the reference location as a reference point to calibrate the first radar and the second radar; calibrate the first radar and the second radar by setting the first radar's location as the reference location, and expressing the first location of the landmark as a first range, a first azimuth angle, and a first elevation angle relative to the first radar; expressing the second location of the landmark as a second range, a second azimuth angle, and a second elevation angle relative to the second radar; and determining a relative Cartesian position of the second radar with respect to the first radar based on the first range, the first azimuth angle, the first elevation angle, the second range, the second azimuth angle, and the second elevation angle. calculate the second radar's location based on the reference location, the first location of the landmark, and the second location of the landmark.",
+   "text": "A non-transitory computer readable storage medium storing instructions that, when executed by at least one processor of a computing system, causes the computing system to: receive first signals from a first radar, the first signals reflecting objects within an environment, the first radar being associated with a reference location, the reference location corresponding to a set of coordinates; perform preliminary beamforming on the first signals to obtain a first pre-detected target data, the first pre-detected target data including a first location of a landmark, the landmark being one of the objects within the environment; receive second signals from a second radar, the second signals reflecting the objects within the environment, the second radar being associated with a location to be determined relative to the first radar; perform preliminary beamforming on the second signals to obtain a second pre- detected target data, the second pre-detected target data including a second location of the landmark; use the reference location as a reference point to calibrate the first radar and the second radar; calibrate the first radar and the second radar by setting the first radar's location as the reference location, and expressing the first location of the landmark as a first range, a first azimuth angle, and a first elevation angle relative to the first radar; expressing the second location of the landmark as a second range, a second azimuth angle, and a second elevation angle relative to the second radar; and determining a relative Cartesian position of the second radar with respect to the first radar based on the first range, the first azimuth angle, the first elevation angle, the second range, the second azimuth angle, and the second elevation angle.",
    "elements": {
     "a": "A non-transitory computer readable storage medium storing instructions that, when executed by at least one processor of a computing system, causes the computing system to",
     "b": "receive first signals from a first radar",
@@ -558,18 +558,16 @@
     "s": "expressing the second location of the landmark as a second range",
     "t": "a second azimuth angle",
     "u": "a second elevation angle relative to the second radar",
-    "v": "determining a relative Cartesian position of the second radar with respect to the first radar based on the first range, the first azimuth angle, the first elevation angle, the second range, the second azimuth angle, and the second elevation angle",
-    "w": "calculate the second radar's location based on the reference location, the first location of the landmark, and the second location of the landmark"
+    "v": "determining a relative Cartesian position of the second radar with respect to the first radar based on the first range, the first azimuth angle, the first elevation angle, the second range, the second azimuth angle, and the second elevation angle"
    },
    "status": "rejected"
   },
   {
    "number": 19,
-   "text": "The non-transitory computer readable storage medium of claim 18, wherein the instructions, when executed by the at least one processor, further enables the computing system to: calibrate the first radar and the second radar using an additional landmark to enhance calibration accuracy by applying calibration parameters to align the first radar's location with the reference location and determining the second radar's location based on the first location of the landmar k and the second location of the landmar k .",
+   "text": "The non-transitory computer readable storage medium of claim 18, wherein the instructions, when executed by the at least one processor, further enables the computing system to: calibrate the first radar and the second radar using an additional landmark to enhance calibration accuracy.",
    "elements": {
     "a": "The non-transitory computer readable storage medium of claim 18, wherein the instructions, when executed by the at least one processor, further enables the computing system to",
-    "b": "calibrate the first radar and the second radar using an additional landmark to enhance calibration accuracy",
-    "c": "by applying calibration parameters to align the first radar's location with the reference location and determining the second radar's location based on the first location of the landmar k and the second location of the landmar k"
+    "b": "calibrate the first radar and the second radar using an additional landmark to enhance calibration accuracy"
    },
    "depends_on": 18,
    "status": "rejected"
@@ -1336,7 +1334,7 @@
    "title": "Claims as examined in the action",
    "text_file": "record/claims-examined.txt",
    "passages": {
-    "claim 1": "(Currently amended) A radar system for improved angular resolution, comprising: a first radar on a vehicular platform, the first radar being associated with a reference location, the reference location corresponding to a set of coordinates, the first radar configured to receive first signals reflected from objects within an environment, the first signals being responsive to a first set of a plurality of signals emitted by the first radar; a second radar on the vehicular platform, the second radar being associated with a location to be determined relative to the first radar, the second radar configured to receive second signals reflected from the objects within the environment, the second signals being responsive to a second set of a plurality of signals emitted by the second radar; a computing device processor; and a memory device including instructions that, when executed by the computing device processor, enables the radar system to: receive a first pre-detected target data from the first radar based on preliminary beamforming of the first signals, the first pre-detected target data including a first location of a landmark; receive a second pre-detected target data from the second radar based on preliminary beamforming of the second signals, the second pre-detected target data including a second location of the landmark; and calibrate the first radar and the second radar, by using the reference location as a reference point, setting the first radar's location as the reference location, and calculating the second radar's location based on the reference location, by determining a geometric relationship between the first location of the landmark and the second location of the landmark, the geometric relationship defining a relative position of the second radar with respect to the first radar.",
+    "claim 1": "(Currently amended) A radar system for improved angular resolution, comprising: a first radar on a vehicular platform, the first radar being associated with a reference location, the reference location corresponding to a set of coordinates, the first radar configured to receive first signals reflected from objects within an environment, the first signals being responsive to a first set of a plurality of signals emitted by the first radar; a second radar on the vehicular platform, the second radar being associated with a location to be determined relative to the first radar, the second radar configured to receive second signals reflected from the objects within the environment, the second signals being responsive to a second set of a plurality of signals emitted by the second radar; a computing device processor; and a memory device including instructions that, when executed by the computing device processor, enables the radar system to: receive a first pre-detected target data from the first radar based on preliminary beamforming of the first signals, the first pre-detected target data including a first location of a landmark; receive a second pre-detected target data from the second radar based on preliminary beamforming of the second signals, the second pre-detected target data including a second location of the landmark; and calibrate the first radar and the second radar, by using the reference location as a reference point, setting the first radar's location as the reference location, and calculating the second radar's location by determining a geometric relationship between the first location of the landmark and the second location of the landmark, the geometric relationship defining a relative position of the second radar with respect to the first radar.",
     "claim 2": "(Original) The radar system of claim 1, wherein the instructions, when executed to calibrate the first radar and the second radar, further enable the radar system to: determine a phase difference between the first radar and the second radar; and compensate for the phase difference in the second radar by adjusting alignment of the received second signals, thereby aligning a phase of the received first signals with the received second signals.",
     "claim 3": "(Original) The radar system of claim 2, wherein the phase difference quantifies a relative positional or timing misalignment between the received first signals and the received second signals.",
     "claim 4": "(Original) The radar system of claim 1, wherein the instructions, when executed, further enable the radar system to: receive fine beamforming data based on the received first signals from a calibrated first radar; process the fine beamforming data in conjunction with the received first signals to identify the first pre-detected target data; and combine the first pre-detected target data with the fine beamforming data to cancel out grating lobes.",
@@ -1345,16 +1343,16 @@
     "claim 7": "(Original) The radar system of claim 1, wherein the landmark is one of a pre-existing target or an introduced target.",
     "claim 8": "(Original) The radar system of claim 1, wherein the first radar and the second radar are positioned at a predetermined distance.",
     "claim 9": "(Original) The radar system of claim 1, wherein the instructions, when executed, further enable the radar system to: filter data sent through the first radar and the second radar using a sequential detector, comprising: receiving analog-to-digital converter (ADC) data from the first radar and the second radar, passing the ADC data through range and/or doppler processing, extracting phase and amplitude information for pre-detected targets, and whereby calibration of the first radar and the second radar is operable to improve angular resolution and reduce data transfer rate, computational burden, and latency within the first radar and the second radar.",
-    "claim 10": "(Currently amended) A computer-implemented method, comprising: receiving first signals from a first radar, the first signals reflecting objects within an environment, the first radar being associated with a reference location, the reference location corresponding to a set of coordinates; performing preliminary beamforming on the first signals to obtain a first pre- detected target data, the first pre-detected target data including a first location of a landmark, the landmark being one of the objects within the environment; receiving second signals from a second radar, the second signals reflecting the objects within the environment, the second radar being associated with a location to be determined relative to the first radar; performing preliminary beamforming on the second signals to obtain a second pre-detected target data, the second pre-detected target data including a second location of the landmark; using the reference location as a reference point to calibrate the first radar and the second radar; setting the first radar's location as the reference location; and calibrating the first radar and the second radar, by using the reference location as a reference point, setting the first radar's location as the reference location, and calculating the second radar's location by determining a geometric relationship between the first location of the landmark and the second location of the landmark, wherein the geometric relationship defines a relative position of the second radar with respect to the first radar calculating the second radar's location based on the reference location, the first location of the landmark, and the second location of the landmark .",
-    "claim 11": "(Currently amended) The computer-implemented method of claim 10, wherein calculating the second radar's location comprises : expressing the first location of the landmark as a range, an azimuth angle, and an elevation angle relative to the first radar; expressing the second location of the landmark as a range, an azimuth angle, and an elevation angle relative to the second radar; and determining a relative Cartesian position of the second radar with respect to the first radar based on the expressed ranges and angles. calculating the second radar's location further comprises determining a relati ve distance and orientation bet w een the first radar and the second radar based on the first location of the landmark and the second location of the landmark, and applying the determined relative distance and orientation to calibrate the first radar and the second radar.",
+    "claim 10": "(Currently amended) A computer-implemented method, comprising: receiving first signals from a first radar, the first signals reflecting objects within an environment, the first radar being associated with a reference location, the reference location corresponding to a set of coordinates; performing preliminary beamforming on the first signals to obtain a first pre- detected target data, the first pre-detected target data including a first location of a landmark, the landmark being one of the objects within the environment; receiving second signals from a second radar, the second signals reflecting the objects within the environment, the second radar being associated with a location to be determined relative to the first radar; performing preliminary beamforming on the second signals to obtain a second pre-detected target data, the second pre-detected target data including a second location of the landmark; using the reference location as a reference point to calibrate the first radar and the second radar; setting the first radar's location as the reference location; and calibrating the first radar and the second radar, by using the reference location as a reference point, setting the first radar's location as the reference location, and calculating the second radar's location by determining a geometric relationship between the first location of the landmark and the second location of the landmark, wherein the geometric relationship defines a relative position of the second radar with respect to the first radar.",
+    "claim 11": "(Currently amended) The computer-implemented method of claim 10, wherein calculating the second radar's location comprises: expressing the first location of the landmark as a range, an azimuth angle, and an elevation angle relative to the first radar; expressing the second location of the landmark as a range, an azimuth angle, and an elevation angle relative to the second radar; and determining a relative Cartesian position of the second radar with respect to the first radar based on the expressed ranges and angles.",
     "claim 12": "(Original) The computer-implemented method of claim 10, further comprising: calibrating the first radar and the second radar by applying calibration parameters to align the first radar's location with the reference location and determining the second radar's location based on the first location of the landmark and the second location of the landmark.",
     "claim 13": "(Original) The computer-implemented method of claim 10, further comprising: determining a phase difference between the first radar and the second radar; and compensating for the phase difference in the second radar by adjusting alignment of the received second signals, thereby aligning a phase of the received first signals with the received second signals.",
     "claim 14": "(Original) The computer-implemented method of claim 13, wherein the phase difference quantifies a relative positional or timing misalignment between the received first signals and the received second signals.",
     "claim 15": "(Original) The computer-implemented method of claim 10, further comprising: receiving fine beamforming data based on the received first signals from a calibrated first radar; processing the fine beamforming data in conjunction with the received first signals to identify the first pre-detected target data; and combining the first pre-detected target data with the fine beamforming data to cancel out grating lobes.",
     "claim 16": "(Original) The computer-implemented method of claim 10, further comprising: extracting phase information from the first pre-detected target data; and performing fine beamforming on the first pre-detected target data, using a calibrated first radar, based on the extracted phase information.",
     "claim 17": "(Original) The computer-implemented method of claim 10, wherein the landmark is one of a static target, dynamic target, pre-existing target, or an introduced target.",
-    "claim 18": "(Currently amended) A non-transitory computer readable storage medium storing instructions that, when executed by at least one processor of a computing system, causes the computing system to: receive first signals from a first radar, the first signals reflecting objects within an environment, the first radar being associated with a reference location, the reference location corresponding to a set of coordinates; perform preliminary beamforming on the first signals to obtain a first pre-detected target data, the first pre-detected target data including a first location of a landmark, the landmark being one of the objects within the environment; receive second signals from a second radar, the second signals reflecting the objects within the environment, the second radar being associated with a location to be determined relative to the first radar; perform preliminary beamforming on the second signals to obtain a second pre- detected target data, the second pre-detected target data including a second location of the landmark; use the reference location as a reference point to calibrate the first radar and the second radar; calibrate the first radar and the second radar by setting the first radar's location as the reference location, and expressing the first location of the landmark as a first range, a first azimuth angle, and a first elevation angle relative to the first radar; expressing the second location of the landmark as a second range, a second azimuth angle, and a second elevation angle relative to the second radar; and determining a relative Cartesian position of the second radar with respect to the first radar based on the first range, the first azimuth angle, the first elevation angle, the second range, the second azimuth angle, and the second elevation angle. calculate the second radar's location based on the reference location, the first location of the landmark, and the second location of the landmark.",
-    "claim 19": "(Currently amended) The non-transitory computer readable storage medium of claim 18, wherein the instructions, when executed by the at least one processor, further enables the computing system to: calibrate the first radar and the second radar using an additional landmark to enhance calibration accuracy by applying calibration parameters to align the first radar's location with the reference location and determining the second radar's location based on the first location of the landmar k and the second location of the landmar k .",
+    "claim 18": "(Currently amended) A non-transitory computer readable storage medium storing instructions that, when executed by at least one processor of a computing system, causes the computing system to: receive first signals from a first radar, the first signals reflecting objects within an environment, the first radar being associated with a reference location, the reference location corresponding to a set of coordinates; perform preliminary beamforming on the first signals to obtain a first pre-detected target data, the first pre-detected target data including a first location of a landmark, the landmark being one of the objects within the environment; receive second signals from a second radar, the second signals reflecting the objects within the environment, the second radar being associated with a location to be determined relative to the first radar; perform preliminary beamforming on the second signals to obtain a second pre- detected target data, the second pre-detected target data including a second location of the landmark; use the reference location as a reference point to calibrate the first radar and the second radar; calibrate the first radar and the second radar by setting the first radar's location as the reference location, and expressing the first location of the landmark as a first range, a first azimuth angle, and a first elevation angle relative to the first radar; expressing the second location of the landmark as a second range, a second azimuth angle, and a second elevation angle relative to the second radar; and determining a relative Cartesian position of the second radar with respect to the first radar based on the first range, the first azimuth angle, the first elevation angle, the second range, the second azimuth angle, and the second elevation angle.",
+    "claim 19": "(Currently amended) The non-transitory computer readable storage medium of claim 18, wherein the instructions, when executed by the at least one processor, further enables the computing system to: calibrate the first radar and the second radar using an additional landmark to enhance calibration accuracy.",
     "claim 20": "(Original) The non-transitory computer readable storage medium of claim 18, wherein the instructions, when executed by the at least one processor, further enables the computing system to: receive fine beamforming data based on the received first signals from a calibrated first radar; process the fine beamforming data in conjunction with the received first signals to identify the first pre-detected target data; and combine the first pre-detected target data with the fine beamforming data to cancel out grating lobes."
    },
    "statuses": {
@@ -1767,7 +1765,7 @@
   "drafter view: the as-filed reply and the examiner's next action are left out"
  ],
  "read_by": {
-  "claims.text": "code: 02a_claims_as_examined.txt (USPTO XML), split and cleaned by code",
+  "claims.text": "code: 02a_claims_as_examined.txt (USPTO XML), split and cleaned by code; struck words removed by code from the listing's marked ST.96 document where the case folder holds it (lane CLAIMS, source.claims_evidence)",
   "claims.depends_on": "code: lexpile.patentprosecution.officeaction.parse.depends_on",
   "claims.elements": "code: verbatim slices cut where the reading's mappings cut them; leftover claim words cut by code; claims with no mapping cut mechanically",
   "claims.status": "model read: nx_expred R0 read of the action (data/baseline_inputs/<id>/r0.json), not confirmed by a person + claude-opus-5-5 via claude -p (lane REALSET reader, patents/action-reading@1, realset-statements/0.1), not confirmed by a person (action.reading.json)",
@@ -1834,6 +1832,10 @@
    "r0_read": {
     "path": "C:\\dev\\vigillabs7\\_oa3_work\\lanes\\nx_expred\\data\\baseline_inputs\\TU4-021\\r0.json",
     "sha256": "e2e29a8a85a8a0d2325e193804ead0447f40cd9a06fd88b88a2b09a1b6c1a106"
+   },
+   "claims_examined_marked": {
+    "path": "claims_examined.st96.xml",
+    "sha256": "fc1fae3bfbde03fcff9c8d43bcc2ee493f7b51d5626f2078cd6b2b59afc8721b"
    }
   },
   "statements": {
@@ -1848,9 +1850,9 @@
    "read_by": "claude-opus-5-5 via claude -p (lane REALSET reader, patents/action-reading@1, realset-statements/0.1), not confirmed by a person",
    "sha256": "e500ebcef2d8c909eb7e8a3fbcc7eb5fc72a0ab0ba73226a98eb1e27fa525750",
    "dropped_by_code": [
-    "R1: mapping quote not in the action: ''",
-    "R1: mapping quote not in the action: ''",
-    "R1: mapping quote not in the action: ''",
+    "R1: mapping element is not the wording of claim 18: \"calculate the second radar's location based on the reference location, the first\"",
+    "R1: mapping element is not the wording of claim 19: \"by applying calibration parameters to align the first radar's location with the \"",
+    "R1: mapping element is not the wording of claim 19: \"and determining the second radar's location based on the first location of the l\"",
     "R1: mapping quote not in the action: ''",
     "R1: mapping quote not in the action: ''",
     "R1: mapping quote not in the action: ''",
@@ -1862,7 +1864,8 @@
     "(Currently amended)",
     "double-bracket deletion removed: [[,]]",
     "underline marker '_' dropped: …ference location, by_ determining a geome…",
-    "Currently amended"
+    "Currently amended",
+    "marked source: struck words removed from the listing's marked ST.96 document (lane CLAIMS; source.claims_evidence)"
    ],
    "2": [
     "(Original)",
@@ -1899,12 +1902,13 @@
    ],
    "10": [
     "(Currently amended)",
-    "Currently amended"
+    "Currently amended",
+    "marked source: struck words removed from the listing's marked ST.96 document (lane CLAIMS; source.claims_evidence)"
    ],
    "11": [
     "(Currently amended)",
-    "NOT CLEANED: the text goes on in lower case after a period (struck words whose strike-through the source text lost?), left in: …based on the expressed ranges and angles. calculating the second radar's location further comprises determining a relati v…",
-    "Currently amended"
+    "Currently amended",
+    "marked source: struck words removed from the listing's marked ST.96 document (lane CLAIMS; source.claims_evidence)"
    ],
    "12": [
     "(Original)",
@@ -1933,12 +1937,13 @@
    "18": [
     "(Currently amended)",
     "double-bracket deletion removed: [[;]]",
-    "NOT CLEANED: the text goes on in lower case after a period (struck words whose strike-through the source text lost?), left in: …th angle, and the second elevation angle. calculate the second radar's location based on the reference location, the first…",
-    "Currently amended"
+    "Currently amended",
+    "marked source: struck words removed from the listing's marked ST.96 document (lane CLAIMS; source.claims_evidence)"
    ],
    "19": [
     "(Currently amended)",
-    "Currently amended"
+    "Currently amended",
+    "marked source: struck words removed from the listing's marked ST.96 document (lane CLAIMS; source.claims_evidence)"
    ],
    "20": [
     "(Original)",
@@ -1946,11 +1951,128 @@
     "Reply to Office Action of September 4, 2025",
     "Original 2 3 4 5 6 '7 8 9 10"
    ]
+  },
+  "claims_evidence": {
+   "1": {
+    "struck": [
+     "based on the reference location,"
+    ],
+    "inserted": [
+     "determining a geometric relationship between",
+     "landmark, the geometric relationship defining a relative position of the second radar with respect to the first radar."
+    ],
+    "identity": "the marked text read without its markings is the listing's claim, word for word (letters and digits)",
+    "previous": "every struck word is a word of claim 1 in clm-2023-08-14-3",
+    "action": {
+     "claim words in a run the action quotes (5+ words)": [
+      0.986,
+      0.986
+     ],
+     "words the action quotes that the evidence shows struck": [
+      "based on the reference location"
+     ]
+    },
+    "class": "marked source",
+    "status": "Currently amended"
+   },
+   "10": {
+    "struck": [
+     "calculating the second radar's location based on the reference location, the first location of the landmark, and the second location of the landmark"
+    ],
+    "inserted": [
+     "calibrating the first radar and the second radar, by using the reference location as a reference point, setting the first radar's location as the reference location, and calculating the second radar's location by determining a geometric relationship between the first location of the landmark and the second location of the landmark, wherein the geometric relationship defines a relative position of the second radar with respect to the first radar"
+    ],
+    "identity": "the marked text read without its markings is the listing's claim, word for word (letters and digits)",
+    "previous": "every struck word is a word of claim 10 in clm-2023-08-14-3",
+    "action": {
+     "claim words in a run the action quotes (5+ words)": [
+      0.941,
+      0.935
+     ],
+     "words the action quotes that the evidence shows struck": [
+      "based on the reference location"
+     ]
+    },
+    "class": "marked source",
+    "status": "Currently amended"
+   },
+   "11": {
+    "struck": [
+     "calculating the second radar's location further comprises determining a relative distance and orientation between the first radar and the second radar based on the first location of the landmark and the second location of the landmark, and applying the determined relative distance and orientation to calibrate the first radar and the second radar."
+    ],
+    "inserted": [
+     "calculating the second radar's location comprises: expressing the first location of the landmark as a range, an azimuth angle, and an elevation angle relative to the first radar; expressing the second location of the landmark as a range, an azimuth angle, and an elevation angle relative to the second radar; and determining a relative Cartesian position of the second radar with respect to the first radar based on the expressed ranges and angles."
+    ],
+    "identity": "the marked text read without its markings is the listing's claim, word for word (letters and digits)",
+    "previous": "every struck word is a word of claim 11 in clm-2023-08-14-3",
+    "action": {
+     "claim words in a run the action quotes (5+ words)": [
+      0.679,
+      0.691
+     ],
+     "words the action quotes that the evidence shows struck": []
+    },
+    "class": "marked source",
+    "status": "Currently amended"
+   },
+   "18": {
+    "struck": [
+     "calculate the second radar's location based on the reference location, the first location of the landmark, and the second location of the landmark."
+    ],
+    "inserted": [
+     "calibrate the first radar and the second radar by",
+     "expressing the first location of the landmark as a first range, a first azimuth angle, and a first elevation angle relative to the first radar; expressing the second location of the landmark as a second range, a second azimuth angle, and a second elevation angle relative to the second radar; and determining a relative Cartesian position of the second radar with respect to the first radar based on the first range, the first azimuth angle, the first elevation angle, the second range, the second azimuth angle, and the second elevation angle."
+    ],
+    "identity": "the marked text read without its markings is the listing's claim, word for word (letters and digits)",
+    "previous": "every struck word is a word of claim 18 in clm-2023-08-14-3",
+    "action": {
+     "claim words in a run the action quotes (5+ words)": [
+      0.971,
+      0.972
+     ],
+     "words the action quotes that the evidence shows struck": []
+    },
+    "class": "marked source",
+    "status": "Currently amended"
+   },
+   "19": {
+    "struck": [
+     "by applying calibration parameters to align the first radar's location with the reference location and determining the second radar's location based on the first location of the landmark and the second location of the landmark"
+    ],
+    "inserted": [
+     "using an additional landmark to enhance calibration accuracy"
+    ],
+    "identity": "the marked text read without its markings is the listing's claim, word for word (letters and digits)",
+    "previous": "every struck word is a word of claim 19 in clm-2023-08-14-3",
+    "action": {
+     "claim words in a run the action quotes (5+ words)": [
+      0.75,
+      1.0
+     ],
+     "words the action quotes that the evidence shows struck": []
+    },
+    "class": "marked source",
+    "status": "Currently amended"
+   }
+  },
+  "claims_marked_source": {
+   "application": "18449618",
+   "document_code": "CLM",
+   "document": "MJXKMQGOX111X86",
+   "official_date": "2026-01-02",
+   "url": "https://api.uspto.gov/api/v1/download/applications/18449618/MJXKMQGOX111X86/xmlarchive",
+   "archive_member": "18449618/MJXKMQGOX111X86/18449618.01-02-2026.MJXKMQGOX111X86.CLM.XML",
+   "archive_sha256": "327438709255a29b89630dee570fd26fe3ed4838c6220537b69bb4e6c746985d",
+   "obtained": "from the response cache of the paced USPTO ODP path that built the event folder (oa-3 loader/netgate); no new request",
+   "markings": {
+    "struck": 13,
+    "inserted": 14
+   }
   }
  },
  "caveats": [
   "SOURCE: public USPTO file-wrapper material as collected by the empirics seat (event TUNING4/TU4-021, C:\\dev\\vigillabs7\\_oa3_work\\lanes\\nx_expred\\data\\TUNING4\\TU4-021; read-only). The action text is USPTO XML flattened to one line: no page numbers, so no oa_page anywhere. Nothing was checked against the PDF.",
-  "CLAIMS: the CLM listing the action examined (02a, USPTO XML), split by code. Status labels, page furniture and unambiguous 1.121 markings (double-bracket deletions, stray underline markers) were removed by code from 20 claims (listed in source.claims_cleaning; each claim's status identifier is kept on the record's claims-examined passage); a running header the patterns do not know would remain inside a claim's text, and struck words whose strike-through the XML text lost stay in (listed below where code sees them).",
+  "CLAIMS: the CLM listing the action examined (02a, USPTO XML), split by code. Status labels, page furniture and unambiguous 1.121 markings (double-bracket deletions, stray underline markers) were removed by code from 20 claims (listed in source.claims_cleaning; each claim's status identifier is kept on the record's claims-examined passage); a running header the patterns do not know would remain inside a claim's text. The listing's text cannot show strike-through: where the case folder holds the listing's own marked ST.96 document (claims_examined.st96.xml) the struck words are removed from it by code, otherwise reconstructed only where the action's quotation decides it; each claim's evidence is in source.claims_evidence, and a claim that still shows signs of struck words is named below (SUSPECTED STRUCK WORDS).",
   "ELEMENTS AND MAPPINGS: there is no element table. Elements are cut where the reading's mappings cut the claims (one 'mappings' question per art rejection, every element held to the claim's words); the rest is cut by code.",
   "REJECTIONS: the list (ground, statute, claims, references, statement) comes from one narrow statements question held by code to the action's words, cross-checked against the empirics seat's own R0 read; any disagreement is listed under CROSS-CHECK.",
   "REFERENCES: texts are the references' applications as filed (USPTO XML) or OCR of a full-document copy. [NNNN] keys are the numbers printed in that text, which usually but not always match the publication's; patents have no column:line keys, so the examiner's col:line pinpoints cannot be resolved; a patent's claims in the text are as filed, so no 'claim N' keys for patents. Publication dates are not loaded.",
@@ -1981,7 +2103,14 @@
   "READING: R2: mappings reference '' matches no applied reference",
   "REFERENCES: Crouch: text replaced by the publication's own (US20220099817.publication.txt; 84 printed paragraphs); the as-filed copy is kept as US20220099817.as_filed.txt",
   "REFERENCES: Krishnan: text replaced by the publication's own (US20210278511.publication.txt; 81 printed paragraphs); the as-filed copy is kept as US20210278511.as_filed.txt",
-  "CLAIMS: claim 11: the text goes on in lower case after a period (struck words whose strike-through the source text lost?), left in: …based on the expressed ranges and angles. calculating the second radar's location further comprises determining a relati v…",
-  "CLAIMS: claim 18: the text goes on in lower case after a period (struck words whose strike-through the source text lost?), left in: …th angle, and the second elevation angle. calculate the second radar's location based on the reference location, the first…"
+  "CLAIMS: marked source claims_examined.st96.xml: 20 claims, 5 struck and 7 inserted runs; 5 marked runs sit in OCR low-confidence wrappers",
+  "CLAIMS: R1: claim 18 element “calculate the second radar's location based on the reference location,” is wholly struck text; left as read",
+  "CLAIMS: R1: claim 19 element “by applying calibration parameters to align the first radar's location” is wholly struck text; left as read",
+  "CLAIMS: R1: claim 19 element “and determining the second radar's location based on the first locatio” is wholly struck text; left as read",
+  "CLAIMS: claim 1: struck words removed by code from the listing's own marked ST.96 claims document (claims_examined.st96.xml; identity with the listing checked); struck: “based on the reference location,”.",
+  "CLAIMS: claim 10: struck words removed by code from the listing's own marked ST.96 claims document (claims_examined.st96.xml; identity with the listing checked); struck: “calculating the second radar's location based on the reference location, the fir…”.",
+  "CLAIMS: claim 11: struck words removed by code from the listing's own marked ST.96 claims document (claims_examined.st96.xml; identity with the listing checked); struck: “calculating the second radar's location further comprises determining a relative…”.",
+  "CLAIMS: claim 18: struck words removed by code from the listing's own marked ST.96 claims document (claims_examined.st96.xml; identity with the listing checked); struck: “calculate the second radar's location based on the reference location, the first…”.",
+  "CLAIMS: claim 19: struck words removed by code from the listing's own marked ST.96 claims document (claims_examined.st96.xml; identity with the listing checked); struck: “by applying calibration parameters to align the first radar's location with the …”."
  ]
 }

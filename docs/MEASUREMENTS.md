@@ -1,14 +1,17 @@
 # Measurements: why the library needs them, what exists, what is missing, and how to add one
 
-Lexpile's office action package says a response *compiles* when its structure is sound and an
-estimated integrity figure is at least 0.99. That figure is only as good as the error rates behind it.
-This page explains where those rates come from, which are measured and which are guesses, which
-studies would improve the library most, and how to run one and publish it.
+Lexpile's office action package says a response *compiles* when its structure is sound, its code
+checks pass, and the judge refused none of its integrity questions. Beside that it reports an
+estimated integrity figure per rejection and for the whole paper. Until the rates behind that figure
+are measured, the figure is advisory: a value under 0.99 is reported, not counted as an error. The
+figure is only as good as the error rates behind it. This page explains where those rates come from,
+which are measured and which are guesses, which studies would improve the library most, and how to
+run one and publish it.
 
 The record of every study run so far is in [`studies/`](../studies/README.md). The working paper is
 [`papers/what-can-be-checked.pdf`](../papers/what-can-be-checked.pdf).
 
-## Why measurements decide what "compiles" means
+## Why measurements decide what "compiles" can mean
 
 A response program makes statements about the record: a reference says this, a passage does not
 disclose that, a sentence of the author's own stays within what the quotations show. Code checks what
@@ -26,7 +29,9 @@ For each accepted judgment the library estimates the chance that the statement i
 
 where `a` is the judge's false-accept rate, `b` its false-reject rate, and `p` the chance that a
 drafter's statement of that kind is bad before anyone checks it. Integrity is the chance that no
-accepted statement is bad, the product of `(1 − q)` over all judgments. The gate is 0.99.
+accepted statement is bad, the product of `(1 − q)` over the judgments. It is figured for each
+rejection, for matters tied to no rejection (amendment support, new claims, formal statements), and
+for the whole paper.
 
 So three numbers per kind of question carry the whole claim:
 
@@ -39,10 +44,25 @@ So three numbers per kind of question carry the whole claim:
 When a rate is measured, the library uses the one-sided 95% upper bound of the count, not the point
 estimate, and a record applies only to the exact judge that was measured: model, prompt version,
 number of reads, look-ups, effort. Change any of these and the library falls back to assumed rates
-and the report says "compiles on assumed rates".
+and the report says "integrity estimate on assumed rates".
 
-An assumed rate is a guess. A response that compiles on assumed rates has passed every check, but
-the 0.99 is not yet a measured statement about anything.
+An assumed rate is a guess, so the figure built from it is not yet a measured statement about
+anything. Until December 2026 the whole-paper figure had to reach 0.99 for a response to compile.
+On assumed rates each judged statement costs about 0.1%, so that rule mostly limited how many
+statements a paper could make, and drafters dropped true arguments to stay above it. In application
+18/792,139 the drafter left out an absence over one secondary reference and a dependent-claim point,
+because either would have taken the paper to about 0.984.
+
+So, by the operator's ruling of 9 December 2026, the rule is now:
+
+- **What blocks compiling:** a structural error, a failed code check, an integrity question the
+  judge refused, and at file level a question nobody judged.
+- **What is reported:** the integrity figure per rejection, for other matters, and for the whole
+  paper, each labelled with whether its rates are measured or assumed. A figure under 0.99 is the
+  advisory `integrity-estimate-low`, not an error. The certificate and the compiled document record
+  the figures, the threshold, and that the figure is advisory.
+- **Turning the threshold back on:** `check(enforce_estimate=True)` makes the whole-paper figure
+  under 0.99 a compile error again. That is meant for when the rates are measured.
 
 ## What is measured
 
@@ -62,8 +82,8 @@ Ranked by how much each one limits the library today.
 1. **`guard` is measured but not applied.** The guard question checks that a sentence of the
    author's own says no more than its quoted premises. Its measured false-accept bound (4.76%) is
    worse than the assumed 2%. With the measured rates, each guard judgment costs about 0.3% of
-   integrity instead of about 0.1%, and a response with four or more guard sentences would not reach
-   0.99. Every drafted example in this repository has three to six. Needed: a better guard question
+   integrity instead of about 0.1%, and a response with four or more guard sentences would fall under
+   0.99 (an advisory now, not a compile error). Every drafted example in this repository has three to six. Needed: a better guard question
    (the study's error cases are in `studies/judge_guard`), re-measured, then entered in the rates file.
 2. **The drafter's own error rate `p`.** Assumed 0.05 for every kind. Needed: a set of drafted
    programs whose every statement is labelled sound or bad by people who read the record, giving the
@@ -88,10 +108,12 @@ Ranked by how much each one limits the library today.
    examiner outcomes that found nothing; treat any persuasion score as unvalidated.
 
 10. **Stability of a verdict.** In one drafted example (18/449,618) the same absence statement was
-    passed by the same judge in three runs and refused in a fourth, after a header line was removed
-    from the reference text shown to it; on reading the passage the refusal was right, so three
-    false accepts had been counted as sound. A persuasion verdict in another example flipped the
-    same way. No study has measured how often a verdict changes under a change to the shown text
+    passed by the same judge twice, on two versions of the reference text, carried through three
+    rounds of drafting, and refused on a later asking. The only known change to the shown text was
+    a header line removed from the reference; the two shown texts have not been compared line by
+    line. On reading the passage the refusal was right, so a false statement had been counted as
+    sound. A persuasion verdict in another example flipped the same way.
+    No study has measured how often a verdict changes under a change to the shown text
     that should not matter (order, headers, whitespace). Needed: each item asked under several such
     variations, reporting the share of items whose verdict changes.
 

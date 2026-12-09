@@ -1760,7 +1760,7 @@
   "Entries with postdates_action are dated after the action (the as-filed reply and the examiner's next action). They are there to read the reply into a program and compare outcomes; a drafter must be given drafter_view(matter) (matter.drafter.json), which leaves them out."
  ],
  "read_by": {
-  "claims.text": "code: 02a_claims_as_examined.txt (USPTO XML), split and cleaned by code",
+  "claims.text": "code: 02a_claims_as_examined.txt (USPTO XML), split and cleaned by code; struck words removed by code from the listing's marked ST.96 document where the case folder holds it (lane CLAIMS, source.claims_evidence)",
   "claims.depends_on": "code: lexpile.patentprosecution.officeaction.parse.depends_on",
   "claims.elements": "code: verbatim slices cut where the reading's mappings cut them; leftover claim words cut by code; claims with no mapping cut mechanically",
   "claims.status": "model read: nx_expred R0 read of the action (data/baseline_inputs/<id>/r0.json), not confirmed by a person + claude-opus-5-5 via claude -p (lane REALSET reader, patents/action-reading@1, realset-statements/0.1), not confirmed by a person (action.reading.json)",
@@ -1832,11 +1832,34 @@
    "sha256": "a6d88d3a9f18947921c6f5468bbcf9baac855205baa7d4e27bfff5b37c6482e6",
    "dropped_by_code": []
   },
-  "claims_cleaning": {}
+  "claims_cleaning": {},
+  "claims_evidence": {},
+  "claims_later_check": {
+   "1": "DIFFERENT words as the reply's marked listing read without its insertions",
+   "2": "same words as the reply's marked listing read without its insertions",
+   "3": "same words as the reply's marked listing read without its insertions",
+   "4": "same words as the reply's marked listing read without its insertions",
+   "5": "same words as the reply's marked listing read without its insertions",
+   "6": "same words as the reply's marked listing read without its insertions",
+   "7": "same words as the reply's marked listing read without its insertions",
+   "8": "same words as the reply's marked listing read without its insertions",
+   "9": "same words as the reply's marked listing read without its insertions",
+   "10": "same words as the reply's marked listing read without its insertions",
+   "11": "same words as the reply's marked listing read without its insertions",
+   "12": "same words as the reply's marked listing read without its insertions",
+   "13": "DIFFERENT words as the reply's marked listing read without its insertions",
+   "14": "same words as the reply's marked listing read without its insertions",
+   "15": "same words as the reply's marked listing read without its insertions",
+   "16": "same words as the reply's marked listing read without its insertions",
+   "17": "same words as the reply's marked listing read without its insertions",
+   "18": "same words as the reply's marked listing read without its insertions",
+   "19": "DIFFERENT words as the reply's marked listing read without its insertions",
+   "20": "DIFFERENT words as the reply's marked listing read without its insertions"
+  }
  },
  "caveats": [
   "SOURCE: public USPTO file-wrapper material as collected by the empirics seat (event TUNING4/TU4-012, C:\\dev\\vigillabs7\\_oa3_work\\lanes\\nx_expred\\data\\TUNING4\\TU4-012; read-only). The action text is USPTO XML flattened to one line: no page numbers, so no oa_page anywhere. Nothing was checked against the PDF.",
-  "CLAIMS: the CLM listing the action examined (02a, USPTO XML), split by code. Status labels, page furniture and unambiguous 1.121 markings (double-bracket deletions, stray underline markers) were removed by code from 0 claims (listed in source.claims_cleaning; each claim's status identifier is kept on the record's claims-examined passage); a running header the patterns do not know would remain inside a claim's text, and struck words whose strike-through the XML text lost stay in (listed below where code sees them).",
+  "CLAIMS: the CLM listing the action examined (02a, USPTO XML), split by code. Status labels, page furniture and unambiguous 1.121 markings (double-bracket deletions, stray underline markers) were removed by code from 0 claims (listed in source.claims_cleaning; each claim's status identifier is kept on the record's claims-examined passage); a running header the patterns do not know would remain inside a claim's text. The listing's text cannot show strike-through: where the case folder holds the listing's own marked ST.96 document (claims_examined.st96.xml) the struck words are removed from it by code, otherwise reconstructed only where the action's quotation decides it; each claim's evidence is in source.claims_evidence, and a claim that still shows signs of struck words is named below (SUSPECTED STRUCK WORDS).",
   "ELEMENTS AND MAPPINGS: there is no element table. Elements are cut where the reading's mappings cut the claims (one 'mappings' question per art rejection, every element held to the claim's words); the rest is cut by code.",
   "REJECTIONS: the list (ground, statute, claims, references, statement) comes from one narrow statements question held by code to the action's words, cross-checked against the empirics seat's own R0 read; any disagreement is listed under CROSS-CHECK.",
   "REFERENCES: texts are the references' applications as filed (USPTO XML) or OCR of a full-document copy. [NNNN] keys are the numbers printed in that text, which usually but not always match the publication's; patents have no column:line keys, so the examiner's col:line pinpoints cannot be resolved; a patent's claims in the text are as filed, so no 'claim N' keys for patents. Publication dates are not loaded.",

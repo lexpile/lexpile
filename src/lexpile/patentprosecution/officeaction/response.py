@@ -26,6 +26,7 @@ from .facts import (OWNERSHIP, Absent, AcknowledgeAllowable, AmendSpecification,
 from .facts import Definition  # lane FIXES: claim construction only by verbatim definition
 from .facts import Inference, flat_facts  # lane INFER: the author's own reasoning, counted and judged
 from .facts import NoPartDesignated, PrimaFacieNotMade, bare_figure_mapping  # lane FIG2: the designation argument
+from .facts import term_in  # lane GATE: an absence term matches at the start of a word
 from .model import figure_key  # lane FIG2
 from .model import names_other_reference  # lane EXEG
 from .model import item_numerals  # lane RECFIX
@@ -163,9 +164,23 @@ def ground_phrase(rej: Rejection) -> str:
 
 
 # ------------------------------------------------------------- the compile rule (lane CONF, operator 8 Dec 2026)
-# "integrity must be high around 99% to compile": a response compiles when it has no structural error, no integrity
-# refusal, and its integrity all-correct estimate is at or above the threshold. Persuasion is scored, not gated.
+# "integrity must be high around 99% to compile": a response compiled when it had no structural error, no integrity
+# refusal, and its integrity all-correct estimate was at or above the threshold. Persuasion is scored, not gated.
+# Lane GATE, operator ruling 9 Dec 2026: "assume that compiling is not limited from the slight degradations to the
+# compile score" until the measurement studies are designed. What blocks: structural errors, code-check failures, an
+# integrity judgment the judge refused (or, at file level, left unjudged). The estimate is figured per rejection, for
+# what no rejection holds ("other": amendments' support, new claims, formal statements) and for the whole paper; a
+# figure under the threshold is the advisory integrity-estimate-low, never an error. check(enforce_estimate=True)
+# (default ENFORCE_ESTIMATE) restores the old whole-paper gate (integrity-below-threshold) for when rates are measured.
 INTEGRITY_THRESHOLD: float | None = 0.99  # default of check(integrity_threshold=); None turns the threshold off
+ENFORCE_ESTIMATE = False  # default of check(enforce_estimate=): True makes the whole-paper threshold a compile gate
+ESTIMATE_RULING = ("advisory under the operator's ruling of 2026-12-09: the integrity estimate is reported per "
+                   "rejection, for matters tied to no rejection, and for the whole paper, but does not decide whether "
+                   "the response compiles (rates are largely unmeasured); refused or unjudged integrity questions, "
+                   "structural errors and code-check failures still block")
+ESTIMATE_ENFORCED = "enforced: the whole-paper integrity estimate under the threshold is a compile error"
+ESTIMATE_LOW = "integrity-estimate-low"  # the advisory's stable code
+OTHER_BUCKET = "other"  # the estimate bucket for what no rejection holds
 PERSUASION_MODE = "advice"  # default of check(persuasion=): "advice" (scored) or "gate" (a refusal is an error)
 _MODE = {"persuasion": PERSUASION_MODE}  # the mode of the check() now running (read by Issue)
 REQUIRE_MEASURED = False  # default of check(require_measured=): True refuses an integrity figure from assumed rates
@@ -521,6 +536,48 @@ def figures_line(conf: dict) -> list[str]:
     return out
 
 
+def bucket_counts(i: dict) -> dict:
+    """Lane GATE: an integrity figure's accepted judgments by kind, each with its basis (measured / assumed / partly
+    measured), and its allowance-class items."""
+    return {"judgments": i.get("judgments", 0), "measured": i.get("measured", 0), "assumed": i.get("assumed", 0),
+            "refused": i.get("refused", 0),
+            "by_kind": {k: {"n": d["n"], "basis": d["basis"]} for k, d in (i.get("q_by_kind") or {}).items()},
+            "allowance_classes": dict(i.get("allowance_classes") or {})}
+
+
+def counts_phrase(c: dict) -> str:
+    kinds = ", ".join(f"{k} {d['n']} {d['basis']}" for k, d in c["by_kind"].items()) or "none"
+    cls = sum((c.get("allowance_classes") or {}).values())
+    return (f"{c['judgments']} accepted judgment(s) ({c['measured']} measured, {c['assumed']} assumed: {kinds})"
+            + (f", {cls} allowance-class item(s)" if cls else ""))
+
+
+def estimate_lines(g: dict) -> list[str]:
+    """Lane GATE: the integrity estimate per rejection, for other matters and for the whole paper, as report lines,
+    labelled advisory (or enforced, under check(enforce_estimate=True))."""
+    est = g.get("estimate") or {}
+    whole = est.get("whole") or {}
+    if whole.get("all_correct") is None or not (whole.get("judgments") or whole.get("allowance_classes")):
+        return []  # nothing estimated (no judgment, no allowance-class match): the status line says so
+    thr = g.get("threshold")
+    role = ("ENFORCED: the whole-paper figure gates compiling" if g.get("enforced")
+            else "advisory, not a compile condition; ruling 2026-12-09")
+    st = "" if g.get("status") == "measured" else f" [{g.get('status', NOT_MEASURED)}]"
+
+    def fig(x):
+        if not (x.get("judgments") or x.get("allowance_classes")) or x.get("all_correct") is None:
+            return "nothing estimated"
+        low = thr is not None and x["all_correct"] < thr
+        return f"{x['all_correct']:.4f}" + (" UNDER" if low else "")
+
+    parts = [f"{rid} {fig(x)}" for rid, x in (est.get("rejections") or {}).items()]
+    parts.append(f"other {fig(est.get(OTHER_BUCKET) or {})}")
+    out = [f"  INTEGRITY ESTIMATE ({role}): whole paper {fig(whole)} (floor {whole['floor']:.4f})"
+           + (f" against {thr:g}" if thr is not None else ", no threshold set") + st
+           + "; by rejection: " + ", ".join(parts)]
+    return out
+
+
 def persuasion_view_lines(view: dict) -> list[str]:
     """The per-rejection persuasion view as report lines (lane INFER)."""
     if not view:
@@ -595,13 +652,20 @@ class Report:
     scores: dict = field(default_factory=dict)  # persuasiveness, robustness, assertiveness (lane CONF)
     persuasion_mode: str = "advice"
     integrity_threshold: float | None = None
+    enforce_estimate: bool = False  # lane GATE: the whole-paper estimate gates compiling (off by the 9 Dec ruling)
     measured: bool = False  # the integrity figure rests on measured rates only
     read_from_prose: bool = False  # lane EXEG: a draft read by exegize: never "compiles", an estimate
 
     @property
     def advice(self):
-        """Persuasion refusals scored as advice (they do not stop compiling unless persuasion="gate")."""
+        """Persuasion refusals scored as advice (they do not stop compiling unless persuasion="gate"), and the
+        integrity estimate's advisories (``integrity-estimate-low``, lane GATE)."""
         return [i for i in self.issues if i.severity == "advice"]
+
+    @property
+    def estimate_advisories(self):
+        """Lane GATE: the integrity estimate under the threshold, per rejection, other matters or the whole paper."""
+        return [i for i in self.issues if i.code == ESTIMATE_LOW]
 
     @property
     def errors(self):
@@ -636,19 +700,28 @@ class Report:
                     + (DRAFT_LABEL if _judge.config.judge is not None else DRAFT_LABEL_UNJUDGED)
                     + f"); integrity errors {split[_judge.INTEGRITY]}, other errors {split[_judge.PERSUASION]}")
         elif self.ok:
-            head = ("compiles on assumed rates" if assumed else "compiles") + (
-                " (estimated" + ("" if n else "; no model judgments were made") + ")")
+            # lane GATE (ruling 9 Dec 2026): say which rates the estimate used and that it did not decide compiling
+            g0 = self.confidence.get("gate") or {}
+            ms = integ.get("measured_status") or ""
+            rates = ("measured" if not assumed else "partly measured" if ms.startswith("integrity partly measured")
+                     else "assumed")
+            if not n and not integ.get("allowance_classes"):
+                head = "compiles (no model judgments were made)"
+            elif self.enforce_estimate and g0.get("threshold") is not None:
+                head = f"compiles (integrity estimate on {rates} rates, at or above the enforced {g0['threshold']:g})"
+            else:
+                head = f"compiles (integrity estimate on {rates} rates: advisory, not a compile condition)"
         else:
+            why = ("unsound, refused or below the enforced threshold" if self.enforce_estimate
+                   else "unsound, refused or unjudged")
             head = (f"DOES NOT COMPILE (integrity errors {split[_judge.INTEGRITY]}"
-                    f"{': unsound or below threshold' if split[_judge.INTEGRITY] else ': none'}; "
+                    f"{': ' + why if split[_judge.INTEGRITY] else ': none'}; "
                     f"other errors {split[_judge.PERSUASION]})")
+        n_est = len(self.estimate_advisories)
         lines = [f"{self.name} [{self.level}]: {head} ({len(self.errors)} errors, {len(self.warnings)} warnings, "
-                 f"{len(self.advice)} persuasion advice)"]
-        g = self.confidence.get("gate") or {}
-        if g.get("threshold") is not None and g.get("all_correct") is not None:
-            lines.append(f"  GATE: integrity P(no bad item | all accepted) {g['all_correct']:.4f} (floor {g['floor']:.4f}) "
-                         f"against {g['threshold']:g}: {'met' if g['all_correct'] >= g['threshold'] else 'NOT MET'}"
-                         + ("" if g.get("status") == "measured" else f" [{g.get('status', NOT_MEASURED)}]"))
+                 f"{len(self.advice) - n_est} persuasion advice"
+                 + (f", {n_est} integrity estimate advisory note{'' if n_est == 1 else 's'}" if n_est else "") + ")"]
+        lines += estimate_lines(self.confidence.get("gate") or {})
         lk = self.confidence.get("lookups")
         if lk and _judge.config.judge is not None:  # lane FRICTION2: the look-up bound and the look-ups used
             lines.append("  LOOK-UPS: " + ("off: no record installed" if not lk["record"] else
@@ -699,7 +772,9 @@ class Report:
                          + "; ".join(parts or ["no live claims"]))
         order = {"error": 0, "advice": 1, "warning": 2, "info": 3}
         for fig, title in ((_judge.INTEGRITY, "integrity (citations, quotations, support, no characterization of "
-                                              "our own specification or claims; gates compiling)"),
+                                              "our own specification or claims; its errors stop compiling, its "
+                                              "estimate is advisory" + (" and enforced" if self.enforce_estimate
+                                                                         else "") + ")"),
                            (_judge.PERSUASION, "persuasion (do the arguments carry; the examiner decides; a refusal "
                                                "is scored advice, an unanswered ground is still an error)")):
             mine = sorted(self.by_figure(fig), key=lambda i: order.get(i.severity, 4))
@@ -3451,7 +3526,8 @@ class Response:
 
     def check(self, level: str = "draft", *, integrity_threshold: float | None | str = "default",
               persuasion: str | None = None, require_measured: bool | None = None,
-              figure_review: bool = False, lookup_bound: int | None = None) -> Report:
+              figure_review: bool = False, lookup_bound: int | None = None,
+              enforce_estimate: bool | None = None) -> Report:
         """Check the response.
 
         ``draft``  structure and whatever facts could be checked.
@@ -3461,10 +3537,14 @@ class Response:
                    office action nobody confirmed was read correctly, an
                    assertion with no source.
 
-        The compile gate (operator ruling, 8 Dec 2026) is structure plus integrity: no structural error, no
-        integrity refusal, and the integrity all-correct estimate at or above ``integrity_threshold`` (default
-        ``INTEGRITY_THRESHOLD`` = 0.99; None turns it off). ``persuasion="advice"`` (default) makes a persuasion
-        refusal scored advice; ``"gate"`` makes it an error, as before the ruling.
+        What blocks compiling (operator rulings of 8 and 9 Dec 2026): a structural error, a code-check failure, an
+        integrity judgment the judge refused (and, at file level, a question left unjudged). The integrity estimate
+        is figured per rejection, for what no rejection holds ("other") and for the whole paper; a figure under
+        ``integrity_threshold`` (default ``INTEGRITY_THRESHOLD`` = 0.99; None: no threshold, no advisory) is the
+        advisory ``integrity-estimate-low``, not an error. ``enforce_estimate=True`` (default ``ENFORCE_ESTIMATE`` =
+        False) restores the 8 Dec gate: the whole-paper figure under the threshold is ``integrity-below-threshold``,
+        an error. ``persuasion="advice"`` (default) makes a persuasion refusal scored advice; ``"gate"`` makes it an
+        error, as before the 8 Dec ruling.
 
         ``figure_review=True`` (lane FIG2, operator 8 Dec 2026: "It should be possible to add a human review notice"):
         every visual reading of a figure is listed under "figure readings for human review" in the report and the
@@ -3500,13 +3580,15 @@ class Response:
             _MODE["persuasion"] = old
             _judge.config.bound = old_bound
         report.persuasion_mode, report.integrity_threshold = mode, threshold
+        report.enforce_estimate = bool(ENFORCE_ESTIMATE if enforce_estimate is None else enforce_estimate)
         report.read_from_prose = self.source == "exegized attorney draft"
         for key, label, n in self._reworded:
             report.issues.append(Issue("reworded-after-refusal", "info",
                                        f"{label}: passed after {n} earlier refusal(s) of a differently worded statement "
                                        f"on the same passage; the sound fix is a new pinpoint or quotation, not new "
                                        f"wording (a counted as 1-(1-a)^k)", kind=None, rests_on=[key]))
-        self._gate(report, threshold, REQUIRE_MEASURED if require_measured is None else require_measured)
+        self._gate(report, threshold, REQUIRE_MEASURED if require_measured is None else require_measured,
+                   report.enforce_estimate)
         report.scores = self._scores(report)
         return report
 
@@ -3554,21 +3636,61 @@ class Response:
                                        "codes": sorted({i.code for i in found})}
         return found
 
-    def _gate(self, report: Report, threshold: float | None, require_measured: bool = False) -> None:
-        """integrity-below-threshold: no integrity refusal, yet P(no bad item | all accepted) is under the threshold.
-        The message names the kinds whose residual q costs the most. integrity-not-measured: the operator's switch
-        that refuses a figure computed from assumed rates."""
-        integ = (report.confidence.get("response") or {}).get(_judge.INTEGRITY) or {}
+    def _gate(self, report: Report, threshold: float | None, require_measured: bool = False,
+              enforce: bool = False) -> None:
+        """Lane GATE (operator ruling, 9 Dec 2026): the integrity estimate per rejection, for other matters and for
+        the whole paper is recorded under ``confidence["gate"]["estimate"]``; each figure under the threshold is the
+        advisory integrity-estimate-low (severity advice; it does not stop compiling). With ``enforce`` (the 8 Dec
+        rule) integrity-below-threshold: no integrity refusal, yet the whole-paper P(no bad item | all accepted) is
+        under the threshold, an error whose message names the kinds whose residual q costs the most.
+        integrity-not-measured: the operator's switch that refuses a figure computed from assumed rates."""
+        conf = report.confidence
+        integ = (conf.get("response") or {}).get(_judge.INTEGRITY) or {}
         status = integ.get("measured_status", NOT_MEASURED)
         report.measured = status == "measured"
-        report.confidence["gate"] = {"compared": "integrity P(no bad item | all accepted)", "threshold": threshold,
-                                     "all_correct": integ.get("all_correct"), "floor": integ.get("floor"),
-                                     "expected_undetected_defects": integ.get("expected_undetected_defects"),
-                                     "status": status, "require_measured": require_measured}
+
+        def row(i):
+            return {"all_correct": i.get("all_correct"), "floor": i.get("floor"),
+                    "expected_undetected_defects": i.get("expected_undetected_defects"),
+                    "measured_status": i.get("measured_status"), **bucket_counts(i)}
+        buckets = {rid: row(x.get(_judge.INTEGRITY) or {}) for rid, x in (conf.get("rejections") or {}).items()}
+        other = row((conf.get(OTHER_BUCKET) or {}).get(_judge.INTEGRITY) or {})
+        whole = row(integ) if integ else {}
+        advisories = []
+        if threshold is not None and not enforce:
+            named = [(rid, f"rejection {rid}", rid, x) for rid, x in buckets.items()]
+            named += [(OTHER_BUCKET, "other matters (tied to no rejection)", None, other),
+                      ("whole", "the whole paper", None, whole)]
+            for bucket, label, rid, x in named:
+                if x.get("all_correct") is None or not (x.get("judgments") or x.get("allowance_classes")):
+                    continue
+                if x["all_correct"] >= threshold:
+                    continue
+                advisories.append({"code": ESTIMATE_LOW, "bucket": bucket, "all_correct": x["all_correct"],
+                                   "floor": x["floor"], "threshold": threshold, "counts": {
+                                       k: x[k] for k in ("judgments", "measured", "assumed", "refused", "by_kind",
+                                                         "allowance_classes")},
+                                   "measured_status": x.get("measured_status")})
+                report.issues.append(Issue(
+                    ESTIMATE_LOW, "advice",
+                    f"integrity estimate for {label} {x['all_correct']:.4f} (floor {x['floor']:.4f}) is under "
+                    f"{threshold:g}; advisory, not a compile condition (ruling 2026-12-09): "
+                    f"{counts_phrase(x)}; {x.get('measured_status') or NOT_MEASURED}", rid))
+        conf["gate"] = {"compared": "integrity P(no bad item | all accepted)", "threshold": threshold,
+                        "all_correct": integ.get("all_correct"), "floor": integ.get("floor"),
+                        "expected_undetected_defects": integ.get("expected_undetected_defects"),
+                        "status": status, "require_measured": require_measured,
+                        # lane GATE: what the threshold is for, so a reader cannot take the estimate for a gate
+                        "enforced": bool(enforce), "estimate_role": "gate" if enforce else "advisory",
+                        "ruling": ESTIMATE_ENFORCED if enforce else ESTIMATE_RULING,
+                        "estimate": {"rejections": buckets, OTHER_BUCKET: other, "whole": whole,
+                                     "threshold_for": ("compile gate (whole paper)" if enforce
+                                                       else "advisory only") if threshold is not None else None},
+                        "advisories": advisories}
         if require_measured and integ.get("judgments", 0) and status != "measured":
             report.issues.append(Issue("integrity-not-measured", "error",
                                        f"{status}; this check requires measured rates (require_measured=True)"))
-        if threshold is not None and integ and integ["all_correct"] < threshold and not any(
+        if enforce and threshold is not None and integ and integ["all_correct"] < threshold and not any(
                 i.figure == _judge.INTEGRITY and i.kind for i in report.errors):
             qk = integ.get("q_by_kind") or {}
             cost = sorted(((d["n"] * d["q"], k, d) for k, d in qk.items()), reverse=True)
@@ -3678,8 +3800,7 @@ class Response:
         teaches = [f for f in all_facts if isinstance(f, Teaches)]
         for ab in dict.fromkeys(absents):
             for t in dict.fromkeys(teaches):
-                if t.ref is ab.ref and t.cite.quote and any(
-                        term.lower() in t.cite.quote.lower() for term in ab.terms):
+                if t.ref is ab.ref and t.cite.quote and any(term_in(term, t.cite.quote) for term in ab.terms):
                     issues.append(self._hit("absence-contradicted", ab, t.cite.labelled or t.cite.quote,
                                             f"\"{ab.text}\", yet the response quotes {t.ref.short} "
                                             f"{t.cite.where}: \"{t.cite.quote}\"", base_deps))
@@ -4149,16 +4270,21 @@ class Response:
                 reworded.append((k, q.get("label", ""), len(prior)))
         return out, reworded
 
-    def _match_classes(self, rej: Rejection | None = None) -> tuple[int, list[str]]:
+    def _match_classes(self, rej: Rejection | None = None, other: bool = False) -> tuple[int, list[str]]:
         """Each quotation-bearing item counted once: exact (q = 0) or its allowance class (ALLOWANCE_RATE). With
-        ``rej``, only the items of that rejection's answers."""
+        ``rej``, only the items of that rejection's answers; with ``other`` (lane GATE), only what no rejection's
+        answer holds: the answers to findings and finality, and the amendments' support."""
         pairs = [(r, a) for r, a in self.attacks] + ([] if rej is not None else [(None, a) for _, a in self.others])
+        in_attacks = {id(f) for _, a in self.attacks for f in a.all_facts()} if other else set()
         items, exact, classes = {}, 0, []
         for r, arg in pairs:
             if rej is not None and r is not rej:
                 continue
+            if other and r is not None:
+                continue
             for f in arg.all_facts():
-                items[id(f)] = f
+                if id(f) not in in_attacks:
+                    items[id(f)] = f
         # lane FRICTION2: an allowance-class item costs integrity only when a printed statement rests on it, and once:
         # a sheet-inventory presence (ref, figure, numeral) that two printed facts rest on is one lookup, not two
         entries: set = set()
@@ -4383,11 +4509,26 @@ class Response:
                     P: persuasion(keys, self._base_rate(rejection))}
         per_claim = [{"rejection": s.rejection, "claim": s.claim, "overcome": s.overcome,
                       **both(s.rests_on, s.rejection)} for s in report.standing if s.overcome]
-        per_rej = {}
+        # lane GATE (ruling 9 Dec 2026): integrity per rejection holds every judgment of the paper's answer to that
+        # rejection (its arguments, their facts and absence-hit rechecks, what its standing rests on) except an
+        # amendment's support, which is tied to no rejection; "other" holds the rest of the paper's judgments
+        # (amendments' support, new claims, answers to findings and finality, guarded statements of no rejection).
+        # Persuasion per rejection keeps the standing-based keys (unchanged).
+        in_paper = set(all_keys)
+        amend = {k for ks in self._amend_keys.values() for k in ks}
+        per_rej, held = {}, set()
         for rej in self.matter.rejections:
             keys = [k for s in report.standing if s.rejection == rej.id and s.overcome for k in s.rests_on]
             keys += [f.judgment for r, a in self.attacks if r is rej for f in a.all_facts() if getattr(f, "judgment", None)]
+            ikeys = list(keys) + [k for r, a in self.attacks if r is rej
+                                  for k in self._attack_keys.get(id(a), [])
+                                  + [k2 for f in a.all_facts() for k2 in self._fact_keys.get(id(f), [])]]
+            ikeys = [k for k in dict.fromkeys(ikeys) if k in in_paper and k not in amend]
+            held.update(ikeys)
             per_rej[rej.id] = both(keys, rej.id, self._match_classes(rej)[1])
+            per_rej[rej.id][I] = integrity(ikeys, pi, pi_status, tries, list(self._match_classes(rej)[1]), excl)
+        other_keys = [k for k in dict.fromkeys(all_keys) if k not in held]
+        other = {I: integrity(other_keys, pi, pi_status, tries, self._match_classes(other=True)[1], excl)}
         whole = both(all_keys, None, self._match_classes()[1])
         # lane CONF (operator: paraphrase is an advocate's choice, at the price of its q): quoted-only vs paraphrased
         teach = {id(f): f for _, a in list(self.attacks) + list(self.others) for f in a.all_facts()
@@ -4426,7 +4567,7 @@ class Response:
                               "combination": dict(PERSUASION_COMBINATION),
                               "note": "None = no base rate set; the empirics seat supplies it"},
                 "extraction": self._extraction(), "allowance_rates": dict(ALLOWANCE_RATE), "facts": paraphrases,
-                "response": whole, "rejections": per_rej, "claims": per_claim,
+                "response": whole, "rejections": per_rej, OTHER_BUCKET: other, "claims": per_claim,
                 "exact_checks": self._exact_checks(), "errors": report.errors_by_figure(), "refusals": refusals,
                 "figure_readings": self._figure_summary()}
 
@@ -4639,7 +4780,11 @@ class Response:
                        for i in report.issues],
             "errors_by_figure": report.errors_by_figure(),
             "gate": {**(report.confidence.get("gate") or {}), "persuasion_mode": report.persuasion_mode,
-                     "rule": "compiles = no structural error + no integrity refusal + integrity estimate >= threshold"},
+                     "rule": ("compiles = no structural error + no integrity refusal + whole-paper integrity "
+                              "estimate >= threshold (enforced)" if report.enforce_estimate else
+                              "compiles = no structural error + no code-check failure + no refused (or, at file "
+                              "level, unjudged) integrity judgment; the integrity estimate is advisory "
+                              "(ruling 2026-12-09)")},
             "scores": report.scores,
             # lane INFER: what the response is made of, and every sentence of the author's own reasoning
             "composition": {k: v for k, v in (report.confidence.get("composition") or {}).items() if k != "inferences"},
@@ -4656,7 +4801,7 @@ class Response:
     # ---- output -----------------------------------------------------------
     def compile(self, *, level: str = "draft", force: bool = False, **gate) -> dict:
         """Produce the Lexpile document. Refuses if the response has errors at this level (``gate``:
-        ``integrity_threshold=``, ``persuasion=``, as ``check``)."""
+        ``integrity_threshold=``, ``persuasion=``, ``enforce_estimate=``, as ``check``)."""
         from .compile import compile_response
 
         report = self.check(level, **gate)

@@ -117,9 +117,104 @@ def write_case(case: Path, cache: Path) -> list[dict]:
                     f"patent_fetch.py (raw page kept in examples/_fetch_cache/cache/raw/google_patents/)"),
             abstract=rec.get("abstract"), paragraphs=paras, claims=claims, title=rec.get("title"),
             inventors=list(rec.get("inventors") or []))
-        (case / "refs" / f"{number}{PUBLICATION_SUFFIX}").write_text(text, encoding="utf-8")
+        from lexpile.patentprosecution.officeaction.load.event import write_atomic
+        write_atomic(case / "refs" / f"{number}{PUBLICATION_SUFFIX}", text)  # lane CLAIMS: never half written
         out.append(row | {"status": "written", "claims": len(claims)})
     return out
+
+
+def _app_digits(s: str | None) -> str:
+    return re.sub(r"\D", "", s or "")
+
+
+def write_grants(case: Path, cache: Path) -> list[dict]:
+    """Lane CLAIMS: for each granted-patent reference of the case, from pages already in the fetch cache (no request):
+    the grant's page (its issued claims and its description) and, when one exists, the pre-grant publication of the
+    SAME application (its printed [NNNN]). Writes ``refs/<number>.patent.txt`` (paragraphs of the publication, or of the
+    application as filed when the patent was granted without one; the claims as issued) and ``refs/<number>.grant.txt``
+    (the grant's description, for estimating column:line places). Every document is checked by application number
+    against the as-filed text the event holds; a mismatch is refused."""
+    from lexpile.patentprosecution.officeaction.load.colline import GRANT_SUFFIX, PATENT_SUFFIX, grant_text
+    from lexpile.patentprosecution.officeaction.load.event import (AS_FILED_SUFFIX, patent_text, sections,
+                                                                    write_atomic)
+    from lexpile.patentprosecution.officeaction.load.passages import paragraphs as split_paragraphs
+    m = json.loads((case / "matter.json").read_text(encoding="utf-8"))
+    out = []
+    for e in m["references"]:
+        if e.get("kind") != "prior_art" or e.get("source_kind") != "patent":
+            continue
+        number = e["number"]
+        row = {"case": case.name, "ref": e["short"], "number": number, "kind": "grant"}
+        grants = [f for f in sorted((cache / "cache").glob(f"{number}B*.json"))]
+        if not grants:
+            out.append(row | {"status": "grant page not fetched"})
+            continue
+        rec = json.loads(grants[-1].read_text(encoding="utf-8"))
+        asf_f = case / "refs" / f"{number}{AS_FILED_SUFFIX}"
+        asf_f = asf_f if asf_f.is_file() else case / "refs" / f"{number}.txt"
+        asf = asf_f.read_text(encoding="utf-8")
+        held = re.search(r"(?:ABST|SPEC|CLM)\s+(\d{8})", asf)
+        app = _app_digits(rec.get("application_number"))
+        row |= {"page": rec["number"], "application": rec.get("application_number")}
+        if not held or held[1] != app:
+            out.append(row | {"status": f"refused: the grant's application {app} is not the held text's "
+                                        f"{held[1] if held else '?'}"})
+            continue
+        # the pre-grant publication of the same application, if the page lists one and it is in the cache
+        pub_rec, pub_paras = None, []
+        for fam in rec.get("family") or []:
+            if not re.fullmatch(r"US\d{11}A\d", fam):
+                continue
+            f = cache / "cache" / f"{fam}.json"
+            if not f.is_file():
+                continue
+            r2 = json.loads(f.read_text(encoding="utf-8"))
+            if _app_digits(r2.get("application_number")) != app:
+                continue  # a continuation's publication: another application
+            raw = cache / "cache" / "raw" / "google_patents" / f"{r2['number']}.html.gz"
+            if raw.is_file():
+                pub_paras, _ = page_paragraphs(gzip.open(raw).read().decode("utf-8", "replace"))
+                pub_rec = r2 if pub_paras else None
+            break
+        appno = rec.get("application_number", "").removeprefix("US")
+        if pub_rec:
+            paras = pub_paras
+            src = f"publication {pub_rec['number']} of the same application {appno}"
+        else:
+            spec = sections(asf).get("SPEC", "")
+            paras = list(split_paragraphs(spec).items())
+            src = (f"application {appno} as filed; the patent, kind {rec.get('kind')}, was granted without a pre-grant "
+                   f"publication of this application")
+        claims = [(c["num"], c["text"]) for c in rec.get("claims") or []]
+        text = patent_text(
+            label=f"{rec['number']} ({rec.get('title') or 'title not on the page'})", number=rec["number"],
+            application=appno, issued=rec.get("grant_date"),
+            source=(f"Google Patents pages {rec.get('url')}" + (f" and {pub_rec.get('url')}" if pub_rec else "")
+                    + f", fetched {str(rec.get('fetched', ''))[:10]} by patent_fetch.py (raw pages kept in "
+                      f"examples/_fetch_cache/cache/raw/google_patents/)"),
+            abstract=rec.get("abstract"), paragraphs=paras, paragraph_source=src, claims=claims,
+            title=rec.get("title"), inventors=list(rec.get("inventors") or []),
+            publication=pub_rec["number"] if pub_rec else None)
+        desc = [(d.get("heading"), d.get("text") or "") for d in rec.get("description") or []]
+        gtext = grant_text(number=rec["number"], application=appno, issued=rec.get("grant_date"),
+                           source=f"Google Patents page {rec.get('url')} (patent_fetch.py record {grants[-1].name})",
+                           paragraphs=desc, title=rec.get("title"))
+        write_atomic(case / "refs" / f"{number}{PATENT_SUFFIX}", text)
+        write_atomic(case / "refs" / f"{number}{GRANT_SUFFIX}", gtext)
+        out.append(row | {"status": "written", "paragraphs_from": src, "paragraphs": len(paras), "claims": len(claims),
+                          "grant_paragraphs": len(desc)})
+    return out
+
+
+def write_claims_marked(case: Path, claims_cache: Path) -> dict:
+    """Lane CLAIMS: the claims document the action examined, with its Del/Ins markings, from the paced USPTO path's
+    cache (no request) into ``case/claims_examined.st96.xml``; the loader removes the struck words from it."""
+    from lexpile.patentprosecution.officeaction.load.claimmarks import marked_source_from_cache
+    m = json.loads((case / "matter.json").read_text(encoding="utf-8"))
+    ce = next((e for e in m.get("record", []) if e.get("id") == "claims-examined"), {})
+    if not ce.get("date"):
+        return {"case": case.name, "claims": "no dated claims-examined listing"}
+    return {"case": case.name, "claims": marked_source_from_cache(case, m["application"], ce["date"], claims_cache)}
 
 
 def main(argv=None):
@@ -127,13 +222,19 @@ def main(argv=None):
     ap.add_argument("cases", nargs="+")
     ap.add_argument("--cache", default=str(Path(__file__).parent / "_fetch_cache"))
     ap.add_argument("--reload", action="store_true", help="re-run load_event on each case (no reader, no network)")
+    ap.add_argument("--claims-cache", default=None,
+                    help="lane CLAIMS: the response cache of the paced USPTO path the event folders were built through "
+                         "(oa-3 loader/netgate, e.g. nx_expred\\netcache); the listing's marked ST.96 claims document is "
+                         "taken from it into the case folder (claims_examined.st96.xml). No network.")
     a = ap.parse_args(argv)
     for c in a.cases:
         case = Path(c)
-        rows = write_case(case, Path(a.cache))
+        rows = write_case(case, Path(a.cache)) + write_grants(case, Path(a.cache))
+        if a.claims_cache:
+            rows.append(write_claims_marked(case, Path(a.claims_cache)))
         for r in rows:
             print(json.dumps(r))
-        if a.reload and any(r["status"] == "written" for r in rows):
+        if a.reload:
             from lexpile.patentprosecution.officeaction.load.event import load_event
             m = json.loads((case / "matter.json").read_text(encoding="utf-8"))
 

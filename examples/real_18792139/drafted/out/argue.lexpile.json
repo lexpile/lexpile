@@ -17,7 +17,216 @@
     "floor": 0.9912,
     "expected_undetected_defects": 0.0088,
     "status": "integrity partly measured: absent measured; 3 kinds assumed (described, absence-hit, same-passage); prior pi assumed",
-    "require_measured": false
+    "require_measured": false,
+    "enforced": false,
+    "estimate_role": "advisory",
+    "ruling": "advisory under the operator's ruling of 2026-12-09: the integrity estimate is reported per rejection, for matters tied to no rejection, and for the whole paper, but does not decide whether the response compiles (rates are largely unmeasured); refused or unjudged integrity questions, structural errors and code-check failures still block",
+    "estimate": {
+     "rejections": {
+      "R1": {
+       "all_correct": 1.0,
+       "floor": 1.0,
+       "expected_undetected_defects": 0.0,
+       "measured_status": "integrity NOT MEASURED: figure computed from assumed rates",
+       "judgments": 0,
+       "measured": 0,
+       "assumed": 0,
+       "refused": 0,
+       "by_kind": {},
+       "allowance_classes": {}
+      },
+      "R2": {
+       "all_correct": 0.995,
+       "floor": 0.995,
+       "expected_undetected_defects": 0.005,
+       "measured_status": "integrity partly measured: absent measured; 2 kinds assumed (absence-hit, same-passage); prior pi assumed",
+       "judgments": 5,
+       "measured": 1,
+       "assumed": 4,
+       "refused": 0,
+       "by_kind": {
+        "absent": {
+         "n": 1,
+         "basis": "measured"
+        },
+        "absence-hit": {
+         "n": 3,
+         "basis": "assumed"
+        },
+        "same-passage": {
+         "n": 1,
+         "basis": "assumed"
+        }
+       },
+       "allowance_classes": {}
+      },
+      "R3": {
+       "all_correct": 0.9961,
+       "floor": 0.9961,
+       "expected_undetected_defects": 0.0039,
+       "measured_status": "integrity partly measured: absent measured; 1 kinds assumed (absence-hit); prior pi assumed",
+       "judgments": 4,
+       "measured": 1,
+       "assumed": 3,
+       "refused": 0,
+       "by_kind": {
+        "absent": {
+         "n": 1,
+         "basis": "measured"
+        },
+        "absence-hit": {
+         "n": 3,
+         "basis": "assumed"
+        }
+       },
+       "allowance_classes": {}
+      },
+      "R4": {
+       "all_correct": 0.9956,
+       "floor": 0.9956,
+       "expected_undetected_defects": 0.0044,
+       "measured_status": "integrity partly measured: absent measured; 1 kinds assumed (absence-hit); prior pi assumed",
+       "judgments": 5,
+       "measured": 2,
+       "assumed": 3,
+       "refused": 0,
+       "by_kind": {
+        "absent": {
+         "n": 2,
+         "basis": "measured"
+        },
+        "absence-hit": {
+         "n": 3,
+         "basis": "assumed"
+        }
+       },
+       "allowance_classes": {}
+      },
+      "R5": {
+       "all_correct": 0.9995,
+       "floor": 0.9995,
+       "expected_undetected_defects": 0.0005,
+       "measured_status": "integrity partly measured: absent measured; 0 kinds assumed; prior pi assumed",
+       "judgments": 1,
+       "measured": 1,
+       "assumed": 0,
+       "refused": 0,
+       "by_kind": {
+        "absent": {
+         "n": 1,
+         "basis": "measured"
+        }
+       },
+       "allowance_classes": {}
+      }
+     },
+     "other": {
+      "all_correct": 0.9967,
+      "floor": 0.9967,
+      "expected_undetected_defects": 0.0033,
+      "measured_status": "integrity NOT MEASURED: figure computed from assumed rates",
+      "judgments": 3,
+      "measured": 0,
+      "assumed": 3,
+      "refused": 0,
+      "by_kind": {
+       "described": {
+        "n": 3,
+        "basis": "assumed"
+       }
+      },
+      "allowance_classes": {}
+     },
+     "whole": {
+      "all_correct": 0.9912,
+      "floor": 0.9912,
+      "expected_undetected_defects": 0.0088,
+      "measured_status": "integrity partly measured: absent measured; 3 kinds assumed (described, absence-hit, same-passage); prior pi assumed",
+      "judgments": 9,
+      "measured": 2,
+      "assumed": 7,
+      "refused": 0,
+      "by_kind": {
+       "described": {
+        "n": 3,
+        "basis": "assumed"
+       },
+       "absence-hit": {
+        "n": 3,
+        "basis": "assumed"
+       },
+       "absent": {
+        "n": 2,
+        "basis": "measured"
+       },
+       "same-passage": {
+        "n": 1,
+        "basis": "assumed"
+       }
+      },
+      "allowance_classes": {}
+     },
+     "threshold_for": "advisory only"
+    },
+    "advisories": []
+   },
+   "integrity_estimate": {
+    "role": "advisory",
+    "ruling": "advisory under the operator's ruling of 2026-12-09: the integrity estimate is reported per rejection, for matters tied to no rejection, and for the whole paper, but does not decide whether the response compiles (rates are largely unmeasured); refused or unjudged integrity questions, structural errors and code-check failures still block",
+    "threshold": 0.99,
+    "threshold_for": "advisory only",
+    "whole": {
+     "all_correct": 0.9912,
+     "floor": 0.9912,
+     "judgments": 9,
+     "measured": 2,
+     "assumed": 7
+    },
+    "rejections": {
+     "R1": {
+      "all_correct": 1.0,
+      "floor": 1.0,
+      "judgments": 0,
+      "measured": 0,
+      "assumed": 0
+     },
+     "R2": {
+      "all_correct": 0.995,
+      "floor": 0.995,
+      "judgments": 5,
+      "measured": 1,
+      "assumed": 4
+     },
+     "R3": {
+      "all_correct": 0.9961,
+      "floor": 0.9961,
+      "judgments": 4,
+      "measured": 1,
+      "assumed": 3
+     },
+     "R4": {
+      "all_correct": 0.9956,
+      "floor": 0.9956,
+      "judgments": 5,
+      "measured": 2,
+      "assumed": 3
+     },
+     "R5": {
+      "all_correct": 0.9995,
+      "floor": 0.9995,
+      "judgments": 1,
+      "measured": 1,
+      "assumed": 0
+     }
+    },
+    "other": {
+     "all_correct": 0.9967,
+     "floor": 0.9967,
+     "judgments": 3,
+     "measured": 0,
+     "assumed": 3
+    },
+    "advisories": []
    },
    "scores": {
     "gate": "passed",

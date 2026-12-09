@@ -1,21 +1,21 @@
-traverse [draft]: compiles on assumed rates (estimated) (0 errors, 0 warnings, 12 persuasion advice)
-  GATE: integrity P(no bad item | all accepted) 0.9918 (floor 0.9917) against 0.99: met [integrity partly measured: absent measured; 1 kinds assumed (guard); prior pi assumed]
+traverse [draft]: compiles (integrity estimate on partly measured rates: advisory, not a compile condition) (0 errors, 0 warnings, 12 persuasion advice)
+  INTEGRITY ESTIMATE (advisory, not a compile condition; ruling 2026-12-09): whole paper 0.9918 (floor 0.9917) against 0.99 [integrity partly measured: absent measured; 1 kinds assumed (guard); prior pi assumed]; by rejection: R1 0.9945, R2 0.9972, other nothing estimated
   LOOK-UPS: off: no record installed; 0 look-up(s) used in 0 judgment(s)
   INTEGRITY: 0.9918 (floor 0.9917) = P(no bad item | all accepted) over 11 judgments, expected undetected defects 0.0083; pi 0.05 (assumed); integrity partly measured: absent measured; 1 kinds assumed (guard); prior pi assumed; 14 exact code checks, allowance classes none; diagnostic catch_all_if_all_bad 0.9224
     facts: 11 quoted only (exact), 0 paraphrased and judged, 0 own-document paraphrase(s); integrity 0.9918 as is, 0.9918 if every paraphrase were its quotation
     q upper by kind: guard 4 x 0.00111, absent 7 x 0.00055
     rates by kind: guard assumed (a 0.02, b 0.05); absent MEASURED (a 0.0000, upper 0.0099 of 300 bad; b 0.0000, upper 0.0487 of 60 sound; shipped: claude-sonnet-5-5 main (read 1); figure uses the upper bounds); on point estimates the figure would be 0.9956
-  PERSUASION (judge only; no base rate set; truth label: the examiner's next action): 32 judgments (0 measured, 32 on assumed rates); all-correct estimate 0.00, floor 0.00
+  PERSUASION (judge only; no base rate set; truth label: the examiner's next action): 30 judgments (0 measured, 30 on assumed rates); all-correct estimate 0.00, floor 0.00
   SCORES (estimates, never multiplied together): persuasiveness 0.00 = the weakest answered rejection, R1 (answered-doubtful; judge only, per rejection; unmeasured (assumed rates); not combined with any base rate); robustness not estimated (deferred); assertiveness not estimated (deferred)
   PERSUASION BY REJECTION (judge only, per rejection; unmeasured (assumed rates); not combined with any base rate): answered-and-carrying 1, answered-doubtful 1, unanswered 0; weakest: R1 0.00 (answered-doubtful)
     R1 (§103): answered-doubtful, estimate 0.00 over 10 persuasion judgment(s); refused: claimed (a0f69ec5274cf16e), follows (da183b82b4ba7ce8); rests on 3 unbacked inference(s)
-    R2 (§103): answered-and-carrying, estimate 0.94 over 6 persuasion judgment(s); refused: combination (eceec9871cd39e2a); rests on 1 unbacked inference(s)
+    R2 (§103): answered-and-carrying, estimate 0.96 over 5 persuasion judgment(s); refused: combination (eceec9871cd39e2a); rests on 1 unbacked inference(s)
   COMPOSITION: facts quoted only 11, paraphrased 0, absences 7, claim recitations 3, figure readings 0, authorities 0, filed 0; arguments 5 (no-obviousness-missing-limitation 3, no-rationale-to-combine 1, prima-facie-case-not-made 1); INFERENCES (the author's own sentences) 4: backed 0, unbacked 4
     R1: quoted only 11, paraphrased 0, absences 4, arguments 3, inferences 3 (backed 0, unbacked 3)
     R2: quoted only 0, paraphrased 0, absences 3, arguments 2, inferences 1 (backed 0, unbacked 1)
   R1 (§103, Crouch in view of Krishnan): claims 18–20 overcome
   R2 (§103, Crouch in view of Krishnan): claim 20 overcome
-  integrity (citations, quotations, support, no characterization of our own specification or claims; gates compiling): 0 error(s), 0 advice
+  integrity (citations, quotations, support, no characterization of our own specification or claims; its errors stop compiling, its estimate is advisory): 0 error(s), 0 advice
     info    interview-substance-needed: the record holds an interview summary: a reply needs the applicant's statement of the substance of that interview, which this library does not write; add it by hand. The rule, quoted from 37 C.F.R. 1.133 (eCFR as of 2026-12-07): “(b) In every instance where reconsideration is requested in view of an interview with an examiner, a complete written statement of the reasons presented at the interview as warranting favorable action must be filed by the applicant.”
   persuasion (do the arguments carry; the examiner decides; a refusal is scored advice, an unanswered ground is still an error): 0 error(s), 12 advice
     advice  unclaimed-feature: R1: the argument relies on something “determining a relative Cartesian position of the second radar with respect to the first radar based on the first range, the first azimuth angle, the first elevation angle, the second range, the second azimuth angle, and the second elevation angle” does not recite: The argument leans partly on features outside element v: the reasons for allowance about a 'geometric relationship between the first location of the landmark and the second location,' and the allowance of claim 11, neither of which is recited in this limitation. The 'same landmark' framing is also only shown as inherited from other elements by the argument itself, not by the claim text provided.
@@ -32,6 +32,7 @@ traverse [draft]: compiles on assumed rates (estimated) (0 errors, 0 warnings, 1
     advice  inference-unbacked: R2: “The Office Action allows claim 4 because claims 2-9 are allowable due to depende”: attorney argument without evidence: an examiner can dismiss it; a further quotation, or a declaration under 37 CFR 1.132, would back it
     info    attorney-argument: R1: this argument rests on the applicant's reading of the action alone
     info    author-note: prima-facie-case-not-made: for the author to weigh (not a test): Will this only buy a better-explained rejection? Consider pairing it with a substantive argument.
+    info    not-judged: no judge answered the 'claimed' question (R2 20.c)
   inferences (the author's own sentences; judged under persuasion by 'follows', guarded under integrity):
     [R1 no-obviousness-missing-limitation] “Crouch takes the position of each radar sensor relative to the other radar sensors as known, and Krishnan's single radar measures the range to the calibration t”
       premise: Crouch states: “the known position of each radar sensor relative to the other radar sensors” [Crouch, [0079]]

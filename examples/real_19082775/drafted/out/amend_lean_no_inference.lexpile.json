@@ -17,7 +17,147 @@
     "floor": 0.9945,
     "expected_undetected_defects": 0.0055,
     "status": "integrity NOT MEASURED: figure computed from assumed rates",
-    "require_measured": false
+    "require_measured": false,
+    "enforced": false,
+    "estimate_role": "advisory",
+    "ruling": "advisory under the operator's ruling of 2026-12-09: the integrity estimate is reported per rejection, for matters tied to no rejection, and for the whole paper, but does not decide whether the response compiles (rates are largely unmeasured); refused or unjudged integrity questions, structural errors and code-check failures still block",
+    "estimate": {
+     "rejections": {
+      "R1": {
+       "all_correct": 0.9956,
+       "floor": 0.9956,
+       "expected_undetected_defects": 0.0044,
+       "measured_status": "integrity NOT MEASURED: figure computed from assumed rates",
+       "judgments": 4,
+       "measured": 0,
+       "assumed": 4,
+       "refused": 0,
+       "by_kind": {
+        "absent": {
+         "n": 1,
+         "basis": "assumed"
+        },
+        "absence-hit": {
+         "n": 3,
+         "basis": "assumed"
+        }
+       },
+       "allowance_classes": {}
+      },
+      "R2": {
+       "all_correct": 1.0,
+       "floor": 1.0,
+       "expected_undetected_defects": 0.0,
+       "measured_status": "integrity NOT MEASURED: figure computed from assumed rates",
+       "judgments": 0,
+       "measured": 0,
+       "assumed": 0,
+       "refused": 0,
+       "by_kind": {},
+       "allowance_classes": {}
+      },
+      "R3": {
+       "all_correct": 0.9989,
+       "floor": 0.9989,
+       "expected_undetected_defects": 0.0011,
+       "measured_status": "integrity NOT MEASURED: figure computed from assumed rates",
+       "judgments": 1,
+       "measured": 0,
+       "assumed": 1,
+       "refused": 0,
+       "by_kind": {
+        "guard": {
+         "n": 1,
+         "basis": "assumed"
+        }
+       },
+       "allowance_classes": {}
+      }
+     },
+     "other": {
+      "all_correct": 1.0,
+      "floor": 1.0,
+      "expected_undetected_defects": 0.0,
+      "measured_status": "integrity NOT MEASURED: figure computed from assumed rates",
+      "judgments": 0,
+      "measured": 0,
+      "assumed": 0,
+      "refused": 0,
+      "by_kind": {},
+      "allowance_classes": {}
+     },
+     "whole": {
+      "all_correct": 0.9945,
+      "floor": 0.9945,
+      "expected_undetected_defects": 0.0055,
+      "measured_status": "integrity NOT MEASURED: figure computed from assumed rates",
+      "judgments": 5,
+      "measured": 0,
+      "assumed": 5,
+      "refused": 0,
+      "by_kind": {
+       "absence-hit": {
+        "n": 3,
+        "basis": "assumed"
+       },
+       "absent": {
+        "n": 1,
+        "basis": "assumed"
+       },
+       "guard": {
+        "n": 1,
+        "basis": "assumed"
+       }
+      },
+      "allowance_classes": {}
+     },
+     "threshold_for": "advisory only"
+    },
+    "advisories": []
+   },
+   "integrity_estimate": {
+    "role": "advisory",
+    "ruling": "advisory under the operator's ruling of 2026-12-09: the integrity estimate is reported per rejection, for matters tied to no rejection, and for the whole paper, but does not decide whether the response compiles (rates are largely unmeasured); refused or unjudged integrity questions, structural errors and code-check failures still block",
+    "threshold": 0.99,
+    "threshold_for": "advisory only",
+    "whole": {
+     "all_correct": 0.9945,
+     "floor": 0.9945,
+     "judgments": 5,
+     "measured": 0,
+     "assumed": 5
+    },
+    "rejections": {
+     "R1": {
+      "all_correct": 0.9956,
+      "floor": 0.9956,
+      "judgments": 4,
+      "measured": 0,
+      "assumed": 4
+     },
+     "R2": {
+      "all_correct": 1.0,
+      "floor": 1.0,
+      "judgments": 0,
+      "measured": 0,
+      "assumed": 0
+     },
+     "R3": {
+      "all_correct": 0.9989,
+      "floor": 0.9989,
+      "judgments": 1,
+      "measured": 0,
+      "assumed": 1
+     }
+    },
+    "other": {
+     "all_correct": 1.0,
+     "floor": 1.0,
+     "judgments": 0,
+     "measured": 0,
+     "assumed": 0
+    },
+    "advisories": []
    },
    "scores": {
     "gate": "passed",

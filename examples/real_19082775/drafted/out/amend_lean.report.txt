@@ -1,5 +1,5 @@
-amend_lean [draft]: compiles on assumed rates (estimated) (0 errors, 0 warnings, 3 persuasion advice)
-  GATE: integrity P(no bad item | all accepted) 0.9934 (floor 0.9934) against 0.99: met [integrity NOT MEASURED: figure computed from assumed rates]
+amend_lean [draft]: compiles (integrity estimate on assumed rates: advisory, not a compile condition) (0 errors, 0 warnings, 3 persuasion advice)
+  INTEGRITY ESTIMATE (advisory, not a compile condition; ruling 2026-12-09): whole paper 0.9934 (floor 0.9934) against 0.99 [integrity NOT MEASURED: figure computed from assumed rates]; by rejection: R1 0.9956, R2 0.9989, R3 0.9989, other nothing estimated
   LOOK-UPS: off: no record installed; 0 look-up(s) used in 0 judgment(s)
   INTEGRITY: 0.9934 (floor 0.9934) = P(no bad item | all accepted) over 6 judgments, expected undetected defects 0.0066; pi 0.05 (assumed); integrity NOT MEASURED: figure computed from assumed rates; 4 exact code checks, allowance classes none; diagnostic catch_all_if_all_bad 0.8858
     facts: 3 quoted only (exact), 0 paraphrased and judged, 0 own-document paraphrase(s); integrity 0.9934 as is, 0.9934 if every paraphrase were its quotation
@@ -18,7 +18,7 @@ amend_lean [draft]: compiles on assumed rates (estimated) (0 errors, 0 warnings,
   R1 (§102(a)(1), Strempke): claims 1–5 and 20 overcome
   R2 (§103, Strempke in view of Friedebach): claims 11–18 overcome
   R3 (§103, Strempke): claim 19 overcome
-  integrity (citations, quotations, support, no characterization of our own specification or claims; gates compiling): 0 error(s), 0 advice
+  integrity (citations, quotations, support, no characterization of our own specification or claims; its errors stop compiling, its estimate is advisory): 0 error(s), 0 advice
     info    absence-term-found-cleared: "Strempke does not disclose two limiting faces of the opening 106 respectively abutted against two positioning faces inclinedly formed on two edges of the measuring bar 20", but Strempke's text contains: angle; the judge found the text does not disclose it: unanimous pass. [claude-sonnet-5-5 adapt-judge/0.5] pass: The TEXT is only a brief description of FIG. 15 as another perspective view of FIG. 14 from a different angle, and says nothing about limiting faces of an opening abutting inclined positioning faces on a measuring bar, though this check covers only that excerpt and not the rest of Strempke or its figures. | [claude-opus-5-5 adapt-judge/0.5] pass: The TEXT only describes FIG. 15 as a perspective view of FIG. 14 from a slightly different angle and says nothing about limiting faces of an opening abutting inclined positioning faces on the edges of a measuring bar, so the non-disclosure statement still stands.
     info    figure-not-read: the figure itself was not read (no figure judgment; the argument asserts nothing about it): R1 6.c (Fig. 12): answered without a figure fact
   persuasion (do the arguments carry; the examiner decides; a refusal is scored advice, an unanswered ground is still an error): 0 error(s), 3 advice

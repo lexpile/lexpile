@@ -1,6 +1,6 @@
 {
   "package": "lexpile 0.3.0",
-  "built": "2026-12-09T21:20:03+00:00",
+  "built": "2026-12-09T23:13:28+00:00",
   "strategy": "argue",
   "level": "draft",
   "compiles": true,
@@ -471,6 +471,28 @@
         }
       }
     },
+    "other": {
+      "integrity": {
+        "judgments": 0,
+        "by_kind": {},
+        "q_by_kind": {},
+        "measured": 0,
+        "assumed": 0,
+        "refused": 0,
+        "prior_bad": 0.05,
+        "prior_bad_status": "assumed",
+        "allowance_classes": {},
+        "figure_undetermined": 0,
+        "figure_confirmed": 0,
+        "all_correct": 1.0,
+        "all_correct_point": 1.0,
+        "floor": 1.0,
+        "expected_undetected_defects": 0.0,
+        "catch_all_if_all_bad": 1.0,
+        "kinds_status": {},
+        "measured_status": "integrity NOT MEASURED: figure computed from assumed rates"
+      }
+    },
     "claims": [
       {
         "rejection": "rej-102",
@@ -670,7 +692,64 @@
       "floor": 1.0,
       "expected_undetected_defects": 0.0,
       "status": "integrity NOT MEASURED: figure computed from assumed rates",
-      "require_measured": false
+      "require_measured": false,
+      "enforced": false,
+      "estimate_role": "advisory",
+      "ruling": "advisory under the operator's ruling of 2026-12-09: the integrity estimate is reported per rejection, for matters tied to no rejection, and for the whole paper, but does not decide whether the response compiles (rates are largely unmeasured); refused or unjudged integrity questions, structural errors and code-check failures still block",
+      "estimate": {
+        "rejections": {
+          "rej-102": {
+            "all_correct": 1.0,
+            "floor": 1.0,
+            "expected_undetected_defects": 0.0,
+            "measured_status": "integrity NOT MEASURED: figure computed from assumed rates",
+            "judgments": 0,
+            "measured": 0,
+            "assumed": 0,
+            "refused": 0,
+            "by_kind": {},
+            "allowance_classes": {}
+          },
+          "rej-103": {
+            "all_correct": 1.0,
+            "floor": 1.0,
+            "expected_undetected_defects": 0.0,
+            "measured_status": "integrity NOT MEASURED: figure computed from assumed rates",
+            "judgments": 0,
+            "measured": 0,
+            "assumed": 0,
+            "refused": 0,
+            "by_kind": {},
+            "allowance_classes": {}
+          }
+        },
+        "other": {
+          "all_correct": 1.0,
+          "floor": 1.0,
+          "expected_undetected_defects": 0.0,
+          "measured_status": "integrity NOT MEASURED: figure computed from assumed rates",
+          "judgments": 0,
+          "measured": 0,
+          "assumed": 0,
+          "refused": 0,
+          "by_kind": {},
+          "allowance_classes": {}
+        },
+        "whole": {
+          "all_correct": 1.0,
+          "floor": 1.0,
+          "expected_undetected_defects": 0.0,
+          "measured_status": "integrity NOT MEASURED: figure computed from assumed rates",
+          "judgments": 0,
+          "measured": 0,
+          "assumed": 0,
+          "refused": 0,
+          "by_kind": {},
+          "allowance_classes": {}
+        },
+        "threshold_for": "advisory only"
+      },
+      "advisories": []
     },
     "stages": "no model stage recorded (the record was written by hand or its reader is not logged)"
   },
@@ -819,8 +898,65 @@
     "expected_undetected_defects": 0.0,
     "status": "integrity NOT MEASURED: figure computed from assumed rates",
     "require_measured": false,
+    "enforced": false,
+    "estimate_role": "advisory",
+    "ruling": "advisory under the operator's ruling of 2026-12-09: the integrity estimate is reported per rejection, for matters tied to no rejection, and for the whole paper, but does not decide whether the response compiles (rates are largely unmeasured); refused or unjudged integrity questions, structural errors and code-check failures still block",
+    "estimate": {
+      "rejections": {
+        "rej-102": {
+          "all_correct": 1.0,
+          "floor": 1.0,
+          "expected_undetected_defects": 0.0,
+          "measured_status": "integrity NOT MEASURED: figure computed from assumed rates",
+          "judgments": 0,
+          "measured": 0,
+          "assumed": 0,
+          "refused": 0,
+          "by_kind": {},
+          "allowance_classes": {}
+        },
+        "rej-103": {
+          "all_correct": 1.0,
+          "floor": 1.0,
+          "expected_undetected_defects": 0.0,
+          "measured_status": "integrity NOT MEASURED: figure computed from assumed rates",
+          "judgments": 0,
+          "measured": 0,
+          "assumed": 0,
+          "refused": 0,
+          "by_kind": {},
+          "allowance_classes": {}
+        }
+      },
+      "other": {
+        "all_correct": 1.0,
+        "floor": 1.0,
+        "expected_undetected_defects": 0.0,
+        "measured_status": "integrity NOT MEASURED: figure computed from assumed rates",
+        "judgments": 0,
+        "measured": 0,
+        "assumed": 0,
+        "refused": 0,
+        "by_kind": {},
+        "allowance_classes": {}
+      },
+      "whole": {
+        "all_correct": 1.0,
+        "floor": 1.0,
+        "expected_undetected_defects": 0.0,
+        "measured_status": "integrity NOT MEASURED: figure computed from assumed rates",
+        "judgments": 0,
+        "measured": 0,
+        "assumed": 0,
+        "refused": 0,
+        "by_kind": {},
+        "allowance_classes": {}
+      },
+      "threshold_for": "advisory only"
+    },
+    "advisories": [],
     "persuasion_mode": "advice",
-    "rule": "compiles = no structural error + no integrity refusal + integrity estimate >= threshold"
+    "rule": "compiles = no structural error + no code-check failure + no refused (or, at file level, unjudged) integrity judgment; the integrity estimate is advisory (ruling 2026-12-09)"
   },
   "scores": {
     "gate": "passed",

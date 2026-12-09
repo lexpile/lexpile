@@ -786,9 +786,9 @@
    "short": "Murphy",
    "number": "US12502942",
    "kind": "prior_art",
-   "text_file": "refs/US12502942.txt",
+   "text_file": "refs/US12502942.patent.txt",
    "passages": {
-    "abstract": "Atty. Dkt. No.: 061300-4037 ABSTRACT A vehicle includes a chassis including a first frame rail and a second frame rail, a tractive element coupled to the chassis, a drive motor configured to drive the tractive element to propel the vehicle, and an energy storage system. The energy storage system includes a first battery module and a second battery module. The energy storage system is selectively reconfigurable between (a) a first configuration in which the first battery module and the second battery module each provide electrical energy to the drive motor and (b) a second configuration in which the first battery module is removed from the vehicle and the second battery module provides electrical energy to the drive motor. 4855-6693-1750 5",
+    "abstract": "A vehicle includes a chassis including a first frame rail and a second frame rail, a tractive element coupled to the chassis, a drive motor configured to drive the tractive element to propel the vehicle, and an energy storage system. The energy storage system includes a first battery module and a second battery module. The energy storage system is selectively reconfigurable between (a) a first configuration in which the first battery module and the second battery module each provide electrical energy to the drive motor and (b) a second configuration in which the first battery module is removed from the vehicle and the second battery module provides electrical energy to the drive motor.",
     "[0001]": "This application claims the benefit of and priority to U.S. Provisional Application No. 63/216,289, filed on June 29, 2021, and U.S. Provisional Application No. 63/326,131, filed on March 31, 2022, the entire disclosure of which is hereby incorporated by reference herein. BACKGROUND",
     "[0002]": "The present disclosure relates generally to vehicles. More specifically, the present disclosure relates to a vehicle including a chassis. A chassis typically includes one or more frame components that support the other structures of the vehicle (e.g., a cab, a body, an implement, etc.). The chassis may include tractive elements coupled the frame that engage a support surface (e.g., the ground) to support the vehicle. The chassis may be coupled to components, such as a body or an implement, that are specific to a desired application of the vehicle. SUMMARY",
     "[0003]": "One embodiment relates to a vehicle. The vehicle includes a chassis including a first frame rail and a second frame rail extending longitudinally, a tractive element coupled to the chassis, a drive motor configured to drive the tractive element to propel the vehicle, and an energy storage system. The energy storage system includes a first battery module coupled to the chassis and extending between the first frame rail and the second frame rail. The first battery module includes a first array of batteries. The energy storage system includes a second battery module coupled to the chassis. The second battery module includes a second array of batteries. The energy storage system is selectively reconfigurable between (a) a first configuration in which the first battery module and the second battery module each provide electrical energy to the drive motor and (b) a second configuration in which the first battery module is removed from the vehicle and the second battery module provides electrical energy to the drive motor.",
@@ -950,15 +950,134 @@
     "[0159]": "The hardware and data processing components used to implement the various processes, operations, illustrative logics, logical blocks, modules and circuits described in connection with the embodiments disclosed herein may be implemented or performed with a general purpose single- or multi-chip processor, a digital signal processor (DSP), an application specific integrated circuit (ASIC), a field programmable gate array (FPGA), or other programmable logic device, discrete gate or transistor logic, discrete hardware components, or any combination thereof designed to perform the functions described herein. A general purpose processor may be a microprocessor, or, any conventional processor, controller, microcontroller, or state machine. A processor also may be implemented as a combination of computing devices, such as a combination of a DSP and a microprocessor, a plurality of microprocessors, one or more microprocessors in conjunction with a DSP core, or any other such configuration. In some embodiments, particular processes and methods may be performed by circuitry that is specific to a given function. The memory (e.g., memory, memory unit, storage device) may include one or more devices (e.g., RAM, ROM, Flash memory, hard disk storage) for storing data and/or computer code for completing or facilitating the various processes, layers and modules described in the present disclosure. The memory may be or include volatile memory or non-volatile memory, and may include database components, object code components, script components, or any other type of information structure for supporting the various activities and information structures described in the present disclosure. According to an exemplary embodiment, the memory is communicably connected to the processor via a processing circuit and includes computer code for executing (e.g., by the processing circuit or the processor) the one or more processes described herein.",
     "[0160]": "The present disclosure contemplates methods, systems and program products on any machine-readable media for accomplishing various operations. The embodiments of the present disclosure may be implemented using existing computer processors, or by a special purpose computer processor for an appropriate system, incorporated for this or another purpose, or by a hardwired system. Embodiments within the scope of the present disclosure include program products comprising machine-readable media for carrying or having machine-executable instructions or data structures stored thereon. Such machine-readable media can be any available media that can be accessed by a general purpose or special purpose computer or other machine with a processor. By way of example, such machine-readable media can comprise RAM, ROM, EPROM, EEPROM, or other optical disk storage, magnetic disk storage or other magnetic storage devices, or any other medium which can be used to carry or store desired program code in the form of machine-executable instructions or data structures and which can be accessed by a general purpose or special purpose computer or other machine with a processor. Combinations of the above are also included within the scope of machine-readable media. Machine-executable instructions include, for example, instructions and data which cause a general purpose computer, special purpose computer, or special purpose processing machines to perform a certain function or group of functions.",
     "[0161]": "Although the figures and description may illustrate a specific order of method steps, the order of such steps may differ from what is depicted and described, unless specified differently above. Also, two or more steps may be performed concurrently or with partial concurrence, unless specified differently above. Such variation may depend, for example, on the software and hardware systems chosen and on designer choice. All such variations are within the scope of the disclosure. Likewise, software implementations of the described methods could be accomplished with standard programming techniques with rule-based logic and other logic to accomplish the various connection steps, processing steps, comparison steps, and decision steps.",
-    "[0162]": "It is important to note that the construction and arrangement of the vehicle 10 and the systems and components thereof as shown in the various exemplary embodiments is illustrative only. Additionally, any element disclosed in one embodiment may be incorporated or utilized with any other embodiment disclosed herein. Although only one example of an element from one embodiment that can be incorporated or utilized in another embodiment has been described above, it should be appreciated that other elements of the various embodiments may be incorporated or utilized with any of the other embodiments disclosed herein. Atty. Dkt. No.: 06 1300-4037 4855-6693-1750 Atty. Dkt. No.: 061300-4037 -1- 4855-6693-1750 Atty. Dkt. No.: 061300-4037 -2- 4855-6693-1750 Atty. Dkt. No.: 061300-4037 -3- 4855-6693-1750 Atty. Dkt. No.: 061300-4037 -4- 4855-6693-1750 Atty. Dkt. No.: 061300-4037 -5- 4855-6693-1750 Atty. Dkt. No.: 061300-4037 -6- 4855-6693-1750 Atty. Dkt. No.: 061300-4037 -7- 4855-6693-1750 Atty. Dkt. No.: 061300-4037 -8- 4855-6693-1750 Atty. Dkt. No.: 061300-4037 -9- 4855-6693-1750 Atty. Dkt. No.: 061300-4037 -10- 4855-6693-1750 Atty. Dkt. No.: 061300-4037 -11- 4855-6693-1750 Atty. Dkt. No.: 061300-4037 -12- 4855-6693-1750 Atty. Dkt. No.: 061300-4037 -13- 4855-6693-1750 Atty. Dkt. No.: 061300-4037 -14- 4855-6693-1750 Atty. Dkt. No.: 061300-4037 -15- 4855-6693-1750 Atty. Dkt. No.: 061300-4037 -16- 4855-6693-1750 Atty. Dkt. No.: 061300-4037 -17- 4855-6693-1750 Atty. Dkt. No.: 061300-4037 -18- 4855-6693-1750 Atty. Dkt. No.: 061300-4037 -19- 4855-6693-1750 Atty. Dkt. No.: 061300-4037 -20- 4855-6693-1750 Atty. Dkt. No.: 061300-4037 -21- 4855-6693-1750 Atty. Dkt. No.: 061300-4037 -22- 4855-6693-1750 Atty. Dkt. No.: 061300-4037 -23- 4855-6693-1750 Atty. Dkt. No.: 061300-4037 -24- 4855-6693-1750 Atty. Dkt. No.: 061300-4037 -25- 4855-6693-1750 Atty. Dkt. No.: 061300-4037 -26- 4855-6693-1750 Atty. Dkt. No.: 061300-4037 -27- 4855-6693-1750 Atty. Dkt. No.: 061300-4037 -28- 4855-6693-1750 Atty. Dkt. No.: 061300-4037 -29- 4855-6693-1750 Atty. Dkt. No.: 061300-4037 -30- 4855-6693-1750 Atty. Dkt. No.: 061300-4037 -31- 4855-6693-1750 Atty. Dkt. No.: 061300-4037 -32- 4855-6693-1750 Atty. Dkt. No.: 061300-4037 -33- 4855-6693-1750 Atty. Dkt. No.: 061300-4037 -34- 4855-6693-1750 Atty. Dkt. No.: 061300-4037 -35- 4855-6693-1750 Atty. Dkt. No.: 061300-4037 -36- 4855-6693-1750 Atty. Dkt. No.: 061300-4037 -37- 4855-6693-1750 Atty. Dkt. No.: 061300-4037 -38- 4855-6693-1750 Atty. Dkt. No.: 061300-4037 -39- 4855-6693-1750 Atty. Dkt. No.: 061300-4037 -40- 4855-6693-1750 Atty. Dkt. No.: 061300-4037 -41- 4855-6693-1750 Atty. Dkt. No.: 061300-4037 -42- 4855-6693-1750 Atty. Dkt. No.: 061300-4037 -43- 4855-6693-1750 Atty. Dkt. No.: 061300-4037 -44- 4855-6693-1750 Atty. Dkt. No.: 061300-4037 -45- 4855-6693-1750"
+    "[0162]": "It is important to note that the construction and arrangement of the vehicle 10 and the systems and components thereof as shown in the various exemplary embodiments is illustrative only. Additionally, any element disclosed in one embodiment may be incorporated or utilized with any other embodiment disclosed herein. Although only one example of an element from one embodiment that can be incorporated or utilized in another embodiment has been described above, it should be appreciated that other elements of the various embodiments may be incorporated or utilized with any of the other embodiments disclosed herein. Atty. Dkt. No.: 06 1300-4037 4855-6693-1750 Atty. Dkt. No.: 061300-4037 -1- 4855-6693-1750 Atty. Dkt. No.: 061300-4037 -2- 4855-6693-1750 Atty. Dkt. No.: 061300-4037 -3- 4855-6693-1750 Atty. Dkt. No.: 061300-4037 -4- 4855-6693-1750 Atty. Dkt. No.: 061300-4037 -5- 4855-6693-1750 Atty. Dkt. No.: 061300-4037 -6- 4855-6693-1750 Atty. Dkt. No.: 061300-4037 -7- 4855-6693-1750 Atty. Dkt. No.: 061300-4037 -8- 4855-6693-1750 Atty. Dkt. No.: 061300-4037 -9- 4855-6693-1750 Atty. Dkt. No.: 061300-4037 -10- 4855-6693-1750 Atty. Dkt. No.: 061300-4037 -11- 4855-6693-1750 Atty. Dkt. No.: 061300-4037 -12- 4855-6693-1750 Atty. Dkt. No.: 061300-4037 -13- 4855-6693-1750 Atty. Dkt. No.: 061300-4037 -14- 4855-6693-1750 Atty. Dkt. No.: 061300-4037 -15- 4855-6693-1750 Atty. Dkt. No.: 061300-4037 -16- 4855-6693-1750 Atty. Dkt. No.: 061300-4037 -17- 4855-6693-1750 Atty. Dkt. No.: 061300-4037 -18- 4855-6693-1750 Atty. Dkt. No.: 061300-4037 -19- 4855-6693-1750 Atty. Dkt. No.: 061300-4037 -20- 4855-6693-1750 Atty. Dkt. No.: 061300-4037 -21- 4855-6693-1750 Atty. Dkt. No.: 061300-4037 -22- 4855-6693-1750 Atty. Dkt. No.: 061300-4037 -23- 4855-6693-1750 Atty. Dkt. No.: 061300-4037 -24- 4855-6693-1750 Atty. Dkt. No.: 061300-4037 -25- 4855-6693-1750 Atty. Dkt. No.: 061300-4037 -26- 4855-6693-1750 Atty. Dkt. No.: 061300-4037 -27- 4855-6693-1750 Atty. Dkt. No.: 061300-4037 -28- 4855-6693-1750 Atty. Dkt. No.: 061300-4037 -29- 4855-6693-1750 Atty. Dkt. No.: 061300-4037 -30- 4855-6693-1750 Atty. Dkt. No.: 061300-4037 -31- 4855-6693-1750 Atty. Dkt. No.: 061300-4037 -32- 4855-6693-1750 Atty. Dkt. No.: 061300-4037 -33- 4855-6693-1750 Atty. Dkt. No.: 061300-4037 -34- 4855-6693-1750 Atty. Dkt. No.: 061300-4037 -35- 4855-6693-1750 Atty. Dkt. No.: 061300-4037 -36- 4855-6693-1750 Atty. Dkt. No.: 061300-4037 -37- 4855-6693-1750 Atty. Dkt. No.: 061300-4037 -38- 4855-6693-1750 Atty. Dkt. No.: 061300-4037 -39- 4855-6693-1750 Atty. Dkt. No.: 061300-4037 -40- 4855-6693-1750 Atty. Dkt. No.: 061300-4037 -41- 4855-6693-1750 Atty. Dkt. No.: 061300-4037 -42- 4855-6693-1750 Atty. Dkt. No.: 061300-4037 -43- 4855-6693-1750 Atty. Dkt. No.: 061300-4037 -44- 4855-6693-1750 Atty. Dkt. No.: 061300-4037 -45- 4855-6693-1750",
+    "claim 1": "A vehicle comprising: a chassis including a first frame rail and a second frame rail extending longitudinally; a tractive element coupled to the chassis; a drive motor configured to drive the tractive element to propel the vehicle; and an energy storage system comprising: a first battery module comprising a first array of batteries positioned within a first housing, the first housing removably and directly coupled to the chassis and extending between the first frame rail and the second frame rail; and a second battery module comprising a second housing and a second array of batteries positioned within the second housing, the second housing removably and directly coupled to an outer surface of the first frame rail, the first housing removable from the chassis separate from the second housing, wherein at least a portion of the second housing is positioned transverse to and at the same longitudinal position as at least a portion of the first housing; wherein the energy storage system is selectively reconfigurable between (a) a first configuration in which the first battery module and the second battery module each provide electrical energy to the drive motor and (b) a second configuration in which the first battery module is removed from the vehicle and the second battery module provides electrical energy to the drive motor.",
+    "claim 2": "The vehicle of claim 1, wherein at least one of the first battery module or the second battery module is arranged along a longitudinal centerline defined by the chassis.",
+    "claim 3": "The vehicle of claim 1, wherein the second battery module is positioned laterally outwardly from the first frame rail or the second frame rail.",
+    "claim 4": "The vehicle of claim 1, wherein the chassis defines a front section, a middle section, and a rear section, wherein the first battery module and the second battery module are positioned within the middle section.",
+    "claim 5": "The vehicle of claim 1, wherein the chassis defines a front section, a middle section, and a rear section, wherein the first battery module is positioned within the middle section and the second battery module extends between the middle section and the rear section.",
+    "claim 6": "The vehicle of claim 1, wherein the first frame rail and the second frame rail each include a top flange and a bottom flange, and wherein a top surface of the second battery module is arranged vertically between the top flanges and the bottom flanges.",
+    "claim 7": "The vehicle of claim 1, further comprising a third battery module comprising a third housing and a third array of batteries positioned within the third housing, the third housing removably and directly coupled to the chassis, wherein the second battery module is positioned laterally outwardly from the first frame rail, and the third battery module is positioned laterally outwardly from the second frame rail.",
+    "claim 8": "The vehicle of claim 1, further comprising a third battery module comprising a third housing and a third array of batteries positioned within the third housing, the third housing removably and directly coupled to the chassis, and a fourth battery module comprising a fourth housing and a fourth array of batteries positioned within the fourth housing, the fourth housing removably and directly coupled to the chassis, wherein at least a portion of the third housing is positioned transverse to and at the same longitudinal position as at least a portion of the first housing.",
+    "claim 9": "The vehicle of claim 1, further comprising a refuse compartment coupled to the first frame rail and the second frame rail.",
+    "claim 10": "The vehicle of claim 9, wherein the energy storage system is positioned below and covered by the refuse compartment.",
+    "claim 11": "The vehicle of claim 1, wherein the first housing includes a first slide assembly configured to slidably couple to the first frame rail and a second slide assembly configured to slidably couple to the second frame rail.",
+    "claim 12": "The vehicle of claim 11, wherein the first housing is removable from the first frame rail and the second frame rail by sliding the first housing longitudinally rearward along the chassis.",
+    "claim 13": "The vehicle of claim 11, wherein the chassis comprises a first slide rail coupled to the first frame rail and a second slide rail coupled to the second frame rail, wherein the first slide assembly includes a first slide pad in sliding contact with an upper surface of the first slide rail, and the second slide assembly includes a second slide pad in sliding contact with an upper surface of the second slide rail.",
+    "claim 14": "The vehicle of claim 13, wherein the first slide rail is coupled to an inner surface of the first frame rail, wherein the second housing is coupled to the outer surface of the first frame rail opposite the inner surface.",
+    "claim 15": "The vehicle of claim 14, further comprising a third battery module comprising a third housing and a third array of batteries positioned within the third housing, the third housing removably and directly coupled to the chassis, the third housing coupled to a first lower flange of the first frame rail and a second lower flange of the second frame rail.",
+    "claim 16": "The vehicle of claim 15, wherein at least a portion of the first housing is positioned transverse to and at the same longitudinal position as at least a portion of the third housing.",
+    "claim 17": "A vehicle comprising: a chassis including a first frame rail and a second frame rail; a cab coupled to the chassis; a tractive element coupled to the chassis; a drive motor configured to drive the tractive element to propel the vehicle; an energy storage system comprising: a first battery module comprising a first array of batteries positioned within a first housing, the first housing removably and directly coupled to the chassis and extending between the first frame rail and the second frame rail; a second battery module comprising a second housing and a second array of batteries positioned within the second housing, the second housing removably and directly coupled to an outer surface of the first frame rail, the first housing removable from the chassis separate from the second housing, wherein at least a portion of the second housing is positioned transverse to and at the same longitudinal position as at least a portion of the first housing; and a third battery module comprising a third housing and a third array of batteries positioned within the third housing, the third housing removably and directly coupled to the chassis, wherein the first battery module, the second battery module, or the third battery module provides electrical energy to the drive motor, and wherein the first battery module, the second battery module, and the third battery module are positioned rearward from the cab so that a gap is formed between a rear end of the cab and a front end of each of the first battery module, the second battery module, and the third battery module, and wherein the energy storage system is selectively reconfigurable between (a) a first configuration in which the first battery module, the second battery module, and the third battery module each provide electrical energy to the drive motor and (b) a second configuration in which the first battery module is removed from the vehicle and the second battery module and the third battery module provide electrical energy to the drive motor.",
+    "claim 18": "The vehicle of claim 17, further comprising a refuse compartment coupled to the first frame rail and the second frame rail, and wherein the energy storage system is positioned below and covered by the refuse compartment.",
+    "claim 19": "A refuse vehicle comprising: a chassis including a first frame rail and a second frame rail; a tractive element coupled to the chassis; a drive motor configured to drive the tractive element to propel the vehicle; a refuse compartment coupled to and supported on the chassis; an actuator coupled to or arranged within the refuse compartment; and an energy storage system comprising: a first battery module comprising a first array of batteries positioned within a first housing, the first housing removably and directly coupled to the chassis and extending between the first frame rail and the second frame rail; and a second battery module comprising a second housing and a second array of batteries positioned within the second housing, the second housing removably and directly coupled to an outer surface of the first frame rail, the first housing removable from the chassis separate from the second housing, wherein at least a portion of the second housing is positioned transverse to and at the same longitudinal position as at least a portion of the first housing; wherein the energy storage system provides power to the drive motor and the actuator, and wherein the energy storage system is positioned below and covered by the refuse compartment, wherein the energy storage system is selectively reconfigurable between (a) a first configuration in which the first battery module and the second battery module each provide electrical energy to the drive motor and (b) a second configuration in which the first battery module is removed from the vehicle and the second battery module provides electrical energy to the drive motor.",
+    "claim 20": "The refuse vehicle of claim 19, further comprising a third battery module comprising a third housing and a third array of batteries positioned within the third housing, the third housing removably and directly coupled to the chassis, wherein at least a portion of the third battery module is positioned transverse to and at the same longitudinal position as at least a portion of the first battery module."
    },
    "language": "en",
    "translation": null,
    "figures": [],
    "source_kind": "patent",
    "text_source": [
-    "as in the event folder"
-   ]
+    "Google Patents pages https://patents.google.com/patent/US12502942B1/en, fetched 2026-12-09 by patent_fetch.py (raw pages kept in examples/_fetch_cache/cache/raw/google_patents/)"
+   ],
+   "as_filed_text_file": "refs/US12502942.as_filed.txt",
+   "grant": {
+    "patent": "US12502942B1, issued 2025-12-23",
+    "application": "17/852,072",
+    "paragraphs": "application 17/852,072 as filed; the patent, kind B1, was granted without a pre-grant publication of this application",
+    "publication": null,
+    "grant_text_file": "refs/US12502942.grant.txt"
+   },
+   "source_note": "The paragraphs are those of application 17/852,072 as filed; the patent, kind B1, was granted without a pre-grant publication of this application ([NNNN] as printed there); 'claim N' are the claims AS ISSUED (US12502942.patent.txt). The application-as-filed copy is kept as US12502942.as_filed.txt. The grant's printed column and line numbers are not in the record: a column:line pinpoint is estimated from the grant's description (load.colline), never read.",
+   "colline": {
+    "model": {
+     "prior": {
+      "lines_per_column": [
+       64,
+       68
+      ],
+      "chars_per_line": [
+       50,
+       66
+      ],
+      "heading_lines": [
+       2,
+       4
+      ],
+      "title_lines": [
+       2,
+       4
+      ]
+     },
+     "centre": {
+      "lines_per_column": 66,
+      "chars_per_line": 58,
+      "heading_lines": 3,
+      "title_lines": 3
+     },
+     "grid_points": 270
+    },
+    "calibrated": false,
+    "anchors": [],
+    "offered": false,
+    "pinpoints": {
+     "col. 16, l 48-61": {
+      "col": 16,
+      "lines": [
+       48,
+       61
+      ],
+      "elements": [
+       "20.a",
+       "21.a",
+       "21.b"
+      ],
+      "candidates": [
+       {
+        "key": "[0107]",
+        "grant_paragraph": 121,
+        "support": 0.126,
+        "examiner_words_found": 0.25
+       },
+       {
+        "key": "[0108]",
+        "grant_paragraph": 122,
+        "support": 0.126,
+        "examiner_words_found": 0.5
+       },
+       {
+        "key": "[0097]",
+        "grant_paragraph": 111,
+        "support": 0.122,
+        "examiner_words_found": 0.0
+       },
+       {
+        "key": "[0105]",
+        "grant_paragraph": 119,
+        "support": 0.104,
+        "examiner_words_found": 0.38
+       },
+       {
+        "key": "[0101]",
+        "grant_paragraph": 115,
+        "support": 0.1,
+        "examiner_words_found": 0.0
+       }
+      ],
+      "candidates_in_window": 27,
+      "window": "grant paragraphs 105-132 under the uncalibrated grid (270 points); about col. 14, l. 18 to col. 19, l. 55 at the central constants",
+      "grant_paragraphs_not_matched": [
+       108
+      ],
+      "status": "not calibrated (no anchor): offered to no check; for a person to read only"
+     }
+    },
+    "grant_text_file": "refs/US12502942.grant.txt"
+   },
+   "parallel_citation": {
+    "patent": "US12502942B1, issued 2025-12-23",
+    "paragraphs_of": "application 17/852,072 as filed",
+    "form": "Murphy, col. C, ll. A-B (corresponding to application 17/852,072 as filed, ¶ [NNNN])"
+   }
   },
   {
    "id": "action",
@@ -1918,7 +2037,7 @@
   "drafter view: the as-filed reply and the examiner's next action are left out"
  ],
  "read_by": {
-  "claims.text": "code: 02a_claims_as_examined.txt (USPTO XML), split and cleaned by code",
+  "claims.text": "code: 02a_claims_as_examined.txt (USPTO XML), split and cleaned by code; struck words removed by code from the listing's marked ST.96 document where the case folder holds it (lane CLAIMS, source.claims_evidence)",
   "claims.depends_on": "code: lexpile.patentprosecution.officeaction.parse.depends_on",
   "claims.elements": "code: verbatim slices cut where the reading's mappings cut them; leftover claim words cut by code; claims with no mapping cut mechanically",
   "claims.status": "model read: nx_expred R0 read of the action (data/baseline_inputs/<id>/r0.json), not confirmed by a person + claude-opus-5-5 via claude -p (lane REALSET reader, patents/action-reading@1, realset-statements/0.1), not confirmed by a person (action.reading.json)",
@@ -1982,6 +2101,14 @@
     "path": "refs/US20230016127.publication.txt",
     "sha256": "d9af6ec8f53d9960d7dc650842535a2e114adf53d87eb2c41a2c1a8df2a6d28c"
    },
+   "ref:Murphy:patent": {
+    "path": "refs/US12502942.patent.txt",
+    "sha256": "800cb0e4420b3afae46196de14369bf2b6bdfd3cc10bc73906aadf440a205ab6"
+   },
+   "ref:Murphy:grant": {
+    "path": "refs/US12502942.grant.txt",
+    "sha256": "06b20c124ecd6a35bf9021c60d39c620143c642bd023e68496e6f92d5531e8c9"
+   },
    "next_action": {
     "path": "C:\\dev\\vigillabs7\\_oa3_work\\lanes\\nx_expred\\data\\TUNING_keys\\T-013\\next_action.txt",
     "sha256": "aa75bf764008cba16b19ebceba80c492bd7e803f63e673604753e9c5b8a12838"
@@ -2005,11 +2132,12 @@
     "R1: item 102-heading-only names 35 U.S.C. 102, not this §112b rejection, and no claim (a heading or the statute's quotation read in as an issue); dropped: 'The following is a quotation of the appropriate paragraphs of 35 U.S.C. 102 that'"
    ]
   },
-  "claims_cleaning": {}
+  "claims_cleaning": {},
+  "claims_evidence": {}
  },
  "caveats": [
   "SOURCE: public USPTO file-wrapper material as collected by the empirics seat (event TUNING/T-013, C:\\dev\\vigillabs7\\_oa3_work\\lanes\\nx_expred\\data\\TUNING\\T-013; read-only). The action text is USPTO XML flattened to one line: no page numbers, so no oa_page anywhere. Nothing was checked against the PDF.",
-  "CLAIMS: the CLM listing the action examined (02a, USPTO XML), split by code. Status labels, page furniture and unambiguous 1.121 markings (double-bracket deletions, stray underline markers) were removed by code from 0 claims (listed in source.claims_cleaning; each claim's status identifier is kept on the record's claims-examined passage); a running header the patterns do not know would remain inside a claim's text, and struck words whose strike-through the XML text lost stay in (listed below where code sees them).",
+  "CLAIMS: the CLM listing the action examined (02a, USPTO XML), split by code. Status labels, page furniture and unambiguous 1.121 markings (double-bracket deletions, stray underline markers) were removed by code from 0 claims (listed in source.claims_cleaning; each claim's status identifier is kept on the record's claims-examined passage); a running header the patterns do not know would remain inside a claim's text. The listing's text cannot show strike-through: where the case folder holds the listing's own marked ST.96 document (claims_examined.st96.xml) the struck words are removed from it by code, otherwise reconstructed only where the action's quotation decides it; each claim's evidence is in source.claims_evidence, and a claim that still shows signs of struck words is named below (SUSPECTED STRUCK WORDS).",
   "ELEMENTS AND MAPPINGS: there is no element table. Elements are cut where the reading's mappings cut the claims (one 'mappings' question per art rejection, every element held to the claim's words); the rest is cut by code.",
   "REJECTIONS: the list (ground, statute, claims, references, statement) comes from one narrow statements question held by code to the action's words, cross-checked against the empirics seat's own R0 read; any disagreement is listed under CROSS-CHECK.",
   "REFERENCES: texts are the references' applications as filed (USPTO XML) or OCR of a full-document copy. [NNNN] keys are the numbers printed in that text, which usually but not always match the publication's; patents have no column:line keys, so the examiner's col:line pinpoints cannot be resolved; a patent's claims in the text are as filed, so no 'claim N' keys for patents. Publication dates are not loaded.",
@@ -2031,11 +2159,11 @@
   "REFERENCES: Koga: text replaced by the publication's own (US20220097633.publication.txt; 53 printed paragraphs); the as-filed copy is kept as US20220097633.as_filed.txt",
   "REFERENCES: Boivin: text replaced by the publication's own (US20230016127.publication.txt; 57 printed paragraphs); the as-filed copy is kept as US20230016127.as_filed.txt",
   "REFERENCES: Boivin: citation: the action cites this reference as “Boivin et al. (US 20230016127, VIBRATION DAMPING MOUNTS FOR BATTERIES IN ELECTRIC REFUSE VEHICLE)”, but the publication's own data give title “Pack through eject panel”; the publication's is used (“Boivin et al. (US 20230016127, Pack through eject panel)”); the action's wording is kept as action_citation",
-  "REFERENCES: Murphy: a patent: its text here is the application as filed, so column:line pinpoints cannot be resolved",
-  "REFERENCES: Murphy: claims in the text are the claims as filed, not as issued: no 'claim N' keys",
+  "REFERENCES: Murphy: text replaced by the patent's own (US12502942.patent.txt): 162 paragraphs of application 17/852,072 as filed; the patent, kind B1, was granted without a pre-grant publication of this application; 20 claims as issued, keyed 'claim N'; the as-filed copy is kept as US12502942.as_filed.txt",
   "PINPOINTS: Koga (US20220097633): the action cites reference numerals as places ('item 10' for 1.a; 'item 34' for 1.d; 'item 20' for 1.e, 1.f, 2.a, 3.a, 3.b, 4.a, 6.a, 11.a; 'items 20' for 10.a, 13.a, 14.a). A numeral names a part, not a passage: code offers the paragraphs that name it as candidates to a same-passage question, never as the place; no drawing of this reference is in the record.",
   "PINPOINTS: Boivin (US20230016127): the action cites reference numerals as places ('item 34' for 8.b). A numeral names a part, not a passage: code offers the paragraphs that name it as candidates to a same-passage question, never as the place; no drawing of this reference is in the record.",
   "PINPOINTS: Murphy (US12502942): the action cites reference numerals as places ('items 60 arranged in 3060 left bottom side' for 19.a; 'items 60, 3060' for 19.a, 19.b, 22.a, 22.b; 'items 60 arranged in 3060 right bottom side' for 19.b; 'items 60 arranged in 3060 left top side' for 22.a; 'items 60 arranged in 3060 right top side' for 22.b; 'fig. 44, items 60' for 23.a). A numeral names a part, not a passage: code offers the paragraphs that name it as candidates to a same-passage question, never as the place; no drawing of this reference is in the record.",
-  "PINPOINTS: Murphy (US12502942), a granted patent held as its application as filed, keyed by paragraph: the action cites it by column and line ('col. 16, l 48-61' for 20.a, 21.a, 21.b). Those places cannot be read in this text, and a quotation cited to one is never verified at its place. Needed: the granted patent's printed text with its column and line numbers (or its PDF), loaded with column:line keys."
+  "PINPOINTS: Murphy (US12502942), keyed by the paragraphs of application 17/852,072 as filed; the patent, kind B1, was granted without a pre-grant publication of this application: the action cites it by column and line ('col. 16, l 48-61' for 20.a, 21.a, 21.b). The grant's printed columns and lines are not in the record; the place is estimated from the grant's description as candidate paragraphs (colline), but the estimate could NOT be calibrated (no place where the examiner's words quote the patent next to a column:line cite), so it is offered to no check: the pinpoint stays unresolvable and a quotation cited there is never verified at its place. Needed for more: the grant's printed text with its column and line numbers (its PDF).",
+  "PINPOINTS: Murphy 'col. 16, l 48-61' (20.a, 21.a, 21.b): not calibrated (no anchor): offered to no check; for a person to read only; ranked candidates of application 17/852,072 as filed: [0107] (13%), [0108] (13%), [0097] (12%), [0105] (10%), [0101] (10%); window: grant paragraphs 105-132 under the uncalibrated grid (270 points); about col. 14, l. 18 to col. 19, l. 55 at the central constants"
  ]
 }

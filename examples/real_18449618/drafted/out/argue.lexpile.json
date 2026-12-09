@@ -17,7 +17,128 @@
     "floor": 0.9917,
     "expected_undetected_defects": 0.0083,
     "status": "integrity partly measured: absent measured; 1 kinds assumed (guard); prior pi assumed",
-    "require_measured": false
+    "require_measured": false,
+    "enforced": false,
+    "estimate_role": "advisory",
+    "ruling": "advisory under the operator's ruling of 2026-12-09: the integrity estimate is reported per rejection, for matters tied to no rejection, and for the whole paper, but does not decide whether the response compiles (rates are largely unmeasured); refused or unjudged integrity questions, structural errors and code-check failures still block",
+    "estimate": {
+     "rejections": {
+      "R1": {
+       "all_correct": 0.9945,
+       "floor": 0.9945,
+       "expected_undetected_defects": 0.0055,
+       "measured_status": "integrity partly measured: absent measured; 1 kinds assumed (guard); prior pi assumed",
+       "judgments": 7,
+       "measured": 4,
+       "assumed": 3,
+       "refused": 0,
+       "by_kind": {
+        "guard": {
+         "n": 3,
+         "basis": "assumed"
+        },
+        "absent": {
+         "n": 4,
+         "basis": "measured"
+        }
+       },
+       "allowance_classes": {}
+      },
+      "R2": {
+       "all_correct": 0.9972,
+       "floor": 0.9972,
+       "expected_undetected_defects": 0.0028,
+       "measured_status": "integrity partly measured: absent measured; 1 kinds assumed (guard); prior pi assumed",
+       "judgments": 4,
+       "measured": 3,
+       "assumed": 1,
+       "refused": 0,
+       "by_kind": {
+        "guard": {
+         "n": 1,
+         "basis": "assumed"
+        },
+        "absent": {
+         "n": 3,
+         "basis": "measured"
+        }
+       },
+       "allowance_classes": {}
+      }
+     },
+     "other": {
+      "all_correct": 1.0,
+      "floor": 1.0,
+      "expected_undetected_defects": 0.0,
+      "measured_status": "integrity NOT MEASURED: figure computed from assumed rates",
+      "judgments": 0,
+      "measured": 0,
+      "assumed": 0,
+      "refused": 0,
+      "by_kind": {},
+      "allowance_classes": {}
+     },
+     "whole": {
+      "all_correct": 0.9918,
+      "floor": 0.9917,
+      "expected_undetected_defects": 0.0083,
+      "measured_status": "integrity partly measured: absent measured; 1 kinds assumed (guard); prior pi assumed",
+      "judgments": 11,
+      "measured": 7,
+      "assumed": 4,
+      "refused": 0,
+      "by_kind": {
+       "guard": {
+        "n": 4,
+        "basis": "assumed"
+       },
+       "absent": {
+        "n": 7,
+        "basis": "measured"
+       }
+      },
+      "allowance_classes": {}
+     },
+     "threshold_for": "advisory only"
+    },
+    "advisories": []
+   },
+   "integrity_estimate": {
+    "role": "advisory",
+    "ruling": "advisory under the operator's ruling of 2026-12-09: the integrity estimate is reported per rejection, for matters tied to no rejection, and for the whole paper, but does not decide whether the response compiles (rates are largely unmeasured); refused or unjudged integrity questions, structural errors and code-check failures still block",
+    "threshold": 0.99,
+    "threshold_for": "advisory only",
+    "whole": {
+     "all_correct": 0.9918,
+     "floor": 0.9917,
+     "judgments": 11,
+     "measured": 7,
+     "assumed": 4
+    },
+    "rejections": {
+     "R1": {
+      "all_correct": 0.9945,
+      "floor": 0.9945,
+      "judgments": 7,
+      "measured": 4,
+      "assumed": 3
+     },
+     "R2": {
+      "all_correct": 0.9972,
+      "floor": 0.9972,
+      "judgments": 4,
+      "measured": 3,
+      "assumed": 1
+     }
+    },
+    "other": {
+     "all_correct": 1.0,
+     "floor": 1.0,
+     "judgments": 0,
+     "measured": 0,
+     "assumed": 0
+    },
+    "advisories": []
    },
    "scores": {
     "gate": "passed",
@@ -102,9 +223,9 @@
     }
    },
    "persuasion": {
-    "judgments": 32,
+    "judgments": 30,
     "measured": 0,
-    "assumed": 32,
+    "assumed": 30,
     "all_correct": 0.0,
     "floor": 0.0,
     "label": "judge only; no base rate set",
@@ -1885,20 +2006,6 @@
     "kind": "model",
     "name": "claude-sonnet-5-5 adapt-judge/0.5"
    },
-   "answer": "supported: The argument rests only on the recited limitation (combining first pre-detected target data with fine beamforming data to cancel grating lobes) and the inherited limitations that supply the pre-detected target data, and it asserts that neither reference teaches that combination without relying on any unrecited feature.",
-   "shown": "LIMITATION (claim 20, element c): combine the first pre-detected target data with the fine beamforming data to cancel out grating lobes\nINHERITED LIMITATIONS: A non-transitory computer readable storage medium storing instructions that, when executed by at least one processor of a computing system, causes the computing system to; receive first signals from a first radar; the first signals reflecting objects within an environment; the first radar being associated with a reference location; the reference location corresponding to a set of coordinates; perform preliminary beamforming on the first signals to obtain a first pre-detected target data; the first pre-detected target data including a first location of a landmark; the landmark being one of the objects within the environment; receive second signals from a second radar; the second signals reflecting the objects within the environment; the second radar being associated with a location to be determined relative to the first radar; perform preliminary beamforming on the second signals to obtain a second pre- detected target data; the second pre-detected target data including a second location of the landmark; use the reference location as a reference point to calibrate the first radar and the second radar; calibrate the first radar and the second radar by setting the first radar's location as the reference location; expressing the first location of the landmark as a first range; a first azimuth angle; a first elevation angle relative to the first radar; expressing the second location of the landmark as a second range; a second azimuth angle; a second elevation angle relative to the second radar; determining a relative Cartesian position of the second radar with respect to the first radar based on the first range, the first azimuth angle, the first elevation angle, the second range, the second azimuth angle, and the second elevation angle; calculate the second radar's location based on the reference location, the first location of the landmark, and the second location of the landmark\nARGUMENT: Neither Crouch nor Krishnan teaches or suggests “combine the first pre-detected target data with the fine beamforming data to cancel out grating lobes”, so the proposed combination does not teach or suggest every limitation of claim 20\nFACTS:\n- Crouch does not disclose combining pre-detected target data with fine beamforming data to cancel out grating lobes\n- Krishnan does not disclose combining pre-detected target data with fine beamforming data to cancel out grating lobes\n- The Office Action allows claim 4 because claims 2-9 are allowable due to dependency upon claim 1, and neither Crouch nor Krishnan discloses combining pre-detected target data with fine beamforming data to cancel out grating lobes, so the analysis of claim 4 that the Office Action applies to claim 20 supplies no finding that Crouch in view of Krishnan teaches or suggests that limitation.\n- Claim 1-17 are allowed.\n- Claims 2-9 are allowable due to dependency upon on claim 1.\n- Claim 20 is rejected under the same analysis as claim 4.\n- Crouch does not disclose combining pre-detected target data with fine beamforming data to cancel out grating lobes\n- Krishnan does not disclose combining pre-detected target data with fine beamforming data to cancel out grating lobes",
-   "flag": false,
-   "prompt_version": "patents-judge/0.2"
-  },
-  {
-   "target": {
-    "kind": "inference",
-    "id": "i10"
-   },
-   "by": {
-    "kind": "model",
-    "name": "claude-sonnet-5-5 adapt-judge/0.5"
-   },
    "answer": "supported: The statement says Crouch does not disclose combining pre-detected target data with fine beamforming data to cancel grating lobes, which is the same limitation (claim 20, element c) that the argument says Crouch and Krishnan fail to teach.",
    "shown": "CLAIM LIMITATION (claim 20, element c): combine the first pre-detected target data with the fine beamforming data to cancel out grating lobes\nTHE ARGUMENT: Neither Crouch nor Krishnan teaches or suggests “combine the first pre-detected target data with the fine beamforming data to cancel out grating lobes”, so the proposed combination does not teach or suggest every limitation of claim 20\nTHE FACT IS FROM: [Crouch, full text]",
    "flag": false,
@@ -1957,20 +2064,6 @@
    },
    "answer": "supported: The premises show neither Crouch nor Krishnan discloses the claim 20 limitation and the Office Action only says claim 20 is rejected 'under the same analysis as claim 4' without explaining why the difference would have been obvious, and nothing in the text suggests the limitation is an obvious variation or within ordinary skill, so the point does not defeat the statement.",
    "shown": "RULE:\n- All words in a claim must be considered in judging the patentability of that claim against the prior art (In re Wilson, 424 F.2d 1382, 1385 (CCPA 1970); MPEP 2143.03)\n- Office personnel must explain why the difference(s) between the prior art and the claimed invention would have been obvious to one of ordinary skill in the art (MPEP 2141, subsection III)\nPREMISES:\n- Claim 20 recites “combine the first pre-detected target data with the fine beamforming data to cancel out grating lobes”\n- Crouch does not disclose combining pre-detected target data with fine beamforming data to cancel out grating lobes\n- Krishnan does not disclose combining pre-detected target data with fine beamforming data to cancel out grating lobes\n- (the applicant's own inference, attorney argument, unbacked; it rests on the 5 line(s) that follow) The Office Action allows claim 4 because claims 2-9 are allowable due to dependency upon claim 1, and neither Crouch nor Krishnan discloses combining pre-detected target data with fine beamforming data to cancel out grating lobes, so the analysis of claim 4 that the Office Action applies to claim 20 supplies no finding that Crouch in view of Krishnan teaches or suggests that limitation.\n- Claim 1-17 are allowed.\n- Claims 2-9 are allowable due to dependency upon on claim 1.\n- Claim 20 is rejected under the same analysis as claim 4.\n- Crouch does not disclose combining pre-detected target data with fine beamforming data to cancel out grating lobes\n- Krishnan does not disclose combining pre-detected target data with fine beamforming data to cancel out grating lobes",
-   "flag": false,
-   "prompt_version": "patents-judge/0.2"
-  },
-  {
-   "target": {
-    "kind": "inference",
-    "id": "i11"
-   },
-   "by": {
-    "kind": "model",
-    "name": "claude-sonnet-5-5 adapt-judge/0.5"
-   },
-   "answer": "supported: The argument only says the Office Action fails to map the recited step of combining pre-detected target data with fine beamforming data to cancel grating lobes, and it relies on no feature outside the limitation and its inherited limitations.",
-   "shown": "LIMITATION (claim 20, element c): combine the first pre-detected target data with the fine beamforming data to cancel out grating lobes\nINHERITED LIMITATIONS: A non-transitory computer readable storage medium storing instructions that, when executed by at least one processor of a computing system, causes the computing system to; receive first signals from a first radar; the first signals reflecting objects within an environment; the first radar being associated with a reference location; the reference location corresponding to a set of coordinates; perform preliminary beamforming on the first signals to obtain a first pre-detected target data; the first pre-detected target data including a first location of a landmark; the landmark being one of the objects within the environment; receive second signals from a second radar; the second signals reflecting the objects within the environment; the second radar being associated with a location to be determined relative to the first radar; perform preliminary beamforming on the second signals to obtain a second pre- detected target data; the second pre-detected target data including a second location of the landmark; use the reference location as a reference point to calibrate the first radar and the second radar; calibrate the first radar and the second radar by setting the first radar's location as the reference location; expressing the first location of the landmark as a first range; a first azimuth angle; a first elevation angle relative to the first radar; expressing the second location of the landmark as a second range; a second azimuth angle; a second elevation angle relative to the second radar; determining a relative Cartesian position of the second radar with respect to the first radar based on the first range, the first azimuth angle, the first elevation angle, the second range, the second azimuth angle, and the second elevation angle; calculate the second radar's location based on the reference location, the first location of the landmark, and the second location of the landmark\nARGUMENT: The Office Action does not establish the §103 rejection as to “combine the first pre-detected target data with the fine beamforming data to cancel out grating lobes” in claim 20\nFACTS:\n- Claim 20 recites “combine the first pre-detected target data with the fine beamforming data to cancel out grating lobes”\n- Action does not disclose any part of Crouch or Krishnan designated for combining pre-detected target data with fine beamforming data to cancel out grating lobes, or any obviousness analysis of claim 4\n- Claim 20 is rejected under the same analysis as claim 4.\n- Claims 2-9 are allowable due to dependency upon on claim 1.",
    "flag": false,
    "prompt_version": "patents-judge/0.2"
   },

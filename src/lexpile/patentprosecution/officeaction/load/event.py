@@ -28,6 +28,7 @@ from __future__ import annotations
 
 import hashlib
 import json
+import os
 import re
 import shutil
 import subprocess
@@ -37,6 +38,7 @@ from pathlib import Path
 from typing import Callable
 
 from ..model import item_numerals, normalize
+from . import claimmarks as cm
 from . import reading as rd
 from .build import Built, load_pack
 from .figures import labels_in
@@ -346,6 +348,120 @@ def use_publication_text(out: Path, entry: dict, number: str) -> list[str] | Non
     cit_notes = publication_citation(entry, text)
     return [f"text replaced by the publication's own ({pub.name}; {sum(1 for k in passages if k.startswith('['))} "
             f"printed paragraphs); the as-filed copy is kept as {asf.name}"] + notes + cit_notes
+
+
+# ------------------------------------------------------------------ a granted patent's own text (lane CLAIMS)
+# For a granted patent the event folder holds its application as filed, whose claims are not the issued claims and
+# whose text has no column or line numbers. When the case folder holds refs/<number>.patent.txt (written by
+# examples/publication_texts.py from fetched pages: the paragraphs of the pre-grant publication of the same application
+# with their printed [NNNN], or for a patent granted without one the application as filed, and the CLAIMS AS ISSUED),
+# load_event uses it, keeps the as-filed copy as refs/<number>.as_filed.txt, and reads the grant's description
+# (refs/<number>.grant.txt) to estimate column:line pinpoints as candidate paragraphs (load.colline).
+def patent_text(*, label: str, number: str, application: str, issued: str | None, source: str, abstract: str | None,
+                paragraphs: list[tuple[str, str]], paragraph_source: str, claims: list[tuple[int, str]],
+                title: str | None = None, inventors: list[str] | None = None, publication: str | None = None) -> str:
+    """A granted patent's text in the event layout: the paragraphs (printed "[NNNN]" labels only) of
+    ``paragraph_source`` and the claims as issued, so ``reference_passages_event`` keys "claim N" from the issued
+    claims. Header lines PATENT, APPLICATION and PARAGRAPHS say which document each part is."""
+    bad = [lab for lab, _ in paragraphs if not re.fullmatch(r"\[\d{4,5}\]", lab)]
+    if bad or not paragraphs:
+        raise ValueError(f"{number}: paragraphs without a printed [NNNN] label: {bad[:5] or 'none at all'}")
+    if not claims:
+        raise ValueError(f"{number}: no issued claims")
+    lines = [f"{label} (paragraphs: {paragraph_source}; claims: as issued)",
+             f"Source: {source}. Replaces the as-filed application text (kept as the {AS_FILED_SUFFIX} file beside this "
+             f"one), whose claims are the claims as filed, not as issued.", "",
+             f"PATENT: {number}" + (f", issued {issued}" if issued else ""), f"APPLICATION: {application}",
+             f"PARAGRAPHS: {paragraph_source}"] + ([f"PUBLICATION: {publication}"] if publication else []) + [""]
+    if title:
+        lines += [f"TITLE: {title}", ""]
+    if inventors:
+        lines += ["INVENTORS: " + "; ".join(inventors), ""]
+    if abstract:
+        lines += [f"=== ABST (patent {number}) ===", re.sub(r"\s+", " ", abstract).strip(), ""]
+    lines += [f"=== SPEC ({re.sub(r'[()]', '', paragraph_source)}) ==="]  # no parentheses inside a heading
+    lines += [f"{lab} {re.sub(r'\s+', ' ', t).strip()}" for lab, t in paragraphs] + [""]
+    lines += [f"=== CLM (patent {number}" + (f", issued {issued}" if issued else "") + ": the claims as issued) ==="]
+    for n, t in claims:
+        t = re.sub(r"\s+", " ", t).strip()
+        lines.append(t if re.match(rf"{n}\s*\.", t) else f"{n}. {t}")
+    return "\n".join(lines + [""])
+
+
+def _head_value(text: str, key: str) -> str | None:
+    head = text[:_EVENT_HEADING_RX.search(text).start()] if _EVENT_HEADING_RX.search(text) else ""
+    return next((ln[len(key) + 1:].strip() for ln in head.splitlines() if ln.startswith(key + ":")), None)
+
+
+def use_patent_text(out: Path, entry: dict, number: str) -> list[str] | None:
+    """If ``out/refs/<number>.patent.txt`` exists, make it the reference's text (paragraphs as there, "claim N" from the
+    claims as issued); the as-filed copy is kept as refs/<number>.as_filed.txt. Returns notes, or None."""
+    from .colline import GRANT_SUFFIX, PATENT_SUFFIX
+    pat = out / "refs" / f"{number}{PATENT_SUFFIX}"
+    if not pat.is_file():
+        return None
+    asf = out / "refs" / f"{number}{AS_FILED_SUFFIX}"
+    cur = out / entry["text_file"] if entry.get("text_file") else None
+    if cur is not None and cur.is_file() and cur.resolve() not in (pat.resolve(), asf.resolve()):
+        # copied, not moved: the old file stays until the lead removes it, so a program reading the previous
+        # matter.json while this load runs never finds its text missing
+        write_atomic(asf, cur.read_bytes())
+    text = pat.read_text(encoding="utf-8")
+    passages, notes = reference_passages_event(text, "grant", claims_issued=True)
+    entry["text_file"] = f"refs/{pat.name}"
+    entry["passages"] = passages
+    entry["as_filed_text_file"] = f"refs/{asf.name}" if asf.is_file() else None
+    src = text.split("\n", 2)[1] if text.count("\n") >= 1 else ""
+    entry["text_source"] = [src.removeprefix("Source: ").split(". Replaces")[0] or "the patent's own page"]
+    para_src = _head_value(text, "PARAGRAPHS") or "?"
+    entry["grant"] = {"patent": (_head_value(text, "PATENT") or number), "application": _head_value(text, "APPLICATION"),
+                      "paragraphs": para_src, "publication": _head_value(text, "PUBLICATION"),
+                      "grant_text_file": (f"refs/{number}{GRANT_SUFFIX}"
+                                          if (out / "refs" / f"{number}{GRANT_SUFFIX}").is_file() else None)}
+    entry["source_note"] = (f"The paragraphs are those of {para_src} ([NNNN] as printed there); 'claim N' are the claims "
+                            f"AS ISSUED ({pat.name}). The application-as-filed copy is kept as {asf.name}. The grant's "
+                            f"printed column and line numbers are not in the record: a column:line pinpoint is estimated "
+                            f"from the grant's description (load.colline), never read.")
+    n_claims = sum(1 for k in passages if k.startswith("claim "))
+    return [f"text replaced by the patent's own ({pat.name}): {sum(1 for k in passages if k.startswith('['))} "
+            f"paragraphs of {para_src}; {n_claims} claims as issued, keyed 'claim N'; the as-filed copy is kept as "
+            f"{asf.name}"] + [x for x in notes if "as filed, so column:line" not in x] + publication_citation(entry, text)
+
+
+def colline_for(out: Path, m: dict) -> list[str]:
+    """For each patent reference holding a grant description, the column:line pinpoints the matter's mappings cite,
+    estimated as candidate paragraphs (load.colline); ``entry["colline"]`` and the parallel citation data. Notes."""
+    from . import colline as cl
+    notes = []
+    for e in m.get("references", []):
+        g = e.get("grant") or {}
+        if e.get("kind") != "prior_art" or not g.get("grant_text_file"):
+            continue
+        items, _ = cl.read_grant((out / g["grant_text_file"]).read_text(encoding="utf-8"))
+        cites = []
+        for r in m.get("rejections", []):
+            for mp in r.get("mappings", []):
+                if mp.get("reference") != e["id"]:
+                    continue
+                for w in [mp.get("where") or ""] + [f.get("where") or "" for f in mp.get("features") or []]:
+                    if cl.parse_colline(w):
+                        cites.append({"where": w.strip(), "examiner_words": mp.get("examiner_words") or "",
+                                      "element": mp.get("element")})
+        if not cites:
+            continue
+        rec = cl.resolve_pinpoints(items, e.get("passages") or {}, cites)
+        rec["grant_text_file"] = g["grant_text_file"]
+        e["colline"] = rec
+        pub = g.get("publication") or ""
+        mm = re.fullmatch(r"US(\d{4})(\d{7})(A\d)", pub)
+        para = f"US {mm[1]}/{mm[2]} {mm[3]}" if mm else f"application {g.get('application')} as filed"
+        e["parallel_citation"] = {"patent": g.get("patent"), "paragraphs_of": para,
+                                  "form": f"{e.get('short')}, col. C, ll. A-B (corresponding to {para}, ¶ [NNNN])"}
+        for w, p in rec["pinpoints"].items():
+            keys = ", ".join(f"{x['key']} ({x['support']:.0%})" for x in p["candidates"]) or "none"
+            notes.append(f"{e.get('short')} {w!r} ({', '.join(str(x) for x in p['elements'])}): {p['status']}; "
+                         f"ranked candidates of {para}: {keys}; window: {p['window']}")
+    return notes
 
 
 def _fold(s: str) -> str:
@@ -709,10 +825,24 @@ def drawing_index(ev: Event, out: Path, *, ocr: bool = True) -> tuple[dict, dict
                 e["sheets"].append(sheet)
                 if by not in e["map_by"]:
                     e["map_by"] += f"; {by}"
-    cache_f.write_text(json.dumps(cache, indent=1), encoding="utf-8")
+    write_atomic(cache_f, json.dumps(cache, indent=1))
     if unassigned:
         notes.append(f"drawing sheets {unassigned} of {n_sheets}: no figure label found by OCR; not indexed")
     return index, {"sheets": n_sheets, "figures": len(index), "unassigned": unassigned}, notes
+
+
+def write_atomic(path: Path, data: str | bytes) -> None:
+    """Write a case-folder file so a reader never sees it half written (lane CLAIMS: another lane may run the examples
+    while a case is reloaded): a temporary file in the same folder, then one replace. Text is written as
+    ``Path.write_text`` writes it (UTF-8, the platform's line ends), bytes as they are."""
+    path = Path(path)
+    path.parent.mkdir(parents=True, exist_ok=True)
+    tmp = path.with_name(f".{path.name}.{os.getpid()}.tmp")
+    if isinstance(data, bytes):
+        tmp.write_bytes(data)
+    else:
+        tmp.write_text(data, encoding="utf-8")
+    os.replace(tmp, path)
 
 
 # ------------------------------------------------------------------ the record
@@ -740,6 +870,190 @@ def claim_statuses(clean_log: dict[int, list[str]]) -> dict[int, str]:
     return out
 
 
+# ------------------------------------------------------------------ struck words (lane CLAIMS)
+_AMENDED_STATUS = re.compile(r"(?:currently|presently)\s+amended|^amended$|withdrawn\s*-\s*currently", re.I)
+
+
+def _listing_date(text: str) -> str | None:
+    return (re.search(r"\d{4}-\d{2}-\d{2}", text[:120]) or [None])[0]
+
+
+def previous_listing(ev: Event, before: str | None) -> tuple[dict[int, str], str | None]:
+    """The claims document filed before the listing the action examined (the claims before the amendment): the
+    latest CLM paper in the earlier papers dated before ``before``. Returns ({number: text}, record id) or ({}, None)."""
+    cands = [p for p in ev.earlier if p["code"] == "CLM" and p["date"] and (before is None or p["date"] < before)]
+    if not cands:
+        return {}, None
+    p = max(cands, key=lambda x: (x["date"], x["seq"]))
+    cl, _, _ = split_listing(p["file"].read_text(encoding="utf-8", errors="replace"))
+    return cl, f"clm-{p['date']}-{p['seq']}"
+
+
+def later_listing(ev: Event) -> dict[int, str]:
+    """The claims as examined, as the reply's marked listing shows them (``02b``, dated after the action): struck runs
+    kept, inserted runs dropped. A cross-check only: nothing from it goes into the claims' text."""
+    f = ev.inputs / "02b_claims_as_amended_marked.txt"
+    if not f.is_file() or f.stat().st_size <= 200:
+        return {}
+    segs = cm.marked_segments(f.read_text(encoding="utf-8"), _markers)
+    out = {}
+    for n, seg in segs.items():
+        t, _ = clean_claim(cm.old_view(seg))
+        if t and not re.match(r"\(?\s*cancell?ed\b", t, re.I):
+            out[n] = t
+    return out
+
+
+def struck_words(out: Path, ev: Event, claims: dict[int, str], clean_log: dict[int, list[str]], action: str,
+                 spec_text: str) -> tuple[dict[int, str], dict[str, dict], dict[str, str], list[str]]:
+    """Lane CLAIMS: the claims as examined without the words an amendment struck, by code, with the evidence per claim.
+
+    (a) the marked source ``out/claims_examined.st96.xml`` (the listing's own ST.96 claims document with its Del/Ins
+    markings), used for a claim only when its text read without the markings is the listing's claim word for word;
+    (b) with no marked source, a reconstruction from the claim before the amendment, accepted only when the action's
+    quotation of the claim decides every insertion (claimmarks.reconstruct); (c) word fragments joined. Then the
+    detector (claimmarks.suspects) runs on every claim's final text. Returns (claims, evidence {"N": {...}}, later
+    cross-check {"N": result}, notes). ``clean_log`` is updated in place (stale "NOT CLEANED" lines of a resolved
+    claim are replaced by what was done)."""
+    statuses = claim_statuses(clean_log)
+    raw02a = (ev.inputs / "02a_claims_as_examined.txt").read_text(encoding="utf-8")
+    prev, prev_id = previous_listing(ev, _listing_date(raw02a))
+    later = later_listing(ev)
+    vocab = cm.vocabulary(spec_text, claims.values())
+    notes: list[str] = []
+    marked: dict[int, str] = {}
+    xml_f = out / cm.MARKED_FILE
+    if xml_f.is_file():
+        xml = xml_f.read_text(encoding="utf-8")
+        if cm.is_st96_claims(xml):
+            text, low = cm.st96_marked(xml)
+            marked = cm.marked_segments(text, _markers)
+            notes.append(f"marked source {cm.MARKED_FILE}: {len(marked)} claims, "
+                         f"{len(re.findall(r'<s>', text))} struck and {len(re.findall(r'<u>', text))} inserted runs"
+                         + (f"; {low} marked runs sit in OCR low-confidence wrappers" if low else ""))
+        else:
+            notes.append(f"{cm.MARKED_FILE} is not an ST.96 claims document: not used")
+    new = dict(claims)
+    evidence: dict[str, dict] = {}
+    checks_later: dict[str, str] = {}
+    for n, cur in sorted(claims.items()):
+        if cur == "(Cancelled)":
+            continue
+        amended = bool(_AMENDED_STATUS.search(statuses.get(n, "")))
+        ev_n: dict = {}
+        text, cls, marked_ok = cur, None, False
+        seg = marked.get(n)
+        if seg is not None:
+            old_t, _ = clean_claim(cm.old_view(seg))
+            if cm._alnum(old_t) == cm._alnum(cur):
+                marked_ok = True
+                new_t, new_log = clean_claim(cm.new_view(seg))
+                struck, ins = cm.struck_runs(seg), cm.inserted_runs(seg)
+                if ins and not struck:  # insertions only: the listing's text is already the claim as amended
+                    ev_n.update({"marked_source": "insertions only, nothing struck: text unchanged", "inserted": ins})
+                if struck:
+                    text, cls = new_t, "marked source"
+                    ev_n.update({"struck": struck, "inserted": ins,
+                                 "identity": "the marked text read without its markings is the listing's claim, word "
+                                             "for word (letters and digits)"})
+                    if prev.get(n):
+                        pw = set(cm._words(prev[n])[1])
+                        miss = sorted({w for s in struck for w in cm._words(s)[1]} - pw)
+                        ev_n["previous"] = (f"every struck word is a word of claim {n} in {prev_id}" if not miss else
+                                            f"struck words not in claim {n} of {prev_id}: {', '.join(miss[:8])}")
+                    clean_log[n] = [x for x in clean_log.get(n, []) if not x.startswith(NOT_CLEANED)] + \
+                        [x for x in new_log if x.startswith(NOT_CLEANED)]
+            else:
+                ev_n["marked_source"] = "not used: its text read without the markings is not this claim's text"
+        if cls is None and amended and not marked and prev.get(n):
+            rec, rnotes, rstruck = cm.reconstruct(cur, prev[n], action)
+            ev_n["reconstruction"] = rnotes
+            if rec is not None:
+                q = cm.quotation_gaps(rec, action)
+                bad = [w for w in cm.suspects(rec, action, vocab, amended=True, previous=prev[n], quoted=q)]
+                if not bad:
+                    text, cls = rec, "reconstruction"
+                    ev_n["struck"] = rstruck
+                else:
+                    ev_n["reconstruction"].append("rejected: the result still shows signs " + "; ".join(bad))
+        if cls is not None or not amended:  # (c): never on an amended claim still read from the text layer
+            fixed, flog = cm.repair_fragments(text, vocab)
+            if flog:
+                text = fixed
+                cls = cls or "fragments joined"
+                ev_n["fragments"] = flog
+        if cls is not None:
+            q0, q1 = cm.quotation_gaps(cur, action), cm.quotation_gaps(text, action)
+            struck_quoted = [w for w in q1["action_extra"]
+                             if any(cm._alnum(w) and cm._alnum(w) in cm._alnum(s) for s in ev_n.get("struck", []))]
+            ev_n["action"] = {"claim words in a run the action quotes (5+ words)": [q0["covered"], q1["covered"]],
+                              "words the action quotes that the evidence shows struck": struck_quoted}
+            new[n] = text
+            clean_log.setdefault(n, []).append(f"{cls}: " + (
+                "struck words removed from the listing's marked ST.96 document" if cls == "marked source" else
+                "struck words removed by reconstruction from the claim before (" + str(prev_id) + ") and the action's "
+                "quotation" if cls == "reconstruction" else "word fragments joined") + " (lane CLAIMS; source.claims_evidence)")
+        flags = cm.suspects(text, action, vocab, amended=amended, previous=prev.get(n),
+                            text_layer=amended and not marked_ok and cls != "reconstruction")
+        if later.get(n):
+            checks_later[str(n)] = ("same words" if cm._alnum(later[n]) == cm._alnum(text) else
+                                    "DIFFERENT words") + " as the reply's marked listing read without its insertions"
+        if cls is None and not flags and not ev_n:
+            continue
+        ev_n["class"] = cls or ("flagged" if flags else "unchanged")
+        ev_n["status"] = statuses.get(n)
+        if flags:
+            ev_n["flags"] = flags
+        evidence[str(n)] = ev_n
+    return new, evidence, checks_later, notes
+
+
+def claims_caveats(evidence: dict[str, dict]) -> list[str]:
+    """One CLAIMS caveat per claim whose text was changed (what, on what evidence) and one per claim still flagged."""
+    out = []
+    for n, e in sorted(evidence.items(), key=lambda kv: int(kv[0])):
+        cls = e.get("class")
+        if cls in ("marked source", "reconstruction", "fragments joined"):
+            what = {"marked source": "struck words removed by code from the listing's own marked ST.96 claims document "
+                                     f"({cm.MARKED_FILE}; identity with the listing checked)",
+                    "reconstruction": "struck words removed by reconstruction from the claim before the amendment, "
+                                      "every insertion decided by the action's quotation of the claim",
+                    "fragments joined": "word fragments joined"}[cls]
+            struck = "; ".join(f"“{s[:80]}{'…' if len(s) > 80 else ''}”" for s in e.get("struck", []))
+            out.append(f"CLAIMS: claim {n}: {what}" + (f"; struck: {struck}" if struck else "") + ".")
+        for f in e.get("flags", []):
+            out.append(f"CLAIMS: claim {n}: SUSPECTED STRUCK WORDS LEFT IN THE TEXT: {f}. Check the claim against the "
+                       f"amendment's PDF before quoting or printing it (matter claims[].text_suspect).")
+    return out
+
+
+def project_reading(raw: dict | None, before: dict[int, str], after: dict[int, str]) -> tuple[dict | None, list[str]]:
+    """The reading's mapping elements carried over to the cleaned claims (claimmarks.project): an element the reader
+    cut from the text with struck words becomes the same slice of the claim without them. A copy; the saved reading is
+    not changed. Returns (reading, notes)."""
+    if raw is None:
+        return None, []
+    changed = {n for n in after if after[n] != before.get(n)}
+    if not changed:
+        return raw, []
+    import copy
+    rd2, notes = copy.deepcopy(raw), []
+    for rec in rd2.get("rejections", []):
+        for mp in rec.get("mappings") or []:
+            n = mp.get("claim")
+            el = mp.get("element")
+            if n not in changed or not isinstance(el, str) or normalize(el) in normalize(after[n]):
+                continue
+            got = cm.project(before[n], after[n], el)
+            if got:
+                mp["element"] = got
+                notes.append(f"{rec.get('id')}: claim {n} element carried to the cleaned claim: “{el[:70]}” -> "
+                             f"“{got[:70]}”")
+            else:
+                notes.append(f"{rec.get('id')}: claim {n} element “{el[:70]}” is wholly struck text; left as read")
+    return rd2, notes
+
+
 def event_record(ev: Event, out: Path | None, claims_clean: dict[int, str], ref_ids: dict[str, str],
                  statuses: dict[int, str] | None = None) -> tuple[list[dict], list[str], dict]:
     """Record entries: the members already loaded, the claims as examined, earlier papers, docket entries
@@ -752,7 +1066,7 @@ def event_record(ev: Event, out: Path | None, claims_clean: dict[int, str], ref_
         rel = f"record/{rid}.txt"
         if out:
             (out / "record").mkdir(exist_ok=True)
-            (out / rel).write_text(text, encoding="utf-8")
+            write_atomic(out / rel, text)
         return rel
 
     entries.append({"id": "action", "kind": "office_action", "date": ev.action_date, "code": ev.action_code,
@@ -867,6 +1181,9 @@ def drafter_view(matter: dict) -> dict:
     """The matter as a fresh drafter may see it: no record entry dated after the action, no reply or
     next-action summary."""
     out = {k: v for k, v in matter.items() if k not in ("as_filed", "next_action")}
+    if isinstance(out.get("source"), dict) and "claims_later_check" in out["source"]:
+        # lane CLAIMS: the cross-check against the reply's listing reads a paper dated after the action
+        out["source"] = {k: v for k, v in out["source"].items() if k != "claims_later_check"}
     out["record"] = [e for e in matter.get("record", []) if not e.get("postdates_action")]
     out["record_notes"] = [n for n in matter.get("record_notes", []) if "postdates_action" not in n] + \
         ["drafter view: the as-filed reply and the examiner's next action are left out"]
@@ -972,6 +1289,11 @@ def load_event(event_dir: str | Path, out_dir: str | Path, *, reader: Callable |
     claims, cancelled, clean_log = split_listing((ev.inputs / "02a_claims_as_examined.txt").read_text(encoding="utf-8"))
     refs = ref_entries(ev)
     action = ev.action_text
+    # ---- lane CLAIMS: words an earlier amendment struck, out of the claims as examined (with the evidence per claim)
+    layer = dict(claims)  # the listing's text layer, before
+    spec_raw = (ev.inputs / "08_specification.txt").read_text(encoding="utf-8") \
+        if (ev.inputs / "08_specification.txt").is_file() else ""
+    claims, claims_evidence, claims_later, struck_notes = struck_words(out, ev, claims, clean_log, action, spec_raw)
     # ---- the statements of rejection
     sf = out / STATEMENTS_FILE
     if sf.is_file():
@@ -995,8 +1317,13 @@ def load_event(event_dir: str | Path, out_dir: str | Path, *, reader: Callable |
         raw["read_by"] = (reader_name or getattr(reader, "name", "reader")) + ", not confirmed by a person"
         rf.write_text(json.dumps(raw, indent=1, ensure_ascii=False), encoding="utf-8")
     patch_notes = _patch_refs(raw, refs, rejections) if raw else []
-    built = load_pack(p, out, reading=raw if raw is not None else None)
+    held_reading, projected = project_reading(raw, layer, claims)
+    built = load_pack(p, out, reading=held_reading)
     m = built.matter
+    for c in m["claims"]:  # a claim that still shows signs of struck words carries them (lane CLAIMS)
+        flags = (claims_evidence.get(str(c["number"])) or {}).get("flags")
+        if flags:
+            c["text_suspect"] = flags
     # ---- references: this source's layout
     ref_notes = []
     by_name = {r["name"]: r for r in refs}
@@ -1015,7 +1342,8 @@ def load_event(event_dir: str | Path, out_dir: str | Path, *, reader: Callable |
             e["language"] = None
             notes.append("a foreign document: the text is the file-wrapper copy as in the event folder (language "
                          "and translation status not recorded)")
-        pub_notes = use_publication_text(out, e, r["number"]) if r["kind"] == "publication" else None
+        pub_notes = use_publication_text(out, e, r["number"]) if r["kind"] == "publication" else \
+            use_patent_text(out, e, r["number"]) if r["kind"] == "patent" else None
         if pub_notes is not None:
             notes = pub_notes
         ref_notes += [f"{e['short']}: {n}" for n in notes]
@@ -1040,10 +1368,10 @@ def load_event(event_dir: str | Path, out_dir: str | Path, *, reader: Callable |
     m["record"], m["record_notes"] = record, rec_notes
     m["as_filed"], m["next_action"] = summary["reply"], summary["next_action"]
     reply_text = as_filed_text(ev)
-    (out / "as_filed_reply.txt").write_text(reply_text, encoding="utf-8")
+    write_atomic(out / "as_filed_reply.txt", reply_text)
     m["as_filed"]["sha256"] = _text_sha(reply_text)
     if ev.next_action_file:
-        shutil.copyfile(ev.next_action_file, out / "next_action.txt")
+        write_atomic(out / "next_action.txt", ev.next_action_file.read_bytes())
     # ---- provenance, who read what, caveats
     files = {"action": ev.inputs / "01_office_action_N.txt", "claims_examined": ev.inputs / "02a_claims_as_examined.txt",
              "spec": ev.inputs / "08_specification.txt", "drawings": ev.inputs / "09_drawings.pdf",
@@ -1051,6 +1379,9 @@ def load_event(event_dir: str | Path, out_dir: str | Path, *, reader: Callable |
     files.update({f"ref:{r['name']}": ev.inputs / r["text"] for r in refs if r["text"]})
     files.update({f"ref:{r['name']}:publication": out / "refs" / f"{r['number']}{PUBLICATION_SUFFIX}" for r in refs
                   if (out / "refs" / f"{r['number']}{PUBLICATION_SUFFIX}").is_file()})
+    for suffix, tag in ((".patent.txt", "patent"), (".grant.txt", "grant")):  # lane CLAIMS
+        files.update({f"ref:{r['name']}:{tag}": out / "refs" / f"{r['number']}{suffix}" for r in refs
+                      if (out / "refs" / f"{r['number']}{suffix}").is_file()})
     if ev.next_action_file:
         files["next_action"] = ev.next_action_file
     r0p = ev.dir.parent.parent / "baseline_inputs" / ev.id / "r0.json"
@@ -1063,23 +1394,31 @@ def load_event(event_dir: str | Path, out_dir: str | Path, *, reader: Callable |
                    "reading": ({"file": READING_FILE, "read_by": raw.get("read_by"),
                                 "sha256": hashlib.sha256(json.dumps(raw, sort_keys=True).encode()).hexdigest(),
                                 "dropped_by_code": built.dropped} if raw is not None else None),
-                   "claims_cleaning": {str(k): v for k, v in clean_log.items()}}
+                   "claims_cleaning": {str(k): v for k, v in clean_log.items()},
+                   "claims_evidence": claims_evidence,
+                   "claims_later_check": claims_later}
+    if (out / cm.MARKED_FILE).is_file():
+        m["source"]["files"]["claims_examined_marked"] = {"path": cm.MARKED_FILE, "sha256": sha256(out / cm.MARKED_FILE)}
+        meta_f = out / cm.MARKED_META
+        if meta_f.is_file():
+            m["source"]["claims_marked_source"] = json.loads(meta_f.read_text(encoding="utf-8"))
     for k, v in m["source"]["files"].items():  # the case folder's own files: relative to it, wherever it was loaded
-        if k.endswith(":publication"):
+        if k.endswith((":publication", ":patent", ":grant")):
             v["path"] = f"refs/{Path(v['path']).name}"
     m["note"] = (f"A real office action ({ev.action_label}, mailed {ev.action_date}, art unit "
                  f"{ev.metadata.get('groupArtUnitNumber')}) with the reply actually filed and the examiner's next action, "
                  f"loaded by {LOADER} from public USPTO file-wrapper material (empirics event {ev.dir.parent.name}/{ev.id}).")
     m["read_by"] = event_read_by(ev, st, raw)
     cross = r0_cross_check(ev, rejections)
+    col_notes = colline_for(out, m)  # lane CLAIMS: column:line pinpoints of granted patents, as candidates
     keep = [c for c in m["caveats"] if not c.startswith(("SOURCE:", "CLAIMS:", "MAPPINGS:", "PASSAGES:", "DATES:",
                                                           "NO ELEMENT TABLE"))]
     m["caveats"] = event_caveats(ev, st, raw, clean_log, fig_stats) + keep + \
         [f"STATEMENTS: {x}" for x in st_dropped] + [f"READING: {x}" for x in patch_notes] + \
         [f"REFERENCES: {x}" for x in ref_notes] + [f"FIGURES: {x}" for x in fig_notes] + \
         [f"CROSS-CHECK: {x}" for x in cross] + [f"PINPOINTS: {x}" for x in pinpoint_caveats(m)] + \
-        [f"CLAIMS: claim {n}: {x[len(NOT_CLEANED):]}" for n, xs in sorted(clean_log.items()) for x in xs
-         if x.startswith(NOT_CLEANED)]
+        [f"PINPOINTS: {x}" for x in col_notes] + \
+        [f"CLAIMS: {x}" for x in struck_notes + projected] + claims_caveats(claims_evidence)
     if raw is not None and reading_final is not None and bool(reading_final) != m["final"]:
         m["caveats"].append(f"FINAL: the document code is {ev.action_code}; the reading said final={reading_final}. "
                             f"The code is used.")
@@ -1088,8 +1427,8 @@ def load_event(event_dir: str | Path, out_dir: str | Path, *, reader: Callable |
     built.stats["figures"] = fig_stats
     built.stats["cross_check"] = cross
     built.stats["statements_dropped"] = st_dropped
-    (out / "matter.json").write_text(json.dumps(m, indent=1, ensure_ascii=False), encoding="utf-8")
-    (out / "matter.drafter.json").write_text(json.dumps(drafter_view(m), indent=1, ensure_ascii=False), encoding="utf-8")
+    write_atomic(out / "matter.json", json.dumps(m, indent=1, ensure_ascii=False))
+    write_atomic(out / "matter.drafter.json", json.dumps(drafter_view(m), indent=1, ensure_ascii=False))
     return built
 
 
@@ -1130,7 +1469,18 @@ def pinpoint_caveats(m: dict) -> list[str]:
         patent = e.get("source_kind") == "patent" and not str(e.get("text_file", "")).endswith(".patent.txt")
         held = ("a granted patent held as its application as filed, keyed by paragraph" if patent
                 else "keyed by paragraph" if any(k.startswith("[") for k in e.get("passages") or {}) else "")
-        if kind == "col":
+        if kind == "col" and e.get("colline"):  # lane CLAIMS: the grant's description is held; places are estimated
+            cl = e["colline"]
+            out.append(f"{name}, keyed by the paragraphs of {(e.get('grant') or {}).get('paragraphs')}: the action cites "
+                       f"it by column and line ({listed}). The grant's printed columns and lines are not in the record; "
+                       f"the place is estimated from the grant's description as candidate paragraphs (colline), "
+                       + ("calibrated by the examiner's quoted words; candidates only, a quotation cited there is never "
+                          "verified at its place." if cl.get("calibrated") else
+                          "but the estimate could NOT be calibrated (no place where the examiner's words quote the "
+                          "patent next to a column:line cite), so it is offered to no check: the pinpoint stays "
+                          "unresolvable and a quotation cited there is never verified at its place. Needed for more: "
+                          "the grant's printed text with its column and line numbers (its PDF)."))
+        elif kind == "col":
             out.append(f"{name}, {held or 'not keyed by column and line'}: the action cites it by column and line "
                        f"({listed}). Those places cannot be read in this text, and a quotation cited to one is never "
                        f"verified at its place. Needed: the granted patent's printed text with its column and line "
@@ -1153,7 +1503,9 @@ def event_read_by(ev: Event, st, raw) -> dict:
     r0 = ("model read: nx_expred R0 read of the action (data/baseline_inputs/<id>/r0.json), not confirmed by a "
           "person") if ev.r0 else None
     return {
-        "claims.text": "code: 02a_claims_as_examined.txt (USPTO XML), split and cleaned by code",
+        "claims.text": "code: 02a_claims_as_examined.txt (USPTO XML), split and cleaned by code; struck words removed "
+                       "by code from the listing's marked ST.96 document where the case folder holds it (lane CLAIMS, "
+                       "source.claims_evidence)",
         "claims.depends_on": "code: lexpile.patentprosecution.officeaction.parse.depends_on",
         "claims.elements": "code: verbatim slices cut where the reading's mappings cut them; leftover claim words cut "
                            "by code; claims with no mapping cut mechanically",
@@ -1182,7 +1534,10 @@ def event_caveats(ev: Event, st, raw, clean_log, fig_stats) -> list[str]:
         f"and unambiguous 1.121 markings (double-bracket deletions, stray underline markers) were removed by code from "
         f"{len(clean_log)} claims (listed in source.claims_cleaning; each claim's status identifier is kept on the "
         f"record's claims-examined passage); a running header the patterns do not know would remain inside a claim's "
-        f"text, and struck words whose strike-through the XML text lost stay in (listed below where code sees them).",
+        f"text. The listing's text cannot show strike-through: where the case folder holds the listing's own marked "
+        f"ST.96 document ({cm.MARKED_FILE}) the struck words are removed from it by code, otherwise reconstructed "
+        f"only where the action's quotation decides it; each claim's evidence is in source.claims_evidence, and a "
+        f"claim that still shows signs of struck words is named below (SUSPECTED STRUCK WORDS).",
         "ELEMENTS AND MAPPINGS: there is no element table. Elements are cut where the reading's mappings cut the claims "
         "(one 'mappings' question per art rejection, every element held to the claim's words); the rest is cut by code.",
         "REJECTIONS: the list (ground, statute, claims, references, statement) comes from one narrow statements "

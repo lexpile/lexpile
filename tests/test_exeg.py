@@ -194,7 +194,8 @@ def test_the_integrity_figure_uses_the_upper_bound_and_keeps_the_point(m):
     assert "integrity partly measured: " in text and "supports" in i["measured_status"] and "absent" in i["measured_status"]
     assert re.search(r"measured; \d+ kinds assumed", i["measured_status"]) and "prior pi assumed" in i["measured_status"]
     if rep.ok:
-        assert "compiles on assumed rates" in text.splitlines()[0]  # any assumed judgment keeps the wording
+        # some kinds measured, some assumed: "partly measured" (lane GATE: the estimate is advisory, not a gate)
+        assert "compiles (integrity estimate on partly measured rates: advisory" in text.splitlines()[0]
     assert "supports MEASURED" in text and "figure uses the upper bounds" in text
     cert = r.certificate("draft")
     assert cert["judge"]["status_by_kind"]["supports"]["status"] == "measured"

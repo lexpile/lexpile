@@ -37,11 +37,14 @@ def compare(responses: list[Response], options: bool = False) -> list[dict]:
             row["pulled up"] = ",".join(map(str, pulled)) or "-"
         split = rep.errors_by_figure()
         row["errors"] = f"{len(rep.errors)} (integrity {split['integrity']}, persuasion {split['persuasion']})"
-        # lane CONF: integrity is the gate; the scores are weighed against each other, never multiplied together
+        # lane CONF: the scores are weighed against each other, never multiplied together. Lane GATE (ruling 9 Dec
+        # 2026): the integrity estimate is advisory unless check(enforce_estimate=True)
         g = rep.confidence.get("gate") or {}
         i = whole.get("integrity") or {}
-        row["integrity (gate)"] = (f"{i.get('all_correct', 1.0):.3f} vs {g['threshold']:g}"
-                                   if g.get("threshold") is not None else f"{i.get('all_correct', 1.0):.3f} (no threshold)")
+        role = "enforced" if g.get("enforced") else "advisory"
+        row["integrity (estimate)"] = (f"{i.get('all_correct', 1.0):.3f} vs {g['threshold']:g} ({role})"
+                                       if g.get("threshold") is not None
+                                       else f"{i.get('all_correct', 1.0):.3f} (no threshold)")
         ps = rep.scores.get("persuasiveness") or {}
         row["persuasiveness"] = (f"{ps['score']:.2f}" + (" judge only" if ps.get("label", "").endswith("no base rate set")
                                                          else "")) if ps.get("score") is not None else "-"

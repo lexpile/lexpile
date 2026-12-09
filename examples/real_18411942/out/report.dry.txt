@@ -1,5 +1,4 @@
-argue-distinct [draft]: compiles (estimated; no model judgments were made) (0 errors, 0 warnings, 0 persuasion advice)
-  GATE: integrity P(no bad item | all accepted) 1.0000 (floor 1.0000) against 0.99: met [integrity NOT MEASURED: figure computed from assumed rates]
+argue-distinct [draft]: compiles (no model judgments were made) (0 errors, 0 warnings, 0 persuasion advice)
   SCORES (estimates, never multiplied together): persuasiveness 1.00 = the weakest answered rejection, R1 (answered-and-carrying; judge only, per rejection; unmeasured (assumed rates); not combined with any base rate); robustness not estimated (deferred); assertiveness not estimated (deferred)
   PERSUASION BY REJECTION (judge only, per rejection; unmeasured (assumed rates); not combined with any base rate): answered-and-carrying 3, answered-doubtful 0, unanswered 0; weakest: R1 1.00 (answered-and-carrying)
     R1 (double patenting): answered-and-carrying, estimate 1.00 over 0 persuasion judgment(s)
@@ -12,7 +11,7 @@ argue-distinct [draft]: compiles (estimated; no model judgments were made) (0 er
   R1 (double patenting, Wang): claims 1–19 overcome
   X1 (objection): claim 10 overcome
   X2 (objection): claim 20 overcome
-  integrity (citations, quotations, support, no characterization of our own specification or claims; gates compiling): 0 error(s), 0 advice
+  integrity (citations, quotations, support, no characterization of our own specification or claims; its errors stop compiling, its estimate is advisory): 0 error(s), 0 advice
     info    not-judged: no judge answered the 'guard' question (R1 authority)
     info    not-judged: no judge answered the 'supports' question (R1 authority)
   persuasion (do the arguments carry; the examiner decides; a refusal is scored advice, an unanswered ground is still an error): 0 error(s), 0 advice
@@ -33,8 +32,7 @@ CONFIDENCE (draft)
   X2 integrity: {"judgments": 0, "by_kind": {}, "q_by_kind": {}, "measured": 0, "assumed": 0, "refused": 0, "prior_bad": 0.05, "prior_bad_status": "assumed", "allowance_classes": {}, "figure_undetermined": 0, "figure_confirmed": 0, "all_correct": 1.0, "all_correct_point": 1.0, "floor": 1.0, "expected_undetected_defects": 0.0, "catch_all_if_all_bad": 1.0, "kinds_status": {}, "measured_status": "integrity NOT MEASURED: figure computed from assumed rates"}
   X2 persuasion: {"judgments": 0, "by_kind": {}, "measured": 0, "assumed": 0, "refused": 0, "all_correct": 1.0, "floor": 1.0, "judge_only": true, "base_rate": null, "label": "judge only; no base rate set"}
 
-argue-distinct [file]: DOES NOT COMPILE (integrity errors 4: unsound or below threshold; other errors 3) (7 errors, 0 warnings, 0 persuasion advice)
-  GATE: integrity P(no bad item | all accepted) 1.0000 (floor 1.0000) against 0.99: met [integrity NOT MEASURED: figure computed from assumed rates]
+argue-distinct [file]: DOES NOT COMPILE (integrity errors 4: unsound, refused or unjudged; other errors 3) (7 errors, 0 warnings, 0 persuasion advice)
   SCORES (estimates, never multiplied together): persuasiveness 1.00 = the weakest answered rejection, R1 (answered-and-carrying; judge only, per rejection; unmeasured (assumed rates); not combined with any base rate); robustness not estimated (deferred); assertiveness not estimated (deferred)
   PERSUASION BY REJECTION (judge only, per rejection; unmeasured (assumed rates); not combined with any base rate): answered-and-carrying 3, answered-doubtful 0, unanswered 0; weakest: R1 1.00 (answered-and-carrying)
     R1 (double patenting): answered-and-carrying, estimate 1.00 over 0 persuasion judgment(s)
@@ -47,7 +45,7 @@ argue-distinct [file]: DOES NOT COMPILE (integrity errors 4: unsound or below th
   R1 (double patenting, Wang): claims 1–19 overcome
   X1 (objection): claim 10 overcome
   X2 (objection): claim 20 overcome
-  integrity (citations, quotations, support, no characterization of our own specification or claims; gates compiling): 4 error(s), 0 advice
+  integrity (citations, quotations, support, no characterization of our own specification or claims; its errors stop compiling, its estimate is advisory): 4 error(s), 0 advice
     error   no-judge: no judge is installed, so no passage was read against its statement and no argument was tested
     error   action-parse-unconfirmed: nobody has confirmed that the office action was read into rejections and mappings correctly
     error   not-judged: no judge answered the 'guard' question (R1 authority)

@@ -9,9 +9,9 @@ This listing of claims replaces all prior versions and listings of claims in the
 
 2. (Original) The weld monitoring station of claim 1, wherein the disable command is indicative of a command to disable the welding device from conducting further welding-type operations.
 
-3. (Previously Presented) The weld monitoring station of claim 1, wherein the welding device comprises the gas supply, the wire feeder, or the weldin g -type power supply welding torch .
+3. (Previously Presented) The weld monitoring station of claim 1, wherein the welding device comprises the gas supply, the wire feeder, or the welding-type power supply.
 
-4. (Previously Presented) The weld monitoring station of claim 1, wherein the welding data relates to is representative of an input voltage or an input current of the input power received by the welding-type power supply, an output voltage or an output current of the welding-type output power output by the welding-type power supply or received by the welding torch, a wire feed velocity or a type of wire fed by the wire feeder, a gas type or a gas flow rate of the gas supply, activation of the welding torch, or clamping of a clamp.
+4. (Previously Presented) The weld monitoring station of claim 1, wherein the welding data is representative of an input voltage or an input current of the input power received by the welding-type power supply, an output voltage or an output current of the welding-type output power output by the welding-type power supply or received by the welding torch, a wire feed velocity or a type of wire fed by the wire feeder, a gas type or a gas flow rate of the gas supply, activation of the welding torch, or clamping of a clamp.
 
 5. (Original) The weld monitoring station of claim 1, wherein the memory circuitry comprises computer readable instructions which, when executed, further cause the processing circuitry to record the welding data in a data repository, and associate the welding data with the first time period in the data repository.
 
@@ -25,7 +25,7 @@ This listing of claims replaces all prior versions and listings of claims in the
 
 10. (Original) The method of claim 8, wherein the welding device comprises the gas supply, the wire feeder, or the welding torch.
 
-11. (Previously Presented) The method of claim 8, wherein the welding data is representative of relates to an input voltage or an input current of the input power received by the welding-type power supply, an output voltage or an output current of the welding-type output power output by the welding-type power supply or received by the welding torch, a wire feed velocity or a type of wire fed by the wire feeder, a gas type or a gas flow rate of the gas supply, activation of the welding torch, or clamping of a clamp.
+11. (Previously Presented) The method of claim 8, wherein the welding data is representative of an input voltage or an input current of the input power received by the welding-type power supply, an output voltage or an output current of the welding-type output power output by the welding-type power supply or received by the welding torch, a wire feed velocity or a type of wire fed by the wire feeder, a gas type or a gas flow rate of the gas supply, activation of the welding torch, or clamping of a clamp.
 
 12. (Original) The method of claim 8, further comprising recording the welding data in a data repository; and associating the welding data with the first time period in the data repository.
 
@@ -39,7 +39,7 @@ This listing of claims replaces all prior versions and listings of claims in the
 
 17. (Previously Presented) The system of claim 15, wherein the welding device comprises the gas supply, the wire feeder, or the welding torch.
 
-18. (Previously Presented) The system of claim 15, wherein the welding data relates to is representative of an input voltage or an input current of the input power received by the welding- type power supply, an output voltage or an output current of the welding-type output power output by the welding-type power supply or received by the welding torch, a wire feed velocity or a type of wire fed by the wire feeder, a gas type or a gas flow rate of the gas supply, activation of the welding torch, or clamping of a clamp.
+18. (Previously Presented) The system of claim 15, wherein the welding data is representative of an input voltage or an input current of the input power received by the welding- type power supply, an output voltage or an output current of the welding-type output power output by the welding-type power supply or received by the welding torch, a wire feed velocity or a type of wire fed by the wire feeder, a gas type or a gas flow rate of the gas supply, activation of the welding torch, or clamping of a clamp.
 
 19. (Currently Amended) The system of claim 15, wherein the memory circuitry comprises computer readable instructions which, when executed, further cause the processing circuitry to: record the welding data in a data repository, associating the welding data with the first time period in the data repository, and <s>in response to receiving a downtime activity</s> <u>in response to receiving the downtime activity</u>: define a second time period beginning at the end of the first time period, record the downtime activity in the data repository, and associate the downtime activity with the second time period in the data repository.
 

@@ -24,10 +24,11 @@ Version 0.3, pre-alpha, first public release in December 2026. Read this before 
   word for word at a resolved pinpoint. A response that fails does not produce a document.
 - **As a drafter it is experimental.** The prose it prints is plain, and the rendering that
   lets a model style the text while code proves nothing was added or lost is not built yet.
-- **Compiling is an estimate.** Questions of meaning are answered by a language model with a
-  narrow prompt. Two of those judges have measured error rates, shipped in
+- **The integrity figure is an estimate.** Questions of meaning are answered by a language
+  model with a narrow prompt. Two of those judges have measured error rates, shipped in
   `data/measured-rates.json`. Every other rate is assumed and the report says so
-  ("compiles on assumed rates").
+  ("integrity estimate on assumed rates"). Until more rates are measured the figure is
+  advisory: it is reported but does not decide whether a response compiles.
 - **It is not legal advice and it does not file anything.** A registered practitioner must
   review and sign any paper.
 
@@ -78,11 +79,24 @@ print(r.check())
 
 ## What compiling means
 
-A response compiles when its structure is sound and its integrity estimate is at or above
-0.99. Integrity covers two things: every citation and quotation is good, and the response
-does not characterize the applicant's own specification or claims (those are quoted, never
-paraphrased). Whether the arguments will persuade the examiner is a separate estimate. It is
-reported as advice and is never part of the gate.
+A response compiles when it has no structural error, no failed code check (a quotation not at
+its pinpoint, for example), and no integrity question that the judge refused. At file level a
+question nobody judged also blocks. Integrity covers two things: every citation and quotation
+is good, and the response does not characterize the applicant's own specification or claims
+(those are quoted, never paraphrased).
+
+Each accepted judgment still carries some chance of being wrong, so the report gives an
+integrity estimate: one figure per rejection, one for matters tied to no rejection (amendment
+support, new claims, formal statements), and one for the whole paper. A figure under 0.99 is
+shown as advice (`integrity-estimate-low`), not as an error. Until December 2026 the
+whole-paper figure had to reach 0.99. Since most rates are assumed, that rule mostly measured
+how many statements a response made, and drafters dropped true arguments to stay under it: in
+application 18/792,139 the drafter left out an absence over one secondary reference and a
+dependent-claim point because each would have taken the paper to about 0.984. The old rule
+can be turned back on with `check(enforce_estimate=True)` once rates are measured.
+
+Whether the arguments will persuade the examiner is a separate estimate. It is reported as
+advice and never decides whether a response compiles.
 
 ## Measurements
 
@@ -102,12 +116,12 @@ Why the measurements decide what "compiles" means, which rates are still assumed
 | `examples/core` | Two documents in the core format. |
 | `examples/real_18411942` | A real application. The reply as filed compiles at draft level; the Office allowed the application. |
 | `examples/drafted_19082775_response.py` | A real application, answered by a fresh drafting session (a language model given the package, its README and the file wrapper). Four strategies over the same facts; all four compile from the cached verdicts (integrity 0.9934 to 0.9978 on assumed and measured rates). |
-| `examples/drafted_19658292_response.py` | A second real application, answered the same way from a two-sentence brief. It compiles (integrity 0.9956) and answers every rejection. |
-| `examples/drafted_18449618_response.py` | A prosecuted application at final rejection (§103), answered by a fresh drafting session that saw the file wrapper only up to the action. No amendment; compiles (integrity 0.9918). One absence that the judge passed three times was refused on a re-ask and withdrawn as untrue: see the drafter's notes, Round 4. Known defect in the record: the claim listing still carries words struck by an earlier amendment. |
+| `examples/drafted_19658292_response.py` | A second real application, answered the same way from a two-sentence brief. It compiles (integrity 0.9967) and answers every rejection. |
+| `examples/drafted_18449618_response.py` | A prosecuted application at final rejection (§103), answered by a fresh drafting session that saw the file wrapper only up to the action. No amendment; compiles (integrity 0.9918). One absence that the judge had passed twice, on two versions of the reference text, was refused on a later re-ask and withdrawn as untrue: see the drafter's notes, Round 4. Known defect in the record: the claim listing still carries words struck by an earlier amendment. |
 | `examples/drafted_18695072_response.py` | A prosecuted application (§101 and §103), answered the same way without amendment; compiles (integrity 0.9912). The judge doubts most of the §101 arguments, which is advice and not a gate. |
 | `examples/drafted_18646573_response.py` | A prosecuted application (§112(b) and §102), answered the same way with an amendment and a new claim; compiles (integrity 0.9912). |
 | `examples/drafted_18746849_response.py` | A prosecuted application at final rejection (double patenting and §102): a terminal disclaimer and dependent claims pulled up into the independents; compiles (integrity 0.9989, almost all exact quotation). The claim listing carries struck words in four claims. |
-| `examples/drafted_18792139_response.py` | A prosecuted application with five rejections (§112(b), §102, three §103); compiles (integrity 0.9912). The integrity gate kept arguments about one secondary reference out of the paper: the drafter's notes give the figures. |
+| `examples/drafted_18792139_response.py` | A prosecuted application with five rejections (§112(b), §102, three §103); compiles (integrity 0.9912). Drafted under the earlier whole-paper 0.99 rule, which kept arguments about one secondary reference out of the paper: the drafter's notes give the figures. |
 | `examples/real_19082775_response.py`, `examples/real_19658292_response.py` | Early hand-written programs for the same two applications. They do not compile under the current checks on printed text and are kept as regression fixtures, not as models. |
 
 Run the drafted examples with `python examples/drafted_run.py <case>`. No model is called: the judge's

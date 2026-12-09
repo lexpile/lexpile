@@ -105,6 +105,26 @@ def quotation_sentence(cite) -> str:
     return f"{cite.ref.short} states: “{cite.quote}”" if cite.quote else f"{cite.ref.short} at {cite.where}"
 
 
+def term_pattern(term: str, normalized: bool = True) -> re.Pattern | None:
+    """Lane GATE: how an absence's search term is found. It matches at the START of a word only, so "duct" no longer
+    hits inside "product" or "conduct" (the old substring test did, and each such hit cost a judged window). The end
+    is left open on purpose: the drafted programs search stems ("calibrat", "correlat", "inclin", "batter") and rely
+    on plurals and inflections ("ducts", "ducted", "pivotal") being found. ``normalized``: the pattern is for
+    ``normalize``d text (else for raw text, case-insensitive, any run of whitespace between the term's words)."""
+    t = normalize(term) if normalized else term.strip()
+    if not t:
+        return None
+    body = r"\s+".join(re.escape(w) for w in t.split())
+    lead = r"(?<!\w)" if re.match(r"\w", t) else ""
+    return re.compile(lead + body, 0 if normalized else re.I)
+
+
+def term_in(term: str, text: str) -> bool:
+    """Lane GATE: ``term`` occurs in ``text`` at the start of a word (after normalization), as ``term_pattern``."""
+    p = term_pattern(term)
+    return bool(p and text and p.search(normalize(text)))
+
+
 @dataclass(eq=False)
 class Absent:
     """A reference, read as a whole, does not disclose something.
@@ -131,18 +151,19 @@ class Absent:
         if not texts:
             return
         for term in self.terms:
+            pat, raw = term_pattern(term), term_pattern(term, normalized=False)  # lane GATE: at a word's start
             for body in texts:
-                nb, nt = normalize(body), normalize(term)
-                if nt and nt in nb:
+                nb = normalize(body)
+                if pat is not None and pat.search(nb):
                     if term not in self.term_hits:
                         self.term_hits.append(term)
-                    held = [(k, v) for k, v in self.ref.passages.items() if nt in normalize(v)][:3]
+                    held = [(k, v) for k, v in self.ref.passages.items() if pat.search(normalize(v))][:3]
                     if held and all(len(v) <= 2500 for _, v in held):  # the passage that holds the hit (REAL)
                         for k, v in held:
                             if (term, f"[{self.ref.short}, {k}] {v}") not in self.hit_windows:
                                 self.hit_windows.append((term, f"[{self.ref.short}, {k}] {v}"))
                         continue
-                    for m in list(re.finditer(re.escape(term), body, re.I))[:3]:
+                    for m in list(raw.finditer(body))[:3]:
                         self.hit_windows.append((term, window(body, m.start(), m.end(), 300)))
         if self.terms and not self.term_hits:  # mechanical check: text loaded, no search term found
             self.status = "verified"
