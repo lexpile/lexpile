@@ -26,6 +26,8 @@ dev = ["pytest>=8", "eyecite>=2.6"]
 
 [project.urls]
 Homepage = "https://lexpile.dev"
+Repository = "https://github.com/lexpile/lexpile"
+Issues = "https://github.com/lexpile/lexpile/issues"
 
 [project.scripts]
 lexpile = "lexpile.cli:main"
