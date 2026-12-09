@@ -1,0 +1,307 @@
+{
+  "lexpile": "0.3",
+  "id": "oa-response-102-example",
+  "title": "Response to Office Action (fictional example)",
+  "pack": "us-patent-prosecution@0.3",
+  "metadata": {
+    "note": "Fictional application, claim and reference, for illustration only. The Verdegaal rule statement is real: its wording was checked on 7 December 2026 against a copy of the opinion hosted by vLex (through a search excerpt, not the reporter). The pinpoint page 631 has not been checked. Verification statuses in this file are illustrative.",
+    "application": "fictional"
+  },
+  "sections": [
+    {
+      "id": "rej-102",
+      "heading": "Rejection of Claim 1 under 35 U.S.C. § 102(a)(1)"
+    },
+    {
+      "id": "closing",
+      "heading": "Conclusion"
+    }
+  ],
+  "sources": [
+    {
+      "id": "oa",
+      "kind": "office_action",
+      "citation": "Office Action",
+      "short": "Office Action"
+    },
+    {
+      "id": "claims",
+      "kind": "claims",
+      "citation": "claim {pin}"
+    },
+    {
+      "id": "smith",
+      "kind": "prior_art",
+      "citation": "Smith, U.S. Pat. No. X,XXX,XXX (fictional)",
+      "short": "Smith"
+    },
+    {
+      "id": "mpep",
+      "kind": "mpep",
+      "citation": "MPEP",
+      "version": "9th ed. (pin the revision relied on)"
+    },
+    {
+      "id": "verdegaal",
+      "kind": "case",
+      "citation": "Verdegaal Bros. v. Union Oil Co. of Cal., 814 F.2d 628, {pin} (Fed. Cir. 1987)",
+      "short": "Verdegaal, 814 F.2d at {pin}"
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s1",
+      "type": "examiner_position",
+      "section": "rej-102",
+      "text": "The Office Action rejects claim 1 under 35 U.S.C. § 102(a)(1) as anticipated by Smith",
+      "support": [
+        {
+          "source": "oa",
+          "locator": {
+            "scheme": "page",
+            "page": "2"
+          },
+          "verification": {
+            "status": "verified",
+            "by": "manual check (example)"
+          }
+        }
+      ],
+      "provenance": {
+        "author": {
+          "kind": "model",
+          "name": "drafting-agent"
+        }
+      }
+    },
+    {
+      "id": "s2",
+      "type": "examiner_position",
+      "section": "rej-102",
+      "text": "The Office Action asserts that Smith's latch 22 corresponds to the claimed hinge",
+      "support": [
+        {
+          "source": "oa",
+          "locator": {
+            "scheme": "page",
+            "page": "3"
+          },
+          "verification": {
+            "status": "verified",
+            "by": "manual check (example)"
+          }
+        }
+      ],
+      "provenance": {
+        "author": {
+          "kind": "model",
+          "name": "drafting-agent"
+        }
+      }
+    },
+    {
+      "id": "s3",
+      "type": "connective",
+      "section": "rej-102",
+      "text": "Applicant respectfully traverses the rejection"
+    },
+    {
+      "id": "s4",
+      "type": "rule",
+      "section": "rej-102",
+      "text": "A claim is anticipated only if each and every element as set forth in the claim is found, either expressly or inherently described, in a single prior art reference",
+      "support": [
+        {
+          "source": "verdegaal",
+          "locator": {
+            "scheme": "page",
+            "page": "631"
+          },
+          "quote": "A claim is anticipated only if each and every element as set forth in the claim is found, either expressly or inherently described, in a single prior art reference.",
+          "verification": {
+            "status": "confirmed",
+            "by": "reviewing attorney"
+          }
+        },
+        {
+          "source": "mpep",
+          "locator": {
+            "scheme": "section",
+            "section": "2131"
+          },
+          "verification": {
+            "status": "verified",
+            "by": "manual check (example)"
+          }
+        }
+      ],
+      "provenance": {
+        "author": {
+          "kind": "model",
+          "name": "drafting-agent"
+        },
+        "typed_by": {
+          "kind": "model",
+          "name": "drafting-agent"
+        },
+        "type_confirmed_by": {
+          "kind": "human",
+          "name": "reviewing attorney"
+        }
+      }
+    },
+    {
+      "id": "s5",
+      "type": "claim_language",
+      "section": "rej-102",
+      "text": "Claim 1 recites “a hinge pivotally coupling the lid to the base”",
+      "support": [
+        {
+          "source": "claims",
+          "locator": {
+            "scheme": "pinpoint",
+            "text": "1"
+          },
+          "quote": "a hinge pivotally coupling the lid to the base",
+          "verification": {
+            "status": "verified",
+            "by": "manual check (example)"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "type": "fact",
+      "section": "rej-102",
+      "text": "Smith's latch 22 is a sliding catch that holds the lid closed and does not let the lid pivot",
+      "support": [
+        {
+          "source": "smith",
+          "locator": {
+            "scheme": "col-line",
+            "col": 4,
+            "lines": "10–25"
+          },
+          "verification": {
+            "status": "hunch",
+            "by": "drafting-agent",
+            "note": "Passage describes sliding motion; no pivot mentioned."
+          }
+        }
+      ]
+    },
+    {
+      "id": "s7",
+      "type": "fact",
+      "section": "rej-102",
+      "text": "Smith describes the lid as removable rather than pivoting",
+      "support": [
+        {
+          "source": "smith",
+          "locator": {
+            "scheme": "col-line",
+            "col": 5,
+            "lines": "3–8"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s7a",
+      "type": "absence",
+      "section": "rej-102",
+      "text": "Smith does not disclose any hinge or other pivotal coupling between the lid and the base",
+      "support": [
+        {
+          "source": "smith",
+          "whole_source": true,
+          "search": {
+            "method": "Full-text reading of the specification and review of all figures (example)",
+            "terms": [
+              "hinge",
+              "pivot",
+              "rotat",
+              "swing"
+            ],
+            "by": {
+              "kind": "model",
+              "name": "drafting-agent"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "s8",
+      "type": "note",
+      "section": "rej-102",
+      "text": "If the examiner maintains the rejection, consider amending claim 1 to recite the pivot axis."
+    },
+    {
+      "id": "s9",
+      "type": "argument",
+      "section": "rej-102",
+      "text": "Because Smith's latch does not pivotally couple the lid to the base, Smith does not describe every element of claim 1",
+      "challenges": [
+        "s2"
+      ]
+    },
+    {
+      "id": "s10",
+      "type": "conclusion",
+      "section": "rej-102",
+      "text": "Smith therefore does not anticipate claim 1",
+      "resolves": [
+        "rej-102-smith"
+      ]
+    },
+    {
+      "id": "s11",
+      "type": "request",
+      "section": "closing",
+      "text": "Applicant requests withdrawal of the rejection of claim 1"
+    }
+  ],
+  "inferences": [
+    {
+      "id": "i1",
+      "conclusion": "s9",
+      "premises": [
+        "s4",
+        "s5",
+        "s6",
+        "s7"
+      ],
+      "side_premises": [
+        "s7a"
+      ],
+      "scheme": "no-anticipation-missing-element"
+    },
+    {
+      "id": "i2",
+      "conclusion": "s10",
+      "premises": [
+        "s9"
+      ]
+    },
+    {
+      "id": "i3",
+      "conclusion": "s11",
+      "premises": [
+        "s10"
+      ]
+    }
+  ],
+  "issues": [
+    {
+      "id": "rej-102-smith",
+      "title": "Claims 1–5, anticipation by Smith",
+      "ground": "102",
+      "raised_by": [
+        "s1",
+        "s2"
+      ]
+    }
+  ]
+}

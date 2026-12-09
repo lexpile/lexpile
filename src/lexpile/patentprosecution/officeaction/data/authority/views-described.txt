@@ -1,0 +1,9 @@
+key: views-described
+source: 37 C.F.R. 1.74 (R-01.2024 Appendix R)
+revision: R-01.2024 Appendix R
+taken from: local cache oa-6/mpep_cache/cfr_units.jsonl (MPEP Appendix R)
+read: 2026-12-08 (lane OBJ)
+sha256: b8d004ad92bf71164f8c696cfd122a96f13bd147ede4b83c175884a9bc4a98f1
+---
+[37 C.F.R. 1.74 (R-01.2024 Appendix R)]
+§ 1.74 Reference to drawings. When there are drawings, there shall be a brief description of the several views of the drawings and the detailed description of the invention shall refer to the different views by specifying the numbers of the figures and to the different parts by use of reference letters or numerals (preferably the latter).

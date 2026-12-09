@@ -1,0 +1,9 @@
+key: range-criticality
+source: MPEP 2144.05 [R-01.2024]
+revision: R-01.2024
+taken from: local cache oa-6/mpep_cache/mpep_units.jsonl (MPEP R-01.2024)
+read: 2026-12-08 (lane APPLY)
+sha256: d16281879600dbbdb9af7700461ffebfbc13858e90900a49472716f43e6b5da7
+---
+[MPEP 2144.05 [R-01.2024]]
+try might show that it was obvious under §103 .”). Thus, after KSR, the presence of a known result-effective variable would be one, but not the only, motivation for a person of ordinary skill in the art to experiment to reach another workable product or process. III. REBUTTAL OF PRIMA FACIE CASE OF OBVIOUSNESS A. Showing That the Range Is Critical Applicants can rebut a prima facie case of obviousness by showing the criticality of the range. “The law is replete with cases in which the difference between the claimed invention and the prior art is some range or other variable within the claims. . . . In such a situation, the applicant must show that the particular range is critical, generally by showing that the claimed range achieves unexpected results relative to the prior art range.”

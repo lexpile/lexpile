@@ -1,0 +1,33 @@
+amend_lean_no_inference [draft]: compiles on assumed rates (estimated) (0 errors, 0 warnings, 1 persuasion advice)
+  GATE: integrity P(no bad item | all accepted) 0.9945 (floor 0.9945) against 0.99: met [integrity NOT MEASURED: figure computed from assumed rates]
+  LOOK-UPS: off: no record installed; 0 look-up(s) used in 0 judgment(s)
+  INTEGRITY: 0.9945 (floor 0.9945) = P(no bad item | all accepted) over 5 judgments, expected undetected defects 0.0055; pi 0.05 (assumed); integrity NOT MEASURED: figure computed from assumed rates; 4 exact code checks, allowance classes none; diagnostic catch_all_if_all_bad 0.9039
+    facts: 3 quoted only (exact), 0 paraphrased and judged, 0 own-document paraphrase(s); integrity 0.9945 as is, 0.9945 if every paraphrase were its quotation
+    q upper by kind: absence-hit 3 x 0.00111, absent 1 x 0.00111, guard 1 x 0.00111
+    rates by kind: absence-hit assumed (a 0.02, b 0.05); absent assumed (a 0.02, b 0.05) [not the measured configuration: model None (measured: 'claude-sonnet-5-5'); adapter_prompt None (measured: 'adapt-judge/0.5'); system_sha256 None (measured: 'c64b4504b0cf98097c3a45b8eee66cb1b2a48d92b817771febaf697cbe10ffbc')]; guard assumed (a 0.02, b 0.05)
+  PERSUASION (judge only; no base rate set; truth label: the examiner's next action): 10 judgments (0 measured, 10 on assumed rates); all-correct estimate 0.00, floor 0.00
+  SCORES (estimates, never multiplied together): persuasiveness 0.94 = the weakest answered rejection, R1 (answered-and-carrying; judge only, per rejection; unmeasured (assumed rates); not combined with any base rate); robustness not estimated (deferred); assertiveness not estimated (deferred)
+  PERSUASION BY REJECTION (judge only, per rejection; unmeasured (assumed rates); not combined with any base rate): answered-and-carrying 3, answered-doubtful 0, unanswered 0; weakest: R1 0.94 (answered-and-carrying)
+    R1 (§102(a)(1)): answered-and-carrying, estimate 0.94 over 3 persuasion judgment(s)
+    R2 (§103): answered-and-carrying, estimate 0.94 over 4 persuasion judgment(s); refused: sufficient (1b84b7890d681cec)
+    R3 (§103): answered-and-carrying, estimate 0.94 over 3 persuasion judgment(s); refused: rationale-kind (983cbedad5988268); rests on 1 unbacked inference(s)
+  COMPOSITION: facts quoted only 3, paraphrased 0, absences 1, claim recitations 0, figure readings 0, authorities 0, filed 0; arguments 3 (combination-defeats-reference 1, no-anticipation-missing-element 1, no-rationale-to-combine 1); INFERENCES (the author's own sentences) 1: backed 0, unbacked 1
+    R1: quoted only 0, paraphrased 0, absences 1, arguments 1, inferences 0 (backed 0, unbacked 0)
+    R2: quoted only 3, paraphrased 0, absences 0, arguments 1, inferences 0 (backed 0, unbacked 0)
+    R3: quoted only 0, paraphrased 0, absences 0, arguments 1, inferences 1 (backed 0, unbacked 1)
+  R1 (§102(a)(1), Strempke): claims 1–5 and 20 overcome
+  R2 (§103, Strempke in view of Friedebach): claims 11–18 overcome
+  R3 (§103, Strempke): claim 19 overcome
+  integrity (citations, quotations, support, no characterization of our own specification or claims; gates compiling): 0 error(s), 0 advice
+    info    absence-term-found-cleared: "Strempke does not disclose two limiting faces of the opening 106 respectively abutted against two positioning faces inclinedly formed on two edges of the measuring bar 20", but Strempke's text contains: angle; the judge found the text does not disclose it: unanimous pass. [claude-sonnet-5-5 adapt-judge/0.5] pass: The TEXT is only a brief description of FIG. 15 as another perspective view of FIG. 14 from a different angle, and says nothing about limiting faces of an opening abutting inclined positioning faces on a measuring bar, though this check covers only that excerpt and not the rest of Strempke or its figures. | [claude-opus-5-5 adapt-judge/0.5] pass: The TEXT only describes FIG. 15 as a perspective view of FIG. 14 from a slightly different angle and says nothing about limiting faces of an opening abutting inclined positioning faces on the edges of a measuring bar, so the non-disclosure statement still stands.
+    info    figure-not-read: the figure itself was not read (no figure judgment; the argument asserts nothing about it): R1 6.c (Fig. 12): answered without a figure fact
+  persuasion (do the arguments carry; the examiner decides; a refusal is scored advice, an unanswered ground is still an error): 0 error(s), 1 advice
+    advice  insufficient-argument: R2: DefeatsReference: SPLIT 1/2 pass, rule all -> fail. [claude-sonnet-5-5 adapt-judge/0.5] fail: Strempke's purpose is stated (bar 20 slides to set workpiece thickness), but no premise shows that Friedebach's removable, selectively clamping knobs would technically prevent that sliding or change how it works, since what is missing is where the connecting recess and fixing holes would be in Strempke relative to bar 20 and body 18, and whether the added fasteners would restrict the bar's adjustment beyond what its existing locking member does. | [claude-opus-5-5 adapt-judge/0.5] pass: The premises give Strempke's intended purpose (measuring bar 20 slides within measuring body 18 to set workpiece width) and show the examiner would add Friedebach's through-hole and fastener structure to secure bar 20 to body 18 at fixed end holes, a technical (not cost or fit) incompatibility that would stop the continuous sliding adjustment, so all three points are met.
+    info    attorney-argument: R3: this argument rests on the applicant's reading of the action alone
+    info    author-note: no-anticipation-missing-element: for the author to weigh (not a test): Would the examiner simply switch to an obviousness rejection over the same reference?
+  inferences (the author's own sentences; judged under persuasion by 'follows', guarded under integrity):
+    [R3 no-rationale-to-combine] “a reason to make Strempke's measuring body by aluminum extrusion” (read from NoRationale)
+      premise: The Office Action states: it would have been obvious to one of ordinary skill in the art to modify the device of Strempke to make other parts of the device also
+      follows: not asked (a NoRationale reason, judged by rationale-gap (PACK note 9)); guard: passed; UNBACKED: attorney argument without evidence: an examiner can dismiss it; a further quotation, or a declaration under 37 CFR 1.132, would back it
+  refusals by the judge, most likely wrong first (false-reject rate):
+    0.05 [persuasion] insufficient-argument (sufficient): DefeatsReference: SPLIT 1/2 pass, rule all -> fail. [claude-sonnet-5-5 adapt-judge/0.5] fa

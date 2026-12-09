@@ -1,0 +1,9 @@
+key: differences-explained
+source: MPEP 2141 [R-01.2024]
+revision: R-01.2024
+taken from: local cache oa-6/mpep_cache/mpep_units.jsonl (MPEP R-01.2024)
+read: 2026-12-08 (lane APPLY)
+sha256: 32e3fd9793df93ee2b0f3973b3b1750b948f8b87a669b52a8848140a386e6dc2
+---
+[MPEP 2141 [R-01.2024]]
+demand, rather than scientific literature, will drive design trends. KSR, 550 U.S. at 419, 82 USPQ2d at 1396. Prior art is not limited just to the references being applied, but includes the understanding of one of ordinary skill in the art. The prior art reference (or references when combined) need not teach or suggest all the claim limitations. However, Office personnel must explain why the difference(s) between the prior art and the claimed invention would have been obvious to one of ordinary skill in the art. The “mere existence of differences between the prior art and an invention does not establish the invention’s nonobviousness.” Dann v. Johnston, 425 U.S. 219, 230, 189 USPQ 257, 261 (1976). The gap between the prior art and the claimed invention may not be “so great as to render the [claim] nonobvious to one reasonably skilled in the art.” Id. In determining

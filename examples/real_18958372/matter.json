@@ -1,0 +1,208 @@
+{
+  "application": "18/958,372",
+  "note": "A real final office action (mailed 3 June 2026, Art Unit 3746), modelled by hand on 8 December 2026 to test whether a real section 103 rejection fits this format. Reworked by lane CORE the same day to use the 0.2 record fields where the old format failed: several features per limitation, unmapped parts, the examiner's concession for the suction port valve, claim 13 rejected by reference to claim 1, and the allowable and allowed claims.",
+  "caveats": [
+    "SOURCE: a third-party page (insights.ipauthor.com/18958372.html) that says its text comes from the USPTO patent file wrapper, read through a fetch tool that returns a model's summary. Nothing here was checked against the file wrapper itself.",
+    "CLAIM WORDING: the page does not reproduce the claims. Every element below is a paraphrase of how the action describes the limitation, NOT the claim's words. The 'text' of each claim is just those paraphrases joined.",
+    "ASSUMED: claim 2 depends from claim 1; claim 13 is independent; claim 3 depends from claim 1; claim 14 depends from claim 13. The page states none of these.",
+    "Claims 3-12 and 14-19 are objected to as allowable if rewritten in independent form, and claim 20 is allowed. Only claims 3, 14 and 20 are entered here, with no elements; 3 and 14 to try the pull-up move.",
+    "No reference text is loaded, so no quotation can be checked.",
+    "REWORK (8 Dec 2026): the new fields restate what the page summary said; the unmapped parts ('a first transfer port', 'a first discharge port') and the concession that Martin lacks the suction port valve are read from that summary, not from the action itself. Claim 20's text is not reproduced either."
+  ],
+  "final": true,
+  "claims": [
+    {
+      "number": 1,
+      "text": "a crankcase with an internal crankcase chamber; a first suction port fluidly coupling a suction line with the crankcase chamber; a suction port valve allowing one-way flow from the suction line into the crankcase chamber; a first piston inside a first cylinder; a first transfer port with a one-way piston valve from the crankcase chamber to the cylinder; a first discharge port with a discharge valve to a first cylinder head",
+      "elements": {
+        "a": "a crankcase with an internal crankcase chamber",
+        "b": "a first suction port fluidly coupling a suction line with the crankcase chamber",
+        "c": "a suction port valve allowing one-way flow from the suction line into the crankcase chamber",
+        "d": "a first piston inside a first cylinder",
+        "e": "a first transfer port with a one-way piston valve from the crankcase chamber to the cylinder",
+        "f": "a first discharge port with a discharge valve to a first cylinder head"
+      }
+    },
+    {
+      "number": 2,
+      "depends_on": 1,
+      "text": "a discharge line coupled to the first cylinder head",
+      "elements": {
+        "a": "a discharge line coupled to the first cylinder head"
+      }
+    },
+    {
+      "number": 3,
+      "depends_on": 1,
+      "text": "(not reproduced on the page)",
+      "elements": {},
+      "status": "objected-allowable",
+      "status_note": "objected to as dependent on a rejected base claim; allowable if rewritten in independent form"
+    },
+    {
+      "number": 13,
+      "text": "(not reproduced on the page)",
+      "elements": {}
+    },
+    {
+      "number": 14,
+      "depends_on": 13,
+      "text": "(not reproduced on the page)",
+      "elements": {},
+      "status": "objected-allowable",
+      "status_note": "objected to as dependent on a rejected base claim; allowable if rewritten in independent form"
+    },
+    {
+      "number": 20,
+      "text": "(not reproduced on the page)",
+      "elements": {},
+      "status": "allowed"
+    }
+  ],
+  "references": [
+    {
+      "id": "martin",
+      "citation": "DE 102011115836 to Maeser Martin",
+      "short": "Martin"
+    },
+    {
+      "id": "krug",
+      "citation": "U.S. Pat. No. 3,866,433 to Krug",
+      "short": "Krug"
+    }
+  ],
+  "rejections": [
+    {
+      "id": "rej-103",
+      "ground": "103",
+      "statute": "103",
+      "claims": [
+        1,
+        2,
+        13
+      ],
+      "references": [
+        "martin",
+        "krug"
+      ],
+      "mappings": [
+        {
+          "element": "1.a",
+          "reference": "martin",
+          "features": [
+            {
+              "feature": "crankcase 6",
+              "where": "annotated figure",
+              "kind": "figure"
+            },
+            {
+              "feature": "chamber 6.1",
+              "where": "annotated figure",
+              "kind": "figure"
+            }
+          ]
+        },
+        {
+          "element": "1.b",
+          "reference": "martin",
+          "features": [
+            {
+              "feature": "suction port 11",
+              "where": "annotated figure",
+              "kind": "figure"
+            },
+            {
+              "feature": "suction line 19",
+              "where": "annotated figure",
+              "kind": "figure"
+            }
+          ]
+        },
+        {
+          "element": "1.c",
+          "reference": "martin",
+          "acknowledged_missing": true
+        },
+        {
+          "element": "1.c",
+          "reference": "krug",
+          "features": [
+            {
+              "feature": "inlet check or expansion valve",
+              "where": "4:5-24",
+              "kind": "text"
+            }
+          ]
+        },
+        {
+          "element": "1.d",
+          "reference": "martin",
+          "features": [
+            {
+              "feature": "piston 3",
+              "where": "annotated figure",
+              "kind": "figure"
+            },
+            {
+              "feature": "cylinder 2",
+              "where": "annotated figure",
+              "kind": "figure"
+            }
+          ]
+        },
+        {
+          "element": "1.e",
+          "reference": "martin",
+          "features": [
+            {
+              "feature": "piston valve 13",
+              "where": "annotated figure",
+              "kind": "figure"
+            }
+          ],
+          "unmapped_part": "a first transfer port"
+        },
+        {
+          "element": "1.f",
+          "reference": "martin",
+          "features": [
+            {
+              "feature": "discharge valve 14",
+              "where": "annotated figure",
+              "kind": "figure"
+            },
+            {
+              "feature": "cylinder head 15",
+              "where": "annotated figure",
+              "kind": "figure"
+            }
+          ],
+          "unmapped_part": "a first discharge port"
+        },
+        {
+          "element": "2.a",
+          "reference": "martin",
+          "features": [
+            {
+              "feature": "discharge line 22",
+              "where": "annotated figure",
+              "kind": "figure"
+            }
+          ]
+        }
+      ],
+      "rationale": {
+        "text": "it would have been obvious to add Krug's inlet check or expansion valve at Martin's suction port in order to control the flow of oil and refrigerant displaced in the crankcase chamber"
+      },
+      "by_reference": {
+        "13": 1
+      },
+      "acknowledged": [
+        {
+          "text": "Martin does not disclose a suction port valve allowing one-way flow from the suction line into the crankcase chamber",
+          "reference": "martin"
+        }
+      ]
+    }
+  ]
+}

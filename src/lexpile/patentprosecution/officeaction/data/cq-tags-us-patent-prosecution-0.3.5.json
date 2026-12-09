@@ -1,0 +1,641 @@
+{
+ "pack": {
+  "id": "us-patent-prosecution",
+  "version": "0.3.5",
+  "sha256": "ef0fe9b23a9bcab5ac5775e8aa341543f6ad3012b44414d1663aa068d1004b45"
+ },
+ "made": "8 December 2026, lane FIXES: the 0.3.3 tags (lane APPLY, from lanes/RULES/RULE-SENTENCES-PROPOSAL.md part D.5) unchanged, plus held-in-abeyance; lane PACK: shipped with pack 0.3.4 (objection-traversed questions unchanged by its new rule slot); lane OBJ: shipped with pack 0.3.5 (prepared, applied by the Governor), all 0.3.4 tags unchanged, plus objection-defect-not-in-record",
+ "values": {
+  "test": "put to the sufficient judge; fails_if = the answer that defeats the argument (empty: weighs, does not defeat)",
+  "advice": "strategy; returned to the author as a note, never judged",
+  "other-kind": "judged by another kind (kind) with better inputs; not asked again inside sufficient",
+  "structural": "checked by code from a named field"
+ },
+ "tags": {
+  "no-anticipation-missing-element": [
+   {
+    "question": "Is the element one the claim actually recites, as properly construed?",
+    "tag": "other-kind",
+    "kind": "claimed"
+   },
+   {
+    "question": "Was the whole reference searched, including drawings and incorporated material?",
+    "tag": "other-kind",
+    "kind": "absent",
+    "note": "the absent judgment is shown the whole reference text"
+   },
+   {
+    "question": "Could the element be inherent in what the reference does disclose?",
+    "tag": "test",
+    "fails_if": "yes"
+   },
+   {
+    "question": "Would the examiner simply switch to an obviousness rejection over the same reference?",
+    "tag": "advice"
+   }
+  ],
+  "no-anticipation-mischaracterized": [
+   {
+    "question": "Does the response address the passage the examiner actually cited?",
+    "tag": "other-kind",
+    "kind": "same-passage"
+   },
+   {
+    "question": "Does another part of the reference disclose the element?",
+    "tag": "test",
+    "fails_if": "yes",
+    "needs": "REF"
+   },
+   {
+    "question": "Is the difference one of wording only? Identical terminology is not required.",
+    "tag": "test",
+    "fails_if": "yes"
+   }
+  ],
+  "no-anticipation-not-arranged-as-claimed": [
+   {
+    "question": "Does the reference itself teach combining the embodiments?",
+    "tag": "test",
+    "fails_if": "yes"
+   },
+   {
+    "question": "Would a skilled reader at once envisage the claimed arrangement?",
+    "tag": "test",
+    "fails_if": "yes"
+   }
+  ],
+  "no-inherency": [
+   {
+    "question": "Did the examiner give a basis in fact or technical reasoning? If so the burden has shifted to the applicant.",
+    "tag": "test",
+    "fails_if": "yes, and no evidence answers it"
+   },
+   {
+    "question": "Is the rebuttal supported by evidence (comparative data, a declaration) and not argument alone?",
+    "tag": "test",
+    "fails_if": "no",
+    "needs": "DECL"
+   },
+   {
+    "question": "Does the showing address the reference's broader disclosure, not one example?",
+    "tag": "test",
+    "fails_if": "no"
+   }
+  ],
+  "reference-not-prior-art": [
+   {
+    "question": "Is the claim entitled to the effective filing date relied on (does the earlier filing support it)?",
+    "tag": "test",
+    "fails_if": "no",
+    "needs": "PRIORITY"
+   },
+   {
+    "question": "If an exception is invoked, is the required declaration or statement of common ownership of record?",
+    "tag": "test",
+    "fails_if": "no",
+    "needs": "file history"
+   },
+   {
+    "question": "Does the exception cover the same subject matter, or only part of what the reference discloses?",
+    "tag": "test",
+    "fails_if": "only part"
+   }
+  ],
+  "earlier-filing-supports-claim": [
+   {
+    "question": "Does the earlier application support this claim under 112(a), including its full scope? Entitlement is decided claim by claim.",
+    "tag": "test",
+    "fails_if": "no",
+    "needs": "PRIORITY"
+   },
+   {
+    "question": "Does every application in the chain disclose the claimed subject matter?",
+    "tag": "test",
+    "fails_if": "no",
+    "needs": "PRIORITY"
+   },
+   {
+    "question": "Was the subject matter first added in a continuation-in-part?",
+    "tag": "test",
+    "fails_if": "yes"
+   }
+  ],
+  "distinguished-by-amendment": [
+   {
+    "question": "Is every added word supported by the application as filed (no new matter)?",
+    "tag": "other-kind",
+    "kind": "described"
+   },
+   {
+    "question": "Does the reply show how the amendment avoids each applied reference?",
+    "tag": "test",
+    "fails_if": "no"
+   },
+   {
+    "question": "Is this the narrowest amendment that works? Narrowing amendments limit later equivalents.",
+    "tag": "advice"
+   },
+   {
+    "question": "If the action is final, will the amendment be entered?",
+    "tag": "advice"
+   }
+  ],
+  "no-obviousness-missing-limitation": [
+   {
+    "question": "Does the response address the combination and not each reference alone?",
+    "tag": "other-kind",
+    "kind": "combination"
+   },
+   {
+    "question": "Would the limitation be an obvious variation or within ordinary skill even though no reference shows it?",
+    "tag": "test",
+    "fails_if": "yes"
+   },
+   {
+    "question": "Is the limitation actually in the claim, not only in the specification?",
+    "tag": "other-kind",
+    "kind": "claimed"
+   }
+  ],
+  "no-rationale-to-combine": [
+   {
+    "question": "Which rationale does the examiner rely on, and which of its required findings is missing?",
+    "tag": "test",
+    "fails_if": "no missing finding is identified",
+    "needs": "OA"
+   },
+   {
+    "question": "Is the argument only that the references contain no express suggestion to combine? That alone fails.",
+    "tag": "test",
+    "fails_if": "yes"
+   },
+   {
+    "question": "Is the argument only that the examiner used hindsight? That alone fails if the reasoning rests on prior knowledge.",
+    "tag": "test",
+    "fails_if": "yes"
+   }
+  ],
+  "combination-defeats-reference": [
+   {
+    "question": "Is the incompatibility technical, not merely a matter of cost or physical fit?",
+    "tag": "test",
+    "fails_if": "no"
+   },
+   {
+    "question": "Does the examiner propose bodily incorporation, or only use of the reference's teaching?",
+    "tag": "test",
+    "fails_if": "only use of the teaching, and the argument needs bodily incorporation"
+   }
+  ],
+  "teaching-away": [
+   {
+    "question": "Does the reference discourage the claimed approach, or only prefer an alternative?",
+    "tag": "test",
+    "fails_if": "only prefers an alternative"
+   },
+   {
+    "question": "Is the reference read as a whole, including parts that point the other way?",
+    "tag": "test",
+    "fails_if": "no"
+   }
+  ],
+  "no-reasonable-expectation-of-success": [
+   {
+    "question": "Is the showing evidence, not attorney argument?",
+    "tag": "test",
+    "fails_if": "no",
+    "needs": "DECL"
+   },
+   {
+    "question": "Is absolute predictability being demanded? Only a reasonable expectation is required.",
+    "tag": "test",
+    "fails_if": "yes"
+   }
+  ],
+  "non-analogous-art": [
+   {
+    "question": "Are both tests addressed (same field; reasonably pertinent to the problem)?",
+    "tag": "test",
+    "fails_if": "no"
+   },
+   {
+    "question": "Is the problem framed from the specification, not narrowed after the fact?",
+    "tag": "test",
+    "fails_if": "no"
+   }
+  ],
+  "objective-indicia": [
+   {
+    "question": "Is there a nexus between the evidence and what is claimed?",
+    "tag": "test",
+    "fails_if": "no",
+    "needs": "DECL"
+   },
+   {
+    "question": "Are unexpected results commensurate in scope with the claims and compared with the closest prior art?",
+    "tag": "test",
+    "fails_if": "no",
+    "needs": "DECL"
+   },
+   {
+    "question": "Is the evidence in a declaration? An attorney's statement is not evidence.",
+    "tag": "test",
+    "fails_if": "no",
+    "needs": "DECL"
+   }
+  ],
+  "official-notice-traversed": [
+   {
+    "question": "Does the traverse say specifically why the fact is not common knowledge? A bare request for evidence is not an adequate traverse.",
+    "tag": "test",
+    "fails_if": "no"
+   },
+   {
+    "question": "Is the traverse made in this reply? A fact not adequately traversed is taken as admitted prior art.",
+    "tag": "test",
+    "fails_if": "no"
+   },
+   {
+    "question": "Is the noticed fact the principal evidence for the rejection, or does it fill a small gap?",
+    "tag": "advice"
+   }
+  ],
+  "not-mere-design-choice": [
+   {
+    "question": "Did the examiner explain why the precedent applies to these facts, or only cite it?",
+    "tag": "test",
+    "fails_if": "yes, and the argument does not answer the explanation"
+   },
+   {
+    "question": "Does the evidence show the feature is critical, or yields a new or unexpected result?",
+    "tag": "test",
+    "fails_if": "no"
+   },
+   {
+    "question": "Is the function relied on actually required by the claim?",
+    "tag": "test",
+    "fails_if": "no"
+   }
+  ],
+  "range-criticality-shown": [
+   {
+    "question": "Are the results unexpected, and a difference in kind and not merely in degree?",
+    "tag": "test",
+    "fails_if": "no",
+    "needs": "DECL"
+   },
+   {
+    "question": "Does the showing cover the whole claimed range and compare against the closest prior art?",
+    "tag": "test",
+    "fails_if": "no",
+    "needs": "DECL"
+   },
+   {
+    "question": "Does the prior art range touch or overlap the claimed one? If a prior art example falls inside it, the issue is anticipation.",
+    "tag": "test",
+    "fails_if": "yes"
+   }
+  ],
+  "parameter-not-result-effective": [
+   {
+    "question": "Is there any recognition in the art that the parameter affects the result? That is enough to make it result-effective.",
+    "tag": "test",
+    "fails_if": "yes"
+   },
+   {
+    "question": "Did the examiner explain why optimization was routine and success reasonably expected?",
+    "tag": "test",
+    "fails_if": "yes"
+   },
+   {
+    "question": "Was the parameter's effect first disclosed in the applicant's own specification?",
+    "tag": "test",
+    "note": "weighs; not a defeat either way"
+   }
+  ],
+  "product-differs-in-structure": [
+   {
+    "question": "Is the difference shown by evidence (normally a comparison), not by argument about the process?",
+    "tag": "test",
+    "fails_if": "no",
+    "needs": "DECL"
+   },
+   {
+    "question": "Do the recited steps imply structure (as 'welded' or 'molded' can)?",
+    "tag": "test",
+    "note": "weighs; not a defeat either way"
+   },
+   {
+    "question": "Has the examiner given a rationale that the products appear the same or similar? If so the burden is on the applicant.",
+    "tag": "test",
+    "fails_if": "yes, and no evidence answers it"
+   }
+  ],
+  "functional-language-distinguishes": [
+   {
+    "question": "Does the recitation require structure, or only state an intended use? Prior art that is capable of the use meets an intended-use recitation.",
+    "tag": "test",
+    "fails_if": "only an intended use"
+   },
+   {
+    "question": "For a preamble: does it give life and meaning to the claim, or was it relied on to distinguish the art?",
+    "tag": "test",
+    "note": "for a preamble only"
+   },
+   {
+    "question": "Has the examiner explained why the function is inherent? If so the burden has shifted to the applicant.",
+    "tag": "test",
+    "fails_if": "yes, and the argument does not answer it"
+   }
+  ],
+  "written-description-shown": [
+   {
+    "question": "Is support shown for the limitation as claimed, including its full breadth?",
+    "tag": "test",
+    "fails_if": "no",
+    "needs": "SPEC"
+   },
+   {
+    "question": "For a genus: are representative species or identifying characteristics disclosed?",
+    "tag": "test",
+    "fails_if": "no",
+    "needs": "SPEC"
+   },
+   {
+    "question": "Did the examiner identify the limitation at issue and give reasons? A general allegation of unpredictability is not enough.",
+    "tag": "test",
+    "note": "the examiner's burden; weighs for the argument when the answer is no"
+   }
+  ],
+  "enablement-shown": [
+   {
+    "question": "Is enablement shown across the full scope of the claim?",
+    "tag": "test",
+    "fails_if": "no",
+    "needs": "SPEC"
+   },
+   {
+    "question": "Which factors did the examiner rely on, and is each answered?",
+    "tag": "test",
+    "fails_if": "no"
+   },
+   {
+    "question": "Does the examiner's objection concern something the claim does not require?",
+    "tag": "test",
+    "note": "weighs for the argument when the answer is yes"
+   }
+  ],
+  "definite-as-written": [
+   {
+    "question": "For a term of degree, does the specification give a standard for measuring it?",
+    "tag": "test",
+    "fails_if": "no",
+    "needs": "SPEC"
+   },
+   {
+    "question": "Would amending be cheaper and safer than arguing? During examination the applicant is expected to amend ambiguous claims.",
+    "tag": "advice"
+   },
+   {
+    "question": "Is the rejection really about breadth? Breadth is not indefiniteness.",
+    "tag": "test",
+    "note": "weighs for the argument when the answer is yes"
+   }
+  ],
+  "indefiniteness-cured-by-amendment": [
+   {
+    "question": "Does the amendment remove every term the examiner identified?",
+    "tag": "test",
+    "fails_if": "no"
+   },
+   {
+    "question": "Is the new wording supported by the application as filed?",
+    "tag": "other-kind",
+    "kind": "described"
+   },
+   {
+    "question": "Does the clarification narrow the claim more than needed?",
+    "tag": "advice"
+   }
+  ],
+  "means-plus-function-supported": [
+   {
+    "question": "Does the term name structure to a skilled person, or is it a generic placeholder?",
+    "tag": "test",
+    "fails_if": "a generic placeholder, and no structure is shown",
+    "needs": "SPEC"
+   },
+   {
+    "question": "For a computer-implemented function, is an algorithm disclosed, not just a general-purpose computer?",
+    "tag": "test",
+    "fails_if": "no",
+    "needs": "SPEC"
+   },
+   {
+    "question": "If 112(f) applies, is the narrower scope acceptable?",
+    "tag": "advice"
+   }
+  ],
+  "eligible-no-exception-recited": [
+   {
+    "question": "Did the examiner identify the exception as recited in the claim and say why it is one?",
+    "tag": "test",
+    "note": "the examiner's burden; weighs for the argument when the answer is no"
+   },
+   {
+    "question": "For an alleged mental process: can the limitation practically be performed in the human mind?",
+    "tag": "test",
+    "fails_if": "yes"
+   },
+   {
+    "question": "Does the claim merely involve an exception, or set it forth?",
+    "tag": "test",
+    "fails_if": "sets it forth"
+   }
+  ],
+  "eligible-practical-application": [
+   {
+    "question": "Is the improvement described in the specification and reflected in the claim language?",
+    "tag": "test",
+    "fails_if": "no",
+    "needs": "SPEC"
+   },
+   {
+    "question": "Do the additional elements do more than say 'apply it', add extra-solution activity, or name a field of use?",
+    "tag": "test",
+    "fails_if": "no"
+   },
+   {
+    "question": "Would a declaration establishing the state of the art at filing help?",
+    "tag": "advice"
+   }
+  ],
+  "eligible-significantly-more": [
+   {
+    "question": "Did the examiner support the well-understood, routine, conventional finding in one of the required ways?",
+    "tag": "test",
+    "note": "the examiner's burden; weighs for the argument when the answer is no"
+   },
+   {
+    "question": "Are the additional elements considered in combination, not only one by one?",
+    "tag": "test",
+    "fails_if": "no"
+   },
+   {
+    "question": "Does the argument rest only on adding a generic computer? That does not overcome the rejection.",
+    "tag": "test",
+    "fails_if": "yes"
+   }
+  ],
+  "claims-patentably-distinct": [
+   {
+    "question": "Is the comparison claim to claim, not claim to the reference's specification?",
+    "tag": "test",
+    "fails_if": "no"
+   },
+   {
+    "question": "Would distinguishing the claims create an admission that matters elsewhere?",
+    "tag": "advice"
+   }
+  ],
+  "terminal-disclaimer-filed": [
+   {
+    "question": "Is the rejection statutory (same invention)? A terminal disclaimer cannot cure that.",
+    "tag": "test",
+    "fails_if": "yes"
+   },
+   {
+    "question": "Are the application and the reference commonly owned, and will they stay so?",
+    "tag": "structural",
+    "note": "common ownership is a named field of the Filed premise (or TerminalDisclaimer), checked by code; \"will they stay so\" is advice"
+   },
+   {
+    "question": "Does the reply avoid conceding that the claims are obvious over the reference claims?",
+    "tag": "test",
+    "fails_if": "no"
+   }
+  ],
+  "allowable-by-dependency": [
+   {
+    "question": "Was the dependent claim rejected on an additional reference or ground that the base-claim argument does not reach?",
+    "tag": "test",
+    "fails_if": "yes"
+   },
+   {
+    "question": "Does the dependent claim add a limitation worth arguing separately, in case the base claim falls?",
+    "tag": "advice"
+   }
+  ],
+  "prima-facie-case-not-made": [
+   {
+    "question": "Is the omission real, or is the mapping elsewhere in the action (an earlier paragraph, a claim chart)?",
+    "tag": "test",
+    "fails_if": "the mapping is elsewhere",
+    "needs": "OA"
+   },
+   {
+    "question": "Will this only buy a better-explained rejection? Consider pairing it with a substantive argument.",
+    "tag": "advice"
+   }
+  ],
+  "restriction-traversed": [
+   {
+    "question": "Is an election made? A traverse without an election is not a complete reply.",
+    "tag": "test",
+    "fails_if": "no"
+   },
+   {
+    "question": "Does arguing the inventions are not distinct risk an admission that one is obvious over the other?",
+    "tag": "advice"
+   },
+   {
+    "question": "Is a divisional the better course?",
+    "tag": "advice"
+   }
+  ],
+  "finality-premature": [
+   {
+    "question": "Was the new ground necessitated by an amendment or by a late IDS?",
+    "tag": "test",
+    "fails_if": "yes",
+    "needs": "OA-prior, CLAIMS-earlier"
+   },
+   {
+    "question": "Is the request made promptly, and is a full reply still filed in time?",
+    "tag": "advice"
+   }
+  ],
+  "objection-cured-by-amendment": [
+   {
+    "question": "Does the amendment add new matter?",
+    "tag": "test",
+    "fails_if": "yes",
+    "needs": "SPEC"
+   },
+   {
+    "question": "Should the objection be held in abeyance until allowable subject matter is indicated?",
+    "tag": "advice"
+   }
+  ],
+  "objection-traversed": [
+   {
+    "question": "Is correcting it cheaper than arguing?",
+    "tag": "advice"
+   },
+   {
+    "question": "For a drawing objection: is the claimed feature actually illustrated, or only described?",
+    "tag": "test",
+    "fails_if": "only described",
+    "needs": "SPEC"
+   }
+  ],
+  "claim-construction": [
+   {
+    "question": "Is a limitation being imported from the specification into the claim?",
+    "tag": "test",
+    "fails_if": "yes"
+   },
+   {
+    "question": "Is the examiner's reading unreasonably broad in light of the specification, or merely broader than preferred?",
+    "tag": "test",
+    "fails_if": "merely broader than preferred"
+   },
+   {
+    "question": "Will the construction argued here limit the claim later (prosecution disclaimer)?",
+    "tag": "advice"
+   }
+  ],
+  "held-in-abeyance": [
+   {
+    "question": "Is the objection or requirement one of form, not necessary to further consideration of the claims?",
+    "tag": "test",
+    "fails_if": "no"
+   },
+   {
+    "question": "Is it an objection to the drawings? Unless the Office action says otherwise, objections to the drawings in a utility or plant application are not held in abeyance (37 CFR 1.85(a)).",
+    "tag": "test",
+    "fails_if": "yes"
+   },
+   {
+    "question": "Is it a rejection rather than an objection? A rejection, double patenting included, is not held in abeyance (MPEP 804, subsection I.B.1).",
+    "tag": "structural",
+    "note": "code refuses HoldInAbeyance on any rejection (abeyance-not-allowed)"
+   },
+   {
+    "question": "Would correcting the matter now cost less than carrying it to allowance?",
+    "tag": "advice"
+   }
+  ],
+  "objection-defect-not-in-record": [
+   {
+    "question": "Is the paper quoted the paper of record (the claims or specification as last entered), at the very place the Office Action names?",
+    "tag": "structural",
+    "note": "code (objection-defect-on-record): the words the action quotes are searched at the place it names in the paper of record; found there, the record correction does not compile"
+   },
+   {
+    "question": "Is correcting it cheaper than arguing?",
+    "tag": "advice"
+   }
+  ]
+ }
+}

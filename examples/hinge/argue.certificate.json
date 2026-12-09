@@ -1,0 +1,409 @@
+{
+  "package": "patents 0.3.0",
+  "built": "2026-12-08T17:15:27+00:00",
+  "strategy": "argue",
+  "level": "file",
+  "compiles": false,
+  "record_sha256": "af4ce38c92ba5e1ccddabceb909fd3b8f46c14082af6499881e4b1d496e8b8c7",
+  "structural_checks": [
+    {
+      "check": "rejection-unanswered",
+      "what": "every rejection, objection and item has an answer",
+      "result": "pass"
+    },
+    {
+      "check": "claim-still-rejected",
+      "what": "every rejected claim is reached by a valid argument or amendment",
+      "result": "pass"
+    },
+    {
+      "check": "scheme-does-not-fit-ground",
+      "what": "each argument is of a kind that answers its ground of rejection",
+      "result": "pass"
+    },
+    {
+      "check": "unclaimed-feature",
+      "what": "each argument relies only on limitations that are in the claims as they now read",
+      "result": "pass"
+    },
+    {
+      "check": "attacks-references-individually",
+      "what": "a combination is answered as a combination, not one reference alone",
+      "result": "pass"
+    },
+    {
+      "check": "wrong-reference",
+      "what": "each fact is about a reference the rejection applies",
+      "result": "pass"
+    },
+    {
+      "check": "no-mapping-to-attack",
+      "what": "a disputed mapping is one the examiner actually made",
+      "result": "pass"
+    },
+    {
+      "check": "reference-not-of-record",
+      "what": "nothing is cited from outside the record",
+      "result": "pass"
+    },
+    {
+      "check": "quote-not-found",
+      "what": "every quotation appears where it is cited",
+      "result": "pass"
+    },
+    {
+      "check": "not-supported",
+      "what": "no fact was rejected by the judge",
+      "result": "pass"
+    },
+    {
+      "check": "insufficient-argument",
+      "what": "no argument was found insufficient by the judge",
+      "result": "pass"
+    },
+    {
+      "check": "irrelevant-fact",
+      "what": "every fact bears on what it is used against",
+      "result": "pass"
+    },
+    {
+      "check": "already-answered",
+      "what": "an argument the examiner already answered engages the examiner's reply",
+      "result": "pass"
+    },
+    {
+      "check": "amendment-unsupported",
+      "what": "every amendment cites support in the application as filed",
+      "result": "pass"
+    },
+    {
+      "check": "bad-incorporation",
+      "what": "a claim pulled up depends from the claim it is pulled into",
+      "result": "pass"
+    },
+    {
+      "check": "intervening-limitations-missing",
+      "what": "a claim pulled up carries every intervening claim's limitations",
+      "result": "pass"
+    },
+    {
+      "check": "bad-dependency-order",
+      "what": "no claim depends from itself or from a later claim",
+      "result": "pass"
+    },
+    {
+      "check": "multiple-dependency",
+      "what": "no multiple dependency is introduced",
+      "result": "pass"
+    },
+    {
+      "check": "depends-on-cancelled",
+      "what": "no claim depends from a cancelled claim",
+      "result": "pass"
+    },
+    {
+      "check": "depends-on-missing",
+      "what": "no claim depends from a claim that does not exist",
+      "result": "pass"
+    },
+    {
+      "check": "unknown-item",
+      "what": "each answer to a non-art ground names an item the examiner raised",
+      "result": "pass"
+    },
+    {
+      "check": "forbidden-statement",
+      "what": "no sentence characterizes claim scope or suggests an interview",
+      "result": "pass"
+    },
+    {
+      "check": "does-not-compile",
+      "what": "the strategy ran without a fact or argument failing",
+      "result": "pass"
+    }
+  ],
+  "facts": [
+    {
+      "reference": "Smith",
+      "where": "whole reference",
+      "statement": "Smith does not disclose any hinge or other pivotal coupling between the lid and the base",
+      "terms_searched": [
+        "hinge",
+        "pivot",
+        "rotat",
+        "swing"
+      ],
+      "terms_found": [],
+      "searched": "text",
+      "status": "verified",
+      "note": ""
+    },
+    {
+      "reference": "Smith",
+      "where": "1:5-9",
+      "quote": "a container whose lid can be removed entirely, so that the lid and the base can be washed separately",
+      "statement": "Smith states that its object is a container whose lid can be removed entirely, so that the lid and the base can be washed separately",
+      "quote_check": "verified",
+      "checked_against": "the passage at 1:5-9",
+      "judge_saw": "passage",
+      "allowances": [],
+      "status": "verified",
+      "note": "quote found at the pinpoint"
+    },
+    {
+      "reference": "Smith",
+      "where": "5:3-8",
+      "quote": "the lid 14 is lifted off the base 10 for cleaning",
+      "statement": "Smith's lid is lifted off the base for cleaning",
+      "quote_check": "verified",
+      "checked_against": "the passage at 5:3-8",
+      "judge_saw": "passage",
+      "allowances": [],
+      "status": "verified",
+      "note": "quote found at the pinpoint"
+    },
+    {
+      "reference": "Jones",
+      "where": "[0034]",
+      "quote": "the cover 12 cannot be separated from the tray 8",
+      "statement": "In Jones, the cover cannot be separated from the tray once it is mounted on the rod",
+      "quote_check": "verified",
+      "checked_against": "the passage at [0034]",
+      "judge_saw": "passage",
+      "allowances": [],
+      "status": "verified",
+      "note": "quote found at the pinpoint"
+    }
+  ],
+  "judgments": [],
+  "judge_installed": false,
+  "judge": {
+    "name": null,
+    "required_false_accept_bound": null,
+    "track_record": {
+      "supports": "unmeasured",
+      "absent": "unmeasured",
+      "sufficient": "unmeasured",
+      "matches": "unmeasured"
+    },
+    "kinds_used": {},
+    "unmeasured_kinds": [],
+    "not_judged": [
+      "claimed",
+      "relevant",
+      "sufficient"
+    ]
+  },
+  "confidence": {
+    "note": "These numbers estimate the chance that the model judgments this result rests on are all right. They are not the chance the examiner agrees (that is the estimators' job), and they do not cover whether the office action was read into the record correctly.",
+    "response": {
+      "judgments": 0,
+      "by_kind": {},
+      "measured": 0,
+      "assumed": 0,
+      "all_correct": 1.0,
+      "floor": 1.0
+    },
+    "rejections": {
+      "rej-102": {
+        "judgments": 0,
+        "by_kind": {},
+        "measured": 0,
+        "assumed": 0,
+        "all_correct": 1.0,
+        "floor": 1.0
+      },
+      "rej-103": {
+        "judgments": 0,
+        "by_kind": {},
+        "measured": 0,
+        "assumed": 0,
+        "all_correct": 1.0,
+        "floor": 1.0
+      }
+    },
+    "claims": [
+      {
+        "rejection": "rej-102",
+        "claim": 1,
+        "overcome": true,
+        "judgments": 0,
+        "by_kind": {},
+        "measured": 0,
+        "assumed": 0,
+        "all_correct": 1.0,
+        "floor": 1.0
+      },
+      {
+        "rejection": "rej-102",
+        "claim": 2,
+        "overcome": true,
+        "judgments": 0,
+        "by_kind": {},
+        "measured": 0,
+        "assumed": 0,
+        "all_correct": 1.0,
+        "floor": 1.0
+      },
+      {
+        "rejection": "rej-103",
+        "claim": 3,
+        "overcome": true,
+        "judgments": 0,
+        "by_kind": {},
+        "measured": 0,
+        "assumed": 0,
+        "all_correct": 1.0,
+        "floor": 1.0
+      },
+      {
+        "rejection": "rej-103",
+        "claim": 4,
+        "overcome": true,
+        "judgments": 0,
+        "by_kind": {},
+        "measured": 0,
+        "assumed": 0,
+        "all_correct": 1.0,
+        "floor": 1.0
+      }
+    ],
+    "refusals": [
+      {
+        "code": "not-judged",
+        "kind": "claimed",
+        "message": "no judge answered the 'claimed' question (rej-102 1.c)",
+        "false_reject": 0.05,
+        "basis": "assumed"
+      },
+      {
+        "code": "not-judged",
+        "kind": "relevant",
+        "message": "no judge answered the 'relevant' question (rej-102 relevance)",
+        "false_reject": 0.05,
+        "basis": "assumed"
+      },
+      {
+        "code": "not-judged",
+        "kind": "sufficient",
+        "message": "no judge answered the 'sufficient' question (rej-102 no-anticipation-missing-element)",
+        "false_reject": 0.05,
+        "basis": "assumed"
+      },
+      {
+        "code": "not-judged",
+        "kind": "relevant",
+        "message": "no judge answered the 'relevant' question (rej-103 relevance)",
+        "false_reject": 0.05,
+        "basis": "assumed"
+      },
+      {
+        "code": "not-judged",
+        "kind": "sufficient",
+        "message": "no judge answered the 'sufficient' question (rej-103 combination-defeats-reference)",
+        "false_reject": 0.05,
+        "basis": "assumed"
+      }
+    ],
+    "stages": "no model stage recorded (the record was written by hand or its reader is not logged)"
+  },
+  "rules": [
+    {
+      "rule": "anticipation",
+      "verified": "8 Dec 2026, model check against uspto.gov: wording and the Verdegaal pinpoint (814 F.2d 628, 631) match MPEP 2131 as excerpted in search results; the opinion itself was not read"
+    },
+    {
+      "rule": "intended-purpose",
+      "verified": "8 Dec 2026, model check against uspto.gov: MPEP 2143.01, subsection V [R-01.2024]; wording corrected from 'there is no' to 'there may be no' suggestion or motivation"
+    }
+  ],
+  "office_action_parse_confirmed_by": null,
+  "standing": [
+    {
+      "rejection": "rej-102",
+      "claim": 1,
+      "overcome": true,
+      "by": "no-anticipation-missing-element",
+      "rests_on": []
+    },
+    {
+      "rejection": "rej-102",
+      "claim": 2,
+      "overcome": true,
+      "by": "no-anticipation-missing-element (through claim 1)",
+      "rests_on": []
+    },
+    {
+      "rejection": "rej-103",
+      "claim": 3,
+      "overcome": true,
+      "by": "combination-defeats-reference",
+      "rests_on": []
+    },
+    {
+      "rejection": "rej-103",
+      "claim": 4,
+      "overcome": true,
+      "by": "combination-defeats-reference",
+      "rests_on": []
+    }
+  ],
+  "issues": [
+    {
+      "code": "no-judge",
+      "severity": "error",
+      "rejection": null,
+      "message": "no judge is installed, so no passage was read against its statement and no argument was tested"
+    },
+    {
+      "code": "action-parse-unconfirmed",
+      "severity": "error",
+      "rejection": null,
+      "message": "nobody has confirmed that the office action was read into rejections and mappings correctly"
+    },
+    {
+      "code": "not-judged",
+      "severity": "error",
+      "rejection": null,
+      "message": "no judge answered the 'claimed' question (rej-102 1.c)",
+      "judge_kind": "claimed",
+      "rests_on": []
+    },
+    {
+      "code": "not-judged",
+      "severity": "error",
+      "rejection": null,
+      "message": "no judge answered the 'relevant' question (rej-102 relevance)",
+      "judge_kind": "relevant",
+      "rests_on": []
+    },
+    {
+      "code": "not-judged",
+      "severity": "error",
+      "rejection": null,
+      "message": "no judge answered the 'sufficient' question (rej-102 no-anticipation-missing-element)",
+      "judge_kind": "sufficient",
+      "rests_on": []
+    },
+    {
+      "code": "not-judged",
+      "severity": "error",
+      "rejection": null,
+      "message": "no judge answered the 'relevant' question (rej-103 relevance)",
+      "judge_kind": "relevant",
+      "rests_on": []
+    },
+    {
+      "code": "not-judged",
+      "severity": "error",
+      "rejection": null,
+      "message": "no judge answered the 'sufficient' question (rej-103 combination-defeats-reference)",
+      "judge_kind": "sufficient",
+      "rests_on": []
+    }
+  ],
+  "program": {
+    "file": "hinge_response.py",
+    "sha256": "0915edbc2a969fa305ebe578cf6b97f0dd2b405e96414f19b27306b2a6f27186"
+  }
+}

@@ -1,0 +1,9 @@
+key: mpf-presumption
+source: MPEP 2181 [R-07.2022]
+revision: R-07.2022
+taken from: local cache oa-6/mpep_cache/mpep_units.jsonl (MPEP R-01.2024)
+read: 2026-12-08 (lane APPLY)
+sha256: 85b1987c5c89f369209958d44d2713e51b07ad93a6175303570e24b76417ee9f
+---
+[MPEP 2181 [R-07.2022]]
+exists when the claim language specifies the exact structure that performs the function in question without need to resort to other portions of the specification or extrinsic evidence for an adequate understanding of the structure.”); see also Altiris, Inc. v. Symantec Corp., 318 F.3d 1363, 1376, 65 USPQ2d 1865, 1874 (Fed. Cir. 2003). By contrast, a claim limitation that does not use the term “means” or “step” will trigger the rebuttable presumption that 35 U.S.C. 112(f) does not apply. See, e.g., Phillips v. AWH Corp., 415 F.3d 1303, 1310, 75 USPQ2d 1321, 1324 (Fed. Cir. 2005) (en banc) ; CCS Fitness, Inc. v. Brunswick Corp., 288 F.3d 1359, 1369, 62 USPQ2d 1658, 1664 (Fed. Cir. 2002); Personalized Media Communications, LLC v. International Trade Commission, 161 F.3d 696, 703-04, 48 USPQ2d 1880, 1886–87 (Fed. Cir. 1998). Even in

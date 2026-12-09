@@ -1,0 +1,9 @@
+key: claim-support
+source: 37 C.F.R. 1.75 (eCFR as of 2026-09-24)
+revision: eCFR as of 2026-09-24
+taken from: local cache oa-6/mpep_cache/cfr_units.jsonl (eCFR)
+read: 2026-12-08 (lane OBJ)
+sha256: b3f2ce73d8c1aec27c9d84d559d12809b5eb3d29f0d04cd304a6405bddf2b255
+---
+[37 C.F.R. 1.75 (eCFR as of 2026-09-24)]
+form shall be construed to include all the limitations of the claim incorporated by reference into the dependent claim. A multiple dependent claim shall be construed to incorporate by reference all the limitations of each of the particular claims in relation to which it is being considered. (d)(1) The claim or claims must conform to the invention as set forth in the remainder of the specification and the terms and phrases used in the claims must find clear support or antecedent basis in the description so that the meaning of the terms in the claims may be ascertainable by reference to the description. (See § 1.58(a).) (2) See §§ 1.141 to 1.146 as to claiming different inventions in one application. (e) Where the nature of the case admits, as in the case of an improvement, any independent claim should contain in the following order: (1) A preamble comprising a general description of all the elements or steps of the claimed combination which are conventional or known, (2) A phrase such as “wherein the improvement comprises,” and (3) Those elements, steps and/or relationships which constitute that

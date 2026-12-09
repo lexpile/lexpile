@@ -1,0 +1,9 @@
+key: official-notice-scope
+source: MPEP 2144.03 [R-01.2024]
+revision: R-01.2024
+taken from: local cache oa-6/mpep_cache/mpep_units.jsonl (MPEP R-01.2024)
+read: 2026-12-08 (lane APPLY)
+sha256: cde16d8e67a9564a91332d3d0f39f64d72c4ccf0bbd9083879475b72612c35f5
+---
+[MPEP 2144.03 [R-01.2024]]
+support of documentary evidence provided the facts so noticed are of notorious character and serve only to “fill in the gaps” which might exist in the evidentiary showing made by the examiner to support a particular ground of rejection. In re Zurko, 258 F.3d 1379, 1385, 59 USPQ2d 1693, 1697 (Fed. Cir. 2001); Ahlert, 424 F.2d at 1092, 165 USPQ at 421. It would not be appropriate for the examiner to take official notice of facts without citing a prior art reference where the facts asserted to be well known are not beyond dispute, or are not capable of instant and unquestionable demonstration as being well-known. See Ahlert, 424 F.2d at 1091, 165 USPQ at 420. Even if the examiner appropriately believes such fact may be of beyond dispute, it is not advisable to rely on official notice when an examiner can find a prior art disclosure to support the fact at issue. Assertions of technical facts in the areas of esoteric technology or specific knowledge of the prior

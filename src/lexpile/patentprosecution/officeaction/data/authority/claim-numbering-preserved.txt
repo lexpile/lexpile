@@ -1,0 +1,9 @@
+key: claim-numbering-preserved
+source: 37 C.F.R. 1.126 (eCFR as of 2026-09-24)
+revision: eCFR as of 2026-09-24
+taken from: local cache oa-6/mpep_cache/cfr_units.jsonl (eCFR)
+read: 2026-12-08 (lane OBJ)
+sha256: 3a60ab55a61593fc354170ca4bb3cf20c53412a49e26dc872d58387947740cfb
+---
+[37 C.F.R. 1.126 (eCFR as of 2026-09-24)]
+§ 1.126 Numbering of claims. The original numbering of the claims must be preserved throughout the prosecution. When claims are canceled the remaining claims must not be renumbered. When claims are added, they must be numbered by the applicant consecutively beginning with the number next following the highest numbered claim previously presented (whether entered or not). When the application is ready for allowance, the examiner, if necessary, will renumber the claims consecutively in the order in which they appear or in such order as may have been requested by applicant. [62 FR 53194, Oct. 10, 1997]

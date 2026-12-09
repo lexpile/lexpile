@@ -1,0 +1,9 @@
+key: enablement-burden
+source: MPEP 2164.04 [R-08.2017]
+revision: R-08.2017
+taken from: local cache oa-6/mpep_cache/mpep_units.jsonl (MPEP R-01.2024)
+read: 2026-12-08 (lane APPLY)
+sha256: dffb966969464b7e1c70d0cf3a9107ba1f8b1d02b9206de1f8c47658026a9a25
+---
+[MPEP 2164.04 [R-08.2017]]
+definition that the examiner intends to use when examining the application, based on their understanding of what applicant intends it to mean, and explicitly set forth the meaning of the term and the scope of the claim when writing an Office action. See Genentech v. Wellcome Foundation, 29 F.3d 1555, 1563-64, 31 USPQ2d 1161, 1167-68 (Fed. Cir. 1994). In order to make a rejection, the examiner has the initial burden to establish a reasonable basis to question the enablement provided for the claimed invention. In re Wright, 999 F.2d 1557, 1562, 27 USPQ2d 1510, 1513 (Fed. Cir. 1993) (examiner must provide a reasonable explanation as to why the scope of protection provided by a claim is not adequately enabled by the disclosure). A specification disclosure which contains a teaching of the manner and process of making and using an invention in terms which correspond

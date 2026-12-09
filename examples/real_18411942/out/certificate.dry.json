@@ -1,0 +1,2146 @@
+{
+  "package": "patents 0.3.0",
+  "built": "2026-12-09T17:56:18+00:00",
+  "strategy": "argue-distinct",
+  "level": "file",
+  "compiles": false,
+  "record_sha256": "a18884c661828fc594713e7c24a0bcca3df02979319836bbafc24c4ab7c42e56",
+  "structural_checks": [
+    {
+      "check": "rejection-unanswered",
+      "what": "every rejection, objection and item has an answer",
+      "result": "pass"
+    },
+    {
+      "check": "claim-still-rejected",
+      "what": "every rejected claim is reached by a valid argument or amendment",
+      "result": "pass"
+    },
+    {
+      "check": "scheme-does-not-fit-ground",
+      "what": "each argument is of a kind that answers its ground of rejection",
+      "result": "pass"
+    },
+    {
+      "check": "unclaimed-feature",
+      "what": "each argument relies only on limitations that are in the claims as they now read",
+      "result": "pass"
+    },
+    {
+      "check": "attacks-references-individually",
+      "what": "a combination is answered as a combination, not one reference alone",
+      "result": "pass"
+    },
+    {
+      "check": "wrong-reference",
+      "what": "each fact is about a reference the rejection applies",
+      "result": "pass"
+    },
+    {
+      "check": "no-mapping-to-attack",
+      "what": "a disputed mapping is one the examiner actually made",
+      "result": "pass"
+    },
+    {
+      "check": "reference-not-of-record",
+      "what": "nothing is cited from outside the record",
+      "result": "pass"
+    },
+    {
+      "check": "quote-not-found",
+      "what": "every quotation appears where it is cited",
+      "result": "pass"
+    },
+    {
+      "check": "not-supported",
+      "what": "no fact was rejected by the judge",
+      "result": "pass"
+    },
+    {
+      "check": "insufficient-argument",
+      "what": "no argument was found insufficient by the judge",
+      "result": "pass"
+    },
+    {
+      "check": "irrelevant-fact",
+      "what": "every fact bears on what it is used against",
+      "result": "pass"
+    },
+    {
+      "check": "already-answered",
+      "what": "an argument the examiner already answered engages the examiner's reply",
+      "result": "pass"
+    },
+    {
+      "check": "amendment-unsupported",
+      "what": "every amendment cites support in the application as filed",
+      "result": "pass"
+    },
+    {
+      "check": "bad-incorporation",
+      "what": "a claim pulled up depends from the claim it is pulled into",
+      "result": "pass"
+    },
+    {
+      "check": "intervening-limitations-missing",
+      "what": "a claim pulled up carries every intervening claim's limitations",
+      "result": "pass"
+    },
+    {
+      "check": "bad-dependency-order",
+      "what": "no claim depends from itself or from a later claim",
+      "result": "pass"
+    },
+    {
+      "check": "multiple-dependency",
+      "what": "no multiple dependency is introduced",
+      "result": "pass"
+    },
+    {
+      "check": "depends-on-cancelled",
+      "what": "no claim depends from a cancelled claim",
+      "result": "pass"
+    },
+    {
+      "check": "depends-on-missing",
+      "what": "no claim depends from a claim that does not exist",
+      "result": "pass"
+    },
+    {
+      "check": "unknown-item",
+      "what": "each answer to a non-art ground names an item the examiner raised",
+      "result": "pass"
+    },
+    {
+      "check": "forbidden-statement",
+      "what": "no sentence characterizes claim scope or suggests an interview",
+      "result": "pass"
+    },
+    {
+      "check": "does-not-compile",
+      "what": "the strategy ran without a fact or argument failing",
+      "result": "pass"
+    }
+  ],
+  "facts": [
+    {
+      "reference": "Wang",
+      "where": "claim 1",
+      "quote": "An aperture unit having an optical axis, comprising: a fixed portion; a guiding element, movably connected to the fixed portion, having an opening which is passed through by the optical axis",
+      "statement": "Claim 1 of the '559 patent recites an aperture unit with a fixed portion and a guiding element movably connected to it, having an opening the optical axis passes through",
+      "quote_check": "verified",
+      "checked_against": "the passage at claim 1",
+      "judge_saw": "passage",
+      "allowances": [],
+      "status": "verified",
+      "note": "quote found at the pinpoint"
+    },
+    {
+      "reference": "Wang",
+      "where": "whole reference",
+      "statement": "Wang does not disclose in any claim, a bottom of the fixed portion that forms a recess for receiving the guiding element",
+      "terms_searched": [
+        "recess"
+      ],
+      "terms_found": [],
+      "searched": "text",
+      "status": "verified",
+      "note": ""
+    },
+    {
+      "reference": "Wang",
+      "where": "whole reference",
+      "statement": "Wang does not disclose in any claim, a protruding structure of the guiding element that extends toward the bottom in a direction perpendicular to the optical axis",
+      "terms_searched": [
+        "protruding structure"
+      ],
+      "terms_found": [],
+      "searched": "text",
+      "status": "verified",
+      "note": ""
+    },
+    {
+      "reference": "Wang",
+      "where": "whole reference",
+      "statement": "Wang does not disclose in any claim, a guiding groove formed in a recess",
+      "terms_searched": [
+        "groove"
+      ],
+      "terms_found": [],
+      "searched": "text",
+      "status": "verified",
+      "note": ""
+    }
+  ],
+  "judgments": [],
+  "figure_judgments": [],
+  "figure_summary": {
+    "visual_readings": 0,
+    "shown": 0,
+    "not_shown": 0,
+    "undetermined": 0,
+    "beyond_drawing": 0,
+    "confirmed": 0,
+    "undetermined_list": [],
+    "inventory_lookups": 0,
+    "review_notice": false
+  },
+  "judge_installed": false,
+  "judge": {
+    "name": null,
+    "required_false_accept_bound": null,
+    "track_record": {
+      "supports": "unmeasured",
+      "absent": "unmeasured",
+      "sufficient": "unmeasured",
+      "matches": "unmeasured"
+    },
+    "kinds_used": {},
+    "unmeasured_kinds": [],
+    "status_by_kind": {},
+    "not_judged": [
+      "guard",
+      "relevant",
+      "sufficient",
+      "supports"
+    ],
+    "recheck": {
+      "on": false
+    }
+  },
+  "confidence": {
+    "note": "Two figures, never multiplied together. INTEGRITY estimates P(no bad item | every integrity check accepted): citations, quotations, absences, figure readings and amendment support good, the prose saying what the program says, and no sentence characterizing our own specification or claims. PERSUASION is the judge-only estimate that the persuasion points hold; whether the examiner agrees is decided by the examiner's next action, which judge rates alone do not give. Neither covers whether the office action was read into the record correctly.",
+    "integrity_note": "Per accepted integrity judgment the residual defect rate is q = pi*a / (pi*a + (1-pi)*(1-b)), with pi the share of built items that are bad before judging (prior_bad, per source), a the false-accept rate (1-(1-a)^k after k worded attempts), b the false-reject rate (ET1, 8 Dec 2026). The figure is the product of (1 - q) with each non-exact quotation match counted at its allowance class's rate; the floor is 1 - the sum of the upper q's. Exact code checks (verbatim quotation at a resolved pinpoint, claim-wording slices, a statement that is the quotation) count q = 0. The old product of (1 - a) is kept only as the diagnostic catch_all_if_all_bad.",
+    "persuasion_note": "Truth label: the examiner's next action on the claims (allowance, withdrawal of the ground, or its repetition). Judge rates alone do not give it. The figure is the judge-only estimate that every persuasion point holds (an accepted point counts 1 - false-accept rate, a refused one only its false-reject rate) and is labelled so. A prior (the base-rate slot) is shown beside it, uncombined, until the combination's coefficients are measured. Persuasion does not gate compiling; a refusal is scored advice.",
+    "composition": {
+      "response": {
+        "facts_quoted_only": 0,
+        "facts_paraphrased": 1,
+        "own_document_paraphrases": 0,
+        "absences": 3,
+        "claim_recitations": 3,
+        "figure_readings": 0,
+        "authorities": 1,
+        "filed": 0,
+        "examiner_statements": 0,
+        "unsourced_assertions": 0,
+        "arguments": 3,
+        "arguments_by_scheme": {
+          "acknowledged-allowable": 1,
+          "claims-patentably-distinct": 1,
+          "objection-cured-by-amendment": 1
+        },
+        "inferences": 0,
+        "inferences_backed": 0,
+        "inferences_unbacked": 0,
+        "inferences_implicit": 0
+      },
+      "rejections": {
+        "R1": {
+          "facts_quoted_only": 0,
+          "facts_paraphrased": 1,
+          "own_document_paraphrases": 0,
+          "absences": 3,
+          "claim_recitations": 3,
+          "figure_readings": 0,
+          "authorities": 1,
+          "filed": 0,
+          "examiner_statements": 0,
+          "unsourced_assertions": 0,
+          "arguments": 1,
+          "arguments_by_scheme": {
+            "claims-patentably-distinct": 1
+          },
+          "inferences": 0,
+          "inferences_backed": 0,
+          "inferences_unbacked": 0,
+          "inferences_implicit": 0
+        },
+        "X1": {
+          "facts_quoted_only": 0,
+          "facts_paraphrased": 0,
+          "own_document_paraphrases": 0,
+          "absences": 0,
+          "claim_recitations": 0,
+          "figure_readings": 0,
+          "authorities": 0,
+          "filed": 0,
+          "examiner_statements": 0,
+          "unsourced_assertions": 0,
+          "arguments": 1,
+          "arguments_by_scheme": {
+            "objection-cured-by-amendment": 1
+          },
+          "inferences": 0,
+          "inferences_backed": 0,
+          "inferences_unbacked": 0,
+          "inferences_implicit": 0
+        },
+        "X2": {
+          "facts_quoted_only": 0,
+          "facts_paraphrased": 0,
+          "own_document_paraphrases": 0,
+          "absences": 0,
+          "claim_recitations": 0,
+          "figure_readings": 0,
+          "authorities": 0,
+          "filed": 0,
+          "examiner_statements": 0,
+          "unsourced_assertions": 0,
+          "arguments": 1,
+          "arguments_by_scheme": {
+            "acknowledged-allowable": 1
+          },
+          "inferences": 0,
+          "inferences_backed": 0,
+          "inferences_unbacked": 0,
+          "inferences_implicit": 0
+        }
+      },
+      "inferences": []
+    },
+    "persuasion_by_rejection": {
+      "label": "judge only, per rejection; unmeasured (assumed rates); not combined with any base rate",
+      "truth_label": "the examiner's next action",
+      "rejections": [
+        {
+          "rejection": "R1",
+          "ground": "double patenting",
+          "status": "answered-and-carrying",
+          "estimate": 1.0,
+          "line": [
+            "claims-patentably-distinct"
+          ],
+          "persuasion_judgments": 0,
+          "refused": [],
+          "unbacked_inferences": 0
+        },
+        {
+          "rejection": "X1",
+          "ground": "objection",
+          "status": "answered-and-carrying",
+          "estimate": 1.0,
+          "line": [
+            "objection-cured-by-amendment (obj-1)"
+          ],
+          "persuasion_judgments": 0,
+          "refused": [],
+          "unbacked_inferences": 0
+        },
+        {
+          "rejection": "X2",
+          "ground": "objection",
+          "status": "answered-and-carrying",
+          "estimate": 1.0,
+          "line": [
+            "acknowledged-allowable (obj-2)"
+          ],
+          "persuasion_judgments": 0,
+          "refused": [],
+          "unbacked_inferences": 0
+        }
+      ],
+      "counts": {
+        "answered-and-carrying": [
+          "R1",
+          "X1",
+          "X2"
+        ],
+        "answered-doubtful": [],
+        "unanswered": [],
+        "held in abeyance": [],
+        "no live claims": []
+      },
+      "weakest": {
+        "rejection": "R1",
+        "status": "answered-and-carrying",
+        "estimate": 1.0
+      }
+    },
+    "source": "hand-program",
+    "prior_bad": {
+      "pi": 0.05,
+      "status": "assumed"
+    },
+    "base_rate": {
+      "response": null,
+      "rejections": {},
+      "combination": {
+        "form": "logit(p) = c0 + c1*logit(prior) + c2*judge_score",
+        "c0": null,
+        "c1": null,
+        "c2": null,
+        "status": "unmeasured: prior and judge score are reported side by side, uncombined"
+      },
+      "note": "None = no base rate set; the empirics seat supplies it"
+    },
+    "extraction": {
+      "recall": 1.0,
+      "status": "program-built: every citation is in the program (recall 1 by construction)"
+    },
+    "allowance_rates": {
+      "elided quotation": 0.01,
+      "bracketed alteration": 0.005,
+      "adjacent-passage span": 0.005,
+      "window match, pinpoint not resolved": 0.05,
+      "found elsewhere (not a pinpoint pass)": 0.05,
+      "figure cite": 0.01,
+      "office action page placed by OCR": 0.01,
+      "checked against a translation": 0.01,
+      "ocr-confusable": 0.01,
+      "sheet-inventory": 0.0029
+    },
+    "facts": {
+      "quoted_only": 0,
+      "paraphrased_and_judged": 1,
+      "own_document_paraphrase": 0,
+      "integrity_as_is": 1.0,
+      "integrity_if_every_paraphrase_were_its_quotation": 1.0,
+      "price": []
+    },
+    "response": {
+      "integrity": {
+        "judgments": 0,
+        "by_kind": {},
+        "q_by_kind": {},
+        "measured": 0,
+        "assumed": 0,
+        "refused": 0,
+        "prior_bad": 0.05,
+        "prior_bad_status": "assumed",
+        "allowance_classes": {},
+        "figure_undetermined": 0,
+        "figure_confirmed": 0,
+        "all_correct": 1.0,
+        "all_correct_point": 1.0,
+        "floor": 1.0,
+        "expected_undetected_defects": 0.0,
+        "catch_all_if_all_bad": 1.0,
+        "kinds_status": {},
+        "measured_status": "integrity NOT MEASURED: figure computed from assumed rates"
+      },
+      "persuasion": {
+        "judgments": 0,
+        "by_kind": {},
+        "measured": 0,
+        "assumed": 0,
+        "refused": 0,
+        "all_correct": 1.0,
+        "floor": 1.0,
+        "judge_only": true,
+        "base_rate": null,
+        "label": "judge only; no base rate set"
+      }
+    },
+    "rejections": {
+      "R1": {
+        "integrity": {
+          "judgments": 0,
+          "by_kind": {},
+          "q_by_kind": {},
+          "measured": 0,
+          "assumed": 0,
+          "refused": 0,
+          "prior_bad": 0.05,
+          "prior_bad_status": "assumed",
+          "allowance_classes": {},
+          "figure_undetermined": 0,
+          "figure_confirmed": 0,
+          "all_correct": 1.0,
+          "all_correct_point": 1.0,
+          "floor": 1.0,
+          "expected_undetected_defects": 0.0,
+          "catch_all_if_all_bad": 1.0,
+          "kinds_status": {},
+          "measured_status": "integrity NOT MEASURED: figure computed from assumed rates"
+        },
+        "persuasion": {
+          "judgments": 0,
+          "by_kind": {},
+          "measured": 0,
+          "assumed": 0,
+          "refused": 0,
+          "all_correct": 1.0,
+          "floor": 1.0,
+          "judge_only": true,
+          "base_rate": null,
+          "label": "judge only; no base rate set"
+        }
+      },
+      "X1": {
+        "integrity": {
+          "judgments": 0,
+          "by_kind": {},
+          "q_by_kind": {},
+          "measured": 0,
+          "assumed": 0,
+          "refused": 0,
+          "prior_bad": 0.05,
+          "prior_bad_status": "assumed",
+          "allowance_classes": {},
+          "figure_undetermined": 0,
+          "figure_confirmed": 0,
+          "all_correct": 1.0,
+          "all_correct_point": 1.0,
+          "floor": 1.0,
+          "expected_undetected_defects": 0.0,
+          "catch_all_if_all_bad": 1.0,
+          "kinds_status": {},
+          "measured_status": "integrity NOT MEASURED: figure computed from assumed rates"
+        },
+        "persuasion": {
+          "judgments": 0,
+          "by_kind": {},
+          "measured": 0,
+          "assumed": 0,
+          "refused": 0,
+          "all_correct": 1.0,
+          "floor": 1.0,
+          "judge_only": true,
+          "base_rate": null,
+          "label": "judge only; no base rate set"
+        }
+      },
+      "X2": {
+        "integrity": {
+          "judgments": 0,
+          "by_kind": {},
+          "q_by_kind": {},
+          "measured": 0,
+          "assumed": 0,
+          "refused": 0,
+          "prior_bad": 0.05,
+          "prior_bad_status": "assumed",
+          "allowance_classes": {},
+          "figure_undetermined": 0,
+          "figure_confirmed": 0,
+          "all_correct": 1.0,
+          "all_correct_point": 1.0,
+          "floor": 1.0,
+          "expected_undetected_defects": 0.0,
+          "catch_all_if_all_bad": 1.0,
+          "kinds_status": {},
+          "measured_status": "integrity NOT MEASURED: figure computed from assumed rates"
+        },
+        "persuasion": {
+          "judgments": 0,
+          "by_kind": {},
+          "measured": 0,
+          "assumed": 0,
+          "refused": 0,
+          "all_correct": 1.0,
+          "floor": 1.0,
+          "judge_only": true,
+          "base_rate": null,
+          "label": "judge only; no base rate set"
+        }
+      }
+    },
+    "claims": [
+      {
+        "rejection": "R1",
+        "claim": 1,
+        "overcome": true,
+        "integrity": {
+          "judgments": 0,
+          "by_kind": {},
+          "q_by_kind": {},
+          "measured": 0,
+          "assumed": 0,
+          "refused": 0,
+          "prior_bad": 0.05,
+          "prior_bad_status": "assumed",
+          "allowance_classes": {},
+          "figure_undetermined": 0,
+          "figure_confirmed": 0,
+          "all_correct": 1.0,
+          "all_correct_point": 1.0,
+          "floor": 1.0,
+          "expected_undetected_defects": 0.0,
+          "catch_all_if_all_bad": 1.0,
+          "kinds_status": {},
+          "measured_status": "integrity NOT MEASURED: figure computed from assumed rates"
+        },
+        "persuasion": {
+          "judgments": 0,
+          "by_kind": {},
+          "measured": 0,
+          "assumed": 0,
+          "refused": 0,
+          "all_correct": 1.0,
+          "floor": 1.0,
+          "judge_only": true,
+          "base_rate": null,
+          "label": "judge only; no base rate set"
+        }
+      },
+      {
+        "rejection": "R1",
+        "claim": 2,
+        "overcome": true,
+        "integrity": {
+          "judgments": 0,
+          "by_kind": {},
+          "q_by_kind": {},
+          "measured": 0,
+          "assumed": 0,
+          "refused": 0,
+          "prior_bad": 0.05,
+          "prior_bad_status": "assumed",
+          "allowance_classes": {},
+          "figure_undetermined": 0,
+          "figure_confirmed": 0,
+          "all_correct": 1.0,
+          "all_correct_point": 1.0,
+          "floor": 1.0,
+          "expected_undetected_defects": 0.0,
+          "catch_all_if_all_bad": 1.0,
+          "kinds_status": {},
+          "measured_status": "integrity NOT MEASURED: figure computed from assumed rates"
+        },
+        "persuasion": {
+          "judgments": 0,
+          "by_kind": {},
+          "measured": 0,
+          "assumed": 0,
+          "refused": 0,
+          "all_correct": 1.0,
+          "floor": 1.0,
+          "judge_only": true,
+          "base_rate": null,
+          "label": "judge only; no base rate set"
+        }
+      },
+      {
+        "rejection": "R1",
+        "claim": 3,
+        "overcome": true,
+        "integrity": {
+          "judgments": 0,
+          "by_kind": {},
+          "q_by_kind": {},
+          "measured": 0,
+          "assumed": 0,
+          "refused": 0,
+          "prior_bad": 0.05,
+          "prior_bad_status": "assumed",
+          "allowance_classes": {},
+          "figure_undetermined": 0,
+          "figure_confirmed": 0,
+          "all_correct": 1.0,
+          "all_correct_point": 1.0,
+          "floor": 1.0,
+          "expected_undetected_defects": 0.0,
+          "catch_all_if_all_bad": 1.0,
+          "kinds_status": {},
+          "measured_status": "integrity NOT MEASURED: figure computed from assumed rates"
+        },
+        "persuasion": {
+          "judgments": 0,
+          "by_kind": {},
+          "measured": 0,
+          "assumed": 0,
+          "refused": 0,
+          "all_correct": 1.0,
+          "floor": 1.0,
+          "judge_only": true,
+          "base_rate": null,
+          "label": "judge only; no base rate set"
+        }
+      },
+      {
+        "rejection": "R1",
+        "claim": 4,
+        "overcome": true,
+        "integrity": {
+          "judgments": 0,
+          "by_kind": {},
+          "q_by_kind": {},
+          "measured": 0,
+          "assumed": 0,
+          "refused": 0,
+          "prior_bad": 0.05,
+          "prior_bad_status": "assumed",
+          "allowance_classes": {},
+          "figure_undetermined": 0,
+          "figure_confirmed": 0,
+          "all_correct": 1.0,
+          "all_correct_point": 1.0,
+          "floor": 1.0,
+          "expected_undetected_defects": 0.0,
+          "catch_all_if_all_bad": 1.0,
+          "kinds_status": {},
+          "measured_status": "integrity NOT MEASURED: figure computed from assumed rates"
+        },
+        "persuasion": {
+          "judgments": 0,
+          "by_kind": {},
+          "measured": 0,
+          "assumed": 0,
+          "refused": 0,
+          "all_correct": 1.0,
+          "floor": 1.0,
+          "judge_only": true,
+          "base_rate": null,
+          "label": "judge only; no base rate set"
+        }
+      },
+      {
+        "rejection": "R1",
+        "claim": 5,
+        "overcome": true,
+        "integrity": {
+          "judgments": 0,
+          "by_kind": {},
+          "q_by_kind": {},
+          "measured": 0,
+          "assumed": 0,
+          "refused": 0,
+          "prior_bad": 0.05,
+          "prior_bad_status": "assumed",
+          "allowance_classes": {},
+          "figure_undetermined": 0,
+          "figure_confirmed": 0,
+          "all_correct": 1.0,
+          "all_correct_point": 1.0,
+          "floor": 1.0,
+          "expected_undetected_defects": 0.0,
+          "catch_all_if_all_bad": 1.0,
+          "kinds_status": {},
+          "measured_status": "integrity NOT MEASURED: figure computed from assumed rates"
+        },
+        "persuasion": {
+          "judgments": 0,
+          "by_kind": {},
+          "measured": 0,
+          "assumed": 0,
+          "refused": 0,
+          "all_correct": 1.0,
+          "floor": 1.0,
+          "judge_only": true,
+          "base_rate": null,
+          "label": "judge only; no base rate set"
+        }
+      },
+      {
+        "rejection": "R1",
+        "claim": 6,
+        "overcome": true,
+        "integrity": {
+          "judgments": 0,
+          "by_kind": {},
+          "q_by_kind": {},
+          "measured": 0,
+          "assumed": 0,
+          "refused": 0,
+          "prior_bad": 0.05,
+          "prior_bad_status": "assumed",
+          "allowance_classes": {},
+          "figure_undetermined": 0,
+          "figure_confirmed": 0,
+          "all_correct": 1.0,
+          "all_correct_point": 1.0,
+          "floor": 1.0,
+          "expected_undetected_defects": 0.0,
+          "catch_all_if_all_bad": 1.0,
+          "kinds_status": {},
+          "measured_status": "integrity NOT MEASURED: figure computed from assumed rates"
+        },
+        "persuasion": {
+          "judgments": 0,
+          "by_kind": {},
+          "measured": 0,
+          "assumed": 0,
+          "refused": 0,
+          "all_correct": 1.0,
+          "floor": 1.0,
+          "judge_only": true,
+          "base_rate": null,
+          "label": "judge only; no base rate set"
+        }
+      },
+      {
+        "rejection": "R1",
+        "claim": 7,
+        "overcome": true,
+        "integrity": {
+          "judgments": 0,
+          "by_kind": {},
+          "q_by_kind": {},
+          "measured": 0,
+          "assumed": 0,
+          "refused": 0,
+          "prior_bad": 0.05,
+          "prior_bad_status": "assumed",
+          "allowance_classes": {},
+          "figure_undetermined": 0,
+          "figure_confirmed": 0,
+          "all_correct": 1.0,
+          "all_correct_point": 1.0,
+          "floor": 1.0,
+          "expected_undetected_defects": 0.0,
+          "catch_all_if_all_bad": 1.0,
+          "kinds_status": {},
+          "measured_status": "integrity NOT MEASURED: figure computed from assumed rates"
+        },
+        "persuasion": {
+          "judgments": 0,
+          "by_kind": {},
+          "measured": 0,
+          "assumed": 0,
+          "refused": 0,
+          "all_correct": 1.0,
+          "floor": 1.0,
+          "judge_only": true,
+          "base_rate": null,
+          "label": "judge only; no base rate set"
+        }
+      },
+      {
+        "rejection": "R1",
+        "claim": 8,
+        "overcome": true,
+        "integrity": {
+          "judgments": 0,
+          "by_kind": {},
+          "q_by_kind": {},
+          "measured": 0,
+          "assumed": 0,
+          "refused": 0,
+          "prior_bad": 0.05,
+          "prior_bad_status": "assumed",
+          "allowance_classes": {},
+          "figure_undetermined": 0,
+          "figure_confirmed": 0,
+          "all_correct": 1.0,
+          "all_correct_point": 1.0,
+          "floor": 1.0,
+          "expected_undetected_defects": 0.0,
+          "catch_all_if_all_bad": 1.0,
+          "kinds_status": {},
+          "measured_status": "integrity NOT MEASURED: figure computed from assumed rates"
+        },
+        "persuasion": {
+          "judgments": 0,
+          "by_kind": {},
+          "measured": 0,
+          "assumed": 0,
+          "refused": 0,
+          "all_correct": 1.0,
+          "floor": 1.0,
+          "judge_only": true,
+          "base_rate": null,
+          "label": "judge only; no base rate set"
+        }
+      },
+      {
+        "rejection": "R1",
+        "claim": 9,
+        "overcome": true,
+        "integrity": {
+          "judgments": 0,
+          "by_kind": {},
+          "q_by_kind": {},
+          "measured": 0,
+          "assumed": 0,
+          "refused": 0,
+          "prior_bad": 0.05,
+          "prior_bad_status": "assumed",
+          "allowance_classes": {},
+          "figure_undetermined": 0,
+          "figure_confirmed": 0,
+          "all_correct": 1.0,
+          "all_correct_point": 1.0,
+          "floor": 1.0,
+          "expected_undetected_defects": 0.0,
+          "catch_all_if_all_bad": 1.0,
+          "kinds_status": {},
+          "measured_status": "integrity NOT MEASURED: figure computed from assumed rates"
+        },
+        "persuasion": {
+          "judgments": 0,
+          "by_kind": {},
+          "measured": 0,
+          "assumed": 0,
+          "refused": 0,
+          "all_correct": 1.0,
+          "floor": 1.0,
+          "judge_only": true,
+          "base_rate": null,
+          "label": "judge only; no base rate set"
+        }
+      },
+      {
+        "rejection": "R1",
+        "claim": 10,
+        "overcome": true,
+        "integrity": {
+          "judgments": 0,
+          "by_kind": {},
+          "q_by_kind": {},
+          "measured": 0,
+          "assumed": 0,
+          "refused": 0,
+          "prior_bad": 0.05,
+          "prior_bad_status": "assumed",
+          "allowance_classes": {},
+          "figure_undetermined": 0,
+          "figure_confirmed": 0,
+          "all_correct": 1.0,
+          "all_correct_point": 1.0,
+          "floor": 1.0,
+          "expected_undetected_defects": 0.0,
+          "catch_all_if_all_bad": 1.0,
+          "kinds_status": {},
+          "measured_status": "integrity NOT MEASURED: figure computed from assumed rates"
+        },
+        "persuasion": {
+          "judgments": 0,
+          "by_kind": {},
+          "measured": 0,
+          "assumed": 0,
+          "refused": 0,
+          "all_correct": 1.0,
+          "floor": 1.0,
+          "judge_only": true,
+          "base_rate": null,
+          "label": "judge only; no base rate set"
+        }
+      },
+      {
+        "rejection": "R1",
+        "claim": 11,
+        "overcome": true,
+        "integrity": {
+          "judgments": 0,
+          "by_kind": {},
+          "q_by_kind": {},
+          "measured": 0,
+          "assumed": 0,
+          "refused": 0,
+          "prior_bad": 0.05,
+          "prior_bad_status": "assumed",
+          "allowance_classes": {},
+          "figure_undetermined": 0,
+          "figure_confirmed": 0,
+          "all_correct": 1.0,
+          "all_correct_point": 1.0,
+          "floor": 1.0,
+          "expected_undetected_defects": 0.0,
+          "catch_all_if_all_bad": 1.0,
+          "kinds_status": {},
+          "measured_status": "integrity NOT MEASURED: figure computed from assumed rates"
+        },
+        "persuasion": {
+          "judgments": 0,
+          "by_kind": {},
+          "measured": 0,
+          "assumed": 0,
+          "refused": 0,
+          "all_correct": 1.0,
+          "floor": 1.0,
+          "judge_only": true,
+          "base_rate": null,
+          "label": "judge only; no base rate set"
+        }
+      },
+      {
+        "rejection": "R1",
+        "claim": 12,
+        "overcome": true,
+        "integrity": {
+          "judgments": 0,
+          "by_kind": {},
+          "q_by_kind": {},
+          "measured": 0,
+          "assumed": 0,
+          "refused": 0,
+          "prior_bad": 0.05,
+          "prior_bad_status": "assumed",
+          "allowance_classes": {},
+          "figure_undetermined": 0,
+          "figure_confirmed": 0,
+          "all_correct": 1.0,
+          "all_correct_point": 1.0,
+          "floor": 1.0,
+          "expected_undetected_defects": 0.0,
+          "catch_all_if_all_bad": 1.0,
+          "kinds_status": {},
+          "measured_status": "integrity NOT MEASURED: figure computed from assumed rates"
+        },
+        "persuasion": {
+          "judgments": 0,
+          "by_kind": {},
+          "measured": 0,
+          "assumed": 0,
+          "refused": 0,
+          "all_correct": 1.0,
+          "floor": 1.0,
+          "judge_only": true,
+          "base_rate": null,
+          "label": "judge only; no base rate set"
+        }
+      },
+      {
+        "rejection": "R1",
+        "claim": 13,
+        "overcome": true,
+        "integrity": {
+          "judgments": 0,
+          "by_kind": {},
+          "q_by_kind": {},
+          "measured": 0,
+          "assumed": 0,
+          "refused": 0,
+          "prior_bad": 0.05,
+          "prior_bad_status": "assumed",
+          "allowance_classes": {},
+          "figure_undetermined": 0,
+          "figure_confirmed": 0,
+          "all_correct": 1.0,
+          "all_correct_point": 1.0,
+          "floor": 1.0,
+          "expected_undetected_defects": 0.0,
+          "catch_all_if_all_bad": 1.0,
+          "kinds_status": {},
+          "measured_status": "integrity NOT MEASURED: figure computed from assumed rates"
+        },
+        "persuasion": {
+          "judgments": 0,
+          "by_kind": {},
+          "measured": 0,
+          "assumed": 0,
+          "refused": 0,
+          "all_correct": 1.0,
+          "floor": 1.0,
+          "judge_only": true,
+          "base_rate": null,
+          "label": "judge only; no base rate set"
+        }
+      },
+      {
+        "rejection": "R1",
+        "claim": 14,
+        "overcome": true,
+        "integrity": {
+          "judgments": 0,
+          "by_kind": {},
+          "q_by_kind": {},
+          "measured": 0,
+          "assumed": 0,
+          "refused": 0,
+          "prior_bad": 0.05,
+          "prior_bad_status": "assumed",
+          "allowance_classes": {},
+          "figure_undetermined": 0,
+          "figure_confirmed": 0,
+          "all_correct": 1.0,
+          "all_correct_point": 1.0,
+          "floor": 1.0,
+          "expected_undetected_defects": 0.0,
+          "catch_all_if_all_bad": 1.0,
+          "kinds_status": {},
+          "measured_status": "integrity NOT MEASURED: figure computed from assumed rates"
+        },
+        "persuasion": {
+          "judgments": 0,
+          "by_kind": {},
+          "measured": 0,
+          "assumed": 0,
+          "refused": 0,
+          "all_correct": 1.0,
+          "floor": 1.0,
+          "judge_only": true,
+          "base_rate": null,
+          "label": "judge only; no base rate set"
+        }
+      },
+      {
+        "rejection": "R1",
+        "claim": 15,
+        "overcome": true,
+        "integrity": {
+          "judgments": 0,
+          "by_kind": {},
+          "q_by_kind": {},
+          "measured": 0,
+          "assumed": 0,
+          "refused": 0,
+          "prior_bad": 0.05,
+          "prior_bad_status": "assumed",
+          "allowance_classes": {},
+          "figure_undetermined": 0,
+          "figure_confirmed": 0,
+          "all_correct": 1.0,
+          "all_correct_point": 1.0,
+          "floor": 1.0,
+          "expected_undetected_defects": 0.0,
+          "catch_all_if_all_bad": 1.0,
+          "kinds_status": {},
+          "measured_status": "integrity NOT MEASURED: figure computed from assumed rates"
+        },
+        "persuasion": {
+          "judgments": 0,
+          "by_kind": {},
+          "measured": 0,
+          "assumed": 0,
+          "refused": 0,
+          "all_correct": 1.0,
+          "floor": 1.0,
+          "judge_only": true,
+          "base_rate": null,
+          "label": "judge only; no base rate set"
+        }
+      },
+      {
+        "rejection": "R1",
+        "claim": 16,
+        "overcome": true,
+        "integrity": {
+          "judgments": 0,
+          "by_kind": {},
+          "q_by_kind": {},
+          "measured": 0,
+          "assumed": 0,
+          "refused": 0,
+          "prior_bad": 0.05,
+          "prior_bad_status": "assumed",
+          "allowance_classes": {},
+          "figure_undetermined": 0,
+          "figure_confirmed": 0,
+          "all_correct": 1.0,
+          "all_correct_point": 1.0,
+          "floor": 1.0,
+          "expected_undetected_defects": 0.0,
+          "catch_all_if_all_bad": 1.0,
+          "kinds_status": {},
+          "measured_status": "integrity NOT MEASURED: figure computed from assumed rates"
+        },
+        "persuasion": {
+          "judgments": 0,
+          "by_kind": {},
+          "measured": 0,
+          "assumed": 0,
+          "refused": 0,
+          "all_correct": 1.0,
+          "floor": 1.0,
+          "judge_only": true,
+          "base_rate": null,
+          "label": "judge only; no base rate set"
+        }
+      },
+      {
+        "rejection": "R1",
+        "claim": 17,
+        "overcome": true,
+        "integrity": {
+          "judgments": 0,
+          "by_kind": {},
+          "q_by_kind": {},
+          "measured": 0,
+          "assumed": 0,
+          "refused": 0,
+          "prior_bad": 0.05,
+          "prior_bad_status": "assumed",
+          "allowance_classes": {},
+          "figure_undetermined": 0,
+          "figure_confirmed": 0,
+          "all_correct": 1.0,
+          "all_correct_point": 1.0,
+          "floor": 1.0,
+          "expected_undetected_defects": 0.0,
+          "catch_all_if_all_bad": 1.0,
+          "kinds_status": {},
+          "measured_status": "integrity NOT MEASURED: figure computed from assumed rates"
+        },
+        "persuasion": {
+          "judgments": 0,
+          "by_kind": {},
+          "measured": 0,
+          "assumed": 0,
+          "refused": 0,
+          "all_correct": 1.0,
+          "floor": 1.0,
+          "judge_only": true,
+          "base_rate": null,
+          "label": "judge only; no base rate set"
+        }
+      },
+      {
+        "rejection": "R1",
+        "claim": 18,
+        "overcome": true,
+        "integrity": {
+          "judgments": 0,
+          "by_kind": {},
+          "q_by_kind": {},
+          "measured": 0,
+          "assumed": 0,
+          "refused": 0,
+          "prior_bad": 0.05,
+          "prior_bad_status": "assumed",
+          "allowance_classes": {},
+          "figure_undetermined": 0,
+          "figure_confirmed": 0,
+          "all_correct": 1.0,
+          "all_correct_point": 1.0,
+          "floor": 1.0,
+          "expected_undetected_defects": 0.0,
+          "catch_all_if_all_bad": 1.0,
+          "kinds_status": {},
+          "measured_status": "integrity NOT MEASURED: figure computed from assumed rates"
+        },
+        "persuasion": {
+          "judgments": 0,
+          "by_kind": {},
+          "measured": 0,
+          "assumed": 0,
+          "refused": 0,
+          "all_correct": 1.0,
+          "floor": 1.0,
+          "judge_only": true,
+          "base_rate": null,
+          "label": "judge only; no base rate set"
+        }
+      },
+      {
+        "rejection": "R1",
+        "claim": 19,
+        "overcome": true,
+        "integrity": {
+          "judgments": 0,
+          "by_kind": {},
+          "q_by_kind": {},
+          "measured": 0,
+          "assumed": 0,
+          "refused": 0,
+          "prior_bad": 0.05,
+          "prior_bad_status": "assumed",
+          "allowance_classes": {},
+          "figure_undetermined": 0,
+          "figure_confirmed": 0,
+          "all_correct": 1.0,
+          "all_correct_point": 1.0,
+          "floor": 1.0,
+          "expected_undetected_defects": 0.0,
+          "catch_all_if_all_bad": 1.0,
+          "kinds_status": {},
+          "measured_status": "integrity NOT MEASURED: figure computed from assumed rates"
+        },
+        "persuasion": {
+          "judgments": 0,
+          "by_kind": {},
+          "measured": 0,
+          "assumed": 0,
+          "refused": 0,
+          "all_correct": 1.0,
+          "floor": 1.0,
+          "judge_only": true,
+          "base_rate": null,
+          "label": "judge only; no base rate set"
+        }
+      },
+      {
+        "rejection": "X1",
+        "claim": 10,
+        "overcome": true,
+        "integrity": {
+          "judgments": 0,
+          "by_kind": {},
+          "q_by_kind": {},
+          "measured": 0,
+          "assumed": 0,
+          "refused": 0,
+          "prior_bad": 0.05,
+          "prior_bad_status": "assumed",
+          "allowance_classes": {},
+          "figure_undetermined": 0,
+          "figure_confirmed": 0,
+          "all_correct": 1.0,
+          "all_correct_point": 1.0,
+          "floor": 1.0,
+          "expected_undetected_defects": 0.0,
+          "catch_all_if_all_bad": 1.0,
+          "kinds_status": {},
+          "measured_status": "integrity NOT MEASURED: figure computed from assumed rates"
+        },
+        "persuasion": {
+          "judgments": 0,
+          "by_kind": {},
+          "measured": 0,
+          "assumed": 0,
+          "refused": 0,
+          "all_correct": 1.0,
+          "floor": 1.0,
+          "judge_only": true,
+          "base_rate": null,
+          "label": "judge only; no base rate set"
+        }
+      },
+      {
+        "rejection": "X2",
+        "claim": 20,
+        "overcome": true,
+        "integrity": {
+          "judgments": 0,
+          "by_kind": {},
+          "q_by_kind": {},
+          "measured": 0,
+          "assumed": 0,
+          "refused": 0,
+          "prior_bad": 0.05,
+          "prior_bad_status": "assumed",
+          "allowance_classes": {},
+          "figure_undetermined": 0,
+          "figure_confirmed": 0,
+          "all_correct": 1.0,
+          "all_correct_point": 1.0,
+          "floor": 1.0,
+          "expected_undetected_defects": 0.0,
+          "catch_all_if_all_bad": 1.0,
+          "kinds_status": {},
+          "measured_status": "integrity NOT MEASURED: figure computed from assumed rates"
+        },
+        "persuasion": {
+          "judgments": 0,
+          "by_kind": {},
+          "measured": 0,
+          "assumed": 0,
+          "refused": 0,
+          "all_correct": 1.0,
+          "floor": 1.0,
+          "judge_only": true,
+          "base_rate": null,
+          "label": "judge only; no base rate set"
+        }
+      }
+    ],
+    "exact_checks": {
+      "exact": 5,
+      "allowance_classes": {},
+      "what": "exact (q = 0): verbatim quotation at a resolved pinpoint after normalization only, claim wording, authority words in a pinned copy; every other match is counted in its allowance class"
+    },
+    "errors": {
+      "integrity": 4,
+      "persuasion": 3
+    },
+    "refusals": [
+      {
+        "code": "not-judged",
+        "kind": "guard",
+        "figure": "integrity",
+        "severity": "error",
+        "message": "no judge answered the 'guard' question (R1 authority)",
+        "false_reject": 0.05,
+        "basis": "assumed"
+      },
+      {
+        "code": "not-judged",
+        "kind": "supports",
+        "figure": "integrity",
+        "severity": "error",
+        "message": "no judge answered the 'supports' question (R1 authority)",
+        "false_reject": 0.05,
+        "basis": "assumed"
+      },
+      {
+        "code": "not-judged",
+        "kind": "relevant",
+        "figure": "persuasion",
+        "severity": "error",
+        "message": "no judge answered the 'relevant' question (R1 relevance)",
+        "false_reject": 0.05,
+        "basis": "assumed"
+      },
+      {
+        "code": "not-judged",
+        "kind": "sufficient",
+        "figure": "persuasion",
+        "severity": "error",
+        "message": "no judge answered the 'sufficient' question (R1 claims-patentably-distinct)",
+        "false_reject": 0.05,
+        "basis": "assumed"
+      },
+      {
+        "code": "not-judged",
+        "kind": "sufficient",
+        "figure": "persuasion",
+        "severity": "error",
+        "message": "no judge answered the 'sufficient' question (X1 objection-cured-by-amendment)",
+        "false_reject": 0.05,
+        "basis": "assumed"
+      }
+    ],
+    "figure_readings": {
+      "visual_readings": 0,
+      "shown": 0,
+      "not_shown": 0,
+      "undetermined": 0,
+      "beyond_drawing": 0,
+      "confirmed": 0,
+      "undetermined_list": [],
+      "inventory_lookups": 0,
+      "review_notice": false
+    },
+    "lookups": {
+      "record": false,
+      "bound": 3,
+      "off": true,
+      "used": 0,
+      "refused": 0,
+      "judgments_with_lookups": 0
+    },
+    "answers": {
+      "substance": 2,
+      "derivative": 0,
+      "request": 1,
+      "bare": 0,
+      "left": 0,
+      "bare_items": []
+    },
+    "output": {
+      "checked": true,
+      "errors": 0,
+      "codes": []
+    },
+    "gate": {
+      "compared": "integrity P(no bad item | all accepted)",
+      "threshold": 0.99,
+      "all_correct": 1.0,
+      "floor": 1.0,
+      "expected_undetected_defects": 0.0,
+      "status": "integrity NOT MEASURED: figure computed from assumed rates",
+      "require_measured": false
+    },
+    "stages": [
+      {
+        "stage": "reading the office action into the record",
+        "by": "{\"claims.text\": \"code: record/app/claims.md as captured\", \"claims.depends_on\": \"code: patents.parse.depends_on\", \"claims.elements\": \"code: verbatim slices cut where the reading's mappings cut them; leftover claim words cut by code\", \"claims.status\": \"pipeline inventory (oa_parse.py (corrected by reading the action), code over the action and PTOL-326 OCR), 03-b/matter/OUT/inventory.json + Opus sub-session, not confirmed by a person (action.reading.json)\", \"rejections.ground/statute/claims/references\": \"pipeline inventory (oa_parse.py (corrected by reading the action), code over the action and PTOL-326 OCR), 03-b/matter/OUT/inventory.json + Opus sub-session, not confirmed by a person (action.reading.json)\", \"rejections.statement\": \"Opus sub-session, not confirmed by a person (action.reading.json)\", \"rejections.mappings.element/reference/examiner_words\": \"Opus sub-session, not confirmed by a person (action.reading.json)\", \"rejections.mappings.where/feature/features/unmapped_part/acknowledged_missing\": \"Opus sub-session, not confirmed by a person (action.reading.json)\", \"rejections.mappings (no element table)\": \"Opus sub-session, not confirmed by a person (action.reading.json)\", \"rejections.rationale/builds_on/by_reference/items/acknowledged\": \"Opus sub-session, not confirmed by a person (action.reading.json)\", \"final/interpretations/prior_rounds/not_expressible\": \"Opus sub-session, not confirmed by a person (action.reading.json)\", \"oa_page\": \"code (patents.load) over the pipeline's text captures (OCR of the action's PDF, oa-pages.txt)\", \"references.passages/spec.passages\": \"code (patents.load) over the pipeline's text captures (reference text as cached; OCR for some captures)\", \"record\": \"code (patents.load) over the pipeline's text captures: wrapper document list, dates and codes from file names or the capture's index; text only from a PDF's own text layer (nothing OCR'd)\"}",
+        "measured": null,
+        "assumed_error_rate": null,
+        "note": "unmeasured; not in the estimate",
+        "in_estimate": false
+      }
+    ]
+  },
+  "rules": [
+    {
+      "rule": "double-patenting",
+      "form": "quote",
+      "authority": "MPEP 804, subsection II.B",
+      "checked_by": "model",
+      "verified": {
+        "checked_by": "model",
+        "by": "lane RULES (model), re-matched by lane APPLY",
+        "date": "2026-12-08",
+        "how": "cache MPEP 804 (II.B); live",
+        "revision": "R-07.2022",
+        "text_sha256": "84852466b5676729f4544c1888780591a983eac9143933028fd2e1ed3c3073a1"
+      }
+    }
+  ],
+  "rules_note": "rule sentences were checked against their authority by a model, not a person (lane RULES, 8 December 2026); accepted for now under the same accepted-risk decision as the judge; the rules were checked by a model, not a person",
+  "objection_bases": [],
+  "filed": [],
+  "authorities": [
+    {
+      "cite": "MPEP 804, subsection II.B",
+      "proposition": "A nonstatutory double patenting rejection under the obviousness analysis is to state the differences between the conflicting claims and the reasons a skilled person would find the application claim an obvious variation of the patent claim",
+      "quote": "Any nonstatutory double patenting rejection made under the obviousness analysis should make clear: (A) The differences between the inventions defined by the conflicting claims — a claim in the patent compared to a claim in the application; and (B) The reasons why a person of ordinary skill in the art would conclude that the invention defined in the claim at issue would have been an obvious variation of the invention defined in a claim in the patent",
+      "status": "found",
+      "found_in": "pinned extract auth-mpep-804-obviousness-dp.txt (MPEP 804 [R-07.2022])"
+    }
+  ],
+  "pack": {
+    "id": "us-patent-prosecution",
+    "version": "0.3.5",
+    "sha256": "ef0fe9b23a9bcab5ac5775e8aa341543f6ad3012b44414d1663aa068d1004b45",
+    "moves_dropped_at_load": [
+      "102: interview",
+      "103: interview",
+      "103-official-notice: interview",
+      "112b: interview",
+      "101: interview",
+      "final: interview",
+      "any: interview"
+    ]
+  },
+  "office_action_parse_confirmed_by": null,
+  "standing": [
+    {
+      "rejection": "R1",
+      "claim": 1,
+      "overcome": true,
+      "by": "claims-patentably-distinct",
+      "rests_on": []
+    },
+    {
+      "rejection": "R1",
+      "claim": 2,
+      "overcome": true,
+      "by": "claims-patentably-distinct",
+      "rests_on": []
+    },
+    {
+      "rejection": "R1",
+      "claim": 3,
+      "overcome": true,
+      "by": "claims-patentably-distinct",
+      "rests_on": []
+    },
+    {
+      "rejection": "R1",
+      "claim": 4,
+      "overcome": true,
+      "by": "claims-patentably-distinct",
+      "rests_on": []
+    },
+    {
+      "rejection": "R1",
+      "claim": 5,
+      "overcome": true,
+      "by": "claims-patentably-distinct",
+      "rests_on": []
+    },
+    {
+      "rejection": "R1",
+      "claim": 6,
+      "overcome": true,
+      "by": "claims-patentably-distinct",
+      "rests_on": []
+    },
+    {
+      "rejection": "R1",
+      "claim": 7,
+      "overcome": true,
+      "by": "claims-patentably-distinct",
+      "rests_on": []
+    },
+    {
+      "rejection": "R1",
+      "claim": 8,
+      "overcome": true,
+      "by": "claims-patentably-distinct",
+      "rests_on": []
+    },
+    {
+      "rejection": "R1",
+      "claim": 9,
+      "overcome": true,
+      "by": "claims-patentably-distinct",
+      "rests_on": []
+    },
+    {
+      "rejection": "R1",
+      "claim": 10,
+      "overcome": true,
+      "by": "claims-patentably-distinct",
+      "rests_on": []
+    },
+    {
+      "rejection": "R1",
+      "claim": 11,
+      "overcome": true,
+      "by": "claims-patentably-distinct",
+      "rests_on": []
+    },
+    {
+      "rejection": "R1",
+      "claim": 12,
+      "overcome": true,
+      "by": "claims-patentably-distinct",
+      "rests_on": []
+    },
+    {
+      "rejection": "R1",
+      "claim": 13,
+      "overcome": true,
+      "by": "claims-patentably-distinct",
+      "rests_on": []
+    },
+    {
+      "rejection": "R1",
+      "claim": 14,
+      "overcome": true,
+      "by": "claims-patentably-distinct",
+      "rests_on": []
+    },
+    {
+      "rejection": "R1",
+      "claim": 15,
+      "overcome": true,
+      "by": "claims-patentably-distinct",
+      "rests_on": []
+    },
+    {
+      "rejection": "R1",
+      "claim": 16,
+      "overcome": true,
+      "by": "claims-patentably-distinct",
+      "rests_on": []
+    },
+    {
+      "rejection": "R1",
+      "claim": 17,
+      "overcome": true,
+      "by": "claims-patentably-distinct",
+      "rests_on": []
+    },
+    {
+      "rejection": "R1",
+      "claim": 18,
+      "overcome": true,
+      "by": "claims-patentably-distinct",
+      "rests_on": []
+    },
+    {
+      "rejection": "R1",
+      "claim": 19,
+      "overcome": true,
+      "by": "claims-patentably-distinct",
+      "rests_on": []
+    },
+    {
+      "rejection": "X1",
+      "claim": 10,
+      "overcome": true,
+      "by": "objection-cured-by-amendment (obj-1)",
+      "rests_on": []
+    },
+    {
+      "rejection": "X2",
+      "claim": 20,
+      "overcome": true,
+      "by": "acknowledged-allowable (obj-2)",
+      "rests_on": []
+    }
+  ],
+  "issues": [
+    {
+      "code": "author-note",
+      "severity": "info",
+      "figure": "persuasion",
+      "rejection": null,
+      "message": "claims-patentably-distinct: for the author to weigh (not a test): Would distinguishing the claims create an admission that matters elsewhere?"
+    },
+    {
+      "code": "author-note",
+      "severity": "info",
+      "figure": "persuasion",
+      "rejection": null,
+      "message": "objection-cured-by-amendment: for the author to weigh (not a test): Should the objection be held in abeyance until allowable subject matter is indicated?"
+    },
+    {
+      "code": "no-judge",
+      "severity": "error",
+      "figure": "integrity",
+      "rejection": null,
+      "message": "no judge is installed, so no passage was read against its statement and no argument was tested"
+    },
+    {
+      "code": "action-parse-unconfirmed",
+      "severity": "error",
+      "figure": "integrity",
+      "rejection": null,
+      "message": "nobody has confirmed that the office action was read into rejections and mappings correctly"
+    },
+    {
+      "code": "rules-checked-by-model",
+      "severity": "info",
+      "figure": "integrity",
+      "rejection": null,
+      "message": "rule sentences were checked against their authority by a model, not a person (lane RULES, 8 December 2026); accepted for now under the same accepted-risk decision as the judge"
+    },
+    {
+      "code": "not-judged",
+      "severity": "error",
+      "figure": "persuasion",
+      "rejection": null,
+      "message": "no judge answered the 'relevant' question (R1 relevance)",
+      "judge_kind": "relevant",
+      "rests_on": []
+    },
+    {
+      "code": "not-judged",
+      "severity": "error",
+      "figure": "integrity",
+      "rejection": null,
+      "message": "no judge answered the 'guard' question (R1 authority)",
+      "judge_kind": "guard",
+      "rests_on": []
+    },
+    {
+      "code": "not-judged",
+      "severity": "error",
+      "figure": "integrity",
+      "rejection": null,
+      "message": "no judge answered the 'supports' question (R1 authority)",
+      "judge_kind": "supports",
+      "rests_on": []
+    },
+    {
+      "code": "not-judged",
+      "severity": "error",
+      "figure": "persuasion",
+      "rejection": null,
+      "message": "no judge answered the 'sufficient' question (R1 claims-patentably-distinct)",
+      "judge_kind": "sufficient",
+      "rests_on": []
+    },
+    {
+      "code": "not-judged",
+      "severity": "error",
+      "figure": "persuasion",
+      "rejection": null,
+      "message": "no judge answered the 'sufficient' question (X1 objection-cured-by-amendment)",
+      "judge_kind": "sufficient",
+      "rests_on": []
+    }
+  ],
+  "errors_by_figure": {
+    "integrity": 4,
+    "persuasion": 3
+  },
+  "gate": {
+    "compared": "integrity P(no bad item | all accepted)",
+    "threshold": 0.99,
+    "all_correct": 1.0,
+    "floor": 1.0,
+    "expected_undetected_defects": 0.0,
+    "status": "integrity NOT MEASURED: figure computed from assumed rates",
+    "require_measured": false,
+    "persuasion_mode": "advice",
+    "rule": "compiles = no structural error + no integrity refusal + integrity estimate >= threshold"
+  },
+  "scores": {
+    "gate": "failed",
+    "persuasiveness": {
+      "score": 1.0,
+      "weakest_rejection": "R1",
+      "weakest_status": "answered-and-carrying",
+      "label": "judge only, per rejection; unmeasured (assumed rates); not combined with any base rate",
+      "counts": {
+        "answered-and-carrying": 3,
+        "answered-doubtful": 0,
+        "unanswered": 0,
+        "held in abeyance": 0,
+        "no live claims": 0
+      },
+      "by_rejection": [
+        {
+          "rejection": "R1",
+          "ground": "double patenting",
+          "status": "answered-and-carrying",
+          "estimate": 1.0,
+          "line": [
+            "claims-patentably-distinct"
+          ],
+          "persuasion_judgments": 0,
+          "refused": [],
+          "unbacked_inferences": 0
+        },
+        {
+          "rejection": "X1",
+          "ground": "objection",
+          "status": "answered-and-carrying",
+          "estimate": 1.0,
+          "line": [
+            "objection-cured-by-amendment (obj-1)"
+          ],
+          "persuasion_judgments": 0,
+          "refused": [],
+          "unbacked_inferences": 0
+        },
+        {
+          "rejection": "X2",
+          "ground": "objection",
+          "status": "answered-and-carrying",
+          "estimate": 1.0,
+          "line": [
+            "acknowledged-allowable (obj-2)"
+          ],
+          "persuasion_judgments": 0,
+          "refused": [],
+          "unbacked_inferences": 0
+        }
+      ],
+      "rests_on": "0 persuasion judgments (0 refused, scored as advice)",
+      "all_correct_product_diagnostic": 1.0,
+      "floor": 1.0,
+      "truth_label": "the examiner's next action",
+      "estimate": true,
+      "measured": false,
+      "prior": null,
+      "combined": null,
+      "per_claim": [
+        {
+          "rejection": "R1",
+          "claim": 1,
+          "score": 1.0
+        },
+        {
+          "rejection": "R1",
+          "claim": 2,
+          "score": 1.0
+        },
+        {
+          "rejection": "R1",
+          "claim": 3,
+          "score": 1.0
+        },
+        {
+          "rejection": "R1",
+          "claim": 4,
+          "score": 1.0
+        },
+        {
+          "rejection": "R1",
+          "claim": 5,
+          "score": 1.0
+        },
+        {
+          "rejection": "R1",
+          "claim": 6,
+          "score": 1.0
+        },
+        {
+          "rejection": "R1",
+          "claim": 7,
+          "score": 1.0
+        },
+        {
+          "rejection": "R1",
+          "claim": 8,
+          "score": 1.0
+        },
+        {
+          "rejection": "R1",
+          "claim": 9,
+          "score": 1.0
+        },
+        {
+          "rejection": "R1",
+          "claim": 10,
+          "score": 1.0
+        },
+        {
+          "rejection": "R1",
+          "claim": 11,
+          "score": 1.0
+        },
+        {
+          "rejection": "R1",
+          "claim": 12,
+          "score": 1.0
+        },
+        {
+          "rejection": "R1",
+          "claim": 13,
+          "score": 1.0
+        },
+        {
+          "rejection": "R1",
+          "claim": 14,
+          "score": 1.0
+        },
+        {
+          "rejection": "R1",
+          "claim": 15,
+          "score": 1.0
+        },
+        {
+          "rejection": "R1",
+          "claim": 16,
+          "score": 1.0
+        },
+        {
+          "rejection": "R1",
+          "claim": 17,
+          "score": 1.0
+        },
+        {
+          "rejection": "R1",
+          "claim": 18,
+          "score": 1.0
+        },
+        {
+          "rejection": "R1",
+          "claim": 19,
+          "score": 1.0
+        },
+        {
+          "rejection": "X1",
+          "claim": 10,
+          "score": 1.0
+        },
+        {
+          "rejection": "X2",
+          "claim": 20,
+          "score": 1.0
+        }
+      ]
+    },
+    "robustness": {
+      "score": null,
+      "status": "not estimated (deferred)",
+      "note": "deferred by the operator, 8 Dec 2026: another major undertaking"
+    },
+    "assertiveness": {
+      "score": null,
+      "status": "not estimated (deferred)",
+      "note": "deferred by the operator, 8 Dec 2026: another major undertaking"
+    }
+  },
+  "composition": {
+    "response": {
+      "facts_quoted_only": 0,
+      "facts_paraphrased": 1,
+      "own_document_paraphrases": 0,
+      "absences": 3,
+      "claim_recitations": 3,
+      "figure_readings": 0,
+      "authorities": 1,
+      "filed": 0,
+      "examiner_statements": 0,
+      "unsourced_assertions": 0,
+      "arguments": 3,
+      "arguments_by_scheme": {
+        "acknowledged-allowable": 1,
+        "claims-patentably-distinct": 1,
+        "objection-cured-by-amendment": 1
+      },
+      "inferences": 0,
+      "inferences_backed": 0,
+      "inferences_unbacked": 0,
+      "inferences_implicit": 0
+    },
+    "rejections": {
+      "R1": {
+        "facts_quoted_only": 0,
+        "facts_paraphrased": 1,
+        "own_document_paraphrases": 0,
+        "absences": 3,
+        "claim_recitations": 3,
+        "figure_readings": 0,
+        "authorities": 1,
+        "filed": 0,
+        "examiner_statements": 0,
+        "unsourced_assertions": 0,
+        "arguments": 1,
+        "arguments_by_scheme": {
+          "claims-patentably-distinct": 1
+        },
+        "inferences": 0,
+        "inferences_backed": 0,
+        "inferences_unbacked": 0,
+        "inferences_implicit": 0
+      },
+      "X1": {
+        "facts_quoted_only": 0,
+        "facts_paraphrased": 0,
+        "own_document_paraphrases": 0,
+        "absences": 0,
+        "claim_recitations": 0,
+        "figure_readings": 0,
+        "authorities": 0,
+        "filed": 0,
+        "examiner_statements": 0,
+        "unsourced_assertions": 0,
+        "arguments": 1,
+        "arguments_by_scheme": {
+          "objection-cured-by-amendment": 1
+        },
+        "inferences": 0,
+        "inferences_backed": 0,
+        "inferences_unbacked": 0,
+        "inferences_implicit": 0
+      },
+      "X2": {
+        "facts_quoted_only": 0,
+        "facts_paraphrased": 0,
+        "own_document_paraphrases": 0,
+        "absences": 0,
+        "claim_recitations": 0,
+        "figure_readings": 0,
+        "authorities": 0,
+        "filed": 0,
+        "examiner_statements": 0,
+        "unsourced_assertions": 0,
+        "arguments": 1,
+        "arguments_by_scheme": {
+          "acknowledged-allowable": 1
+        },
+        "inferences": 0,
+        "inferences_backed": 0,
+        "inferences_unbacked": 0,
+        "inferences_implicit": 0
+      }
+    }
+  },
+  "inferences": [],
+  "persuasion_by_rejection": {
+    "label": "judge only, per rejection; unmeasured (assumed rates); not combined with any base rate",
+    "truth_label": "the examiner's next action",
+    "rejections": [
+      {
+        "rejection": "R1",
+        "ground": "double patenting",
+        "status": "answered-and-carrying",
+        "estimate": 1.0,
+        "line": [
+          "claims-patentably-distinct"
+        ],
+        "persuasion_judgments": 0,
+        "refused": [],
+        "unbacked_inferences": 0
+      },
+      {
+        "rejection": "X1",
+        "ground": "objection",
+        "status": "answered-and-carrying",
+        "estimate": 1.0,
+        "line": [
+          "objection-cured-by-amendment (obj-1)"
+        ],
+        "persuasion_judgments": 0,
+        "refused": [],
+        "unbacked_inferences": 0
+      },
+      {
+        "rejection": "X2",
+        "ground": "objection",
+        "status": "answered-and-carrying",
+        "estimate": 1.0,
+        "line": [
+          "acknowledged-allowable (obj-2)"
+        ],
+        "persuasion_judgments": 0,
+        "refused": [],
+        "unbacked_inferences": 0
+      }
+    ],
+    "counts": {
+      "answered-and-carrying": [
+        "R1",
+        "X1",
+        "X2"
+      ],
+      "answered-doubtful": [],
+      "unanswered": [],
+      "held in abeyance": [],
+      "no live claims": []
+    },
+    "weakest": {
+      "rejection": "R1",
+      "status": "answered-and-carrying",
+      "estimate": 1.0
+    }
+  },
+  "kind_figures": {
+    "supports": {
+      "figure": "integrity",
+      "reason": "checks our statement against the passage cited for it"
+    },
+    "absent": {
+      "figure": "integrity",
+      "reason": "checks our statement that a reference lacks something against the reference's text"
+    },
+    "absence-hit": {
+      "figure": "integrity",
+      "reason": "rechecks an absence against the text where a search term was found"
+    },
+    "figure": {
+      "figure": "integrity",
+      "reason": "checks what we say a drawing shows against the sheet"
+    },
+    "matches": {
+      "figure": "integrity",
+      "reason": "checks that the author's sentence says no more than its premises: prose says what the program says"
+    },
+    "restates": {
+      "figure": "integrity",
+      "reason": "checks that the code read from a draft says what the draft says"
+    },
+    "described": {
+      "figure": "integrity",
+      "reason": "checks amendment support in the application as filed (no new matter)"
+    },
+    "guard": {
+      "figure": "integrity",
+      "reason": "no sentence characterizes our claims or specification, suggests an interview, or calls a claim element conventional"
+    },
+    "defines": {
+      "figure": "integrity",
+      "reason": "checks that quoted words of our specification are a definition, so no construction is ours"
+    },
+    "same-passage": {
+      "figure": "integrity",
+      "reason": "checks a fact about the record: our passage is the one the examiner cited (open row)",
+      "open": true
+    },
+    "sufficient": {
+      "figure": "persuasion",
+      "reason": "whether the premises make out the argument: what the examiner must be persuaded of"
+    },
+    "follows": {
+      "figure": "persuasion",
+      "reason": "whether the quoted premises support the author's one conclusion sentence: where attorney argument concentrates"
+    },
+    "combination": {
+      "figure": "persuasion",
+      "reason": "whether the argument meets the combination as proposed, a legal sufficiency question"
+    },
+    "rationale-gap": {
+      "figure": "persuasion",
+      "reason": "whether a gap in the examiner's reason is shown; reads the action, but the point is argument (open row)",
+      "open": true
+    },
+    "claimed": {
+      "figure": "persuasion",
+      "reason": "whether the argument rests only on recited features, a sufficiency test the examiner applies (open row)",
+      "open": true
+    },
+    "differs": {
+      "figure": "persuasion",
+      "reason": "whether added words differ in substance from what was found: the amendment's force"
+    },
+    "engages": {
+      "figure": "persuasion",
+      "reason": "whether a new argument answers the examiner's reply"
+    },
+    "cures": {
+      "figure": "persuasion",
+      "reason": "whether a change removes what the item objects to: the examiner decides"
+    },
+    "relevant": {
+      "figure": "persuasion",
+      "reason": "whether a true fact bears on the point it is used against"
+    },
+    "corresponds": {
+      "figure": "persuasion",
+      "reason": "whether an argument reaches a parallel claim; reads two claims, but decides reach (open row)",
+      "open": true
+    },
+    "mapping": {
+      "figure": "persuasion",
+      "reason": "survey: whether the examiner's mapping holds, the very question an argument puts (open row)",
+      "open": true
+    },
+    "rationale-kind": {
+      "figure": "persuasion",
+      "reason": "survey: classifies the examiner's reason, feeding rationale-gap"
+    },
+    "rationale-findings": {
+      "figure": "persuasion",
+      "reason": "survey: whether the examiner's reason states its findings, a note toward argument"
+    },
+    "anchor": {
+      "figure": "integrity",
+      "reason": "grounds a draft's unquoted statement in the words of the cited passage (verified by code; the statement is then judged by supports)"
+    }
+  },
+  "program": {
+    "file": "real_18411942_response.py",
+    "sha256": "4a2369ec191c2b27fa53740cedb23a439d6dd15cc1a4cf14bff667d1426f8ff3"
+  }
+}

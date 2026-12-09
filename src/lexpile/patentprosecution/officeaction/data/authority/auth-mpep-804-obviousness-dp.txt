@@ -1,0 +1,9 @@
+key: auth-mpep-804-obviousness-dp
+source: MPEP 804 [R-07.2022]
+revision: R-07.2022
+taken from: local cache oa-6/mpep_cache/mpep_units.jsonl (MPEP R-01.2024)
+read: 2026-12-08 (lane APPLY)
+sha256: cadd7c46c18a0383d71e0c095588f15a3a6d7e44e8f003818bdbc0dfcfc36d43
+---
+[MPEP 804 [R-07.2022]]
+claim in the application at issue; (B) Determine the differences between the scope and content of the patent claim as determined in (A) and the claim in the application at issue; (C) Determine the level of ordinary skill in the pertinent art; and (D) Evaluate any objective indicia of nonobviousness. Any nonstatutory double patenting rejection made under the obviousness analysis should make clear: (A) The differences between the inventions defined by the conflicting claims — a claim in the patent compared to a claim in the application; and (B) The reasons why a person of ordinary skill in the art would conclude that the invention defined in the claim at issue would have been an obvious variation of the invention defined in a claim in the patent. Any secondary reference used to support an obviousness analysis for a nonstatutory double patenting rejection must be prior art under 35 U.S.C. 102 or pre-AIA 35 U.S.C. 102 . See MPEP § 2120 et seq. for more information on determining if a reference is prior art and MPEP § 2141 , subsection II.A, for determining the scope and content of the prior art. 4. One-Way Test for Distinctness If the patent term filing date of an application under examination

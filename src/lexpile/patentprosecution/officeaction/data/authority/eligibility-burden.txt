@@ -1,0 +1,9 @@
+key: eligibility-burden
+source: MPEP 2106.07 [R-10.2019]
+revision: R-10.2019
+taken from: local cache oa-6/mpep_cache/mpep_units.jsonl (MPEP R-01.2024)
+read: 2026-12-08 (lane APPLY)
+sha256: af7415721bd16bc72359de330603092ddb8efaa2442a3a07344031a7a6c4a7c5
+---
+[MPEP 2106.07 [R-10.2019]]
+should formulate an appropriate rejection of that claim under Step 1 and/or Step 2B. The rejection should set forth a prima facie case of ineligibility under the substantive law. The concept of the prima facie case is a procedural tool of patent examination, which allocates the burdens going forward between the examiner and applicant. In particular, the initial burden is on the examiner to explain why a claim or claims are ineligible for patenting clearly and specifically, so that applicant has sufficient notice and is able to effectively respond. When an examiner determines a claim does not fall within a statutory category (Step 1: NO), the rejection should provide an explanation of why the claim does not fall within one of the four statutory categories of invention. See MPEP § 2106.03 for a discussion of Step 1 and the statutory categories of invention. When an examiner determines that a

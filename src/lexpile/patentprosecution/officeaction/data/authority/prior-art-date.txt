@@ -1,0 +1,9 @@
+key: prior-art-date
+source: 35 U.S.C. 102, as reproduced in MPEP 2152 [R-11.2013]
+revision: 35 U.S.C. 102
+taken from: local cache oa-6/mpep_cache/mpep_units.jsonl (MPEP R-01.2024)
+read: 2026-12-08 (lane APPLY)
+sha256: c60593fe9ecc334fb0b7acab164c876dab26e6964cc8ddc72b8f7eba89d4f446
+---
+[35 U.S.C. 102, as reproduced in MPEP 2152 [R-11.2013]]
+the prior art that will preclude the grant of a patent on a claimed invention unless an exception in AIA 35 U.S.C. 102(b) is applicable. Specifically, AIA 35 U.S.C. 102(a) provides that: [a] person shall be entitled to a patent unless— (1) the claimed invention was patented, described in a printed publication, or in public use, on sale, or otherwise available to the public before the effective filing date of the claimed invention; or (2) the claimed invention was described in a patent issued under section 151 , or in an application for patent published or deemed published under section 122(b) , in which the patent or application, as the case may be, names another inventor and was effectively filed before the effective filing date of the claimed invention. As an initial matter,

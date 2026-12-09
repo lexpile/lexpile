@@ -1,0 +1,9 @@
+key: written-description
+source: 35 U.S.C. 112(a), as reproduced in MPEP 2161 [R-07.2015]
+revision: 35 U.S.C. 112(a)
+taken from: local cache oa-6/mpep_cache/mpep_units.jsonl (MPEP R-01.2024)
+read: 2026-12-08 (lane APPLY)
+sha256: e449c08361c72196b431e8219c74383ed89d20ca3947a02afd20734e66bc92ec
+---
+[35 U.S.C. 112(a), as reproduced in MPEP 2161 [R-07.2015]]
+Requirements for Specification Under 35 U.S.C. 112(a) or Pre-AIA 35 U.S.C. 112, First Paragraph [R-07.2015] I. THE SPECIFICATION MUST INCLUDE A WRITTEN DESCRIPTION OF THE INVENTION, ENABLEMENT, AND BEST MODE OF CARRYING OUT THE CLAIMED INVENTION 35 U.S.C. 112(a) (applicable to applications filed on or after September 16, 2012) provides: (a) IN GENERAL.—The specification shall contain a written description of the invention, and of the manner and process of making and using it, in such full, clear, concise, and exact terms as to enable any person skilled in the art to which it pertains, or with which it is most nearly connected, to make and use the same, and shall set forth the best mode contemplated by the inventor or joint inventor of carrying out the invention. The first paragraph of pre-AIA 35 U.S.C. 112 (applicable to applications filed before September 16, 2012) provides: The specification shall contain a written description of the invention, and of the manner and process of making and using

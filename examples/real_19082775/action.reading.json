@@ -1,0 +1,842 @@
+{
+ "schema": "patents/action-reading@1",
+ "read_by": "Opus sub-session, not confirmed by a person",
+ "final": false,
+ "final_quote": null,
+ "rejections": [
+  {
+   "id": "R1",
+   "ground": "102",
+   "statute": "102(a)(1)",
+   "claims": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    20
+   ],
+   "references": [
+    "Strempke"
+   ],
+   "quote": "Claims 1-10 and 20 are rejected under 35 U.S.C. 102(a)(1) as being anticipated by Strempke (US 20200056873 A1).",
+   "builds_on": null,
+   "by_reference": [],
+   "rationale": null,
+   "acknowledged_missing": [],
+   "items": [],
+   "mappings": []
+  },
+  {
+   "id": "R2",
+   "ground": "103",
+   "statute": "103",
+   "claims": [
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18
+   ],
+   "references": [
+    "Strempke",
+    "Friedebach"
+   ],
+   "quote": "Claims 11-18 are rejected under 35 U.S.C. 103 as being unpatentable over Strempke (US 20200056873 A1) in further view of Friedebach (US 20200215713 A1).",
+   "builds_on": "R1",
+   "by_reference": [],
+   "rationale": {
+    "text": "it would have been obvious to one of ordinary skill in the art to modify the device of Strempke to add the fastener and hole arrangement, as taught by Friedebach, in order to better secure the plate (citing the abstract of Friedebach)",
+    "quote": "It would have been obvious to one of ordinary skill in the art to modify the device of Strempke to added the fastener and hole arrangement, as taught by Friedebach, in order to better secure the plate (abstract of Friedebach)."
+   },
+   "acknowledged_missing": [
+    {
+     "claim": 11,
+     "reference": "Strempke",
+     "row": "E37",
+     "quote": "Strempke fails to teach the top abutting plate has at least one first through hole formed through a top side and the bottom side of the top abutting plate adjacent to one of two ends of the top abutting plate; and the connecting recess has at least one fixing hole formed in the inner side of the connecting recess and aligning with the at least one first through hole; and at least one fastener connected to the at least one fixing hole via the at least one first through hole to connect the connector securely on the body."
+    },
+    {
+     "claim": 11,
+     "reference": "Strempke",
+     "row": "E38",
+     "quote": "Strempke fails to teach the top abutting plate has at least one first through hole formed through a top side and the bottom side of the top abutting plate adjacent to one of two ends of the top abutting plate; and the connecting recess has at least one fixing hole formed in the inner side of the connecting recess and aligning with the at least one first through hole; and at least one fastener connected to the at least one fixing hole via the at least one first through hole to connect the connector securely on the body."
+    },
+    {
+     "claim": 11,
+     "reference": "Strempke",
+     "row": "E39",
+     "quote": "Strempke fails to teach the top abutting plate has at least one first through hole formed through a top side and the bottom side of the top abutting plate adjacent to one of two ends of the top abutting plate; and the connecting recess has at least one fixing hole formed in the inner side of the connecting recess and aligning with the at least one first through hole; and at least one fastener connected to the at least one fixing hole via the at least one first through hole to connect the connector securely on the body."
+    },
+    {
+     "claim": 12,
+     "reference": "Strempke",
+     "row": "E40",
+     "quote": "Strempke fails to teach the top abutting plate has at least one first through hole formed through a top side and the bottom side of the top abutting plate adjacent to one of two ends of the top abutting plate; and the connecting recess has at least one fixing hole formed in the inner side of the connecting recess and aligning with the at least one first through hole; and at least one fastener connected to the at least one fixing hole via the at least one first through hole to connect the connector securely on the body."
+    },
+    {
+     "claim": 12,
+     "reference": "Strempke",
+     "row": "E41",
+     "quote": "Strempke fails to teach the top abutting plate has at least one first through hole formed through a top side and the bottom side of the top abutting plate adjacent to one of two ends of the top abutting plate; and the connecting recess has at least one fixing hole formed in the inner side of the connecting recess and aligning with the at least one first through hole; and at least one fastener connected to the at least one fixing hole via the at least one first through hole to connect the connector securely on the body."
+    },
+    {
+     "claim": 12,
+     "reference": "Strempke",
+     "row": "E42",
+     "quote": "Strempke fails to teach the top abutting plate has at least one first through hole formed through a top side and the bottom side of the top abutting plate adjacent to one of two ends of the top abutting plate; and the connecting recess has at least one fixing hole formed in the inner side of the connecting recess and aligning with the at least one first through hole; and at least one fastener connected to the at least one fixing hole via the at least one first through hole to connect the connector securely on the body."
+    },
+    {
+     "claim": 13,
+     "reference": "Strempke",
+     "row": "E43",
+     "quote": "Strempke fails to teach the top abutting plate has at least one first through hole formed through a top side and the bottom side of the top abutting plate adjacent to one of two ends of the top abutting plate; and the connecting recess has at least one fixing hole formed in the inner side of the connecting recess and aligning with the at least one first through hole; and at least one fastener connected to the at least one fixing hole via the at least one first through hole to connect the connector securely on the body."
+    },
+    {
+     "claim": 13,
+     "reference": "Strempke",
+     "row": "E44",
+     "quote": "Strempke fails to teach the top abutting plate has at least one first through hole formed through a top side and the bottom side of the top abutting plate adjacent to one of two ends of the top abutting plate; and the connecting recess has at least one fixing hole formed in the inner side of the connecting recess and aligning with the at least one first through hole; and at least one fastener connected to the at least one fixing hole via the at least one first through hole to connect the connector securely on the body."
+    },
+    {
+     "claim": 13,
+     "reference": "Strempke",
+     "row": "E45",
+     "quote": "Strempke fails to teach the top abutting plate has at least one first through hole formed through a top side and the bottom side of the top abutting plate adjacent to one of two ends of the top abutting plate; and the connecting recess has at least one fixing hole formed in the inner side of the connecting recess and aligning with the at least one first through hole; and at least one fastener connected to the at least one fixing hole via the at least one first through hole to connect the connector securely on the body."
+    },
+    {
+     "claim": 14,
+     "reference": "Strempke",
+     "row": "E46",
+     "quote": "Strempke fails to teach the top abutting plate has at least one first through hole formed through a top side and the bottom side of the top abutting plate adjacent to one of two ends of the top abutting plate; and the connecting recess has at least one fixing hole formed in the inner side of the connecting recess and aligning with the at least one first through hole; and at least one fastener connected to the at least one fixing hole via the at least one first through hole to connect the connector securely on the body."
+    },
+    {
+     "claim": 14,
+     "reference": "Strempke",
+     "row": "E47",
+     "quote": "Strempke fails to teach the top abutting plate has at least one first through hole formed through a top side and the bottom side of the top abutting plate adjacent to one of two ends of the top abutting plate; and the connecting recess has at least one fixing hole formed in the inner side of the connecting recess and aligning with the at least one first through hole; and at least one fastener connected to the at least one fixing hole via the at least one first through hole to connect the connector securely on the body."
+    },
+    {
+     "claim": 14,
+     "reference": "Strempke",
+     "row": "E48",
+     "quote": "Strempke fails to teach the top abutting plate has at least one first through hole formed through a top side and the bottom side of the top abutting plate adjacent to one of two ends of the top abutting plate; and the connecting recess has at least one fixing hole formed in the inner side of the connecting recess and aligning with the at least one first through hole; and at least one fastener connected to the at least one fixing hole via the at least one first through hole to connect the connector securely on the body."
+    },
+    {
+     "claim": 15,
+     "reference": "Strempke",
+     "row": "E49",
+     "quote": "Strempke fails to teach the top abutting plate has at least one first through hole formed through a top side and the bottom side of the top abutting plate adjacent to one of two ends of the top abutting plate; and the connecting recess has at least one fixing hole formed in the inner side of the connecting recess and aligning with the at least one first through hole; and at least one fastener connected to the at least one fixing hole via the at least one first through hole to connect the connector securely on the body."
+    },
+    {
+     "claim": 15,
+     "reference": "Strempke",
+     "row": "E50",
+     "quote": "Strempke fails to teach the top abutting plate has at least one first through hole formed through a top side and the bottom side of the top abutting plate adjacent to one of two ends of the top abutting plate; and the connecting recess has at least one fixing hole formed in the inner side of the connecting recess and aligning with the at least one first through hole; and at least one fastener connected to the at least one fixing hole via the at least one first through hole to connect the connector securely on the body."
+    },
+    {
+     "claim": 15,
+     "reference": "Strempke",
+     "row": "E51",
+     "quote": "Strempke fails to teach the top abutting plate has at least one first through hole formed through a top side and the bottom side of the top abutting plate adjacent to one of two ends of the top abutting plate; and the connecting recess has at least one fixing hole formed in the inner side of the connecting recess and aligning with the at least one first through hole; and at least one fastener connected to the at least one fixing hole via the at least one first through hole to connect the connector securely on the body."
+    }
+   ],
+   "items": [],
+   "mappings": []
+  },
+  {
+   "id": "R3",
+   "ground": "103",
+   "statute": "103",
+   "claims": [
+    19
+   ],
+   "references": [
+    "Strempke"
+   ],
+   "quote": "Claim 19 is rejected under 35 U.S.C. 103 as being unpatentable over Strempke (US 20200056873 A1).",
+   "builds_on": "R1",
+   "by_reference": [],
+   "rationale": {
+    "text": "it would have been obvious to one of ordinary skill in the art to modify the device of Strempke to make other parts of the device also out of aluminum, as taught by Strempke, in order to make the tool (citing the abstract and MPEP 2144.04 VII)",
+    "quote": "It would have been obvious to one of ordinary skill in the art to modify the device of Strempke to make other parts of the device also out of aluminum, as taught by Strempke, in order to make the tool (abstract)."
+   },
+   "acknowledged_missing": [
+    {
+     "claim": 19,
+     "reference": "Strempke",
+     "row": "E62",
+     "quote": "Strempke fails to teach the body is a strip-shaped body made by aluminum extrusion; and the connector is a block made by aluminum extrusion."
+    },
+    {
+     "claim": 19,
+     "reference": "Strempke",
+     "row": "E63",
+     "quote": "Strempke fails to teach the body is a strip-shaped body made by aluminum extrusion; and the connector is a block made by aluminum extrusion."
+    }
+   ],
+   "items": [],
+   "mappings": []
+  }
+ ],
+ "row_notes": {
+  "E1": {
+   "where": "Figure 4",
+   "features": [
+    {
+     "feature": "left and right direction in Figure 4",
+     "where": "Figure 4",
+     "kind": "figure"
+    }
+   ],
+   "unmapped_part": null,
+   "acknowledged_missing": false
+  },
+  "E2": {
+   "where": "",
+   "features": [
+    {
+     "feature": "20",
+     "where": "",
+     "kind": "figure"
+    }
+   ],
+   "unmapped_part": null,
+   "acknowledged_missing": false
+  },
+  "E3": {
+   "where": "",
+   "features": [
+    {
+     "feature": "180",
+     "where": "",
+     "kind": "figure"
+    },
+    {
+     "feature": "connection via 18",
+     "where": "",
+     "kind": "figure"
+    }
+   ],
+   "unmapped_part": null,
+   "acknowledged_missing": false
+  },
+  "E4": {
+   "where": "Figure 1",
+   "features": [
+    {
+     "feature": "18",
+     "where": "Figure 1",
+     "kind": "figure"
+    }
+   ],
+   "unmapped_part": null,
+   "acknowledged_missing": false
+  },
+  "E5": {
+   "where": "Figure 5",
+   "features": [
+    {
+     "feature": "top and bottom direction in Figure 5",
+     "where": "Figure 5",
+     "kind": "figure"
+    }
+   ],
+   "unmapped_part": null,
+   "acknowledged_missing": false
+  },
+  "E6": {
+   "where": "Figure 10",
+   "features": [
+    {
+     "feature": "106",
+     "where": "Figure 10",
+     "kind": "figure"
+    }
+   ],
+   "unmapped_part": null,
+   "acknowledged_missing": false
+  },
+  "E7": {
+   "where": "Figure 10",
+   "features": [],
+   "unmapped_part": null,
+   "acknowledged_missing": false
+  },
+  "E8": {
+   "where": "",
+   "features": [
+    {
+     "feature": "72",
+     "where": "",
+     "kind": "figure"
+    }
+   ],
+   "unmapped_part": null,
+   "acknowledged_missing": false
+  },
+  "E9": {
+   "where": "",
+   "features": [
+    {
+     "feature": "78",
+     "where": "",
+     "kind": "figure"
+    }
+   ],
+   "unmapped_part": null,
+   "acknowledged_missing": false
+  },
+  "E10": {
+   "where": "",
+   "features": [
+    {
+     "feature": "82",
+     "where": "",
+     "kind": "figure"
+    }
+   ],
+   "unmapped_part": null,
+   "acknowledged_missing": false
+  },
+  "E11": {
+   "where": "Figure 5",
+   "features": [
+    {
+     "feature": "90",
+     "where": "Figure 5",
+     "kind": "figure"
+    }
+   ],
+   "unmapped_part": null,
+   "acknowledged_missing": false
+  },
+  "E12": {
+   "where": "",
+   "features": [],
+   "unmapped_part": "the connecting block has a via hole longitudinally formed through the connecting block and the connecting rail",
+   "acknowledged_missing": false
+  },
+  "E13": {
+   "where": "Figure 5",
+   "features": [],
+   "unmapped_part": null,
+   "acknowledged_missing": false
+  },
+  "E14": {
+   "where": "",
+   "features": [
+    {
+     "feature": "hole for 88",
+     "where": "",
+     "kind": "figure"
+    }
+   ],
+   "unmapped_part": null,
+   "acknowledged_missing": false
+  },
+  "E15": {
+   "where": "",
+   "features": [
+    {
+     "feature": "88",
+     "where": "",
+     "kind": "figure"
+    }
+   ],
+   "unmapped_part": null,
+   "acknowledged_missing": false
+  },
+  "E16": {
+   "where": "Figure 5",
+   "features": [
+    {
+     "feature": "90",
+     "where": "Figure 5",
+     "kind": "figure"
+    }
+   ],
+   "unmapped_part": null,
+   "acknowledged_missing": false
+  },
+  "E17": {
+   "where": "",
+   "features": [
+    {
+     "feature": "88",
+     "where": "",
+     "kind": "figure"
+    },
+    {
+     "feature": "hole for 88",
+     "where": "",
+     "kind": "figure"
+    }
+   ],
+   "unmapped_part": null,
+   "acknowledged_missing": false
+  },
+  "E18": {
+   "where": "Figure 5",
+   "features": [],
+   "unmapped_part": null,
+   "acknowledged_missing": false
+  },
+  "E19": {
+   "where": "",
+   "features": [
+    {
+     "feature": "90",
+     "where": "",
+     "kind": "figure"
+    }
+   ],
+   "unmapped_part": "the engaging element has",
+   "acknowledged_missing": false
+  },
+  "E20": {
+   "where": "Figure 5",
+   "features": [],
+   "unmapped_part": null,
+   "acknowledged_missing": false
+  },
+  "E21": {
+   "where": "",
+   "features": [],
+   "unmapped_part": "the body has two positioning faces inclinedly and respectively formed on two edges of the top abutting plate along the first direction of the body",
+   "acknowledged_missing": false
+  },
+  "E22": {
+   "where": "",
+   "features": [],
+   "unmapped_part": "the connecting recess has an opening facing the top abutting plate of the body; and two limiting faces respectively disposed at two corners of an inner side of the connecting recess away from the opening",
+   "acknowledged_missing": false
+  },
+  "E23": {
+   "where": "Figure 12",
+   "features": [],
+   "unmapped_part": null,
+   "acknowledged_missing": false
+  },
+  "E24": {
+   "where": "",
+   "features": [],
+   "unmapped_part": "the body has two positioning faces inclinedly and respectively formed on two edges of the top abutting plate along the first direction of the body",
+   "acknowledged_missing": false
+  },
+  "E25": {
+   "where": "",
+   "features": [],
+   "unmapped_part": "the connecting recess has an opening facing the top abutting plate of the body; and two limiting faces respectively disposed at two corners of an inner side of the connecting recess away from the opening",
+   "acknowledged_missing": false
+  },
+  "E26": {
+   "where": "Figure 12",
+   "features": [],
+   "unmapped_part": null,
+   "acknowledged_missing": false
+  },
+  "E27": {
+   "where": "",
+   "features": [],
+   "unmapped_part": "the body has two positioning faces inclinedly and respectively formed on two edges of the top abutting plate along the first direction of the body",
+   "acknowledged_missing": false
+  },
+  "E28": {
+   "where": "",
+   "features": [],
+   "unmapped_part": "the connecting recess has an opening facing the top abutting plate of the body; and two limiting faces respectively disposed at two corners of an inner side of the connecting recess away from the opening",
+   "acknowledged_missing": false
+  },
+  "E29": {
+   "where": "Figure 12",
+   "features": [],
+   "unmapped_part": null,
+   "acknowledged_missing": false
+  },
+  "E30": {
+   "where": "",
+   "features": [],
+   "unmapped_part": "the body has two positioning faces inclinedly and respectively formed on two edges of the top abutting plate along the first direction of the body",
+   "acknowledged_missing": false
+  },
+  "E31": {
+   "where": "",
+   "features": [],
+   "unmapped_part": "the connecting recess has an opening facing the top abutting plate of the body; and two limiting faces respectively disposed at two corners of an inner side of the connecting recess away from the opening",
+   "acknowledged_missing": false
+  },
+  "E32": {
+   "where": "Figure 12",
+   "features": [],
+   "unmapped_part": null,
+   "acknowledged_missing": false
+  },
+  "E33": {
+   "where": "",
+   "features": [],
+   "unmapped_part": "the body has two positioning faces inclinedly and respectively formed on two edges of the top abutting plate along the first direction of the body",
+   "acknowledged_missing": false
+  },
+  "E34": {
+   "where": "",
+   "features": [],
+   "unmapped_part": "the connecting recess has an opening facing the top abutting plate of the body; and two limiting faces respectively disposed at two corners of an inner side of the connecting recess away from the opening",
+   "acknowledged_missing": false
+  },
+  "E35": {
+   "where": "Figure 12",
+   "features": [],
+   "unmapped_part": null,
+   "acknowledged_missing": false
+  },
+  "E36": {
+   "where": "Figure 4",
+   "features": [],
+   "unmapped_part": null,
+   "acknowledged_missing": false
+  },
+  "E37": {
+   "where": "Figure 2",
+   "features": [
+    {
+     "feature": "9",
+     "where": "Figure 2",
+     "kind": "figure"
+    },
+    {
+     "feature": "14",
+     "where": "Figure 2",
+     "kind": "figure"
+    }
+   ],
+   "unmapped_part": null,
+   "acknowledged_missing": false
+  },
+  "E38": {
+   "where": "",
+   "features": [],
+   "unmapped_part": "the connecting recess has at least one fixing hole formed in the inner side of the connecting recess and aligning with the at least one first through hole",
+   "acknowledged_missing": false
+  },
+  "E39": {
+   "where": "Figure 2",
+   "features": [
+    {
+     "feature": "11",
+     "where": "Figure 2",
+     "kind": "figure"
+    }
+   ],
+   "unmapped_part": null,
+   "acknowledged_missing": false
+  },
+  "E40": {
+   "where": "Figure 2",
+   "features": [
+    {
+     "feature": "9",
+     "where": "Figure 2",
+     "kind": "figure"
+    },
+    {
+     "feature": "14",
+     "where": "Figure 2",
+     "kind": "figure"
+    }
+   ],
+   "unmapped_part": null,
+   "acknowledged_missing": false
+  },
+  "E41": {
+   "where": "",
+   "features": [],
+   "unmapped_part": "the connecting recess has at least one fixing hole formed in the inner side of the connecting recess and aligning with the at least one first through hole",
+   "acknowledged_missing": false
+  },
+  "E42": {
+   "where": "Figure 2",
+   "features": [
+    {
+     "feature": "11",
+     "where": "Figure 2",
+     "kind": "figure"
+    }
+   ],
+   "unmapped_part": null,
+   "acknowledged_missing": false
+  },
+  "E43": {
+   "where": "Figure 2",
+   "features": [
+    {
+     "feature": "9",
+     "where": "Figure 2",
+     "kind": "figure"
+    },
+    {
+     "feature": "14",
+     "where": "Figure 2",
+     "kind": "figure"
+    }
+   ],
+   "unmapped_part": null,
+   "acknowledged_missing": false
+  },
+  "E44": {
+   "where": "",
+   "features": [],
+   "unmapped_part": "the connecting recess has at least one fixing hole formed in the inner side of the connecting recess and aligning with the at least one first through hole",
+   "acknowledged_missing": false
+  },
+  "E45": {
+   "where": "Figure 2",
+   "features": [
+    {
+     "feature": "11",
+     "where": "Figure 2",
+     "kind": "figure"
+    }
+   ],
+   "unmapped_part": null,
+   "acknowledged_missing": false
+  },
+  "E46": {
+   "where": "Figure 2",
+   "features": [
+    {
+     "feature": "9",
+     "where": "Figure 2",
+     "kind": "figure"
+    },
+    {
+     "feature": "14",
+     "where": "Figure 2",
+     "kind": "figure"
+    }
+   ],
+   "unmapped_part": null,
+   "acknowledged_missing": false
+  },
+  "E47": {
+   "where": "",
+   "features": [],
+   "unmapped_part": "the connecting recess has at least one fixing hole formed in the inner side of the connecting recess and aligning with the at least one first through hole",
+   "acknowledged_missing": false
+  },
+  "E48": {
+   "where": "Figure 2",
+   "features": [
+    {
+     "feature": "11",
+     "where": "Figure 2",
+     "kind": "figure"
+    }
+   ],
+   "unmapped_part": null,
+   "acknowledged_missing": false
+  },
+  "E49": {
+   "where": "Figure 2",
+   "features": [
+    {
+     "feature": "9",
+     "where": "Figure 2",
+     "kind": "figure"
+    },
+    {
+     "feature": "14",
+     "where": "Figure 2",
+     "kind": "figure"
+    }
+   ],
+   "unmapped_part": null,
+   "acknowledged_missing": false
+  },
+  "E50": {
+   "where": "",
+   "features": [],
+   "unmapped_part": "the connecting recess has at least one fixing hole formed in the inner side of the connecting recess and aligning with the at least one first through hole",
+   "acknowledged_missing": false
+  },
+  "E51": {
+   "where": "Figure 2",
+   "features": [
+    {
+     "feature": "11",
+     "where": "Figure 2",
+     "kind": "figure"
+    }
+   ],
+   "unmapped_part": null,
+   "acknowledged_missing": false
+  },
+  "E52": {
+   "where": "",
+   "features": [],
+   "unmapped_part": "the top abutting plate has at least one second through hole formed through the top side and the bottom side of the top abutting plate adjacent to the other one of the two ends of the top abutting plate",
+   "acknowledged_missing": false
+  },
+  "E53": {
+   "where": "",
+   "features": [],
+   "unmapped_part": "the at least one fixing hole of the connecting recess selectively aligns with the at least one first through hole and the at least one second through hole",
+   "acknowledged_missing": false
+  },
+  "E54": {
+   "where": "",
+   "features": [
+    {
+     "feature": "as modified by Friedebach, added connections",
+     "where": "",
+     "kind": "text"
+    }
+   ],
+   "unmapped_part": null,
+   "acknowledged_missing": false
+  },
+  "E55": {
+   "where": "",
+   "features": [],
+   "unmapped_part": "the top abutting plate has at least one second through hole formed through the top side and the bottom side of the top abutting plate adjacent to the other one of the two ends of the top abutting plate",
+   "acknowledged_missing": false
+  },
+  "E56": {
+   "where": "",
+   "features": [],
+   "unmapped_part": "the at least one fixing hole of the connecting recess selectively aligns with the at least one first through hole and the at least one second through hole",
+   "acknowledged_missing": false
+  },
+  "E57": {
+   "where": "",
+   "features": [
+    {
+     "feature": "as modified by Friedebach, added connections",
+     "where": "",
+     "kind": "text"
+    }
+   ],
+   "unmapped_part": null,
+   "acknowledged_missing": false
+  },
+  "E58": {
+   "where": "",
+   "features": [],
+   "unmapped_part": "the top abutting plate has multiple said first through holes formed through the first abutting plate at spaced intervals at one of the two ends of the first abutting plate",
+   "acknowledged_missing": false
+  },
+  "E59": {
+   "where": "",
+   "features": [],
+   "unmapped_part": "multiple said second through holes formed through the first abutting plate at spaced intervals at the other one of the two ends of the first abutting plate",
+   "acknowledged_missing": false
+  },
+  "E60": {
+   "where": "",
+   "features": [
+    {
+     "feature": "as modified by Friedebach, added connections",
+     "where": "",
+     "kind": "text"
+    }
+   ],
+   "unmapped_part": null,
+   "acknowledged_missing": false
+  },
+  "E61": {
+   "where": "abstract of Friedebach",
+   "features": [
+    {
+     "feature": "better secure the plate",
+     "where": "abstract of Friedebach",
+     "kind": "text"
+    },
+    {
+     "feature": "fastener and hole arrangement",
+     "where": "Friedebach",
+     "kind": "text"
+    }
+   ],
+   "unmapped_part": null,
+   "acknowledged_missing": false
+  },
+  "E62": {
+   "where": "paragraph 0086",
+   "features": [
+    {
+     "feature": "rail 12 is made of aluminum material",
+     "where": "paragraph 0086",
+     "kind": "text"
+    }
+   ],
+   "unmapped_part": null,
+   "acknowledged_missing": true
+  },
+  "E63": {
+   "where": "abstract",
+   "features": [
+    {
+     "feature": "make other parts of the device also out of aluminum, as taught by Strempke",
+     "where": "",
+     "kind": "text"
+    },
+    {
+     "feature": "in order to make the tool",
+     "where": "abstract",
+     "kind": "text"
+    }
+   ],
+   "unmapped_part": null,
+   "acknowledged_missing": true
+  }
+ },
+ "claim_status": [],
+ "interpretations": [],
+ "prior_rounds": [],
+ "not_expressible": [
+  {
+   "what": "R2 builds_on holds one id, but the action ties claims 11-15 to claims 6, 7, 8, 9, 10 as a list (in order, matching each claim's parent); the per-claim pairing (11-6, 12-7, 13-8, 14-9, 15-10) is implied by order only.",
+   "quote": "Regarding claims 11-15, Strempke teaches all elements of the current invention as set forth in claims 6, 7, 8, 9, 10 above."
+  },
+  {
+   "what": "R3 relies on the claim 1 mapping of the 102 rejection; builds_on records R1 but not that only the claim 1 part is relied on.",
+   "quote": "Regarding claim 19, Strempke teaches all elements of the current invention as set forth in claim 1 above."
+  },
+  {
+   "what": "Claims 6-10 depend on claims 1-5 respectively, yet the action gives each the same word-for-word mapping with a single pinpoint (Figure 12) at the end; the copy-paste is visible only by comparing rows E21-E35.",
+   "quote": "Regarding claim 7, Strempke teaches the body has two positioning faces inclinedly and respectively formed on two edges of the top abutting plate along the first direction of the body;"
+  },
+  {
+   "what": "Several mappings restate the claim and put one figure citation at the end of the whole claim (claims 2, 5, 6-10, 11-15 'see Figure 2'); whether that cite covers the earlier clauses is unclear, so earlier rows are recorded with no pinpoint and the full element as unmapped_part.",
+   "quote": null
+  },
+  {
+   "what": "For claims 16-18 the action says 'modified Strempke further teaches' and gives no Friedebach pinpoint, figure or numeral, only the parenthetical 'as modified by Friedebach, added connections'; the pack labels rows E52-E60 as Friedebach rows.",
+   "quote": "Regarding claims 16-17, modified Strempke further teaches the top abutting plate has at least one second through hole formed through the top side and the bottom side of the top abutting plate adjacent to the other one of the two ends of the top abutting plate;"
+  },
+  {
+   "what": "The claim 19 rationale ends with a bare MPEP citation (2144.04 VII) with no explanation; the rationale's 'abstract' pinpoint is to Strempke's abstract; no pointer is given for 'strip-shaped' or 'extrusion' in claim 19.",
+   "quote": "MPEP 2144.04 VII."
+  },
+  {
+   "what": "The pack row E62 examiner text ('rail 12 is made of aluminum material') is Strempke's teaching offered after the concession; row E63's examiner text is the rationale sentence, not a mapping.",
+   "quote": "Strempke further teaches a rail 12 is made of aluminum material (paragraph 0086)."
+  },
+  {
+   "what": "The captured text has no statement of finality (no 'THIS ACTION IS MADE FINAL' and no non-final statement); final is recorded false on that absence. The header says mailed 2026-10-30 while the signature is dated 10/28/2026.",
+   "quote": "/LIANG DONG/Examiner, Art Unit 3724 10/28/2026"
+  },
+  {
+   "what": "In the claim 5 mapping the examiner restates the clause starting at 'an engaging unit (90)', leaving out the claim's opening words 'the engaging element has'.",
+   "quote": "Regarding claim 5, Strempke teaches an engaging unit (90) being an engaging strip and protruded from the connecting rail of the connecting block;"
+  }
+ ]
+}

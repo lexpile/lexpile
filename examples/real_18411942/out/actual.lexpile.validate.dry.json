@@ -1,0 +1,248 @@
+{
+  "draft": {
+    "level": "draft",
+    "pack": "us-patent-prosecution@0.3.5",
+    "ok": true,
+    "counts": {
+      "error": 0,
+      "warning": 1,
+      "info": 0
+    },
+    "issues": [
+      {
+        "code": "needs-support",
+        "severity": "warning",
+        "message": "marked as an open gap",
+        "sentence": "s1",
+        "attack": "undermine"
+      }
+    ]
+  },
+  "review": {
+    "level": "review",
+    "pack": "us-patent-prosecution@0.3.5",
+    "ok": false,
+    "counts": {
+      "error": 4,
+      "warning": 1,
+      "info": 0
+    },
+    "issues": [
+      {
+        "code": "needs-support",
+        "severity": "warning",
+        "message": "marked as an open gap",
+        "sentence": "s1",
+        "attack": "undermine"
+      },
+      {
+        "code": "unverified",
+        "severity": "error",
+        "message": "support from 'oa' has not been mechanically verified",
+        "sentence": "s2",
+        "attack": "undermine"
+      },
+      {
+        "code": "unverified",
+        "severity": "error",
+        "message": "support from 'oa' has not been mechanically verified",
+        "sentence": "s26",
+        "attack": "undermine"
+      },
+      {
+        "code": "unverified",
+        "severity": "error",
+        "message": "support from 'oa' has not been mechanically verified",
+        "sentence": "s27",
+        "attack": "undermine"
+      },
+      {
+        "code": "unverified",
+        "severity": "error",
+        "message": "support from 'oa' has not been mechanically verified",
+        "sentence": "s30",
+        "attack": "undermine"
+      }
+    ]
+  },
+  "file": {
+    "level": "file",
+    "pack": "us-patent-prosecution@0.3.5",
+    "ok": false,
+    "counts": {
+      "error": 24,
+      "warning": 0,
+      "info": 0
+    },
+    "issues": [
+      {
+        "code": "needs-support",
+        "severity": "error",
+        "message": "marked as an open gap",
+        "sentence": "s1",
+        "attack": "undermine"
+      },
+      {
+        "code": "unverified",
+        "severity": "error",
+        "message": "support from 'oa' has not been mechanically verified",
+        "sentence": "s2",
+        "attack": "undermine"
+      },
+      {
+        "code": "unconfirmed",
+        "severity": "error",
+        "message": "support from 'mpep' is verified; a human must confirm it supports the sentence",
+        "sentence": "s3",
+        "attack": "undermine"
+      },
+      {
+        "code": "unconfirmed",
+        "severity": "error",
+        "message": "support from 'claims' is verified; a human must confirm it supports the sentence",
+        "sentence": "s7",
+        "attack": "undermine"
+      },
+      {
+        "code": "unconfirmed",
+        "severity": "error",
+        "message": "support from 'claims' is verified; a human must confirm it supports the sentence",
+        "sentence": "s8",
+        "attack": "undermine"
+      },
+      {
+        "code": "unconfirmed",
+        "severity": "error",
+        "message": "support from 'claims' is verified; a human must confirm it supports the sentence",
+        "sentence": "s9",
+        "attack": "undermine"
+      },
+      {
+        "code": "unconfirmed",
+        "severity": "error",
+        "message": "support from 'claims' is verified; a human must confirm it supports the sentence",
+        "sentence": "s10",
+        "attack": "undermine"
+      },
+      {
+        "code": "unconfirmed",
+        "severity": "error",
+        "message": "support from 'claims' is verified; a human must confirm it supports the sentence",
+        "sentence": "s11",
+        "attack": "undermine"
+      },
+      {
+        "code": "unconfirmed",
+        "severity": "error",
+        "message": "support from 'claims' is verified; a human must confirm it supports the sentence",
+        "sentence": "s12",
+        "attack": "undermine"
+      },
+      {
+        "code": "unconfirmed",
+        "severity": "error",
+        "message": "support from 'claims' is verified; a human must confirm it supports the sentence",
+        "sentence": "s13",
+        "attack": "undermine"
+      },
+      {
+        "code": "unconfirmed",
+        "severity": "error",
+        "message": "support from 'claims' is verified; a human must confirm it supports the sentence",
+        "sentence": "s14",
+        "attack": "undermine"
+      },
+      {
+        "code": "unconfirmed",
+        "severity": "error",
+        "message": "support from 'claims' is verified; a human must confirm it supports the sentence",
+        "sentence": "s15",
+        "attack": "undermine"
+      },
+      {
+        "code": "unconfirmed",
+        "severity": "error",
+        "message": "support from 'claims' is verified; a human must confirm it supports the sentence",
+        "sentence": "s16",
+        "attack": "undermine"
+      },
+      {
+        "code": "unconfirmed",
+        "severity": "error",
+        "message": "support from 'claims' is verified; a human must confirm it supports the sentence",
+        "sentence": "s17",
+        "attack": "undermine"
+      },
+      {
+        "code": "unconfirmed",
+        "severity": "error",
+        "message": "support from 'claims' is verified; a human must confirm it supports the sentence",
+        "sentence": "s18",
+        "attack": "undermine"
+      },
+      {
+        "code": "unconfirmed",
+        "severity": "error",
+        "message": "support from 'claims' is verified; a human must confirm it supports the sentence",
+        "sentence": "s19",
+        "attack": "undermine"
+      },
+      {
+        "code": "unconfirmed",
+        "severity": "error",
+        "message": "support from 'claims' is verified; a human must confirm it supports the sentence",
+        "sentence": "s20",
+        "attack": "undermine"
+      },
+      {
+        "code": "unconfirmed",
+        "severity": "error",
+        "message": "support from 'claims' is verified; a human must confirm it supports the sentence",
+        "sentence": "s21",
+        "attack": "undermine"
+      },
+      {
+        "code": "unconfirmed",
+        "severity": "error",
+        "message": "support from 'claims' is verified; a human must confirm it supports the sentence",
+        "sentence": "s22",
+        "attack": "undermine"
+      },
+      {
+        "code": "unconfirmed",
+        "severity": "error",
+        "message": "support from 'claims' is verified; a human must confirm it supports the sentence",
+        "sentence": "s23",
+        "attack": "undermine"
+      },
+      {
+        "code": "unconfirmed",
+        "severity": "error",
+        "message": "support from 'claims' is verified; a human must confirm it supports the sentence",
+        "sentence": "s24",
+        "attack": "undermine"
+      },
+      {
+        "code": "unverified",
+        "severity": "error",
+        "message": "support from 'oa' has not been mechanically verified",
+        "sentence": "s26",
+        "attack": "undermine"
+      },
+      {
+        "code": "unverified",
+        "severity": "error",
+        "message": "support from 'oa' has not been mechanically verified",
+        "sentence": "s27",
+        "attack": "undermine"
+      },
+      {
+        "code": "unverified",
+        "severity": "error",
+        "message": "support from 'oa' has not been mechanically verified",
+        "sentence": "s30",
+        "attack": "undermine"
+      }
+    ]
+  }
+}

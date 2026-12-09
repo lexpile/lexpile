@@ -1,0 +1,9 @@
+key: indefiniteness
+source: MPEP 2173.02 [R-01.2024]
+revision: R-01.2024
+taken from: local cache oa-6/mpep_cache/mpep_units.jsonl (MPEP R-01.2024)
+read: 2026-12-08 (lane APPLY)
+sha256: 41dd205e7f234bfda0fe5222762154eebb71d8cb7193f570b6af2ad3404c84f2
+---
+[MPEP 2173.02 [R-01.2024]]
+interpretation, then a rejection under 35 U.S.C. 112(b) or pre-AIA 35 U.S.C. 112 , second paragraph is appropriate. Examiners, however, are cautioned against confusing claim breadth with claim indefiniteness. A broad claim is not indefinite merely because it encompasses a wide scope of subject matter provided the scope is clearly defined. Instead, a claim is indefinite when the boundaries of the protected subject matter are not clearly delineated and the scope is unclear. For example, a genus claim that covers multiple species is broad, but is not indefinite because of its breadth, which is otherwise clear. But a genus claim that could be interpreted in such a way that it is not clear which species are covered would be indefinite (e.g., because there is more than one reasonable interpretation of what species are included

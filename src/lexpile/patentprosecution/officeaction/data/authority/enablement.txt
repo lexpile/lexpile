@@ -1,0 +1,9 @@
+key: enablement
+source: MPEP 2164.08 [R-01.2024]
+revision: R-01.2024
+taken from: local cache oa-6/mpep_cache/mpep_units.jsonl (MPEP R-01.2024)
+read: 2026-12-08 (lane APPLY)
+sha256: a44bc47c8968bd47c33e113e3d4091699f93cbd0f5f4ff5522cbdbc307a1ad09
+---
+[MPEP 2164.08 [R-01.2024]]
+pre-AIA 35 U.S.C. 112 , fourth paragraph, should be followed. These paragraphs state “a claim in a dependent form shall be construed to incorporate by reference all the limitations of the claim to which it refers” and requires the dependent claim to further limit the subject matter claimed. The courts have repeatedly held that “the specification must teach those skilled in the art how to make and use the full scope of the claimed invention without ‘undue experimentation’” or that any experimentation must be “reasonable”. See Amgen Inc. et al. v. Sanofi et al., 598 U.S. 594, 2023 USPQ2d 602 (2023); McRO, Inc. v. Bandai Namco Games Am. Inc., 959 F.3d 1091, 2020 USPQ2d 10550 (Fed. Cir. 2020); Wyeth & Cordis Corp. v. Abbott Laboratories, 720 F.3d 1380, 107 USPQ2d 1273 (Fed. Cir. 2013); Enzo Life

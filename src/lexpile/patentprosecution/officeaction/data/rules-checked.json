@@ -1,0 +1,472 @@
+{
+ "no-exception-recited": {
+  "text_sha256": "e7bfa40c9c4d3aa569eee19cbbf7d2ff3b0df3e38451548ca0cc35c91475e95d",
+  "revision": "R-07.2022",
+  "date": "2026-12-08"
+ },
+ "practical-application": {
+  "text_sha256": "80e8f941cc0c4e691a382834f2aaa0fdee49ae2047e011e50c6d1a470cd17d1f",
+  "revision": "R-07.2022",
+  "date": "2026-12-08"
+ },
+ "significantly-more": {
+  "text_sha256": "4de0e7a43ffcb38c0f05a13e8673abf0a9c286438a9c1fc1a194499ef57720fc",
+  "revision": "R-07.2022",
+  "date": "2026-12-08"
+ },
+ "eligibility-burden": {
+  "text_sha256": "0986b2722e8bc90ca6995baafe71e748af454ad61490de288e637411ac40e49b",
+  "revision": "R-10.2019",
+  "date": "2026-12-08"
+ },
+ "step-2b-support": {
+  "text_sha256": "2f854b37d6997313b73af18fbaec657bdd2e3945948c54e9ec7182088df912b2",
+  "revision": "R-07.2022",
+  "date": "2026-12-08"
+ },
+ "possession": {
+  "text_sha256": "47c51112cf689cde1f7bec132612418647d1367a767f89031c5c013d39547b46",
+  "revision": "R-01.2024",
+  "date": "2026-12-08"
+ },
+ "description-presumed": {
+  "text_sha256": "5d7fcd6db01126baeb43cbe92b481fe5da9e4003a5efd4ac429ffcb0e5f981a0",
+  "revision": "R-11.2013",
+  "date": "2026-12-08"
+ },
+ "enablement": {
+  "text_sha256": "1ba41197f3c53b37156ab3ed4dc2e85a68c50ec5446461cae5e314d4d840cd0d",
+  "revision": "R-01.2024",
+  "date": "2026-12-08"
+ },
+ "enablement-burden": {
+  "text_sha256": "1a6c1bb7b0561f03e3b72a71367a6dacaf13bc78840e3471e54c715de8500522",
+  "revision": "R-08.2017",
+  "date": "2026-12-08"
+ },
+ "indefiniteness": {
+  "text_sha256": "539de1922015e7267320619ce6d85d3087ffb0123ff935e9fd264deaf5275864",
+  "revision": "R-01.2024",
+  "date": "2026-12-08"
+ },
+ "breadth-not-indefiniteness": {
+  "text_sha256": "93c272e48f445c9ff7ffeed7f19466bb3afc6584bcbe51e0f12de2c820898ce7",
+  "revision": "R-10.2019",
+  "date": "2026-12-08"
+ },
+ "amend-ambiguous": {
+  "text_sha256": "3f24247f7f1580d10d37afc89d141df60ac731f67261c14cf609e628cd514949",
+  "revision": "R-01.2024",
+  "date": "2026-12-08"
+ },
+ "mpf-presumption": {
+  "text_sha256": "b928a523e2454cc1aee52174d3883d56a9239385405aef14f3929ba7cfa98f89",
+  "revision": "R-07.2022",
+  "date": "2026-12-08"
+ },
+ "mpf-structure": {
+  "text_sha256": "afb0c6e82dc9ae2046b472e795d5671c4f5d7e08be4a334d5f06808baeec9590",
+  "revision": "R-07.2022",
+  "date": "2026-12-08"
+ },
+ "means-plus-function": {
+  "text_sha256": "b5f4f09500a0b9ef0d2ee022f57fc171c4291251ea18651d4b0cf5730160579f",
+  "revision": "35 U.S.C. 112(f)",
+  "date": "2026-12-08"
+ },
+ "double-patenting": {
+  "text_sha256": "84852466b5676729f4544c1888780591a983eac9143933028fd2e1ed3c3073a1",
+  "revision": "R-07.2022",
+  "date": "2026-12-08"
+ },
+ "terminal-disclaimer": {
+  "text_sha256": "8012ffa5228858aa03abc29a5a4c1ea6d24c3d77d7f0d6010467db5e8ee573c6",
+  "revision": "R-07.2022",
+  "date": "2026-12-08"
+ },
+ "drawings-show": {
+  "text_sha256": "46263f85a1ead13488352a678fe85408ba66e9e321b202bf1b820564273663b0",
+  "revision": "R-01.2024 Appendix R",
+  "date": "2026-12-08"
+ },
+ "drawing-corrections": {
+  "text_sha256": "4f992538a2f8ab50a48d18aa197452d2d8210381da14a4a4036a97af0e057814",
+  "revision": "eCFR as of 2026-09-24",
+  "date": "2026-12-08"
+ },
+ "no-new-matter": {
+  "text_sha256": "1b48a46440801186cf8385a8bef1b5c0bdd99606a5480234edd40e86143591aa",
+  "revision": "35 U.S.C. 132(a)",
+  "date": "2026-12-08"
+ },
+ "abeyance": {
+  "text_sha256": "2d787d89eac99edeae276255f8d1c73b0e8f2471525a07b1d5f990552d6c577d",
+  "revision": "eCFR as of 2026-09-24",
+  "date": "2026-12-08"
+ },
+ "complete-reply": {
+  "text_sha256": "287f5d415ddf53889b23d8a2ff708c6bee0f06ab7c05d478ff841d420a875f73",
+  "revision": "eCFR as of 2026-09-24",
+  "date": "2026-12-08"
+ },
+ "reasons-stated": {
+  "text_sha256": "29216c5a9a3fd18351427fcc4f04faca9e8720094f58703411df32bff488a47f",
+  "revision": "35 U.S.C. 132(a)",
+  "date": "2026-12-08"
+ },
+ "particular-part": {
+  "text_sha256": "9e2aa4c18d4a298d796347aa7cecfba4ca657997f883d66a626f1ef2159102e0",
+  "revision": "R-01.2024 Appendix R",
+  "date": "2026-12-08"
+ },
+ "finality": {
+  "text_sha256": "8daaf724dbc26d72e62d6058d12af551f1c1e0ba4518c13862322c5f3179cf58",
+  "revision": "R-01.2024",
+  "date": "2026-12-08"
+ },
+ "anticipation": {
+  "text_sha256": "085fa096437701a72ca850a445b5b2466b6cb59134fc9075913ca7ae88321d42",
+  "revision": "R-08.2017",
+  "date": "2026-12-08"
+ },
+ "arranged-as-claimed": {
+  "text_sha256": "0a12222e5ce5cdb9570ec572aee5352d8639306892e9239ce78c37ff03c54f39",
+  "revision": "R-08.2017",
+  "date": "2026-12-08"
+ },
+ "inherency": {
+  "text_sha256": "b6fe9e8146f1dedfb389e77176faa00fc090d5eb5bc175f6e2a6fbefeab9630a",
+  "revision": "R-01.2024",
+  "date": "2026-12-08"
+ },
+ "inherency-basis": {
+  "text_sha256": "36a6ecfccd62f83e00461b342fe6910fc20f73a84fa09c3a1a11fd2e86722ee6",
+  "revision": "R-01.2024",
+  "date": "2026-12-08"
+ },
+ "all-limitations": {
+  "text_sha256": "e37d36fd9368e3b8fe29d8fbe8fbe764890bd447143ce17f47aebbd0eb97cd13",
+  "revision": "R-01.2024",
+  "date": "2026-12-08"
+ },
+ "differences-explained": {
+  "text_sha256": "ae561f8cd2b6c76386749f26f89b58c3661605cf13a60f2f2687086f0e9cb15a",
+  "revision": "R-01.2024",
+  "date": "2026-12-08"
+ },
+ "articulated-reasoning": {
+  "text_sha256": "722ad3243f398fd005e1b9fc9e13698712a57f8942ed50403bb1e9bb0cce5c6a",
+  "revision": "opinion",
+  "date": "2026-12-08"
+ },
+ "as-a-whole": {
+  "text_sha256": "af991cfa0e0acd17c4edee07acfe2e831fc04b18ee08b623a001ae4effd869eb",
+  "revision": "R-01.2024",
+  "date": "2026-12-08"
+ },
+ "teaching-away": {
+  "text_sha256": "ff0c93355d26cde8ed6fa3d378e1b02f7f8b3cb6d108fba6e41c0700f50938c0",
+  "revision": "R-01.2024 + R-01.2024",
+  "date": "2026-12-08"
+ },
+ "intended-purpose": {
+  "text_sha256": "fa28cd97937300f8f5bcb8bf882b5de6ed87fa73dc642dfc769f6c97058c58b3",
+  "revision": "R-01.2024",
+  "date": "2026-12-08"
+ },
+ "principle-of-operation": {
+  "text_sha256": "b7022ddefda0591292a6ca2b292a3e27cce8a20787f2785f4574c53218bab403",
+  "revision": "R-01.2024",
+  "date": "2026-12-08"
+ },
+ "expectation-of-success": {
+  "text_sha256": "7c7e62164234735e9c7972172e8b9094cbc0c2f0d5a2c1f8bf94beeb393ef493",
+  "revision": "R-01.2024",
+  "date": "2026-12-08"
+ },
+ "analogous-art": {
+  "text_sha256": "0437913ecdc0718c7d6c477b848114ed35a6f873d635126421044b36c545af87",
+  "revision": "R-01.2024",
+  "date": "2026-12-08"
+ },
+ "objective-indicia": {
+  "text_sha256": "ab23033513966dcf9f284b164c9a88ae4ed2540d1eaf156008a4ae73f359696e",
+  "revision": "R-08.2017",
+  "date": "2026-12-08"
+ },
+ "official-notice": {
+  "text_sha256": "1a35de8f6088a31133c58a9888a78d10d423359bfd1d313589592a4c90f37228",
+  "revision": "R-01.2024",
+  "date": "2026-12-08"
+ },
+ "official-notice-scope": {
+  "text_sha256": "657af4029aaa9c886ecf11ee73c91f909c65a12be677c5d60d3edd6e6329b39e",
+  "revision": "R-01.2024",
+  "date": "2026-12-08"
+ },
+ "criticality-over-precedent": {
+  "text_sha256": "f44d1b9c4d63660b279642a99eef2273849cd7326681af47434faad524992a85",
+  "revision": "R-07.2022",
+  "date": "2026-12-08"
+ },
+ "precedent-applied": {
+  "text_sha256": "bcedb6ea4d520db6fdfec28921eabf4c599fc4022f6da40e77c026f42471b841",
+  "revision": "R-07.2022",
+  "date": "2026-12-08"
+ },
+ "range-criticality": {
+  "text_sha256": "13f6a9a272012f9fd6af11280eb5f976ed5a87178850146c5448ed47f4d34adf",
+  "revision": "R-01.2024",
+  "date": "2026-12-08"
+ },
+ "result-effective": {
+  "text_sha256": "b31a5564fdc11fc51d72f7cab250a812c03595addb44dc949fab361eae2d7dca",
+  "revision": "R-01.2024",
+  "date": "2026-12-08"
+ },
+ "product-structure": {
+  "text_sha256": "2549d21037658d1dacee60992b8ec89e32d1c516fca33d7f0df15bed6488a3f6",
+  "revision": "R-01.2024",
+  "date": "2026-12-08"
+ },
+ "functional-language": {
+  "text_sha256": "01901a783238b8260558c41d2d4a28ba4b213db9e38b0e58b45748b439b00389",
+  "revision": "R-07.2022",
+  "date": "2026-12-08"
+ },
+ "prior-art-date": {
+  "text_sha256": "7cabbdb43ce29756b7ba773cafc1989d1169a1924ad4756bd259c1d4785caa59",
+  "revision": "35 U.S.C. 102",
+  "date": "2026-12-08"
+ },
+ "prior-art-exception": {
+  "text_sha256": "6f8cb28016c7316ba721b0412b6ca9a79ef28b8eb211ab3bf165c4f7b1ec9e52",
+  "revision": "35 U.S.C. 102",
+  "date": "2026-12-08"
+ },
+ "priority": {
+  "text_sha256": "cd1d168d694bb47cfb319a92dfd48192be09d2ad62e50b61dcde46be55d470ae",
+  "revision": "R-01.2024",
+  "date": "2026-12-08"
+ },
+ "amendment-avoids": {
+  "text_sha256": "7dce0fdf24d96193337394bdafd73c25229efba9a6aa495c6bef3e35de3aa4a9",
+  "revision": "eCFR as of 2026-09-24",
+  "date": "2026-12-08"
+ },
+ "restriction": {
+  "text_sha256": "1e68c00852007f5deae99e51cfbfa37bb4f2380f725eb9f6db26f61d43e72389",
+  "revision": "R-07.2022",
+  "date": "2026-12-08"
+ },
+ "broadest-reasonable": {
+  "text_sha256": "61603773382c6ebb789b4ffaec7b9b25ebb47e578dd21774b9d4b1380afbdf24",
+  "revision": "R-10.2019",
+  "date": "2026-12-08"
+ },
+ "dependent-claims": {
+  "text_sha256": "1eefde9d0839d5a878db6371768cba5d666dba61e091afff52556646d4a562d6",
+  "revision": "35 U.S.C. 112(d)",
+  "date": "2026-12-08"
+ },
+ "indefiniteness-examination": {
+  "text_sha256": "88b50ebe966db7ae8c466ccd7a39eeb50863e065ee822fbb4d461e113164eff4",
+  "revision": "R-01.2024",
+  "date": "2026-12-08"
+ },
+ "written-description": {
+  "text_sha256": "ba4b48294e5cc24d12ef3e0b89fc5a1bdb55e24253cc242941cd4fad9834a370",
+  "revision": "35 U.S.C. 112(a)",
+  "date": "2026-12-08"
+ },
+ "definiteness": {
+  "text_sha256": "c4cbde3b21007ff1258da117197ad71696d03724d4c9d49654bf1ca7ca107b6c",
+  "revision": "35 U.S.C. 112(b)",
+  "date": "2026-12-08"
+ },
+ "eligibility": {
+  "text_sha256": "36da9ad5cce239a05b3bcabcf154cbbda947ec4305c9cdfba771667da9e1e649",
+  "revision": "35 U.S.C. 101",
+  "date": "2026-12-08"
+ },
+ "pertinence-explained": {
+  "text_sha256": "9ec966bda994686d47eac8497dff38592c420a0f3a8a53ded3e003f07248cb67",
+  "revision": "eCFR as of 2026-12-07",
+  "date": "2026-12-08"
+ },
+ "claim-support": {
+  "text_sha256": "fd842538f2c0a5a6d46a84b0f72b3af77a025ed85929fda2f6a3445d36152b9d",
+  "revision": "eCFR as of 2026-09-24",
+  "date": "2026-12-08",
+  "by": "lane OBJ (model), from lane RULES' objection proposal (matched there in the cache and live)",
+  "how": "cache 37 CFR 1.75; exact after folding (rules.fold); lane RULES also matched it live on 8 Dec 2026"
+ },
+ "multiple-dependent-alternative": {
+  "text_sha256": "c48bbd909d2fe7ad885126907d28a3195665d20186c8eb148ee2578421bc8d50",
+  "revision": "eCFR as of 2026-09-24",
+  "date": "2026-12-08",
+  "by": "lane OBJ (model), from lane RULES' objection proposal (matched there in the cache and live)",
+  "how": "cache 37 CFR 1.75; exact after folding (rules.fold); lane RULES also matched it live on 8 Dec 2026"
+ },
+ "multiple-dependent-basis": {
+  "text_sha256": "d6aea9d496a1c7ceb885a57f26fb5011589dc317c50bcb1129bfd6522739a7ad",
+  "revision": "eCFR as of 2026-09-24",
+  "date": "2026-12-08",
+  "by": "lane OBJ (model), from lane RULES' objection proposal (matched there in the cache and live)",
+  "how": "cache 37 CFR 1.75; exact after folding (rules.fold); lane RULES also matched it live on 8 Dec 2026"
+ },
+ "dependent-form": {
+  "text_sha256": "bba8fe2e1e61edd106e1818c066231224e83f7665b4c26333d64f19680f6f14e",
+  "revision": "eCFR as of 2026-09-24",
+  "date": "2026-12-08",
+  "by": "lane OBJ (model), from lane RULES' objection proposal (matched there in the cache and live)",
+  "how": "cache 37 CFR 1.75; exact after folding (rules.fold); lane RULES also matched it live on 8 Dec 2026"
+ },
+ "claims-differ": {
+  "text_sha256": "295fe630c1ab693443d7765f785146c7cd0af76f6a3ea868ca3a013aa48c7d65",
+  "revision": "eCFR as of 2026-09-24",
+  "date": "2026-12-08",
+  "by": "lane OBJ (model), from lane RULES' objection proposal (matched there in the cache and live)",
+  "how": "cache 37 CFR 1.75; exact after folding (rules.fold); lane RULES also matched it live on 8 Dec 2026"
+ },
+ "duplicate-after-allowance": {
+  "text_sha256": "43ad9e54e0d2a7e85e2f70583a6d403222303c048150a19e3b067274fba73cdc",
+  "revision": "R-10.2019",
+  "date": "2026-12-08",
+  "by": "lane OBJ (model), from lane RULES' objection proposal (matched there in the cache and live)",
+  "how": "cache MPEP 608.01(m); exact after folding (rules.fold); lane RULES also matched it live on 8 Dec 2026"
+ },
+ "claim-numbering-preserved": {
+  "text_sha256": "22915e1f0fede9d42c61f909ff137338126f4d8786099ac150ef476443e06305",
+  "revision": "eCFR as of 2026-09-24",
+  "date": "2026-12-08",
+  "by": "lane OBJ (model), from lane RULES' objection proposal (matched there in the cache and live)",
+  "how": "cache 37 CFR 1.126; exact after folding (rules.fold); lane RULES also matched it live on 8 Dec 2026"
+ },
+ "added-claims-numbered": {
+  "text_sha256": "6d212ad8957ef17b09deffca1225de61d5ba69317c9180322914c085355ce314",
+  "revision": "eCFR as of 2026-09-24",
+  "date": "2026-12-08",
+  "by": "lane OBJ (model), from lane RULES' objection proposal (matched there in the cache and live)",
+  "how": "cache 37 CFR 1.126; exact after folding (rules.fold); lane RULES also matched it live on 8 Dec 2026"
+ },
+ "claim-capital-period": {
+  "text_sha256": "19af63c99109cd8e024888f778747cf2c13c2025b406bdf06ccc414c483c86a6",
+  "revision": "R-10.2019",
+  "date": "2026-12-08",
+  "by": "lane OBJ (model), from lane RULES' objection proposal (matched there in the cache and live)",
+  "how": "cache MPEP 608.01(m); exact after folding (rules.fold); lane RULES also matched it live on 8 Dec 2026"
+ },
+ "claim-periods": {
+  "text_sha256": "199b32411b12ed70ea18fc813d8b063a6046936f5ece60921dc9feb9ddebf084",
+  "revision": "R-10.2019",
+  "date": "2026-12-08",
+  "by": "lane OBJ (model), from lane RULES' objection proposal (matched there in the cache and live)",
+  "how": "cache MPEP 608.01(m); exact after folding (rules.fold); lane RULES also matched it live on 8 Dec 2026"
+ },
+ "british-spelling": {
+  "text_sha256": "8723e7f79243a64d4f191feef6293c6a7d411a8ffe87800a9d59bd86f4f3aee1",
+  "revision": "R-01.2024",
+  "date": "2026-12-08",
+  "by": "lane OBJ (model), from lane RULES' objection proposal (matched there in the cache and live)",
+  "how": "cache MPEP 608.01; exact after folding (rules.fold); lane RULES also matched it live on 8 Dec 2026"
+ },
+ "title-specific": {
+  "text_sha256": "da331f1c5363fb2831d6b39c3b91c83f68de66597b3a2f091f7b231cb4647438",
+  "revision": "R-01.2024 Appendix R",
+  "date": "2026-12-08",
+  "by": "lane OBJ (model), from lane RULES' objection proposal (matched there in the cache and live)",
+  "how": "cache 37 CFR 1.72; exact after folding (rules.fold); lane RULES also matched it live on 8 Dec 2026"
+ },
+ "title-descriptive": {
+  "text_sha256": "5239a7f48587bc0f847537f6e96aafe27c1ca134ddbec0896a517cb3e03eed3f",
+  "revision": "R-01.2024",
+  "date": "2026-12-08",
+  "by": "lane OBJ (model), from lane RULES' objection proposal (matched there in the cache and live)",
+  "how": "cache MPEP 606.01; exact after folding (rules.fold); lane RULES also matched it live on 8 Dec 2026"
+ },
+ "abstract-concise": {
+  "text_sha256": "4f008bf6a8d3ebaa1a6c6cf4d6882ac01680ae880fac02008dd1889a516bee7d",
+  "revision": "R-01.2024 Appendix R",
+  "date": "2026-12-08",
+  "by": "lane OBJ (model), from lane RULES' objection proposal (matched there in the cache and live)",
+  "how": "cache 37 CFR 1.72; exact after folding (rules.fold); lane RULES also matched it live on 8 Dec 2026"
+ },
+ "abstract-length-check": {
+  "text_sha256": "fc82380fafb558c6995ee69f4beaed44e9c9919dfecd245cde99ec6e0e978c1e",
+  "revision": "R-01.2024",
+  "date": "2026-12-08",
+  "by": "lane OBJ (model), from lane RULES' objection proposal (matched there in the cache and live)",
+  "how": "cache MPEP 608.01(b); exact after folding (rules.fold); lane RULES also matched it live on 8 Dec 2026"
+ },
+ "abstract-phraseology": {
+  "text_sha256": "5df4e01aeb1d31e86ee96100eff4ac1d628a5ec4110f27fe6b11827d3f262814",
+  "revision": "R-01.2024",
+  "date": "2026-12-08",
+  "by": "lane OBJ (model), from lane RULES' objection proposal (matched there in the cache and live)",
+  "how": "cache MPEP 608.01(b); exact after folding (rules.fold); lane RULES also matched it live on 8 Dec 2026"
+ },
+ "marks-capitalized": {
+  "text_sha256": "8fee83b86aeb04dcde42d73b6ddc5c4a487d8428753827192860721f58297bff",
+  "revision": "R-01.2024",
+  "date": "2026-12-08",
+  "by": "lane OBJ (model), from lane RULES' objection proposal (matched there in the cache and live)",
+  "how": "cache MPEP 608.01(v); exact after folding (rules.fold); lane RULES also matched it live on 8 Dec 2026"
+ },
+ "incorporation-hyperlink": {
+  "text_sha256": "e606560db631d450f369a6a396f0daa30be240de26fe86e10aa2ddccc7076bd5",
+  "revision": "R-01.2024 Appendix R",
+  "date": "2026-12-08",
+  "by": "lane OBJ (model), from lane RULES' objection proposal (matched there in the cache and live)",
+  "how": "cache 37 CFR 1.57; exact after folding (rules.fold); lane RULES also matched it live on 8 Dec 2026"
+ },
+ "new-matter-any-part": {
+  "text_sha256": "259ba08d28a9cccd27d960beece147a0d0bf52853ff2f442d9a26e4e85bca9dc",
+  "revision": "R-07.2022",
+  "date": "2026-12-08",
+  "by": "lane OBJ (model), from lane RULES' objection proposal (matched there in the cache and live)",
+  "how": "cache MPEP 2163.06; exact after folding (rules.fold); lane RULES also matched it live on 8 Dec 2026"
+ },
+ "new-matter-identified": {
+  "text_sha256": "0427ac82d1fefeced5dafdf10bc77a4107cb414010b9db5d15c1502cbc98394a",
+  "revision": "R-10.2019",
+  "date": "2026-12-08",
+  "by": "lane OBJ (model), from lane RULES' objection proposal (matched there in the cache and live)",
+  "how": "cache MPEP 608.04; exact after folding (rules.fold); lane RULES also matched it live on 8 Dec 2026"
+ },
+ "views-described": {
+  "text_sha256": "7bd6f6b885b6bd20a18424c0be2a3e5c164d8cf658c59473c1f8581c365c504e",
+  "revision": "R-01.2024 Appendix R",
+  "date": "2026-12-08",
+  "by": "lane OBJ (model), from lane RULES' objection proposal (matched there in the cache and live)",
+  "how": "cache 37 CFR 1.74; exact after folding (rules.fold); lane RULES also matched it live on 8 Dec 2026"
+ },
+ "views-referred": {
+  "text_sha256": "49736808c84eb2499502b3b0272d9106aae03569d1e0c5224d2dd6772066c934",
+  "revision": "R-01.2024 Appendix R",
+  "date": "2026-12-08",
+  "by": "lane OBJ (model), from lane RULES' objection proposal (matched there in the cache and live)",
+  "how": "cache 37 CFR 1.74; exact after folding (rules.fold); lane RULES also matched it live on 8 Dec 2026"
+ },
+ "reference-characters-consistent": {
+  "text_sha256": "1927928ed48973f28a3f94cea01b97b3e8c1b648100dacf598faffdd0fc9b5b1",
+  "revision": "eCFR as of 2026-09-24",
+  "date": "2026-12-08",
+  "by": "lane OBJ (model), from lane RULES' objection proposal (matched there in the cache and live)",
+  "how": "cache 37 CFR 1.84; exact after folding (rules.fold); lane RULES also matched it live on 8 Dec 2026"
+ },
+ "reference-characters-described": {
+  "text_sha256": "e1df287ba5acc0629b10430430e9a056fc43d0b508052e991904b4642dc85d4b",
+  "revision": "eCFR as of 2026-09-24",
+  "date": "2026-12-08",
+  "by": "lane OBJ (model), from lane RULES' objection proposal (matched there in the cache and live)",
+  "how": "cache 37 CFR 1.84; exact after folding (rules.fold); lane RULES also matched it live on 8 Dec 2026"
+ },
+ "reference-characters-drawn": {
+  "text_sha256": "17b9738234f6931dedeed05b28d6f9f718bf20ac74a209c6bb3755502b4180d9",
+  "revision": "eCFR as of 2026-09-24",
+  "date": "2026-12-08",
+  "by": "lane OBJ (model), from lane RULES' objection proposal (matched there in the cache and live)",
+  "how": "cache 37 CFR 1.84; exact after folding (rules.fold); lane RULES also matched it live on 8 Dec 2026"
+ }
+}

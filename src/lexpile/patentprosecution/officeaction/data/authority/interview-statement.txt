@@ -1,0 +1,9 @@
+key: interview-statement
+source: 37 C.F.R. 1.133 (eCFR as of 2026-12-07)
+revision: eCFR as of 2026-12-07
+taken from: live eCFR, www.ecfr.gov title 37 (fetched 2026-12-08, plain GET)
+read: 2026-12-08 (lane FIG2)
+sha256: cdb6d2944a00a2e1bbe7dae0cc106fd05ec5916f68ab7898e7ee7113da6cbd0b
+---
+[37 C.F.R. 1.133(b) (eCFR as of 2026-12-07)]
+(b) In every instance where reconsideration is requested in view of an interview with an examiner, a complete written statement of the reasons presented at the interview as warranting favorable action must be filed by the applicant.

@@ -1,0 +1,22 @@
+[
+  {"kind": "boilerplate", "source": "Applicant respectfully traverses the rejections."},
+  {"kind": "boilerplate", "source": "Claim 1 recites “a hinge pivotally coupling the lid to the base”."},
+  {"kind": "absent", "id": "a1", "ref": "Smith", "what": "any hinge or other pivotal coupling between the lid and the base", "terms": ["hinge", "pivot"],
+   "source": "Smith does not disclose any hinge or other pivotal coupling between the lid and the base."},
+  {"kind": "teaches", "id": "f1", "ref": "Smith", "where": "4:10-25", "quote": "The latch 22 is a sliding catch",
+   "text": "Smith's latch 22 is a sliding catch that holds the lid closed",
+   "source": "Smith's latch 22 is a sliding catch that holds the lid closed. Smith, col. 4, ll. 10–25 (“The latch 22 is a sliding catch”)."},
+  {"kind": "attack", "rejection": "rej-102", "argument": "MissingElement", "element": "a hinge pivotally coupling the lid to the base", "facts": ["a1"],
+   "source": "Smith therefore does not anticipate claim 1, and claim 2 is patentable for the same reasons."},
+  {"kind": "teaches", "id": "f2", "ref": "Smith", "where": "5:3-8", "quote": "the lid 14 is hinged for easy removal",
+   "text": "Smith's lid is made to be removed",
+   "source": "Smith explains that “the lid 14 is hinged for easy removal”. Smith, col. 5, ll. 3–8."},
+  {"kind": "teaches", "id": "f3", "ref": "Jones", "where": "[0034]", "quote": "cannot be separated from the tray 8",
+   "text": "In Jones, the cover cannot be separated from the tray",
+   "source": "Jones's cover “cannot be separated from the tray 8”. Jones ¶ [0034]."},
+  {"kind": "attack", "rejection": "rej-103", "argument": "DefeatsReference", "facts": ["f2", "f3"],
+   "source": "As to claims 3 and 4, the proposed combination would defeat the purpose of Smith."},
+  {"kind": "unmapped", "why": "relies on a torsion spring, which is not a claim element and has no citation",
+   "source": "Moreover, Smith's lid is biased by a torsion spring that Jones lacks."},
+  {"kind": "boilerplate", "source": "Applicant requests withdrawal of the rejections."}
+]

@@ -1,0 +1,9 @@
+key: finality
+source: MPEP 706.07(a) [R-01.2024]
+revision: R-01.2024
+taken from: local cache oa-6/mpep_cache/mpep_units.jsonl (MPEP R-01.2024)
+read: 2026-12-08 (lane APPLY)
+sha256: 85bf1cc9ef2baf8c47ad966f317e183e4d8484bbdbfafb0fbca8c4d9c6d1a17c
+---
+[MPEP 706.07(a) [R-01.2024]]
+706.07(a) Final Rejection, When Proper on Second Action [R-01.2024] Second or any subsequent actions on the merits shall be final, except where the examiner introduces a new ground of rejection that is neither necessitated by applicant’s amendment of the claims, nor based on information submitted in an information disclosure statement filed during the period set forth in 37 CFR 1.97(c) with the fee set forth in 37 CFR 1.17(p) . Where information is submitted in an information disclosure statement during the period set forth in 37 CFR 1.97(c) with a fee, the examiner may use the information submitted, e.g., a printed publication or evidence of public use, and make the next Office action final whether or not the claims have been amended, provided that no other new ground

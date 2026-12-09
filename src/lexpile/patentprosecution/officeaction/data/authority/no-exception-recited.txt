@@ -1,0 +1,9 @@
+key: no-exception-recited
+source: MPEP 2106.04 [R-07.2022]
+revision: R-07.2022
+taken from: local cache oa-6/mpep_cache/mpep_units.jsonl (MPEP R-01.2024)
+read: 2026-12-08 (lane APPLY)
+sha256: 1536c75b42d5a3deda2744fb0244a428ba427b2971832571c46f8b20f640c764
+---
+[MPEP 2106.04 [R-07.2022]]
+these natural principles and therefore is not directed to a judicial exception (Step 2A: NO). Thus, the claim is eligible at Pathway B without further analysis. If the claim recites a judicial exception ( i.e., an abstract idea enumerated in MPEP § 2106.04(a) , a law of nature, or a natural phenomenon), the claim requires further analysis in Prong Two. If the claim does not recite a judicial exception (a law of nature, natural phenomenon, or abstract idea), then the claim cannot be directed to a judicial exception (Step 2A: NO), and thus the claim is eligible at Pathway B without further analysis. For more information how to determine if a claim recites an abstract idea, see MPEP § 2106.04(a) . For more information on how to determine if a claim recites a law of nature or natural phenomenon, see MPEP § 2106.04(b) . For more information on how to determine if a claim recites a product of nature, see MPEP § 2106.04(c) . 2. Prong Two Prong Two

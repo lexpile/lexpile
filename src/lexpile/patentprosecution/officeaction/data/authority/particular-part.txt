@@ -1,0 +1,9 @@
+key: particular-part
+source: 37 C.F.R. 1.104 (R-01.2024 Appendix R)
+revision: R-01.2024 Appendix R
+taken from: local cache oa-6/mpep_cache/cfr_units.jsonl (MPEP Appendix R)
+read: 2026-12-08 (lane APPLY)
+sha256: b1bdf46b53444b1a322e432c69351909ad3684ffd8f007030f8adcba2f7e1f11
+---
+[37 C.F.R. 1.104 (R-01.2024 Appendix R)]
+examiner until a claim is found allowable. (c) Rejection of claims. (1) If the invention is not considered patentable, or not considered patentable as claimed, the claims, or those considered unpatentable will be rejected. (2) In rejecting claims for want of novelty or for obviousness, the examiner must cite the best references at his or her command. When a reference is complex or shows or describes inventions other than that claimed by the applicant, the particular part relied on must be designated as nearly as practicable. The pertinence of each reference, if not apparent, must be clearly explained and each rejected claim specified. (3) In rejecting claims the examiner may rely upon admissions by the applicant, or the patent owner in a reexamination proceeding, as to any matter affecting patentability and, insofar as rejections in applications are concerned, may also

@@ -1,0 +1,7 @@
+Applicant respectfully traverses the rejections.
+
+Claim 1 recites “a hinge pivotally coupling the lid to the base”. Smith does not disclose any hinge or other pivotal coupling between the lid and the base. Smith's latch 22 is a sliding catch that holds the lid closed. Smith, col. 4, ll. 10–25 (“The latch 22 is a sliding catch”). Smith therefore does not anticipate claim 1, and claim 2 is patentable for the same reasons.
+
+As to claims 3 and 4, the proposed combination would defeat the purpose of Smith. Smith explains that “the lid 14 is hinged for easy removal”. Smith, col. 5, ll. 3–8. Jones's cover “cannot be separated from the tray 8”. Jones ¶ [0034]. Moreover, Smith's lid is biased by a torsion spring that Jones lacks.
+
+Applicant requests withdrawal of the rejections.

@@ -1,0 +1,9 @@
+key: eligibility
+source: 35 U.S.C. 101, as reproduced in MPEP 2104 [R-07.2022]
+revision: 35 U.S.C. 101
+taken from: local cache oa-6/mpep_cache/mpep_units.jsonl (MPEP R-01.2024)
+read: 2026-12-08 (lane APPLY)
+sha256: 698aba5baeced20117f8918f820d3baf87844a6c030589df5b66b77284b919b3
+---
+[35 U.S.C. 101, as reproduced in MPEP 2104 [R-07.2022]]
+inventions and discoveries. For example, the subject matter of the invention or discovery must come within the boundaries set forth by 35 U.S.C. 101 , which permits a patent to be granted only for “any new and useful process, machine, manufacture, or composition of matter, or any new and useful improvement thereof.” 35 U.S.C. 101 Inventions patentable. Whoever invents or discovers any new and useful process, machine, manufacture, or composition of matter, or any new and useful improvement thereof, may obtain a patent therefor, subject to the conditions and requirements of this title. 35 U.S.C. 101 has been interpreted as imposing four requirements, which are described below. I. DOUBLE PATENTING PROHIBITED 35 U.S.C. 101 requires that whoever invents or discovers an eligible invention may obtain only ONE patent therefor. Thus, it prevents two patents issuing on the same invention to the same inventor (i.e., the same inventive entity)

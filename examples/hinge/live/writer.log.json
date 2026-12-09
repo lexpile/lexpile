@@ -1,0 +1,42 @@
+{
+  "paragraphs": 6,
+  "refused_by_guard": 0,
+  "log": [
+    {
+      "in": "The Office Action rejects claims 1–2 under 35 U.S.C. § 102(a)(1) as anticipated by Smith. ⟦Office Action at 2⟧",
+      "out": "The Office Action rejects claims 1–2 under 35 U.S.C. § 102(a)(1) as being anticipated by Smith. ⟦Office Action at 2⟧",
+      "model": "claude-sonnet-5-5",
+      "attempts": 1
+    },
+    {
+      "in": "A claim is anticipated only if each and every element as set forth in the claim is found, either expressly or inherently described, in a single prior art reference. ⟦Verdegaal Bros. v. Union Oil Co. of Cal., 814 F.2d 628, 631 (Fed. Cir. 1987); MPEP § 2131⟧ Claim 1 recites “a hinge pivotally coupling the lid to the base”. The Office Action asserts that Smith's latch 22 corresponds to the claimed “a hinge pivotally coupling the lid to the base”. ⟦Office Action at 3⟧ Smith does not disclose any hinge or other pivotal coupling between the lid and the base. ⟦See generally Smith, U.S. Pat. No. X,XXX,XXX (fictional)⟧ Because Smith does not disclose any hinge or other pivotal coupling between the lid and the base, Smith does not describe every element of claim 1.",
+      "out": "A claim is anticipated only if each and every element as set forth in the claim is found, either expressly or inherently described, in a single prior art reference. ⟦Verdegaal Bros. v. Union Oil Co. of Cal., 814 F.2d 628, 631 (Fed. Cir. 1987); MPEP § 2131⟧ Claim 1 recites “a hinge pivotally coupling the lid to the base”. The Office Action asserts that latch 22 of Smith corresponds to the claimed “a hinge pivotally coupling the lid to the base”. ⟦Office Action at 3⟧ Smith, however, discloses no hinge or other pivotal coupling between the lid and the base. ⟦See generally Smith, U.S. Pat. No. X,XXX,XXX (fictional)⟧ Accordingly, because Smith discloses no hinge or other pivotal coupling between the lid and the base, Smith does not describe every element of claim 1.",
+      "model": "claude-sonnet-5-5",
+      "attempts": 1
+    },
+    {
+      "in": "Smith therefore does not anticipate claim 1. Claim 2 recites “The container of claim 1”. Claim 2 depends from claim 1 and is patentable over Smith for at least the same reasons.",
+      "out": "Accordingly, Smith does not anticipate claim 1. Claim 2, which recites “The container of claim 1”, depends from claim 1 and is therefore patentable over Smith for at least the same reasons.",
+      "model": "claude-sonnet-5-5",
+      "attempts": 1
+    },
+    {
+      "in": "The Office Action rejects claims 3–4 under 35 U.S.C. § 103 as unpatentable over Smith in view of Jones. ⟦Office Action at 4⟧",
+      "out": "In the Office Action, claims 3–4 are rejected under 35 U.S.C. § 103 as being unpatentable over Smith in view of Jones. ⟦Office Action at 4⟧",
+      "model": "claude-sonnet-5-5",
+      "attempts": 1
+    },
+    {
+      "in": "If a proposed modification would render the prior art invention being modified unsatisfactory for its intended purpose, there may be no suggestion or motivation to make the proposed modification. ⟦MPEP § 2143.01⟧ The Office Action asserts that it would have been obvious to mount Smith's lid on Jones's rod and spring so that the lid opens automatically. ⟦Office Action at 5⟧ Smith's lid is lifted off the base for cleaning. ⟦Smith, col. 5, ll. 3–8⟧ In Jones, the cover cannot be separated from the tray once it is mounted on the rod. ⟦Jones, U.S. Pub. No. XXXX/XXXXXXX (fictional) ¶ [0034]⟧ The proposed modification would render Smith unsatisfactory for its intended purpose.",
+      "out": "There may be no suggestion or motivation to make a proposed modification if it would render the prior art invention being modified unsatisfactory for its intended purpose. ⟦MPEP § 2143.01⟧ The Office Action asserts that it would have been obvious to mount Smith's lid on Jones's rod and spring so that the lid opens automatically. ⟦Office Action at 5⟧ However, Smith's lid is lifted off the base for cleaning. ⟦Smith, col. 5, ll. 3–8⟧ In Jones, by contrast, once the cover is mounted on the rod, it cannot be separated from the tray. ⟦Jones, U.S. Pub. No. XXXX/XXXXXXX (fictional) ¶ [0034]⟧ The proposed modification would therefore render Smith unsatisfactory for its intended purpose.",
+      "model": "claude-sonnet-5-5",
+      "attempts": 1
+    },
+    {
+      "in": "Applicant requests withdrawal of the rejection of claims 1–2 under 35 U.S.C. § 102(a)(1).",
+      "out": "Applicant respectfully requests that the rejection of claims 1–2 under 35 U.S.C. § 102(a)(1) be withdrawn.",
+      "model": "claude-sonnet-5-5",
+      "attempts": 1
+    }
+  ]
+}

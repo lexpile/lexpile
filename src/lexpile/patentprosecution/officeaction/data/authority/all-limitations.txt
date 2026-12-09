@@ -1,0 +1,9 @@
+key: all-limitations
+source: MPEP 2143.03 [R-01.2024]
+revision: R-01.2024
+taken from: local cache oa-6/mpep_cache/mpep_units.jsonl (MPEP R-01.2024)
+read: 2026-12-08 (lane APPLY)
+sha256: 63699c45a0d53f3d695b2fa776b4081c85fcdf66a3e001122f201dc18628c4de
+---
+[MPEP 2143.03 [R-01.2024]]
+2143.03 All Claim Limitations Must Be Considered [R-01.2024] “All words in a claim must be considered in judging the patentability of that claim against the prior art.” In re Wilson, 424 F.2d 1382, 1385, 165 USPQ 494, 496 (CCPA 1970). Examiners must consider all claim limitations when determining patentability of an invention over the prior art. In re Gulack, 703 F.2d 1381, 1385, 217 USPQ 401, 403-04 (Fed. Cir. 1983). The subject matter of a properly construed claim is defined by the terms that limit the scope of

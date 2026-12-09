@@ -1,0 +1,12 @@
+key: teaching-away
+source: MPEP 2141.02 [R-01.2024] + MPEP 2143.01 [R-01.2024]
+revision: R-01.2024 + R-01.2024
+taken from: local cache oa-6/mpep_cache/mpep_units.jsonl (MPEP R-01.2024) + local cache oa-6/mpep_cache/mpep_units.jsonl (MPEP R-01.2024)
+read: 2026-12-08 (lane APPLY)
+sha256: 4c97e9fd8d72dce2cc1685808698bc36fae35961138f781a39a7a714ce7c4ec0
+---
+[MPEP 2141.02 [R-01.2024]]
+impede the quick change functionality disclosed by Caterpillar, ‘[a] given course of action often has simultaneous advantages and disadvantages, and this does not necessarily obviate motivation to combine.’” (quoting Medichem, S.A. v. Rolabo, S.L., 437 F.3d 1157, 1165, 77 USPQ2d 1865, 1870 (Fed Cir. 2006) (citation omitted))). However, “the prior art’s mere disclosure of more than one alternative does not constitute a teaching away from any of these alternatives because such disclosure does not criticize, discredit, or otherwise discourage the solution claimed….” In re Fulton, 391 F.3d 1195, 1201, 73 USPQ2d 1141, 1146 (Fed. Cir. 2004). See also MPEP § 2123 .
+
+[MPEP 2143.01 [R-01.2024]]
+(1) the prior art did not suggest having the hexagonal projections in a facing (as opposed to a “pointing”) orientation was the “most desirable” configuration for the projections, and (2) the prior art “taught away” by showing desirability of the “pointing orientation.” 391 F.3d at 1200-01, 73 USPQ2d at 1145-46. The court stated that “the prior art’s mere disclosure of more than one alternative does not constitute a teaching away from any of these alternatives because such disclosure does not criticize, discredit, or otherwise discourage the solution claimed….” Id. In affirming the Board’s obviousness rejection, the court held that the prior art as a whole suggested the desirability of the combination of shoe sole limitations claimed, thus providing a motivation to combine, which need not be supported by a finding that the prior art suggested that the combination claimed by the applicant was the preferred,

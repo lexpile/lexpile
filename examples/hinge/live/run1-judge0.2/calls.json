@@ -1,0 +1,359 @@
+{
+  "summary": {
+    "total": 23,
+    "errors": 0,
+    "by": {
+      "judge claude-sonnet-5-5": 11,
+      "judge claude-opus-5-5": 11,
+      "reader claude-opus-5-5": 1
+    },
+    "secs": 96.9
+  },
+  "calls": [
+    {
+      "role": "judge:supports",
+      "model": "claude-sonnet-5-5",
+      "secs": 1.7,
+      "rc": 0,
+      "timed_out": false,
+      "reported": "claude-sonnet-5-5",
+      "usage": {
+        "input_tokens": 2,
+        "output_tokens": 65,
+        "cache_read_input_tokens": 0,
+        "cache_creation_input_tokens": 788
+      },
+      "cost_usd_notional": 0.003806
+    },
+    {
+      "role": "judge:absent",
+      "model": "claude-opus-5-5",
+      "secs": 2.0,
+      "rc": 0,
+      "timed_out": false,
+      "reported": "claude-opus-5-5",
+      "usage": {
+        "input_tokens": 2,
+        "output_tokens": 68,
+        "cache_read_input_tokens": 0,
+        "cache_creation_input_tokens": 923
+      },
+      "cost_usd_notional": 0.008752
+    },
+    {
+      "role": "judge:absent",
+      "model": "claude-sonnet-5-5",
+      "secs": 2.6,
+      "rc": 0,
+      "timed_out": false,
+      "reported": "claude-sonnet-5-5",
+      "usage": {
+        "input_tokens": 2,
+        "output_tokens": 172,
+        "cache_read_input_tokens": 0,
+        "cache_creation_input_tokens": 929
+      },
+      "cost_usd_notional": 0.00544
+    },
+    {
+      "role": "judge:supports",
+      "model": "claude-opus-5-5",
+      "secs": 4.7,
+      "rc": 0,
+      "timed_out": false,
+      "reported": "claude-opus-5-5",
+      "usage": {
+        "input_tokens": 2,
+        "output_tokens": 291,
+        "cache_read_input_tokens": 0,
+        "cache_creation_input_tokens": 783
+      },
+      "cost_usd_notional": 0.012092
+    },
+    {
+      "role": "judge:supports",
+      "model": "claude-opus-5-5",
+      "secs": 5.1,
+      "rc": 0,
+      "timed_out": false,
+      "reported": "claude-opus-5-5",
+      "usage": {
+        "input_tokens": 2,
+        "output_tokens": 279,
+        "cache_read_input_tokens": 0,
+        "cache_creation_input_tokens": 801
+      },
+      "cost_usd_notional": 0.011996
+    },
+    {
+      "role": "judge:supports",
+      "model": "claude-sonnet-5-5",
+      "secs": 5.4,
+      "rc": 0,
+      "timed_out": false,
+      "reported": "claude-sonnet-5-5",
+      "usage": {
+        "input_tokens": 2,
+        "output_tokens": 363,
+        "cache_read_input_tokens": 0,
+        "cache_creation_input_tokens": 805
+      },
+      "cost_usd_notional": 0.006854000000000001
+    },
+    {
+      "role": "judge:sufficient",
+      "model": "claude-sonnet-5-5",
+      "secs": 5.5,
+      "rc": 0,
+      "timed_out": false,
+      "reported": "claude-sonnet-5-5",
+      "usage": {
+        "input_tokens": 2,
+        "output_tokens": 415,
+        "cache_read_input_tokens": 0,
+        "cache_creation_input_tokens": 987
+      },
+      "cost_usd_notional": 0.008102
+    },
+    {
+      "role": "judge:sufficient",
+      "model": "claude-opus-5-5",
+      "secs": 6.1,
+      "rc": 0,
+      "timed_out": false,
+      "reported": "claude-opus-5-5",
+      "usage": {
+        "input_tokens": 2,
+        "output_tokens": 453,
+        "cache_read_input_tokens": 0,
+        "cache_creation_input_tokens": 983
+      },
+      "cost_usd_notional": 0.016932
+    },
+    {
+      "role": "judge:sufficient",
+      "model": "claude-sonnet-5-5",
+      "secs": 4.5,
+      "rc": 0,
+      "timed_out": false,
+      "reported": "claude-sonnet-5-5",
+      "usage": {
+        "input_tokens": 2,
+        "output_tokens": 359,
+        "cache_read_input_tokens": 0,
+        "cache_creation_input_tokens": 984
+      },
+      "cost_usd_notional": 0.00753
+    },
+    {
+      "role": "judge:sufficient",
+      "model": "claude-opus-5-5",
+      "secs": 6.4,
+      "rc": 0,
+      "timed_out": false,
+      "reported": "claude-opus-5-5",
+      "usage": {
+        "input_tokens": 2,
+        "output_tokens": 532,
+        "cache_read_input_tokens": 0,
+        "cache_creation_input_tokens": 981
+      },
+      "cost_usd_notional": 0.018496
+    },
+    {
+      "role": "reader",
+      "model": "claude-opus-5-5",
+      "secs": 15.1,
+      "rc": 0,
+      "timed_out": false,
+      "reported": "claude-opus-5-5",
+      "usage": {
+        "input_tokens": 2,
+        "output_tokens": 1802,
+        "cache_read_input_tokens": 0,
+        "cache_creation_input_tokens": 1769
+      },
+      "cost_usd_notional": 0.0502
+    },
+    {
+      "role": "judge:supports",
+      "model": "claude-sonnet-5-5",
+      "secs": 3.6,
+      "rc": 0,
+      "timed_out": false,
+      "reported": "claude-sonnet-5-5",
+      "usage": {
+        "input_tokens": 2,
+        "output_tokens": 254,
+        "cache_read_input_tokens": 0,
+        "cache_creation_input_tokens": 812
+      },
+      "cost_usd_notional": 0.005792
+    },
+    {
+      "role": "judge:supports",
+      "model": "claude-opus-5-5",
+      "secs": 4.7,
+      "rc": 0,
+      "timed_out": false,
+      "reported": "claude-opus-5-5",
+      "usage": {
+        "input_tokens": 2,
+        "output_tokens": 347,
+        "cache_read_input_tokens": 0,
+        "cache_creation_input_tokens": 808
+      },
+      "cost_usd_notional": 0.013412
+    },
+    {
+      "role": "judge:supports",
+      "model": "claude-sonnet-5-5",
+      "secs": 2.6,
+      "rc": 0,
+      "timed_out": false,
+      "reported": "claude-sonnet-5-5",
+      "usage": {
+        "input_tokens": 2,
+        "output_tokens": 204,
+        "cache_read_input_tokens": 0,
+        "cache_creation_input_tokens": 794
+      },
+      "cost_usd_notional": 0.005220000000000001
+    },
+    {
+      "role": "judge:supports",
+      "model": "claude-opus-5-5",
+      "secs": 4.2,
+      "rc": 0,
+      "timed_out": false,
+      "reported": "claude-opus-5-5",
+      "usage": {
+        "input_tokens": 2,
+        "output_tokens": 284,
+        "cache_read_input_tokens": 0,
+        "cache_creation_input_tokens": 793
+      },
+      "cost_usd_notional": 0.012032000000000001
+    },
+    {
+      "role": "judge:matches",
+      "model": "claude-sonnet-5-5",
+      "secs": 2.1,
+      "rc": 0,
+      "timed_out": false,
+      "reported": "claude-sonnet-5-5",
+      "usage": {
+        "input_tokens": 2,
+        "output_tokens": 161,
+        "cache_read_input_tokens": 0,
+        "cache_creation_input_tokens": 843
+      },
+      "cost_usd_notional": 0.004986
+    },
+    {
+      "role": "judge:matches",
+      "model": "claude-opus-5-5",
+      "secs": 2.6,
+      "rc": 0,
+      "timed_out": false,
+      "reported": "claude-opus-5-5",
+      "usage": {
+        "input_tokens": 2,
+        "output_tokens": 166,
+        "cache_read_input_tokens": 0,
+        "cache_creation_input_tokens": 839
+      },
+      "cost_usd_notional": 0.01004
+    },
+    {
+      "role": "judge:matches",
+      "model": "claude-sonnet-5-5",
+      "secs": 2.6,
+      "rc": 0,
+      "timed_out": false,
+      "reported": "claude-sonnet-5-5",
+      "usage": {
+        "input_tokens": 2,
+        "output_tokens": 140,
+        "cache_read_input_tokens": 0,
+        "cache_creation_input_tokens": 790
+      },
+      "cost_usd_notional": 0.004564
+    },
+    {
+      "role": "judge:matches",
+      "model": "claude-opus-5-5",
+      "secs": 3.7,
+      "rc": 0,
+      "timed_out": false,
+      "reported": "claude-opus-5-5",
+      "usage": {
+        "input_tokens": 2,
+        "output_tokens": 280,
+        "cache_read_input_tokens": 0,
+        "cache_creation_input_tokens": 788
+      },
+      "cost_usd_notional": 0.011911999999999999
+    },
+    {
+      "role": "judge:supports",
+      "model": "claude-sonnet-5-5",
+      "secs": 3.6,
+      "rc": 0,
+      "timed_out": false,
+      "reported": "claude-sonnet-5-5",
+      "usage": {
+        "input_tokens": 2,
+        "output_tokens": 314,
+        "cache_read_input_tokens": 0,
+        "cache_creation_input_tokens": 795
+      },
+      "cost_usd_notional": 0.006324
+    },
+    {
+      "role": "judge:supports",
+      "model": "claude-opus-5-5",
+      "secs": 3.8,
+      "rc": 0,
+      "timed_out": false,
+      "reported": "claude-opus-5-5",
+      "usage": {
+        "input_tokens": 2,
+        "output_tokens": 240,
+        "cache_read_input_tokens": 0,
+        "cache_creation_input_tokens": 793
+      },
+      "cost_usd_notional": 0.011152
+    },
+    {
+      "role": "judge:matches",
+      "model": "claude-sonnet-5-5",
+      "secs": 2.1,
+      "rc": 0,
+      "timed_out": false,
+      "reported": "claude-sonnet-5-5",
+      "usage": {
+        "input_tokens": 2,
+        "output_tokens": 103,
+        "cache_read_input_tokens": 0,
+        "cache_creation_input_tokens": 815
+      },
+      "cost_usd_notional": 0.004294
+    },
+    {
+      "role": "judge:matches",
+      "model": "claude-opus-5-5",
+      "secs": 2.2,
+      "rc": 0,
+      "timed_out": false,
+      "reported": "claude-opus-5-5",
+      "usage": {
+        "input_tokens": 2,
+        "output_tokens": 84,
+        "cache_read_input_tokens": 0,
+        "cache_creation_input_tokens": 809
+      },
+      "cost_usd_notional": 0.00816
+    }
+  ]
+}

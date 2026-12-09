@@ -1,0 +1,369 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://lexpile.dev/schema/0.3/pack.schema.json",
+  "title": "Lexpile pack v0.3",
+  "type": "object",
+  "required": [
+    "id",
+    "version",
+    "types"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9][a-z0-9-]*$"
+    },
+    "version": {
+      "type": "string",
+      "pattern": "^[0-9]+(\\.[0-9]+)*$"
+    },
+    "description": {
+      "type": "string"
+    },
+    "extends": {
+      "type": "string"
+    },
+    "source_kinds": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "properties": {
+          "description": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "citation_templates": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string"
+      }
+    },
+    "types": {
+      "type": "object",
+      "additionalProperties": {
+        "$ref": "#/$defs/type"
+      }
+    },
+    "schemes": {
+      "type": "object",
+      "additionalProperties": {
+        "$ref": "#/$defs/scheme"
+      }
+    },
+    "grounds": {
+      "type": "object",
+      "additionalProperties": {
+        "$ref": "#/$defs/ground"
+      }
+    }
+  },
+  "$defs": {
+    "requirement": {
+      "oneOf": [
+        {
+          "type": "object",
+          "required": [
+            "support"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "support": {
+              "type": "object",
+              "required": [
+                "kinds"
+              ],
+              "additionalProperties": false,
+              "properties": {
+                "kinds": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  },
+                  "minItems": 1
+                },
+                "min": {
+                  "type": "integer",
+                  "minimum": 1
+                },
+                "locator": {
+                  "type": "boolean"
+                },
+                "quote": {
+                  "type": "boolean"
+                },
+                "search": {
+                  "type": "boolean"
+                }
+              }
+            }
+          }
+        },
+        {
+          "type": "object",
+          "required": [
+            "premises"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "premises": {
+              "type": "object",
+              "required": [
+                "types"
+              ],
+              "additionalProperties": false,
+              "properties": {
+                "types": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  },
+                  "minItems": 1
+                },
+                "min": {
+                  "type": "integer",
+                  "minimum": 1
+                }
+              }
+            }
+          }
+        },
+        {
+          "type": "object",
+          "required": [
+            "any_of"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "any_of": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/requirement"
+              },
+              "minItems": 2
+            }
+          }
+        }
+      ]
+    },
+    "type": {
+      "type": "object",
+      "required": [
+        "description"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "description": {
+          "type": "string"
+        },
+        "exportable": {
+          "type": "boolean"
+        },
+        "signal": {
+          "type": "string"
+        },
+        "requires": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/requirement"
+          }
+        },
+        "forbids": {
+          "type": "array",
+          "items": {
+            "enum": [
+              "support",
+              "challenges",
+              "inference"
+            ]
+          },
+          "uniqueItems": true
+        },
+        "protocol": {
+          "type": "object",
+          "required": [
+            "test"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "test": {
+              "type": "string",
+              "minLength": 1
+            },
+            "examples": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "near_misses": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            }
+          }
+        },
+        "standalone": {
+          "type": "boolean",
+          "description": "A sentence of this type may stand without anything resting on it (no unused-premise advice)."
+        },
+        "attributes": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "object",
+            "required": [
+              "values"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "description": {
+                "type": "string"
+              },
+              "values": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                },
+                "minItems": 1
+              },
+              "needs_answer": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        },
+        "kind": {
+          "enum": [
+            "sourced",
+            "derived",
+            "posited",
+            "stipulated",
+            "act",
+            "non_assertive"
+          ],
+          "description": "What a sentence of this type rests on."
+        }
+      }
+    },
+    "count": {
+      "type": "object",
+      "required": [
+        "types"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "types": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "minItems": 1
+        },
+        "min": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "description": {
+          "type": "string"
+        },
+        "kinds": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "minItems": 1,
+          "description": "Count only sentences that cite a source of one of these kinds."
+        }
+      }
+    },
+    "scheme": {
+      "type": "object",
+      "required": [
+        "description"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "description": {
+          "type": "string"
+        },
+        "premises": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/count"
+          }
+        },
+        "side_premises": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/count"
+          }
+        },
+        "critical_questions": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "ground": {
+          "type": "string"
+        },
+        "authority": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "ground": {
+      "type": "object",
+      "required": [
+        "title",
+        "examiner_must_show",
+        "schemes"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "title": {
+          "type": "string"
+        },
+        "authority": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "examiner_must_show": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "moves": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "schemes": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "review": {
+          "type": "string"
+        },
+        "verified": {
+          "type": "string"
+        }
+      }
+    }
+  }
+}

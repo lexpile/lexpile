@@ -1,0 +1,9 @@
+key: restriction
+source: MPEP 803 [R-07.2022]
+revision: R-07.2022
+taken from: local cache oa-6/mpep_cache/mpep_units.jsonl (MPEP R-01.2024)
+read: 2026-12-08 (lane APPLY)
+sha256: 202024b67005dcc874885b48142723bef82da180411b01aebc2ebfdf0ddd9db3
+---
+[MPEP 803 [R-07.2022]]
+803 Restriction — When Proper [R-07.2022] Under the statute, the claims of an application may properly be required to be restricted to one of two or more claimed inventions only if they are able to support separate patents and they are either independent ( MPEP § 802.01 , § 806.06 , and § 808.01 ) or distinct ( MPEP § 806.05 - § 806.05(j) ). If the search and examination of all the claims in an application can be made without serious burden, the examiner must examine them on the merits, even though they include claims to independent or distinct inventions. I. CRITERIA FOR RESTRICTION BETWEEN PATENTABLY DISTINCT INVENTIONS There are two criteria for a proper requirement for restriction between patentably distinct inventions: (A) The inventions must be independent (see MPEP § 802.01 , § 806.06 , § 808.01 ) or distinct as claimed (see MPEP § 806.05 - § 806.05(j) ); and (B) There would be a serious search

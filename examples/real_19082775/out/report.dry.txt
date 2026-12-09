@@ -1,0 +1,331 @@
+argue-as-filed [draft]: DOES NOT COMPILE (integrity errors 2: unsound or below threshold; other errors 0) (2 errors, 7 warnings, 0 persuasion advice)
+  GATE: integrity P(no bad item | all accepted) 0.9913 (floor 0.9913) against 0.99: met [integrity NOT MEASURED: figure computed from assumed rates]
+  FIGURES: 1 presence lookup(s) in the sheet inventory; 0 visual reading(s): 0 shown, 0 not shown, 0 undetermined (left out of integrity), 0 confirmed by a person
+  SCORES (estimates, never multiplied together): persuasiveness 1.00 = the weakest answered rejection, R1 (answered-and-carrying; judge only, per rejection; unmeasured (assumed rates); not combined with any base rate); robustness not estimated (deferred); assertiveness not estimated (deferred)
+  PERSUASION BY REJECTION (judge only, per rejection; unmeasured (assumed rates); not combined with any base rate): answered-and-carrying 3, answered-doubtful 0, unanswered 0; weakest: R1 1.00 (answered-and-carrying)
+    R1 (§102(a)(1)): answered-and-carrying, estimate 1.00 over 0 persuasion judgment(s)
+    R2 (§103): answered-and-carrying, estimate 1.00 over 0 persuasion judgment(s)
+    R3 (§103): answered-and-carrying, estimate 1.00 over 0 persuasion judgment(s)
+  COMPOSITION: facts quoted only 1, paraphrased 18, absences 6, claim recitations 1, figure readings 2, authorities 0, filed 0; arguments 20 (combination-defeats-reference 1, no-anticipation-mischaracterized 8, no-anticipation-missing-element 1, no-anticipation-not-arranged-as-claimed 1, no-obviousness-missing-limitation 2, no-rationale-to-combine 2, prima-facie-case-not-made 4, product-differs-in-structure 1); INFERENCES (the author's own sentences) 0: backed 0, unbacked 0
+    R1: quoted only 0, paraphrased 12, absences 2, arguments 11, inferences 0 (backed 0, unbacked 0)
+    R2: quoted only 0, paraphrased 6, absences 4, arguments 6, inferences 0 (backed 0, unbacked 0)
+    R3: quoted only 1, paraphrased 5, absences 1, arguments 3, inferences 0 (backed 0, unbacked 0)
+  R1 (§102(a)(1), Strempke): claims 1–10 and 20 overcome
+  R2 (§103, Strempke in view of Friedebach): claims 11–18 overcome
+  R3 (§103, Strempke): claim 19 overcome
+  integrity (citations, quotations, support, no characterization of our own specification or claims; gates compiling): 2 error(s), 0 advice
+    error   bad-page-range: Rejection of Claims 1–10 and 20 under 35 U.S.C. § 102(a)(1): the range '2026-10' runs backwards
+    error   bad-page-range: Rejection of Claims 11–18 under 35 U.S.C. § 103: the range '7-6' runs backwards
+    warning absence-contradicted: "Strempke does not disclose a hole passing through forward surface 78", yet the response quotes Strempke [0110]: "threaded shaft 88 of tightening member 82 extends through a hole 94 in flange 74"
+    warning absence-term-found: "Strempke does not disclose a hole passing through forward surface 78", but Strempke's text contains: hole 94
+    warning absence-term-found: "Action does not disclose any finding that Friedebach supplies, or any proposed modification of Strempke that would supply, the side abutting plate of claim 1", but Action's text contains: side abutting plate
+    warning absence-term-found: "Friedebach does not disclose where apertures 14 lie along track 8, or that apertures 14 are adjacent to an end of track 8", but Friedebach's text contains: adjacent to
+    warning absence-term-found: "Action does not disclose any passage, figure or reference numeral of Strempke or Friedebach for a second through hole adjacent to the other one of the two ends of the top abutting plate", but Action's text contains: second through hole
+    warning figure-only-mapping: R1: the examiner mapped “mounted on an end of the body, and having an extending direction being perpendicular to the second direction of the connector” (claim 1) to Fig. 10 alone; relevance of the facts to that figure was not judged: look at Fig. 10
+    warning figure-only-mapping: R1: the examiner mapped “the connecting rail has two guiding inclined faces respectively formed on two sides of the connecting rail along the second direction of the connector” (claim 20) to Fig. 4 alone; relevance of the facts to that figure was not judged: look at Fig. 4
+    info    figure-not-read: the figure itself was not read (no figure judgment; the argument asserts nothing about it): R1 1.d (Strempke figure(s) cited): the dispute rests on the reference's text; R1 1.f (Fig. 5): answered from the reference's text; R1 1.f (Strempke figure(s) cited): the dispute rests on the reference's text; R1 1.h (Fig. 10): answered from the reference's text (numeral(s) 20 quoted by the fact are listed in Fig. 10 by both inventory reads); R1 1.j (Strempke figure(s) cited): the dispute rests on the reference's text; R1 3.a (Strempke figure(s) cited): the dispute rests on the reference's text; R1 4.a (Strempke figure(s) cited): the dispute rests on the reference's text; R1 5.a (Strempke figure(s) cited): the dispute rests on the reference's text; R1 6.c (Fig. 12): answered by the designation argument (37 CFR 1.104(c)(2)); R1 20.a (Fig. 4): answered from the reference's text
+    info    not-judged: no judge answered the 'absence-hit' question (Strempke absence-contradicted)
+    info    not-judged: no judge answered the 'absence-hit' question (Strempke absence-term-found)
+    info    not-judged: no judge answered the 'absence-hit' question (Action absence-term-found)
+    info    not-judged: no judge answered the 'absence-hit' question (Friedebach absence-term-found)
+  persuasion (do the arguments carry; the examiner decides; a refusal is scored advice, an unanswered ground is still an error): 0 error(s), 0 advice
+    info    author-note: no-anticipation-missing-element: for the author to weigh (not a test): Would the examiner simply switch to an obviousness rejection over the same reference?
+    info    author-note: prima-facie-case-not-made: for the author to weigh (not a test): Will this only buy a better-explained rejection? Consider pairing it with a substantive argument.
+    info    not-judged: no judge answered the 'claimed' question (R1 1.d)
+    info    not-judged: no judge answered the 'relevant' question (R1 relevance)
+    info    not-judged: no judge answered the 'sufficient' question (R1 no-anticipation-mischaracterized)
+    info    not-judged: no judge answered the 'sufficient' question (R1 no-anticipation-not-arranged-as-claimed)
+    info    not-judged: no judge answered the 'claimed' question (R1 1.f)
+    info    not-judged: no judge answered the 'claimed' question (R1 1.h)
+    info    not-judged: no judge answered the 'claimed' question (R1 1.j)
+    info    not-judged: no judge answered the 'claimed' question (R1 2.a)
+    info    not-judged: no judge answered the 'sufficient' question (R1 no-anticipation-missing-element)
+    info    not-judged: no judge answered the 'claimed' question (R1 3.a)
+    info    not-judged: no judge answered the 'claimed' question (R1 4.a)
+    info    not-judged: no judge answered the 'claimed' question (R1 5.a)
+    info    not-judged: no judge answered the 'claimed' question (R1 6.c)
+    info    not-judged: no judge answered the 'sufficient' question (R1 prima-facie-case-not-made)
+    info    not-judged: no judge answered the 'claimed' question (R1 20.a)
+    info    not-judged: no judge answered the 'claimed' question (R2 1.d)
+    info    not-judged: no judge answered the 'relevant' question (R2 relevance)
+    info    not-judged: no judge answered the 'sufficient' question (R2 prima-facie-case-not-made)
+    info    not-judged: no judge answered the 'sufficient' question (R2 no-rationale-to-combine)
+    info    not-judged: no judge answered the 'sufficient' question (R2 combination-defeats-reference)
+    info    not-judged: no judge answered the 'combination' question (R2 no-obviousness-missing-limitation)
+    info    not-judged: no judge answered the 'claimed' question (R2 11.b)
+    info    not-judged: no judge answered the 'sufficient' question (R2 no-obviousness-missing-limitation)
+    info    not-judged: no judge answered the 'claimed' question (R2 11.a)
+    info    not-judged: no judge answered the 'claimed' question (R2 16.a)
+    info    not-judged: no judge answered the 'claimed' question (R3 1.d)
+    info    not-judged: no judge answered the 'relevant' question (R3 relevance)
+    info    not-judged: no judge answered the 'sufficient' question (R3 prima-facie-case-not-made)
+    info    not-judged: no judge answered the 'sufficient' question (R3 no-rationale-to-combine)
+    info    not-judged: no judge answered the 'claimed' question (R3 19.a)
+    info    not-judged: no judge answered the 'sufficient' question (R3 product-differs-in-structure)
+
+CONFIDENCE (draft)
+  errors by figure: {"integrity": 2, "persuasion": 0}; exact code checks: {"exact": 22, "allowance_classes": {"sheet-inventory": 3}, "what": "exact (q = 0): verbatim quotation at a resolved pinpoint after normalization only, claim wording, authority words in a pinned copy; every other match is counted in its allowance class"}
+  whole response, integrity: {"judgments": 0, "by_kind": {}, "q_by_kind": {}, "measured": 0, "assumed": 0, "refused": 0, "prior_bad": 0.05, "prior_bad_status": "assumed", "allowance_classes": {"sheet-inventory": 3}, "figure_undetermined": 0, "figure_confirmed": 0, "all_correct": 0.9913, "all_correct_point": 0.9913, "floor": 0.9913, "expected_undetected_defects": 0.0087, "catch_all_if_all_bad": 1.0, "kinds_status": {}, "measured_status": "integrity NOT MEASURED: figure computed from assumed rates"}
+  whole response, persuasion: {"judgments": 0, "by_kind": {}, "measured": 0, "assumed": 0, "refused": 0, "all_correct": 1.0, "floor": 1.0, "judge_only": true, "base_rate": null, "label": "judge only; no base rate set"}
+  R1 integrity: {"judgments": 0, "by_kind": {}, "q_by_kind": {}, "measured": 0, "assumed": 0, "refused": 0, "prior_bad": 0.05, "prior_bad_status": "assumed", "allowance_classes": {"sheet-inventory": 3}, "figure_undetermined": 0, "figure_confirmed": 0, "all_correct": 0.9913, "all_correct_point": 0.9913, "floor": 0.9913, "expected_undetected_defects": 0.0087, "catch_all_if_all_bad": 1.0, "kinds_status": {}, "measured_status": "integrity NOT MEASURED: figure computed from assumed rates"}
+  R1 persuasion: {"judgments": 0, "by_kind": {}, "measured": 0, "assumed": 0, "refused": 0, "all_correct": 1.0, "floor": 1.0, "judge_only": true, "base_rate": null, "label": "judge only; no base rate set"}
+  R2 integrity: {"judgments": 0, "by_kind": {}, "q_by_kind": {}, "measured": 0, "assumed": 0, "refused": 0, "prior_bad": 0.05, "prior_bad_status": "assumed", "allowance_classes": {}, "figure_undetermined": 0, "figure_confirmed": 0, "all_correct": 1.0, "all_correct_point": 1.0, "floor": 1.0, "expected_undetected_defects": 0.0, "catch_all_if_all_bad": 1.0, "kinds_status": {}, "measured_status": "integrity NOT MEASURED: figure computed from assumed rates"}
+  R2 persuasion: {"judgments": 0, "by_kind": {}, "measured": 0, "assumed": 0, "refused": 0, "all_correct": 1.0, "floor": 1.0, "judge_only": true, "base_rate": null, "label": "judge only; no base rate set"}
+  R3 integrity: {"judgments": 0, "by_kind": {}, "q_by_kind": {}, "measured": 0, "assumed": 0, "refused": 0, "prior_bad": 0.05, "prior_bad_status": "assumed", "allowance_classes": {}, "figure_undetermined": 0, "figure_confirmed": 0, "all_correct": 1.0, "all_correct_point": 1.0, "floor": 1.0, "expected_undetected_defects": 0.0, "catch_all_if_all_bad": 1.0, "kinds_status": {}, "measured_status": "integrity NOT MEASURED: figure computed from assumed rates"}
+  R3 persuasion: {"judgments": 0, "by_kind": {}, "measured": 0, "assumed": 0, "refused": 0, "all_correct": 1.0, "floor": 1.0, "judge_only": true, "base_rate": null, "label": "judge only; no base rate set"}
+
+argue-as-filed [file]: DOES NOT COMPILE (integrity errors 12: unsound or below threshold; other errors 31) (43 errors, 7 warnings, 0 persuasion advice)
+  GATE: integrity P(no bad item | all accepted) 0.9913 (floor 0.9913) against 0.99: met [integrity NOT MEASURED: figure computed from assumed rates]
+  FIGURES: 1 presence lookup(s) in the sheet inventory; 0 visual reading(s): 0 shown, 0 not shown, 0 undetermined (left out of integrity), 0 confirmed by a person
+  SCORES (estimates, never multiplied together): persuasiveness 1.00 = the weakest answered rejection, R1 (answered-and-carrying; judge only, per rejection; unmeasured (assumed rates); not combined with any base rate); robustness not estimated (deferred); assertiveness not estimated (deferred)
+  PERSUASION BY REJECTION (judge only, per rejection; unmeasured (assumed rates); not combined with any base rate): answered-and-carrying 3, answered-doubtful 0, unanswered 0; weakest: R1 1.00 (answered-and-carrying)
+    R1 (§102(a)(1)): answered-and-carrying, estimate 1.00 over 0 persuasion judgment(s)
+    R2 (§103): answered-and-carrying, estimate 1.00 over 0 persuasion judgment(s)
+    R3 (§103): answered-and-carrying, estimate 1.00 over 0 persuasion judgment(s)
+  COMPOSITION: facts quoted only 1, paraphrased 18, absences 6, claim recitations 1, figure readings 2, authorities 0, filed 0; arguments 20 (combination-defeats-reference 1, no-anticipation-mischaracterized 8, no-anticipation-missing-element 1, no-anticipation-not-arranged-as-claimed 1, no-obviousness-missing-limitation 2, no-rationale-to-combine 2, prima-facie-case-not-made 4, product-differs-in-structure 1); INFERENCES (the author's own sentences) 0: backed 0, unbacked 0
+    R1: quoted only 0, paraphrased 12, absences 2, arguments 11, inferences 0 (backed 0, unbacked 0)
+    R2: quoted only 0, paraphrased 6, absences 4, arguments 6, inferences 0 (backed 0, unbacked 0)
+    R3: quoted only 1, paraphrased 5, absences 1, arguments 3, inferences 0 (backed 0, unbacked 0)
+  R1 (§102(a)(1), Strempke): claims 1–10 and 20 overcome
+  R2 (§103, Strempke in view of Friedebach): claims 11–18 overcome
+  R3 (§103, Strempke): claim 19 overcome
+  integrity (citations, quotations, support, no characterization of our own specification or claims; gates compiling): 12 error(s), 0 advice
+    error   no-judge: no judge is installed, so no passage was read against its statement and no argument was tested
+    error   action-parse-unconfirmed: nobody has confirmed that the office action was read into rejections and mappings correctly
+    error   figure-unchecked: R1: “mounted on an end of the body, and having an extending direction being perpendicular to the second direction of the connector” is mapped to Fig. 10 alone; no one has read the figure against the facts
+    error   figure-unchecked: R1: the examiner mapped “mounted on an end of the body, and having an extending direction being perpendicular to the second direction of the connector” to a figure; no figure judgment (Depicts) checked the dispute
+    error   figure-unchecked: R1: “the connecting rail has two guiding inclined faces respectively formed on two sides of the connecting rail along the second direction of the connector” is mapped to Fig. 4 alone; no one has read the figure against the facts
+    error   figure-unchecked: R1: the examiner mapped “the connecting rail has two guiding inclined faces respectively formed on two sides of the connecting rail along the second direction of the connector” to a figure; no figure judgment (Depicts) checked the dispute
+    error   not-judged: no judge answered the 'absence-hit' question (Strempke absence-contradicted)
+    error   not-judged: no judge answered the 'absence-hit' question (Strempke absence-term-found)
+    error   not-judged: no judge answered the 'absence-hit' question (Action absence-term-found)
+    error   not-judged: no judge answered the 'absence-hit' question (Friedebach absence-term-found)
+    error   bad-page-range: Rejection of Claims 1–10 and 20 under 35 U.S.C. § 102(a)(1): the range '2026-10' runs backwards
+    error   bad-page-range: Rejection of Claims 11–18 under 35 U.S.C. § 103: the range '7-6' runs backwards
+    warning absence-contradicted: "Strempke does not disclose a hole passing through forward surface 78", yet the response quotes Strempke [0110]: "threaded shaft 88 of tightening member 82 extends through a hole 94 in flange 74"
+    warning absence-term-found: "Strempke does not disclose a hole passing through forward surface 78", but Strempke's text contains: hole 94
+    warning absence-term-found: "Action does not disclose any finding that Friedebach supplies, or any proposed modification of Strempke that would supply, the side abutting plate of claim 1", but Action's text contains: side abutting plate
+    warning absence-term-found: "Friedebach does not disclose where apertures 14 lie along track 8, or that apertures 14 are adjacent to an end of track 8", but Friedebach's text contains: adjacent to
+    warning absence-term-found: "Action does not disclose any passage, figure or reference numeral of Strempke or Friedebach for a second through hole adjacent to the other one of the two ends of the top abutting plate", but Action's text contains: second through hole
+    warning figure-only-mapping: R1: the examiner mapped “mounted on an end of the body, and having an extending direction being perpendicular to the second direction of the connector” (claim 1) to Fig. 10 alone; relevance of the facts to that figure was not judged: look at Fig. 10
+    warning figure-only-mapping: R1: the examiner mapped “the connecting rail has two guiding inclined faces respectively formed on two sides of the connecting rail along the second direction of the connector” (claim 20) to Fig. 4 alone; relevance of the facts to that figure was not judged: look at Fig. 4
+    info    figure-not-read: the figure itself was not read (no figure judgment; the argument asserts nothing about it): R1 1.d (Strempke figure(s) cited): the dispute rests on the reference's text; R1 1.f (Fig. 5): answered from the reference's text; R1 1.f (Strempke figure(s) cited): the dispute rests on the reference's text; R1 1.h (Fig. 10): answered from the reference's text (numeral(s) 20 quoted by the fact are listed in Fig. 10 by both inventory reads); R1 1.j (Strempke figure(s) cited): the dispute rests on the reference's text; R1 3.a (Strempke figure(s) cited): the dispute rests on the reference's text; R1 4.a (Strempke figure(s) cited): the dispute rests on the reference's text; R1 5.a (Strempke figure(s) cited): the dispute rests on the reference's text; R1 6.c (Fig. 12): answered by the designation argument (37 CFR 1.104(c)(2)); R1 20.a (Fig. 4): answered from the reference's text
+    info    rules-checked-by-model: rule sentences were checked against their authority by a model, not a person (lane RULES, 8 December 2026); accepted for now under the same accepted-risk decision as the judge
+  persuasion (do the arguments carry; the examiner decides; a refusal is scored advice, an unanswered ground is still an error): 31 error(s), 0 advice
+    error   not-judged: no judge answered the 'claimed' question (R1 1.d)
+    error   not-judged: no judge answered the 'relevant' question (R1 relevance)
+    error   not-judged: no judge answered the 'sufficient' question (R1 no-anticipation-mischaracterized)
+    error   not-judged: no judge answered the 'sufficient' question (R1 no-anticipation-not-arranged-as-claimed)
+    error   not-judged: no judge answered the 'claimed' question (R1 1.f)
+    error   not-judged: no judge answered the 'claimed' question (R1 1.h)
+    error   not-judged: no judge answered the 'claimed' question (R1 1.j)
+    error   not-judged: no judge answered the 'claimed' question (R1 2.a)
+    error   not-judged: no judge answered the 'sufficient' question (R1 no-anticipation-missing-element)
+    error   not-judged: no judge answered the 'claimed' question (R1 3.a)
+    error   not-judged: no judge answered the 'claimed' question (R1 4.a)
+    error   not-judged: no judge answered the 'claimed' question (R1 5.a)
+    error   not-judged: no judge answered the 'claimed' question (R1 6.c)
+    error   not-judged: no judge answered the 'sufficient' question (R1 prima-facie-case-not-made)
+    error   not-judged: no judge answered the 'claimed' question (R1 20.a)
+    error   not-judged: no judge answered the 'claimed' question (R2 1.d)
+    error   not-judged: no judge answered the 'relevant' question (R2 relevance)
+    error   not-judged: no judge answered the 'sufficient' question (R2 prima-facie-case-not-made)
+    error   not-judged: no judge answered the 'sufficient' question (R2 no-rationale-to-combine)
+    error   not-judged: no judge answered the 'sufficient' question (R2 combination-defeats-reference)
+    error   not-judged: no judge answered the 'combination' question (R2 no-obviousness-missing-limitation)
+    error   not-judged: no judge answered the 'claimed' question (R2 11.b)
+    error   not-judged: no judge answered the 'sufficient' question (R2 no-obviousness-missing-limitation)
+    error   not-judged: no judge answered the 'claimed' question (R2 11.a)
+    error   not-judged: no judge answered the 'claimed' question (R2 16.a)
+    error   not-judged: no judge answered the 'claimed' question (R3 1.d)
+    error   not-judged: no judge answered the 'relevant' question (R3 relevance)
+    error   not-judged: no judge answered the 'sufficient' question (R3 prima-facie-case-not-made)
+    error   not-judged: no judge answered the 'sufficient' question (R3 no-rationale-to-combine)
+    error   not-judged: no judge answered the 'claimed' question (R3 19.a)
+    error   not-judged: no judge answered the 'sufficient' question (R3 product-differs-in-structure)
+    info    author-note: no-anticipation-missing-element: for the author to weigh (not a test): Would the examiner simply switch to an obviousness rejection over the same reference?
+    info    author-note: prima-facie-case-not-made: for the author to weigh (not a test): Will this only buy a better-explained rejection? Consider pairing it with a substantive argument.
+  refusals by the judge, most likely wrong first (false-reject rate):
+    0.05 [integrity] not-judged (absence-hit): no judge answered the 'absence-hit' question (Strempke absence-contradicted)
+    0.05 [integrity] not-judged (absence-hit): no judge answered the 'absence-hit' question (Strempke absence-term-found)
+    0.05 [integrity] not-judged (absence-hit): no judge answered the 'absence-hit' question (Action absence-term-found)
+    0.05 [integrity] not-judged (absence-hit): no judge answered the 'absence-hit' question (Friedebach absence-term-found)
+    0.05 [persuasion] not-judged (claimed): no judge answered the 'claimed' question (R1 1.d)
+    0.05 [persuasion] not-judged (relevant): no judge answered the 'relevant' question (R1 relevance)
+    0.05 [persuasion] not-judged (sufficient): no judge answered the 'sufficient' question (R1 no-anticipation-mischaracterized)
+    0.05 [persuasion] not-judged (sufficient): no judge answered the 'sufficient' question (R1 no-anticipation-not-arranged-as-claimed)
+    0.05 [persuasion] not-judged (claimed): no judge answered the 'claimed' question (R1 1.f)
+    0.05 [persuasion] not-judged (claimed): no judge answered the 'claimed' question (R1 1.h)
+    0.05 [persuasion] not-judged (claimed): no judge answered the 'claimed' question (R1 1.j)
+    0.05 [persuasion] not-judged (claimed): no judge answered the 'claimed' question (R1 2.a)
+    0.05 [persuasion] not-judged (sufficient): no judge answered the 'sufficient' question (R1 no-anticipation-missing-element)
+    0.05 [persuasion] not-judged (claimed): no judge answered the 'claimed' question (R1 3.a)
+    0.05 [persuasion] not-judged (claimed): no judge answered the 'claimed' question (R1 4.a)
+    0.05 [persuasion] not-judged (claimed): no judge answered the 'claimed' question (R1 5.a)
+    0.05 [persuasion] not-judged (claimed): no judge answered the 'claimed' question (R1 6.c)
+    0.05 [persuasion] not-judged (sufficient): no judge answered the 'sufficient' question (R1 prima-facie-case-not-made)
+    0.05 [persuasion] not-judged (claimed): no judge answered the 'claimed' question (R1 20.a)
+    0.05 [persuasion] not-judged (claimed): no judge answered the 'claimed' question (R2 1.d)
+    0.05 [persuasion] not-judged (relevant): no judge answered the 'relevant' question (R2 relevance)
+    0.05 [persuasion] not-judged (sufficient): no judge answered the 'sufficient' question (R2 prima-facie-case-not-made)
+    0.05 [persuasion] not-judged (sufficient): no judge answered the 'sufficient' question (R2 no-rationale-to-combine)
+    0.05 [persuasion] not-judged (sufficient): no judge answered the 'sufficient' question (R2 combination-defeats-reference)
+    0.05 [persuasion] not-judged (combination): no judge answered the 'combination' question (R2 no-obviousness-missing-limitation)
+    0.05 [persuasion] not-judged (claimed): no judge answered the 'claimed' question (R2 11.b)
+    0.05 [persuasion] not-judged (sufficient): no judge answered the 'sufficient' question (R2 no-obviousness-missing-limitation)
+    0.05 [persuasion] not-judged (claimed): no judge answered the 'claimed' question (R2 11.a)
+    0.05 [persuasion] not-judged (claimed): no judge answered the 'claimed' question (R2 16.a)
+    0.05 [persuasion] not-judged (claimed): no judge answered the 'claimed' question (R3 1.d)
+    0.05 [persuasion] not-judged (relevant): no judge answered the 'relevant' question (R3 relevance)
+    0.05 [persuasion] not-judged (sufficient): no judge answered the 'sufficient' question (R3 prima-facie-case-not-made)
+    0.05 [persuasion] not-judged (sufficient): no judge answered the 'sufficient' question (R3 no-rationale-to-combine)
+    0.05 [persuasion] not-judged (claimed): no judge answered the 'claimed' question (R3 19.a)
+    0.05 [persuasion] not-judged (sufficient): no judge answered the 'sufficient' question (R3 product-differs-in-structure)
+
+FILE LEVEL WITH rule-unchecked SET ASIDE: 43 error(s) remain
+  error [integrity] no-judge: no judge is installed, so no passage was read against its statement and no argument was tested
+  error [integrity] action-parse-unconfirmed: nobody has confirmed that the office action was read into rejections and mappings correctly
+  error [integrity] figure-unchecked: R1: “mounted on an end of the body, and having an extending direction being perpendicular to the second direction of the connector” is mapped to Fig. 10 alone; no one has read the figure against the f
+  error [integrity] figure-unchecked: R1: the examiner mapped “mounted on an end of the body, and having an extending direction being perpendicular to the second direction of the connector” to a figure; no figure judgment (Depicts) checke
+  error [integrity] figure-unchecked: R1: “the connecting rail has two guiding inclined faces respectively formed on two sides of the connecting rail along the second direction of the connector” is mapped to Fig. 4 alone; no one has read 
+  error [integrity] figure-unchecked: R1: the examiner mapped “the connecting rail has two guiding inclined faces respectively formed on two sides of the connecting rail along the second direction of the connector” to a figure; no figure 
+  error [integrity] not-judged: no judge answered the 'absence-hit' question (Strempke absence-contradicted)
+  error [integrity] not-judged: no judge answered the 'absence-hit' question (Strempke absence-term-found)
+  error [integrity] not-judged: no judge answered the 'absence-hit' question (Action absence-term-found)
+  error [integrity] not-judged: no judge answered the 'absence-hit' question (Friedebach absence-term-found)
+  error [persuasion] not-judged: no judge answered the 'claimed' question (R1 1.d)
+  error [persuasion] not-judged: no judge answered the 'relevant' question (R1 relevance)
+  error [persuasion] not-judged: no judge answered the 'sufficient' question (R1 no-anticipation-mischaracterized)
+  error [persuasion] not-judged: no judge answered the 'sufficient' question (R1 no-anticipation-not-arranged-as-claimed)
+  error [persuasion] not-judged: no judge answered the 'claimed' question (R1 1.f)
+  error [persuasion] not-judged: no judge answered the 'claimed' question (R1 1.h)
+  error [persuasion] not-judged: no judge answered the 'claimed' question (R1 1.j)
+  error [persuasion] not-judged: no judge answered the 'claimed' question (R1 2.a)
+  error [persuasion] not-judged: no judge answered the 'sufficient' question (R1 no-anticipation-missing-element)
+  error [persuasion] not-judged: no judge answered the 'claimed' question (R1 3.a)
+  error [persuasion] not-judged: no judge answered the 'claimed' question (R1 4.a)
+  error [persuasion] not-judged: no judge answered the 'claimed' question (R1 5.a)
+  error [persuasion] not-judged: no judge answered the 'claimed' question (R1 6.c)
+  error [persuasion] not-judged: no judge answered the 'sufficient' question (R1 prima-facie-case-not-made)
+  error [persuasion] not-judged: no judge answered the 'claimed' question (R1 20.a)
+  error [persuasion] not-judged: no judge answered the 'claimed' question (R2 1.d)
+  error [persuasion] not-judged: no judge answered the 'relevant' question (R2 relevance)
+  error [persuasion] not-judged: no judge answered the 'sufficient' question (R2 prima-facie-case-not-made)
+  error [persuasion] not-judged: no judge answered the 'sufficient' question (R2 no-rationale-to-combine)
+  error [persuasion] not-judged: no judge answered the 'sufficient' question (R2 combination-defeats-reference)
+  error [persuasion] not-judged: no judge answered the 'combination' question (R2 no-obviousness-missing-limitation)
+  error [persuasion] not-judged: no judge answered the 'claimed' question (R2 11.b)
+  error [persuasion] not-judged: no judge answered the 'sufficient' question (R2 no-obviousness-missing-limitation)
+  error [persuasion] not-judged: no judge answered the 'claimed' question (R2 11.a)
+  error [persuasion] not-judged: no judge answered the 'claimed' question (R2 16.a)
+  error [persuasion] not-judged: no judge answered the 'claimed' question (R3 1.d)
+  error [persuasion] not-judged: no judge answered the 'relevant' question (R3 relevance)
+  error [persuasion] not-judged: no judge answered the 'sufficient' question (R3 prima-facie-case-not-made)
+  error [persuasion] not-judged: no judge answered the 'sufficient' question (R3 no-rationale-to-combine)
+  error [persuasion] not-judged: no judge answered the 'claimed' question (R3 19.a)
+  error [persuasion] not-judged: no judge answered the 'sufficient' question (R3 product-differs-in-structure)
+  error [integrity] bad-page-range: Rejection of Claims 1–10 and 20 under 35 U.S.C. § 102(a)(1): the range '2026-10' runs backwards
+  error [integrity] bad-page-range: Rejection of Claims 11–18 under 35 U.S.C. § 103: the range '7-6' runs backwards
+
+CONFIDENCE (file)
+  errors by figure: {"integrity": 12, "persuasion": 31}; exact code checks: {"exact": 22, "allowance_classes": {"sheet-inventory": 3}, "what": "exact (q = 0): verbatim quotation at a resolved pinpoint after normalization only, claim wording, authority words in a pinned copy; every other match is counted in its allowance class"}
+  whole response, integrity: {"judgments": 0, "by_kind": {}, "q_by_kind": {}, "measured": 0, "assumed": 0, "refused": 0, "prior_bad": 0.05, "prior_bad_status": "assumed", "allowance_classes": {"sheet-inventory": 3}, "figure_undetermined": 0, "figure_confirmed": 0, "all_correct": 0.9913, "all_correct_point": 0.9913, "floor": 0.9913, "expected_undetected_defects": 0.0087, "catch_all_if_all_bad": 1.0, "kinds_status": {}, "measured_status": "integrity NOT MEASURED: figure computed from assumed rates"}
+  whole response, persuasion: {"judgments": 0, "by_kind": {}, "measured": 0, "assumed": 0, "refused": 0, "all_correct": 1.0, "floor": 1.0, "judge_only": true, "base_rate": null, "label": "judge only; no base rate set"}
+  R1 integrity: {"judgments": 0, "by_kind": {}, "q_by_kind": {}, "measured": 0, "assumed": 0, "refused": 0, "prior_bad": 0.05, "prior_bad_status": "assumed", "allowance_classes": {"sheet-inventory": 3}, "figure_undetermined": 0, "figure_confirmed": 0, "all_correct": 0.9913, "all_correct_point": 0.9913, "floor": 0.9913, "expected_undetected_defects": 0.0087, "catch_all_if_all_bad": 1.0, "kinds_status": {}, "measured_status": "integrity NOT MEASURED: figure computed from assumed rates"}
+  R1 persuasion: {"judgments": 0, "by_kind": {}, "measured": 0, "assumed": 0, "refused": 0, "all_correct": 1.0, "floor": 1.0, "judge_only": true, "base_rate": null, "label": "judge only; no base rate set"}
+  R2 integrity: {"judgments": 0, "by_kind": {}, "q_by_kind": {}, "measured": 0, "assumed": 0, "refused": 0, "prior_bad": 0.05, "prior_bad_status": "assumed", "allowance_classes": {}, "figure_undetermined": 0, "figure_confirmed": 0, "all_correct": 1.0, "all_correct_point": 1.0, "floor": 1.0, "expected_undetected_defects": 0.0, "catch_all_if_all_bad": 1.0, "kinds_status": {}, "measured_status": "integrity NOT MEASURED: figure computed from assumed rates"}
+  R2 persuasion: {"judgments": 0, "by_kind": {}, "measured": 0, "assumed": 0, "refused": 0, "all_correct": 1.0, "floor": 1.0, "judge_only": true, "base_rate": null, "label": "judge only; no base rate set"}
+  R3 integrity: {"judgments": 0, "by_kind": {}, "q_by_kind": {}, "measured": 0, "assumed": 0, "refused": 0, "prior_bad": 0.05, "prior_bad_status": "assumed", "allowance_classes": {}, "figure_undetermined": 0, "figure_confirmed": 0, "all_correct": 1.0, "all_correct_point": 1.0, "floor": 1.0, "expected_undetected_defects": 0.0, "catch_all_if_all_bad": 1.0, "kinds_status": {}, "measured_status": "integrity NOT MEASURED: figure computed from assumed rates"}
+  R3 persuasion: {"judgments": 0, "by_kind": {}, "measured": 0, "assumed": 0, "refused": 0, "all_correct": 1.0, "floor": 1.0, "judge_only": true, "base_rate": null, "label": "judge only; no base rate set"}
+  refusal [integrity] not-judged [absence-hit] false-reject 0.05 (assumed): no judge answered the 'absence-hit' question (Strempke absence-contradicted)
+  refusal [integrity] not-judged [absence-hit] false-reject 0.05 (assumed): no judge answered the 'absence-hit' question (Strempke absence-term-found)
+  refusal [integrity] not-judged [absence-hit] false-reject 0.05 (assumed): no judge answered the 'absence-hit' question (Action absence-term-found)
+  refusal [integrity] not-judged [absence-hit] false-reject 0.05 (assumed): no judge answered the 'absence-hit' question (Friedebach absence-term-found)
+  refusal [persuasion] not-judged [claimed] false-reject 0.05 (assumed): no judge answered the 'claimed' question (R1 1.d)
+  refusal [persuasion] not-judged [relevant] false-reject 0.05 (assumed): no judge answered the 'relevant' question (R1 relevance)
+  refusal [persuasion] not-judged [sufficient] false-reject 0.05 (assumed): no judge answered the 'sufficient' question (R1 no-anticipation-mischaracterized)
+  refusal [persuasion] not-judged [sufficient] false-reject 0.05 (assumed): no judge answered the 'sufficient' question (R1 no-anticipation-not-arranged-as-claimed)
+  refusal [persuasion] not-judged [claimed] false-reject 0.05 (assumed): no judge answered the 'claimed' question (R1 1.f)
+  refusal [persuasion] not-judged [claimed] false-reject 0.05 (assumed): no judge answered the 'claimed' question (R1 1.h)
+  refusal [persuasion] not-judged [claimed] false-reject 0.05 (assumed): no judge answered the 'claimed' question (R1 1.j)
+  refusal [persuasion] not-judged [claimed] false-reject 0.05 (assumed): no judge answered the 'claimed' question (R1 2.a)
+  refusal [persuasion] not-judged [sufficient] false-reject 0.05 (assumed): no judge answered the 'sufficient' question (R1 no-anticipation-missing-element)
+  refusal [persuasion] not-judged [claimed] false-reject 0.05 (assumed): no judge answered the 'claimed' question (R1 3.a)
+  refusal [persuasion] not-judged [claimed] false-reject 0.05 (assumed): no judge answered the 'claimed' question (R1 4.a)
+  refusal [persuasion] not-judged [claimed] false-reject 0.05 (assumed): no judge answered the 'claimed' question (R1 5.a)
+  refusal [persuasion] not-judged [claimed] false-reject 0.05 (assumed): no judge answered the 'claimed' question (R1 6.c)
+  refusal [persuasion] not-judged [sufficient] false-reject 0.05 (assumed): no judge answered the 'sufficient' question (R1 prima-facie-case-not-made)
+  refusal [persuasion] not-judged [claimed] false-reject 0.05 (assumed): no judge answered the 'claimed' question (R1 20.a)
+  refusal [persuasion] not-judged [claimed] false-reject 0.05 (assumed): no judge answered the 'claimed' question (R2 1.d)
+  refusal [persuasion] not-judged [relevant] false-reject 0.05 (assumed): no judge answered the 'relevant' question (R2 relevance)
+  refusal [persuasion] not-judged [sufficient] false-reject 0.05 (assumed): no judge answered the 'sufficient' question (R2 prima-facie-case-not-made)
+  refusal [persuasion] not-judged [sufficient] false-reject 0.05 (assumed): no judge answered the 'sufficient' question (R2 no-rationale-to-combine)
+  refusal [persuasion] not-judged [sufficient] false-reject 0.05 (assumed): no judge answered the 'sufficient' question (R2 combination-defeats-reference)
+  refusal [persuasion] not-judged [combination] false-reject 0.05 (assumed): no judge answered the 'combination' question (R2 no-obviousness-missing-limitation)
+  refusal [persuasion] not-judged [claimed] false-reject 0.05 (assumed): no judge answered the 'claimed' question (R2 11.b)
+  refusal [persuasion] not-judged [sufficient] false-reject 0.05 (assumed): no judge answered the 'sufficient' question (R2 no-obviousness-missing-limitation)
+  refusal [persuasion] not-judged [claimed] false-reject 0.05 (assumed): no judge answered the 'claimed' question (R2 11.a)
+  refusal [persuasion] not-judged [claimed] false-reject 0.05 (assumed): no judge answered the 'claimed' question (R2 16.a)
+  refusal [persuasion] not-judged [claimed] false-reject 0.05 (assumed): no judge answered the 'claimed' question (R3 1.d)
+
+FACTS
+  post_cylindrical: verified  Strempke describes support member 180 as including an elongated main body 183 that has a generally cylindrical shape
+      quote found at the pinpoint
+  post_slides: verified  Strempke describes support member 180 as configured to slide vertically between a fully lowered position and a fully raised position
+      quote found at the pinpoint
+  post_in_opening: verified  In Strempke, support member 180 extends through an opening 186 in rear section 70
+      quote found at the pinpoint
+  post_beside_bar: verified  Strempke positions support 180 in rear section 70 on one side of measuring bar 20
+      quote found at the pinpoint
+  body_elongated: verified  Strempke describes measuring bodies 18 as extending in a generally elongated fashion from their forward end to their rearward end
+      quote found at the pinpoint
+  shared_length: verified  Strempke refers to "the forward to back length of measuring body 18 and measuring bar 20"
+      quote found at the pinpoint
+  bar_in_slot: verified  Strempke FIG. 10 shows numerals 20, 106; Strempke states: “Measuring bar 20 slides in and out of an opening 106 or slot in the rear side 52 of housing 62”
+      presence of 20, 106 in Fig. 10: looked up in the sheet inventory (both reads list them); the passage: verified
+  bar_slides: verified  Strempke's measuring body 18 holds a measuring bar 20 that slides within it in a forward-to-back manner, thereby setting the width of cut of workpiece 22
+      quote found at the pinpoint
+  surface78_perpendicular: verified  Strempke describes forward surface 78 as connected to the rearward edge of lower surface 76 and extending in approximate perpendicular alignment to lower surface 76
+      quote found at the pinpoint
+  surface78_engages: verified  Strempke's forward surface 78 engages the rearward surface of track 12 in a generally flat and flush manner
+      quote found at the pinpoint
+  surface78_side_to_side: verified  Strempke states that the width of flange 74 and forward surface 78 is elongated from left side 58 to right side 60
+      quote found at the pinpoint
+  hole94_in_flange: verified  In Strempke, threaded shaft 88 of tightening member 82 extends through a hole 94 in flange 74
+      quote found at the pinpoint
+  fastener84: verified  Strempke describes tightening member 82 as including a fastener 84 with a head 86 and a threaded shaft 88 that connects to a nut 90
+      quote found at the pinpoint
+  nut90_in_slot: verified  Strempke's nut 90 is sized and shaped to fit within the lower, wider section of the T-slot of second protrusion 38
+      quote found at the pinpoint
+  arms_cradle: verified  Strempke FIG. 12 shows numerals 152, 20; Strempke states: “arms 152 have a generally L-shaped profile that is sized and shaped to cradle and hold the generally T-shaped profile of measuring bar 20”
+      presence of 152, 20 in Fig. 12: looked up in the sheet inventory (both reads list them); the passage: verified
+  arms_free: verified  In their natural position, Strempke's opposing arms 152 hold measuring bar 20 between them but allow relatively free or easy movement of measuring bar 20
+      quote found at the pinpoint
+  guides_parallel: verified  Strempke FIG. 4 shows numeral 80; Strempke states: “the guides 80 have generally flat and straight forward and rearward walls that extend in approximate parallel spaced relation to one another”
+      presence of 80 in Fig. 4: looked up in the sheet inventory (both reads list them); the passage: verified
+  housing_plastic: verified  In one arrangement, Strempke's housing 62 is formed of a plastic or composite material molded as a single component, such as by injection molding
+      quote found at the pinpoint
+  track_aluminum: verified  The aluminum Strempke describes at paragraph [0086] is the material of track 12
+      quote found at the pinpoint
+  track_extruded: verified  Strempke explains that track 12, being an extruded member, has features that extend in a consistent or relatively consistent manner from first end 24 to second end 26
+      quote found at the pinpoint
+  fried_abstract: verified  Friedebach's Abstract describes an alignment tool for connection to a work component and for aligning the work component with a work piece
+      quote found at the pinpoint
+  fried_knobs: verified  Friedebach's fasteners 11 permit turning of knobs 12 to selectively clamp parallel alignment portion 3 to work component 4
+      quote found at the pinpoint
+  no_recess_hole: verified  Friedebach does not disclose a recess having an inner side with a fixing hole formed in that inner side
+      
+  no_end_apertures: unchecked Friedebach does not disclose where apertures 14 lie along track 8, or that apertures 14 are adjacent to an end of track 8
+      
+  spec_extrusion: verified  Spec. states: “through the aluminum extrusion manufacturing method of the body 10 and the connector 20 of the vertical clamping device, a vertical clamping device with accurate dimensions is provided”
+      the fact is the quotation itself, found by code; no judge was asked
+  no_hole_through_78: unchecked Strempke does not disclose a hole passing through forward surface 78
+      
+  oa_no_fried_side_plate: unchecked Action does not disclose any finding that Friedebach supplies, or any proposed modification of Strempke that would supply, the side abutting plate of claim 1
+      
+  oa_no_second_hole: unchecked Action does not disclose any passage, figure or reference numeral of Strempke or Friedebach for a second through hole adjacent to the other one of the two ends of the top abutting plate
+      
+
+JUDGMENTS BY KIND {}
+
+NOT JUDGED (no model in a dry run): 35 question(s) in the checks: claimed 16, sufficient 11, absence-hit 4, relevant 3, combination 1; every fact's 'supports'/'absent' question was not asked either

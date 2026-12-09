@@ -1,0 +1,9 @@
+key: complete-reply
+source: 37 C.F.R. 1.111 (eCFR as of 2026-09-24)
+revision: eCFR as of 2026-09-24
+taken from: local cache oa-6/mpep_cache/cfr_units.jsonl (eCFR)
+read: 2026-12-08 (lane APPLY)
+sha256: f22f90675b848c4826e9d27e7ef4dd15da653c32b328a8049d9210aaa55167ac
+---
+[37 C.F.R. 1.111 (eCFR as of 2026-09-24)]
+errors); or (F) Simplification of issues for appeal. (ii) A supplemental reply will be entered if the supplemental reply is filed within the period during which action by the Office is suspended under § 1.103(a) or (c). (b) In order to be entitled to reconsideration or further examination, the applicant or patent owner must reply to the Office action. The reply by the applicant or patent owner must be reduced to a writing which distinctly and specifically points out the supposed errors in the examiner's action and must reply to every ground of objection and rejection in the prior Office action. The reply must present arguments pointing out the specific distinctions believed to render the claims, including any newly presented claims, patentable over any applied references. If the reply is with respect to an application, a request may be made that objections or requirements as to form not necessary to further consideration of the claims be

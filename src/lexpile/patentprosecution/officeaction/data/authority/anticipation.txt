@@ -1,0 +1,9 @@
+key: anticipation
+source: MPEP 2131 [R-08.2017]
+revision: R-08.2017
+taken from: local cache oa-6/mpep_cache/mpep_units.jsonl (MPEP R-01.2024)
+read: 2026-12-08 (lane APPLY)
+sha256: ca78c709d4cee31b183a9ac0fa6369372ee0bf44210782098122f241e33cf314
+---
+[MPEP 2131 [R-08.2017]]
+invention may be rejected under 35 U.S.C. 102 when the invention is anticipated (or is “not novel”) over a disclosure that is available as prior art. To reject a claim as anticipated by a reference, the disclosure must teach every element required by the claim under its broadest reasonable interpretation. See, e.g., MPEP § 2114 , subsections II and IV. “A claim is anticipated only if each and every element as set forth in the claim is found, either expressly or inherently described, in a single prior art reference.” Verdegaal Bros. v. Union Oil Co. of California, 814 F.2d 628, 631, 2 USPQ2d 1051, 1053 (Fed. Cir. 1987). “When a claim covers several structures or compositions, either generically or as alternatives, the claim is deemed anticipated if any of the structures or compositions within the scope of the claim is known in the prior art.” Brown v. 3M, 265

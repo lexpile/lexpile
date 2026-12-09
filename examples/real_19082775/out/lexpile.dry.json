@@ -1,0 +1,2733 @@
+{
+  "lexpile": "0.3",
+  "id": "19-082-775-argue-as-filed",
+  "title": "Response to Office Action",
+  "pack": "us-patent-prosecution@0.3",
+  "metadata": {
+    "application": "19/082,775",
+    "strategy": "argue-as-filed",
+    "generator": "patents 0.3.0",
+    "compiled_with_errors": true,
+    "confidence": {
+      "note": "Two figures, never multiplied together. INTEGRITY estimates P(no bad item | every integrity check accepted): citations, quotations, absences, figure readings and amendment support good, the prose saying what the program says, and no sentence characterizing our own specification or claims. PERSUASION is the judge-only estimate that the persuasion points hold; whether the examiner agrees is decided by the examiner's next action, which judge rates alone do not give. Neither covers whether the office action was read into the record correctly.",
+      "gate": {
+        "compared": "integrity P(no bad item | all accepted)",
+        "threshold": 0.99,
+        "all_correct": 0.9913,
+        "floor": 0.9913,
+        "expected_undetected_defects": 0.0087,
+        "status": "integrity NOT MEASURED: figure computed from assumed rates",
+        "require_measured": false
+      },
+      "scores": {
+        "gate": "failed",
+        "persuasiveness": {
+          "score": 1.0,
+          "status": "estimate",
+          "label": "judge only, per rejection; unmeasured (assumed rates); not combined with any base rate"
+        },
+        "robustness": {
+          "score": null,
+          "status": "not estimated (deferred)",
+          "label": null
+        },
+        "assertiveness": {
+          "score": null,
+          "status": "not estimated (deferred)",
+          "label": null
+        }
+      },
+      "integrity": {
+        "judgments": 0,
+        "measured": 0,
+        "assumed": 0,
+        "all_correct": 0.9913,
+        "floor": 0.9913,
+        "expected_undetected_defects": 0.0087,
+        "prior_bad": 0.05,
+        "prior_bad_status": "assumed",
+        "measured_status": "integrity NOT MEASURED: figure computed from assumed rates",
+        "allowance_classes": {
+          "sheet-inventory": 3
+        },
+        "catch_all_if_all_bad": 1.0,
+        "exact_checks": {
+          "exact": 22,
+          "allowance_classes": {
+            "sheet-inventory": 3
+          },
+          "what": "exact (q = 0): verbatim quotation at a resolved pinpoint after normalization only, claim wording, authority words in a pinned copy; every other match is counted in its allowance class"
+        },
+        "extraction": {
+          "recall": 1.0,
+          "status": "program-built: every citation is in the program (recall 1 by construction)"
+        },
+        "errors": 2
+      },
+      "composition": {
+        "facts_quoted_only": 1,
+        "facts_paraphrased": 18,
+        "own_document_paraphrases": 0,
+        "absences": 6,
+        "claim_recitations": 1,
+        "figure_readings": 2,
+        "authorities": 0,
+        "filed": 0,
+        "examiner_statements": 0,
+        "unsourced_assertions": 0,
+        "arguments": 20,
+        "arguments_by_scheme": {
+          "combination-defeats-reference": 1,
+          "no-anticipation-mischaracterized": 8,
+          "no-anticipation-missing-element": 1,
+          "no-anticipation-not-arranged-as-claimed": 1,
+          "no-obviousness-missing-limitation": 2,
+          "no-rationale-to-combine": 2,
+          "prima-facie-case-not-made": 4,
+          "product-differs-in-structure": 1
+        },
+        "inferences": 0,
+        "inferences_backed": 0,
+        "inferences_unbacked": 0,
+        "inferences_implicit": 0
+      },
+      "persuasion_by_rejection": {
+        "label": "judge only, per rejection; unmeasured (assumed rates); not combined with any base rate",
+        "counts": {
+          "answered-and-carrying": [
+            "R1",
+            "R2",
+            "R3"
+          ],
+          "answered-doubtful": [],
+          "unanswered": [],
+          "held in abeyance": [],
+          "no live claims": []
+        },
+        "weakest": {
+          "rejection": "R1",
+          "status": "answered-and-carrying",
+          "estimate": 1.0
+        }
+      },
+      "persuasion": {
+        "judgments": 0,
+        "measured": 0,
+        "assumed": 0,
+        "all_correct": 1.0,
+        "floor": 1.0,
+        "label": "judge only; no base rate set",
+        "prior": null,
+        "combined": null,
+        "truth_label": "the examiner's next action",
+        "errors": 0
+      }
+    },
+    "pack_file": {
+      "id": "us-patent-prosecution",
+      "version": "0.3.5",
+      "sha256": "ef0fe9b23a9bcab5ac5775e8aa341543f6ad3012b44414d1663aa068d1004b45"
+    }
+  },
+  "sections": [
+    {
+      "id": "amendments",
+      "heading": "Amendments to the Claims"
+    },
+    {
+      "id": "R1",
+      "heading": "Rejection of Claims 1–10 and 20 under 35 U.S.C. § 102(a)(1)"
+    },
+    {
+      "id": "R2",
+      "heading": "Rejection of Claims 11–18 under 35 U.S.C. § 103"
+    },
+    {
+      "id": "R3",
+      "heading": "Rejection of Claim 19 under 35 U.S.C. § 103"
+    },
+    {
+      "id": "closing",
+      "heading": "Conclusion"
+    }
+  ],
+  "sources": [
+    {
+      "id": "oa",
+      "kind": "office_action",
+      "citation": "Office Action",
+      "short": "Office Action"
+    },
+    {
+      "id": "verdegaal",
+      "kind": "case",
+      "citation": "Verdegaal Bros. v. Union Oil Co. of Cal., 814 F.2d 628, {pin} (Fed. Cir. 1987)",
+      "short": "Verdegaal, 814 F.2d at {pin}"
+    },
+    {
+      "id": "mpep",
+      "kind": "mpep",
+      "citation": "MPEP",
+      "version": "Rev. 01.2024 (the latest on uspto.gov on 8 December 2026); each rule's section revision mark is in its verification record"
+    },
+    {
+      "id": "claims",
+      "kind": "claims",
+      "citation": "claim {pin}"
+    },
+    {
+      "id": "strempke",
+      "kind": "prior_art",
+      "citation": "Strempke US 2020/0056873 A1",
+      "short": "Strempke"
+    },
+    {
+      "id": "cfr",
+      "kind": "regulation",
+      "citation": "37 C.F.R."
+    },
+    {
+      "id": "action",
+      "kind": "office_action",
+      "citation": "Office Action mailed 2026-10-30",
+      "short": "Action"
+    },
+    {
+      "id": "usc",
+      "kind": "statute",
+      "citation": "35 U.S.C."
+    },
+    {
+      "id": "ksr",
+      "kind": "case",
+      "citation": "KSR Int'l Co. v. Teleflex Inc., 550 U.S. 398, {pin} (2007) (quoting In re Kahn, 441 F.3d 977, 988 (Fed. Cir. 2006))",
+      "short": "KSR, 550 U.S. at {pin}"
+    },
+    {
+      "id": "friedebach",
+      "kind": "prior_art",
+      "citation": "Friedebach US 2020/0215713 A1",
+      "short": "Friedebach"
+    },
+    {
+      "id": "wilson",
+      "kind": "case",
+      "citation": "In re Wilson, 424 F.2d 1382, {pin} (CCPA 1970)",
+      "short": "Wilson, 424 F.2d at {pin}"
+    },
+    {
+      "id": "app",
+      "kind": "application",
+      "citation": "Specification of 19/082,775 as filed",
+      "short": "Spec."
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s1",
+      "type": "amendment",
+      "section": "amendments",
+      "text": "Claim 18 is amended to replace “the first abutting plate” with “the top abutting plate”",
+      "declaration": "needs_support"
+    },
+    {
+      "id": "s2",
+      "type": "examiner_position",
+      "section": "R1",
+      "text": "The Office Action rejects claims 1–10 and 20 under 35 U.S.C. § 102(a)(1) as anticipated by Strempke",
+      "support": [
+        {
+          "source": "oa",
+          "locator": {
+            "scheme": "page",
+            "page": "2"
+          },
+          "verification": {
+            "status": "unchecked"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "type": "examiner_position",
+      "section": "R1",
+      "text": "The Office Action asserts that Strempke's 180 corresponds to the claimed “a side abutting plate connected to a side face of the top abutting plate along the first direction such that an inner side of the side abutting plate is perpendicular to a bottom side of the top abutting plate”",
+      "support": [
+        {
+          "source": "oa",
+          "locator": {
+            "scheme": "page",
+            "page": "2"
+          },
+          "verification": {
+            "status": "unchecked"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "type": "rule",
+      "section": "R1",
+      "text": "A claim is anticipated only if each and every element as set forth in the claim is found, either expressly or inherently described, in a single prior art reference",
+      "support": [
+        {
+          "source": "verdegaal",
+          "locator": {
+            "scheme": "page",
+            "page": "631"
+          },
+          "verification": {
+            "status": "verified",
+            "note": "checked against Verdegaal Bros. v. Union Oil Co. of Cal., 814 F.2d 628, 631 (Fed. Cir. 1987); MPEP 2131 by a model, not a person (2026-12-08); text sha256 085fa0964377"
+          },
+          "quote": "A claim is anticipated only if each and every element as set forth in the claim is found, either expressly or inherently described, in a single prior art reference"
+        },
+        {
+          "source": "mpep",
+          "locator": {
+            "scheme": "section",
+            "section": "2131"
+          },
+          "verification": {
+            "status": "verified",
+            "note": "checked against Verdegaal Bros. v. Union Oil Co. of Cal., 814 F.2d 628, 631 (Fed. Cir. 1987); MPEP 2131 by a model, not a person (2026-12-08); text sha256 085fa0964377"
+          },
+          "quote": "A claim is anticipated only if each and every element as set forth in the claim is found, either expressly or inherently described, in a single prior art reference"
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "type": "claim_language",
+      "section": "R1",
+      "text": "Claim 1 recites “a side abutting plate connected to a side face of the top abutting plate along the first direction such that an inner side of the side abutting plate is perpendicular to a bottom side of the top abutting plate”",
+      "support": [
+        {
+          "source": "claims",
+          "locator": {
+            "scheme": "pinpoint",
+            "text": "1"
+          },
+          "quote": "a side abutting plate connected to a side face of the top abutting plate along the first direction such that an inner side of the side abutting plate is perpendicular to a bottom side of the top abutting plate",
+          "verification": {
+            "status": "verified"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "type": "fact",
+      "section": "R1",
+      "text": "Strempke describes support member 180 as including an elongated main body 183 that has a generally cylindrical shape",
+      "support": [
+        {
+          "source": "strempke",
+          "locator": {
+            "scheme": "paragraph",
+            "para": "[0147]"
+          },
+          "quote": "support member 180 includes an elongated body or main body 183 , that has a generally cylindrical shape",
+          "verification": {
+            "status": "verified",
+            "note": "quote found at the pinpoint; quote checked against the passage at [0147]"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s7",
+      "type": "argument",
+      "section": "R1",
+      "text": "The Office Action does not establish the §102(a)(1) rejection as to “a side abutting plate connected to a side face of the top abutting plate along the first direction such that an inner side of the side abutting plate is perpendicular to a bottom side of the top abutting plate” in claim 1",
+      "challenges": [
+        "s3"
+      ]
+    },
+    {
+      "id": "s8",
+      "type": "rule",
+      "section": "R1",
+      "text": "The elements must be arranged as required by the claim",
+      "support": [
+        {
+          "source": "mpep",
+          "locator": {
+            "scheme": "section",
+            "section": "2131 (citing In re Bond, 910 F.2d 831 (Fed. Cir. 1990))"
+          },
+          "verification": {
+            "status": "verified",
+            "note": "checked against MPEP 2131 (citing In re Bond, 910 F.2d 831 (Fed. Cir. 1990)) by a model, not a person (2026-12-08); text sha256 0a12222e5ce5"
+          },
+          "quote": "The elements must be arranged as required by the claim"
+        }
+      ]
+    },
+    {
+      "id": "s9",
+      "type": "fact",
+      "section": "R1",
+      "text": "In Strempke, support member 180 extends through an opening 186 in rear section 70",
+      "support": [
+        {
+          "source": "strempke",
+          "locator": {
+            "scheme": "paragraph",
+            "para": "[0147]"
+          },
+          "quote": "support member 180 extends through an opening 186 of corresponding size in the rear section 70",
+          "verification": {
+            "status": "verified",
+            "note": "quote found at the pinpoint; quote checked against the passage at [0147]"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s10",
+      "type": "fact",
+      "section": "R1",
+      "text": "Strempke positions support 180 in rear section 70 on one side of measuring bar 20",
+      "support": [
+        {
+          "source": "strempke",
+          "locator": {
+            "scheme": "paragraph",
+            "para": "[0147]"
+          },
+          "quote": "support 180 is positioned in rear section 70 on one side of measuring bar 20",
+          "verification": {
+            "status": "verified",
+            "note": "quote found at the pinpoint; quote checked against the passage at [0147]"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s11",
+      "type": "argument",
+      "section": "R1",
+      "text": "The Office Action does not establish the §102(a)(1) rejection as to “a side abutting plate connected to a side face of the top abutting plate along the first direction such that an inner side of the side abutting plate is perpendicular to a bottom side of the top abutting plate” in claim 1",
+      "challenges": [
+        "s3"
+      ]
+    },
+    {
+      "id": "s12",
+      "type": "examiner_position",
+      "section": "R1",
+      "text": "The Office Action asserts that Strempke's top and bottom direction in Figure 5 corresponds to the claimed “having a second direction extending along a length direction of the connector and being perpendicular to the first direction of the body”",
+      "support": [
+        {
+          "source": "oa",
+          "locator": {
+            "scheme": "page",
+            "page": "3"
+          },
+          "verification": {
+            "status": "unchecked"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s13",
+      "type": "claim_language",
+      "section": "R1",
+      "text": "Claim 1 recites “having a second direction extending along a length direction of the connector and being perpendicular to the first direction of the body”",
+      "support": [
+        {
+          "source": "claims",
+          "locator": {
+            "scheme": "pinpoint",
+            "text": "1"
+          },
+          "quote": "having a second direction extending along a length direction of the connector and being perpendicular to the first direction of the body",
+          "verification": {
+            "status": "verified"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s14",
+      "type": "fact",
+      "section": "R1",
+      "text": "Strempke describes measuring bodies 18 as extending in a generally elongated fashion from their forward end to their rearward end",
+      "support": [
+        {
+          "source": "strempke",
+          "locator": {
+            "scheme": "paragraph",
+            "para": "[0102]"
+          },
+          "quote": "measuring bodies 18 extend in a generally elongated fashion from their forward end to their rearward end",
+          "verification": {
+            "status": "verified",
+            "note": "quote found at the pinpoint; quote checked against the passage at [0102]"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s15",
+      "type": "fact",
+      "section": "R1",
+      "text": "Strempke refers to \"the forward to back length of measuring body 18 and measuring bar 20\"",
+      "support": [
+        {
+          "source": "strempke",
+          "locator": {
+            "scheme": "paragraph",
+            "para": "[0125]"
+          },
+          "quote": "along the forward to back length of measuring body 18 and measuring bar 20",
+          "verification": {
+            "status": "verified",
+            "note": "quote found at the pinpoint; quote checked against the passage at [0125]"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s16",
+      "type": "argument",
+      "section": "R1",
+      "text": "The Office Action does not establish the §102(a)(1) rejection as to “having a second direction extending along a length direction of the connector and being perpendicular to the first direction of the body” in claim 1",
+      "challenges": [
+        "s12"
+      ]
+    },
+    {
+      "id": "s17",
+      "type": "examiner_position",
+      "section": "R1",
+      "text": "The Office Action asserts that Strempke discloses “mounted on an end of the body, and having an extending direction being perpendicular to the second direction of the connector” at Figure 10",
+      "support": [
+        {
+          "source": "oa",
+          "locator": {
+            "scheme": "page",
+            "page": "3"
+          },
+          "verification": {
+            "status": "unchecked"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s18",
+      "type": "claim_language",
+      "section": "R1",
+      "text": "Claim 1 recites “mounted on an end of the body, and having an extending direction being perpendicular to the second direction of the connector”",
+      "support": [
+        {
+          "source": "claims",
+          "locator": {
+            "scheme": "pinpoint",
+            "text": "1"
+          },
+          "quote": "mounted on an end of the body, and having an extending direction being perpendicular to the second direction of the connector",
+          "verification": {
+            "status": "verified"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s19",
+      "type": "fact",
+      "section": "R1",
+      "text": "Strempke FIG. 10 shows numerals 20, 106; Strempke states: “Measuring bar 20 slides in and out of an opening 106 or slot in the rear side 52 of housing 62”",
+      "support": [
+        {
+          "source": "strempke",
+          "locator": {
+            "scheme": "pinpoint",
+            "text": "Fig. 10"
+          },
+          "verification": {
+            "status": "verified",
+            "note": "numeral(s) 20, 106 looked up in the sheet inventory (both reads)"
+          }
+        },
+        {
+          "source": "strempke",
+          "locator": {
+            "scheme": "paragraph",
+            "para": "[0116]"
+          },
+          "quote": "Measuring bar 20 slides in and out of an opening 106 or slot in the rear side 52 of housing 62",
+          "verification": {
+            "status": "verified"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s20",
+      "type": "fact",
+      "section": "R1",
+      "text": "Strempke's measuring body 18 holds a measuring bar 20 that slides within it in a forward-to-back manner, thereby setting the width of cut of workpiece 22",
+      "support": [
+        {
+          "source": "strempke",
+          "locator": {
+            "scheme": "paragraph",
+            "para": "[0137]"
+          },
+          "quote": "measuring bodies 18 house and hold a measuring bar 20 that is allowed to slide within measuring body 18 in a forward-to-back manner thereby setting the width of cut of workpiece 22",
+          "verification": {
+            "status": "verified",
+            "note": "quote found at the pinpoint; quote checked against the passage at [0137]"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s21",
+      "type": "argument",
+      "section": "R1",
+      "text": "The Office Action does not establish the §102(a)(1) rejection as to “mounted on an end of the body, and having an extending direction being perpendicular to the second direction of the connector” in claim 1",
+      "challenges": [
+        "s17"
+      ]
+    },
+    {
+      "id": "s22",
+      "type": "examiner_position",
+      "section": "R1",
+      "text": "The Office Action asserts that Strempke's 78 corresponds to the claimed “having a connecting rail formed on and protruded from a bottom of the connecting block and extending along the second direction of the connector”",
+      "support": [
+        {
+          "source": "oa",
+          "locator": {
+            "scheme": "page",
+            "page": "3"
+          },
+          "verification": {
+            "status": "unchecked"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s23",
+      "type": "claim_language",
+      "section": "R1",
+      "text": "Claim 1 recites “having a connecting rail formed on and protruded from a bottom of the connecting block and extending along the second direction of the connector”",
+      "support": [
+        {
+          "source": "claims",
+          "locator": {
+            "scheme": "pinpoint",
+            "text": "1"
+          },
+          "quote": "having a connecting rail formed on and protruded from a bottom of the connecting block and extending along the second direction of the connector",
+          "verification": {
+            "status": "verified"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s24",
+      "type": "fact",
+      "section": "R1",
+      "text": "Strempke describes forward surface 78 as connected to the rearward edge of lower surface 76 and extending in approximate perpendicular alignment to lower surface 76",
+      "support": [
+        {
+          "source": "strempke",
+          "locator": {
+            "scheme": "paragraph",
+            "para": "[0108]"
+          },
+          "quote": "the rearward edge of lower surface 76 connects to a forward surface 78 that, in the arrangement shown, extends in approximate perpendicular alignment to the lower surface 76",
+          "verification": {
+            "status": "verified",
+            "note": "quote found at the pinpoint; quote checked against the passage at [0108]"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s25",
+      "type": "fact",
+      "section": "R1",
+      "text": "Strempke's forward surface 78 engages the rearward surface of track 12 in a generally flat and flush manner",
+      "support": [
+        {
+          "source": "strempke",
+          "locator": {
+            "scheme": "paragraph",
+            "para": "[0108]"
+          },
+          "quote": "Forward surface 78 is configured to engage the rearward surface of track 12 adjacent non-cutting edge 30 in a generally flat and flush manner",
+          "verification": {
+            "status": "verified",
+            "note": "quote found at the pinpoint; quote checked against the passage at [0108]"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s26",
+      "type": "fact",
+      "section": "R1",
+      "text": "Strempke states that the width of flange 74 and forward surface 78 is elongated from left side 58 to right side 60",
+      "support": [
+        {
+          "source": "strempke",
+          "locator": {
+            "scheme": "paragraph",
+            "para": "[0111]"
+          },
+          "quote": "the width of flange 74 and forward surface 78 of connection section 72 is elongated (from left side 58 to right side 60 )",
+          "verification": {
+            "status": "verified",
+            "note": "quote found at the pinpoint; quote checked against the passage at [0111]"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s27",
+      "type": "argument",
+      "section": "R1",
+      "text": "The Office Action does not establish the §102(a)(1) rejection as to “having a connecting rail formed on and protruded from a bottom of the connecting block and extending along the second direction of the connector” in claim 1",
+      "challenges": [
+        "s22"
+      ]
+    },
+    {
+      "id": "s28",
+      "type": "examiner_position",
+      "section": "R1",
+      "text": "The Office Action asserts that Strempke discloses “the connecting block has a via hole longitudinally formed through the connecting block and the connecting rail”",
+      "support": [
+        {
+          "source": "oa",
+          "locator": {
+            "scheme": "page",
+            "page": "3"
+          },
+          "verification": {
+            "status": "unchecked"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s29",
+      "type": "claim_language",
+      "section": "R1",
+      "text": "Claim 2 recites “the connecting block has a via hole longitudinally formed through the connecting block and the connecting rail”",
+      "support": [
+        {
+          "source": "claims",
+          "locator": {
+            "scheme": "pinpoint",
+            "text": "2"
+          },
+          "quote": "the connecting block has a via hole longitudinally formed through the connecting block and the connecting rail",
+          "verification": {
+            "status": "verified"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s30",
+      "type": "absence",
+      "section": "R1",
+      "text": "Strempke does not disclose a hole passing through forward surface 78",
+      "support": [
+        {
+          "source": "strempke",
+          "whole_source": true,
+          "search": {
+            "method": "Full-text reading of the specification and review of all figures",
+            "terms": [
+              "hole 94",
+              "through forward"
+            ]
+          },
+          "verification": {
+            "status": "unchecked"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s31",
+      "type": "argument",
+      "section": "R1",
+      "text": "Because Strempke does not disclose a hole passing through forward surface 78, Strempke does not describe every element of claim 2",
+      "challenges": [
+        "s28"
+      ]
+    },
+    {
+      "id": "s32",
+      "type": "examiner_position",
+      "section": "R1",
+      "text": "The Office Action asserts that Strempke's hole for 88 corresponds to the claimed “the operating button has a screw hole formed therein”",
+      "support": [
+        {
+          "source": "oa",
+          "locator": {
+            "scheme": "page",
+            "page": "3"
+          },
+          "verification": {
+            "status": "unchecked"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s33",
+      "type": "claim_language",
+      "section": "R1",
+      "text": "Claim 3 recites “the operating button has a screw hole formed therein”",
+      "support": [
+        {
+          "source": "claims",
+          "locator": {
+            "scheme": "pinpoint",
+            "text": "3"
+          },
+          "quote": "the operating button has a screw hole formed therein",
+          "verification": {
+            "status": "verified"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s34",
+      "type": "fact",
+      "section": "R1",
+      "text": "In Strempke, threaded shaft 88 of tightening member 82 extends through a hole 94 in flange 74",
+      "support": [
+        {
+          "source": "strempke",
+          "locator": {
+            "scheme": "paragraph",
+            "para": "[0110]"
+          },
+          "quote": "threaded shaft 88 of tightening member 82 extends through a hole 94 in flange 74",
+          "verification": {
+            "status": "verified",
+            "note": "quote found at the pinpoint; quote checked against the passage at [0110]"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s35",
+      "type": "fact",
+      "section": "R1",
+      "text": "Strempke describes tightening member 82 as including a fastener 84 with a head 86 and a threaded shaft 88 that connects to a nut 90",
+      "support": [
+        {
+          "source": "strempke",
+          "locator": {
+            "scheme": "paragraph",
+            "para": "[0110]"
+          },
+          "quote": "tightening members 82 include a fastener 84 having a head 86 and threaded shaft 88 that connects to a nut 90",
+          "verification": {
+            "status": "verified",
+            "note": "quote found at the pinpoint; quote checked against the passage at [0110]"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s36",
+      "type": "argument",
+      "section": "R1",
+      "text": "The Office Action does not establish the §102(a)(1) rejection as to “the operating button has a screw hole formed therein” in claim 3",
+      "challenges": [
+        "s32"
+      ]
+    },
+    {
+      "id": "s37",
+      "type": "examiner_position",
+      "section": "R1",
+      "text": "The Office Action asserts that Strempke's 88 corresponds to the claimed “the operating button has a threaded rod formed in and extending out of the operating button and extending below the connecting block via the via hole”",
+      "support": [
+        {
+          "source": "oa",
+          "locator": {
+            "scheme": "page",
+            "page": "3"
+          },
+          "verification": {
+            "status": "unchecked"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s38",
+      "type": "claim_language",
+      "section": "R1",
+      "text": "Claim 4 recites “the operating button has a threaded rod formed in and extending out of the operating button and extending below the connecting block via the via hole”",
+      "support": [
+        {
+          "source": "claims",
+          "locator": {
+            "scheme": "pinpoint",
+            "text": "4"
+          },
+          "quote": "the operating button has a threaded rod formed in and extending out of the operating button and extending below the connecting block via the via hole",
+          "verification": {
+            "status": "verified"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s39",
+      "type": "argument",
+      "section": "R1",
+      "text": "The Office Action does not establish the §102(a)(1) rejection as to “the operating button has a threaded rod formed in and extending out of the operating button and extending below the connecting block via the via hole” in claim 4",
+      "challenges": [
+        "s37"
+      ]
+    },
+    {
+      "id": "s40",
+      "type": "examiner_position",
+      "section": "R1",
+      "text": "The Office Action asserts that Strempke's 90 corresponds to the claimed “the engaging element has an engaging unit being an engaging strip and protruded from the connecting rail of the connecting block”",
+      "support": [
+        {
+          "source": "oa",
+          "locator": {
+            "scheme": "page",
+            "page": "4"
+          },
+          "verification": {
+            "status": "unchecked"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s41",
+      "type": "claim_language",
+      "section": "R1",
+      "text": "Claim 5 recites “the engaging element has an engaging unit being an engaging strip and protruded from the connecting rail of the connecting block”",
+      "support": [
+        {
+          "source": "claims",
+          "locator": {
+            "scheme": "pinpoint",
+            "text": "5"
+          },
+          "quote": "the engaging element has an engaging unit being an engaging strip and protruded from the connecting rail of the connecting block",
+          "verification": {
+            "status": "verified"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s42",
+      "type": "fact",
+      "section": "R1",
+      "text": "Strempke's nut 90 is sized and shaped to fit within the lower, wider section of the T-slot of second protrusion 38",
+      "support": [
+        {
+          "source": "strempke",
+          "locator": {
+            "scheme": "paragraph",
+            "para": "[0110]"
+          },
+          "quote": "Nut 90 is sized and shaped to fit within the lower, wider, section of the T-slot of second protrusion 38",
+          "verification": {
+            "status": "verified",
+            "note": "quote found at the pinpoint; quote checked against the passage at [0110]"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s43",
+      "type": "argument",
+      "section": "R1",
+      "text": "The Office Action does not establish the §102(a)(1) rejection as to “the engaging element has an engaging unit being an engaging strip and protruded from the connecting rail of the connecting block” in claim 5",
+      "challenges": [
+        "s40"
+      ]
+    },
+    {
+      "id": "s44",
+      "type": "examiner_position",
+      "section": "R1",
+      "text": "The Office Action asserts that Strempke discloses “the connector is connected to the body via the connecting recess, and the two limiting faces are respectively abutted against the two positioning faces of the body” at Figure 12",
+      "support": [
+        {
+          "source": "oa",
+          "locator": {
+            "scheme": "page",
+            "page": "4"
+          },
+          "verification": {
+            "status": "unchecked"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s45",
+      "type": "rule",
+      "section": "R1",
+      "text": "When a reference is complex or shows or describes inventions other than that claimed by the applicant, the particular part relied on must be designated as nearly as practicable",
+      "support": [
+        {
+          "source": "cfr",
+          "locator": {
+            "scheme": "section",
+            "section": "1.104(c)(2)"
+          },
+          "verification": {
+            "status": "verified",
+            "note": "checked against 37 C.F.R. 1.104(c)(2) by a model, not a person (2026-12-08); text sha256 9e2aa4c18d4a"
+          },
+          "quote": "When a reference is complex or shows or describes inventions other than that claimed by the applicant, the particular part relied on must be designated as nearly as practicable"
+        }
+      ]
+    },
+    {
+      "id": "s46",
+      "type": "rule",
+      "section": "R1",
+      "text": "The pertinence of each reference, if not apparent, must be clearly explained and each rejected claim specified",
+      "support": [
+        {
+          "source": "cfr",
+          "locator": {
+            "scheme": "section",
+            "section": "1.104(c)(2)"
+          },
+          "verification": {
+            "status": "verified",
+            "note": "checked against 37 C.F.R. 1.104(c)(2) by a model, not a person (2026-12-08); text sha256 9ec966bda994"
+          },
+          "quote": "The pertinence of each reference, if not apparent, must be clearly explained and each rejected claim specified"
+        }
+      ]
+    },
+    {
+      "id": "s47",
+      "type": "claim_language",
+      "section": "R1",
+      "text": "Claim 6 recites “the connector is connected to the body via the connecting recess, and the two limiting faces are respectively abutted against the two positioning faces of the body”",
+      "support": [
+        {
+          "source": "claims",
+          "locator": {
+            "scheme": "pinpoint",
+            "text": "6"
+          },
+          "quote": "the connector is connected to the body via the connecting recess, and the two limiting faces are respectively abutted against the two positioning faces of the body",
+          "verification": {
+            "status": "verified"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s48",
+      "type": "absence",
+      "section": "R1",
+      "text": "For “the connector is connected to the body via the connecting recess, and the two limiting faces are respectively abutted against the two positioning faces of the body” the Office Action states “the two limiting faces are respectively abutted against the two positioning faces of the body to ensure that the second direction of the connector is perpendicular to the first direction of the body (see Figure 12)”, naming no reference numeral of Figure 12",
+      "support": [
+        {
+          "source": "action",
+          "whole_source": true,
+          "search": {
+            "method": "code: the examiner's words for this limitation, quoted from the action, searched for a reference numeral after figure labels and claim numbers were set aside"
+          },
+          "verification": {
+            "status": "verified",
+            "note": "code: the examiner's words “the two limiting faces are respectively abutted against the two positioning faces of the body to ensure that the second direction of the connector is perpendicular to the first direction of the body (” are in the action and name no reference numeral of Fig. 12"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s49",
+      "type": "argument",
+      "section": "R1",
+      "text": "The Office Action does not establish the §102(a)(1) rejection as to “the connector is connected to the body via the connecting recess, and the two limiting faces are respectively abutted against the two positioning faces of the body” in claim 6",
+      "challenges": [
+        "s44"
+      ]
+    },
+    {
+      "id": "s50",
+      "type": "examiner_position",
+      "section": "R1",
+      "text": "The Office Action asserts that Strempke discloses “the connecting rail has two guiding inclined faces respectively formed on two sides of the connecting rail along the second direction of the connector” at Figure 4",
+      "support": [
+        {
+          "source": "oa",
+          "locator": {
+            "scheme": "page",
+            "page": "6"
+          },
+          "verification": {
+            "status": "unchecked"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s51",
+      "type": "claim_language",
+      "section": "R1",
+      "text": "Claim 20 recites “the connecting rail has two guiding inclined faces respectively formed on two sides of the connecting rail along the second direction of the connector”",
+      "support": [
+        {
+          "source": "claims",
+          "locator": {
+            "scheme": "pinpoint",
+            "text": "20"
+          },
+          "quote": "the connecting rail has two guiding inclined faces respectively formed on two sides of the connecting rail along the second direction of the connector",
+          "verification": {
+            "status": "verified"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s52",
+      "type": "fact",
+      "section": "R1",
+      "text": "Strempke FIG. 4 shows numeral 80; Strempke states: “the guides 80 have generally flat and straight forward and rearward walls that extend in approximate parallel spaced relation to one another”",
+      "support": [
+        {
+          "source": "strempke",
+          "locator": {
+            "scheme": "pinpoint",
+            "text": "Fig. 4"
+          },
+          "verification": {
+            "status": "verified",
+            "note": "numeral(s) 80 looked up in the sheet inventory (both reads)"
+          }
+        },
+        {
+          "source": "strempke",
+          "locator": {
+            "scheme": "paragraph",
+            "para": "[0112]"
+          },
+          "quote": "the guides 80 have generally flat and straight forward and rearward walls that extend in approximate parallel spaced relation to one another",
+          "verification": {
+            "status": "verified"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s53",
+      "type": "argument",
+      "section": "R1",
+      "text": "The Office Action does not establish the §102(a)(1) rejection as to “the connecting rail has two guiding inclined faces respectively formed on two sides of the connecting rail along the second direction of the connector” in claim 20",
+      "challenges": [
+        "s50"
+      ]
+    },
+    {
+      "id": "s54",
+      "type": "conclusion",
+      "section": "R1",
+      "text": "Strempke therefore does not anticipate claim 1"
+    },
+    {
+      "id": "s55",
+      "type": "claim_language",
+      "section": "R1",
+      "text": "Claim 2 recites “The vertical clamping device for circular saw machines as claimed in claim 1”",
+      "support": [
+        {
+          "source": "claims",
+          "locator": {
+            "scheme": "pinpoint",
+            "text": "2"
+          },
+          "quote": "The vertical clamping device for circular saw machines as claimed in claim 1",
+          "verification": {
+            "status": "verified"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s56",
+      "type": "claim_language",
+      "section": "R1",
+      "text": "Claim 3 recites “The vertical clamping device for circular saw machines as claimed in claim 2”",
+      "support": [
+        {
+          "source": "claims",
+          "locator": {
+            "scheme": "pinpoint",
+            "text": "3"
+          },
+          "quote": "The vertical clamping device for circular saw machines as claimed in claim 2",
+          "verification": {
+            "status": "verified"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s57",
+      "type": "claim_language",
+      "section": "R1",
+      "text": "Claim 4 recites “The vertical clamping device for circular saw machines as claimed in claim 2”",
+      "support": [
+        {
+          "source": "claims",
+          "locator": {
+            "scheme": "pinpoint",
+            "text": "4"
+          },
+          "quote": "The vertical clamping device for circular saw machines as claimed in claim 2",
+          "verification": {
+            "status": "verified"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s58",
+      "type": "claim_language",
+      "section": "R1",
+      "text": "Claim 5 recites “The vertical clamping device for circular saw machines as claimed in claim 2”",
+      "support": [
+        {
+          "source": "claims",
+          "locator": {
+            "scheme": "pinpoint",
+            "text": "5"
+          },
+          "quote": "The vertical clamping device for circular saw machines as claimed in claim 2",
+          "verification": {
+            "status": "verified"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s59",
+      "type": "claim_language",
+      "section": "R1",
+      "text": "Claim 6 recites “The vertical clamping device for circular saw machines as claimed in claim 1”",
+      "support": [
+        {
+          "source": "claims",
+          "locator": {
+            "scheme": "pinpoint",
+            "text": "6"
+          },
+          "quote": "The vertical clamping device for circular saw machines as claimed in claim 1",
+          "verification": {
+            "status": "verified"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s60",
+      "type": "claim_language",
+      "section": "R1",
+      "text": "Claim 7 recites “The vertical clamping device for circular saw machines as claimed in claim 2”",
+      "support": [
+        {
+          "source": "claims",
+          "locator": {
+            "scheme": "pinpoint",
+            "text": "7"
+          },
+          "quote": "The vertical clamping device for circular saw machines as claimed in claim 2",
+          "verification": {
+            "status": "verified"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s61",
+      "type": "claim_language",
+      "section": "R1",
+      "text": "Claim 8 recites “The vertical clamping device for circular saw machines as claimed in claim 3”",
+      "support": [
+        {
+          "source": "claims",
+          "locator": {
+            "scheme": "pinpoint",
+            "text": "8"
+          },
+          "quote": "The vertical clamping device for circular saw machines as claimed in claim 3",
+          "verification": {
+            "status": "verified"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s62",
+      "type": "claim_language",
+      "section": "R1",
+      "text": "Claim 9 recites “The vertical clamping device for circular saw machines as claimed in claim 4”",
+      "support": [
+        {
+          "source": "claims",
+          "locator": {
+            "scheme": "pinpoint",
+            "text": "9"
+          },
+          "quote": "The vertical clamping device for circular saw machines as claimed in claim 4",
+          "verification": {
+            "status": "verified"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s63",
+      "type": "claim_language",
+      "section": "R1",
+      "text": "Claim 10 recites “The vertical clamping device for circular saw machines as claimed in claim 5”",
+      "support": [
+        {
+          "source": "claims",
+          "locator": {
+            "scheme": "pinpoint",
+            "text": "10"
+          },
+          "quote": "The vertical clamping device for circular saw machines as claimed in claim 5",
+          "verification": {
+            "status": "verified"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s64",
+      "type": "claim_language",
+      "section": "R1",
+      "text": "Claim 20 recites “The vertical clamping device for circular saw machines as claimed in claim 1”",
+      "support": [
+        {
+          "source": "claims",
+          "locator": {
+            "scheme": "pinpoint",
+            "text": "20"
+          },
+          "quote": "The vertical clamping device for circular saw machines as claimed in claim 1",
+          "verification": {
+            "status": "verified"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s65",
+      "type": "conclusion",
+      "section": "R1",
+      "text": "Claims 2–10 and 20 depend from claim 1 and are patentable over Strempke for at least the same reasons",
+      "resolves": [
+        "R1"
+      ]
+    },
+    {
+      "id": "s66",
+      "type": "examiner_position",
+      "section": "R2",
+      "text": "The Office Action rejects claims 11–18 under 35 U.S.C. § 103 as unpatentable over Strempke in view of Friedebach",
+      "support": [
+        {
+          "source": "oa",
+          "locator": {
+            "scheme": "page",
+            "page": "6"
+          },
+          "verification": {
+            "status": "unchecked"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s67",
+      "type": "rule",
+      "section": "R2",
+      "text": "[T]he Director shall notify the applicant thereof, stating the reasons for such rejection, or objection or requirement, together with such information and references as may be useful in judging of the propriety of continuing the prosecution of his application",
+      "support": [
+        {
+          "source": "usc",
+          "locator": {
+            "scheme": "section",
+            "section": "132(a)"
+          },
+          "verification": {
+            "status": "verified",
+            "note": "checked against 35 U.S.C. 132(a) by a model, not a person (2026-12-08); text sha256 29216c5a9a3f"
+          },
+          "quote": "[T]he Director shall notify the applicant thereof, stating the reasons for such rejection, or objection or requirement, together with such information and references as may be useful in judging of the propriety of continuing the prosecution of his application"
+        }
+      ]
+    },
+    {
+      "id": "s68",
+      "type": "rule",
+      "section": "R2",
+      "text": "When a reference is complex or shows or describes inventions other than that claimed by the applicant, the particular part relied on must be designated as nearly as practicable",
+      "support": [
+        {
+          "source": "cfr",
+          "locator": {
+            "scheme": "section",
+            "section": "1.104(c)(2)"
+          },
+          "verification": {
+            "status": "verified",
+            "note": "checked against 37 C.F.R. 1.104(c)(2) by a model, not a person (2026-12-08); text sha256 9e2aa4c18d4a"
+          },
+          "quote": "When a reference is complex or shows or describes inventions other than that claimed by the applicant, the particular part relied on must be designated as nearly as practicable"
+        }
+      ]
+    },
+    {
+      "id": "s69",
+      "type": "claim_language",
+      "section": "R2",
+      "text": "Claim 1 recites “a side abutting plate connected to a side face of the top abutting plate along the first direction such that an inner side of the side abutting plate is perpendicular to a bottom side of the top abutting plate”",
+      "support": [
+        {
+          "source": "claims",
+          "locator": {
+            "scheme": "pinpoint",
+            "text": "1"
+          },
+          "quote": "a side abutting plate connected to a side face of the top abutting plate along the first direction such that an inner side of the side abutting plate is perpendicular to a bottom side of the top abutting plate",
+          "verification": {
+            "status": "verified"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s70",
+      "type": "fact",
+      "section": "R2",
+      "text": "Strempke describes support member 180 as including an elongated main body 183 that has a generally cylindrical shape",
+      "support": [
+        {
+          "source": "strempke",
+          "locator": {
+            "scheme": "paragraph",
+            "para": "[0147]"
+          },
+          "quote": "support member 180 includes an elongated body or main body 183 , that has a generally cylindrical shape",
+          "verification": {
+            "status": "verified",
+            "note": "quote found at the pinpoint; quote checked against the passage at [0147]"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s71",
+      "type": "fact",
+      "section": "R2",
+      "text": "Strempke positions support 180 in rear section 70 on one side of measuring bar 20",
+      "support": [
+        {
+          "source": "strempke",
+          "locator": {
+            "scheme": "paragraph",
+            "para": "[0147]"
+          },
+          "quote": "support 180 is positioned in rear section 70 on one side of measuring bar 20",
+          "verification": {
+            "status": "verified",
+            "note": "quote found at the pinpoint; quote checked against the passage at [0147]"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s72",
+      "type": "absence",
+      "section": "R2",
+      "text": "Action does not disclose any finding that Friedebach supplies, or any proposed modification of Strempke that would supply, the side abutting plate of claim 1",
+      "support": [
+        {
+          "source": "action",
+          "whole_source": true,
+          "search": {
+            "method": "Full-text reading of the specification and review of all figures",
+            "terms": [
+              "side abutting plate"
+            ]
+          },
+          "verification": {
+            "status": "unchecked"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s73",
+      "type": "argument",
+      "section": "R2",
+      "text": "The Office Action does not establish the §103 rejection as to “a side abutting plate connected to a side face of the top abutting plate along the first direction such that an inner side of the side abutting plate is perpendicular to a bottom side of the top abutting plate” in claim 1",
+      "challenges": [
+        "s3"
+      ]
+    },
+    {
+      "id": "s74",
+      "type": "rule",
+      "section": "R2",
+      "text": "[R]ejections on obviousness grounds cannot be sustained by mere conclusory statements; instead, there must be some articulated reasoning with some rational underpinning to support the legal conclusion of obviousness",
+      "support": [
+        {
+          "source": "ksr",
+          "locator": {
+            "scheme": "page",
+            "page": "418"
+          },
+          "verification": {
+            "status": "verified",
+            "note": "checked against KSR Int'l Co. v. Teleflex Inc., 550 U.S. 398, 418 (2007) (quoting In re Kahn, 441 F.3d 977, 988 (Fed. Cir. 2006)) by a model, not a person (2026-12-08); text sha256 722ad3243f39"
+          },
+          "quote": "[R]ejections on obviousness grounds cannot be sustained by mere conclusory statements; instead, there must be some articulated reasoning with some rational underpinning to support the legal conclusion of obviousness"
+        }
+      ]
+    },
+    {
+      "id": "s75",
+      "type": "examiner_position",
+      "section": "R2",
+      "text": "The Office Action asserts that it would have been obvious to one of ordinary skill in the art to modify the device of Strempke to add the fastener and hole arrangement, as taught by Friedebach, in order to better secure the plate (citing the abstract of Friedebach)",
+      "support": [
+        {
+          "source": "oa",
+          "locator": {
+            "scheme": "page",
+            "page": "7"
+          },
+          "verification": {
+            "status": "unchecked"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s76",
+      "type": "fact",
+      "section": "R2",
+      "text": "Friedebach's Abstract describes an alignment tool for connection to a work component and for aligning the work component with a work piece",
+      "support": [
+        {
+          "source": "friedebach",
+          "locator": {
+            "scheme": "pinpoint",
+            "text": "abstract"
+          },
+          "quote": "An alignment tool is disclosed for connection to a work component and for use in aligning the work component with a work piece",
+          "verification": {
+            "status": "verified",
+            "note": "quote found at the pinpoint; quote checked against the passage at abstract"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s77",
+      "type": "fact",
+      "section": "R2",
+      "text": "Friedebach's fasteners 11 permit turning of knobs 12 to selectively clamp parallel alignment portion 3 to work component 4",
+      "support": [
+        {
+          "source": "friedebach",
+          "locator": {
+            "scheme": "paragraph",
+            "para": "[0025]"
+          },
+          "quote": "to permit turning of the knobs 12 to selectively clamp the parallel alignment portion 3 to the work component 4",
+          "verification": {
+            "status": "verified",
+            "note": "quote found at the pinpoint; quote checked against the passage at [0025]"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s78",
+      "type": "argument",
+      "section": "R2",
+      "text": "The stated reason does not support the §103 rejection",
+      "challenges": [
+        "s75"
+      ]
+    },
+    {
+      "id": "s79",
+      "type": "rule",
+      "section": "R2",
+      "text": "If a proposed modification would render the prior art invention being modified unsatisfactory for its intended purpose, there may be no suggestion or motivation to make the proposed modification",
+      "support": [
+        {
+          "source": "mpep",
+          "locator": {
+            "scheme": "section",
+            "section": "2143.01, subsection V (citing In re Gordon, 733 F.2d 900 (Fed. Cir. 1984))"
+          },
+          "verification": {
+            "status": "verified",
+            "note": "checked against MPEP 2143.01, subsection V (citing In re Gordon, 733 F.2d 900 (Fed. Cir. 1984)) by a model, not a person (2026-12-08); text sha256 fa28cd979373"
+          },
+          "quote": "If a proposed modification would render the prior art invention being modified unsatisfactory for its intended purpose, there may be no suggestion or motivation to make the proposed modification"
+        }
+      ]
+    },
+    {
+      "id": "s80",
+      "type": "rule",
+      "section": "R2",
+      "text": "If the proposed modification or combination of the prior art would change the principle of operation of the prior art invention being modified, then the teachings of the references are not sufficient to render the claims prima facie obvious",
+      "support": [
+        {
+          "source": "mpep",
+          "locator": {
+            "scheme": "section",
+            "section": "2143.01, subsection VI (citing In re Ratti, 270 F.2d 810 (CCPA 1959))"
+          },
+          "verification": {
+            "status": "verified",
+            "note": "checked against MPEP 2143.01, subsection VI (citing In re Ratti, 270 F.2d 810 (CCPA 1959)) by a model, not a person (2026-12-08); text sha256 b7022ddefda0"
+          },
+          "quote": "If the proposed modification or combination of the prior art would change the principle of operation of the prior art invention being modified, then the teachings of the references are not sufficient to render the claims prima facie obvious"
+        }
+      ]
+    },
+    {
+      "id": "s81",
+      "type": "fact",
+      "section": "R2",
+      "text": "Strempke's measuring body 18 holds a measuring bar 20 that slides within it in a forward-to-back manner, thereby setting the width of cut of workpiece 22",
+      "support": [
+        {
+          "source": "strempke",
+          "locator": {
+            "scheme": "paragraph",
+            "para": "[0137]"
+          },
+          "quote": "measuring bodies 18 house and hold a measuring bar 20 that is allowed to slide within measuring body 18 in a forward-to-back manner thereby setting the width of cut of workpiece 22",
+          "verification": {
+            "status": "verified",
+            "note": "quote found at the pinpoint; quote checked against the passage at [0137]"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s82",
+      "type": "fact",
+      "section": "R2",
+      "text": "In their natural position, Strempke's opposing arms 152 hold measuring bar 20 between them but allow relatively free or easy movement of measuring bar 20",
+      "support": [
+        {
+          "source": "strempke",
+          "locator": {
+            "scheme": "paragraph",
+            "para": "[0139]"
+          },
+          "quote": "the opposing arms 152 are spaced apart from one another so that they hold measuring bar 20 there between, but allow relatively free or easy movement of measuring bar 20",
+          "verification": {
+            "status": "verified",
+            "note": "quote found at the pinpoint; quote checked against the passage at [0139]"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s83",
+      "type": "argument",
+      "section": "R2",
+      "text": "The proposed modification would render Strempke unsatisfactory for its intended purpose",
+      "challenges": [
+        "s75"
+      ]
+    },
+    {
+      "id": "s84",
+      "type": "examiner_position",
+      "section": "R2",
+      "text": "The Office Action asserts that Friedebach discloses “the connecting recess has at least one fixing hole formed in the inner side of the connecting recess and aligning with the at least one first through hole”",
+      "support": [
+        {
+          "source": "oa",
+          "locator": {
+            "scheme": "page",
+            "page": "6"
+          },
+          "verification": {
+            "status": "unchecked"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s85",
+      "type": "rule",
+      "section": "R2",
+      "text": "All words in a claim must be considered in judging the patentability of that claim against the prior art",
+      "support": [
+        {
+          "source": "wilson",
+          "locator": {
+            "scheme": "page",
+            "page": "1385"
+          },
+          "verification": {
+            "status": "verified",
+            "note": "checked against In re Wilson, 424 F.2d 1382, 1385 (CCPA 1970); MPEP 2143.03 by a model, not a person (2026-12-08); text sha256 e37d36fd9368"
+          },
+          "quote": "All words in a claim must be considered in judging the patentability of that claim against the prior art"
+        },
+        {
+          "source": "mpep",
+          "locator": {
+            "scheme": "section",
+            "section": "2143.03"
+          },
+          "verification": {
+            "status": "verified",
+            "note": "checked against In re Wilson, 424 F.2d 1382, 1385 (CCPA 1970); MPEP 2143.03 by a model, not a person (2026-12-08); text sha256 e37d36fd9368"
+          },
+          "quote": "All words in a claim must be considered in judging the patentability of that claim against the prior art"
+        }
+      ]
+    },
+    {
+      "id": "s86",
+      "type": "rule",
+      "section": "R2",
+      "text": "Office personnel must explain why the difference(s) between the prior art and the claimed invention would have been obvious to one of ordinary skill in the art",
+      "support": [
+        {
+          "source": "mpep",
+          "locator": {
+            "scheme": "section",
+            "section": "2141, subsection III"
+          },
+          "verification": {
+            "status": "verified",
+            "note": "checked against MPEP 2141, subsection III by a model, not a person (2026-12-08); text sha256 ae561f8cd2b6"
+          },
+          "quote": "Office personnel must explain why the difference(s) between the prior art and the claimed invention would have been obvious to one of ordinary skill in the art"
+        }
+      ]
+    },
+    {
+      "id": "s87",
+      "type": "claim_language",
+      "section": "R2",
+      "text": "Claim 11 recites “the connecting recess has at least one fixing hole formed in the inner side of the connecting recess and aligning with the at least one first through hole”",
+      "support": [
+        {
+          "source": "claims",
+          "locator": {
+            "scheme": "pinpoint",
+            "text": "11"
+          },
+          "quote": "the connecting recess has at least one fixing hole formed in the inner side of the connecting recess and aligning with the at least one first through hole",
+          "verification": {
+            "status": "verified"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s88",
+      "type": "absence",
+      "section": "R2",
+      "text": "Friedebach does not disclose a recess having an inner side with a fixing hole formed in that inner side",
+      "support": [
+        {
+          "source": "friedebach",
+          "whole_source": true,
+          "search": {
+            "method": "Full-text reading of the specification and review of all figures",
+            "terms": [
+              "recess",
+              "inner side"
+            ]
+          },
+          "verification": {
+            "status": "verified"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s89",
+      "type": "argument",
+      "section": "R2",
+      "text": "Neither Friedebach nor Strempke teaches or suggests “the connecting recess has at least one fixing hole formed in the inner side of the connecting recess and aligning with the at least one first through hole”, so the proposed combination does not teach or suggest every limitation of claim 11",
+      "challenges": [
+        "s84"
+      ]
+    },
+    {
+      "id": "s90",
+      "type": "examiner_position",
+      "section": "R2",
+      "text": "The Office Action asserts that Friedebach's 9 corresponds to the claimed “the top abutting plate has at least one first through hole formed through a top side and the bottom side of the top abutting plate adjacent to one of two ends of the top abutting plate”",
+      "support": [
+        {
+          "source": "oa",
+          "locator": {
+            "scheme": "pinpoint",
+            "text": "7-6"
+          },
+          "verification": {
+            "status": "unchecked"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s91",
+      "type": "claim_language",
+      "section": "R2",
+      "text": "Claim 11 recites “the top abutting plate has at least one first through hole formed through a top side and the bottom side of the top abutting plate adjacent to one of two ends of the top abutting plate”",
+      "support": [
+        {
+          "source": "claims",
+          "locator": {
+            "scheme": "pinpoint",
+            "text": "11"
+          },
+          "quote": "the top abutting plate has at least one first through hole formed through a top side and the bottom side of the top abutting plate adjacent to one of two ends of the top abutting plate",
+          "verification": {
+            "status": "verified"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s92",
+      "type": "absence",
+      "section": "R2",
+      "text": "Friedebach does not disclose where apertures 14 lie along track 8, or that apertures 14 are adjacent to an end of track 8",
+      "support": [
+        {
+          "source": "friedebach",
+          "whole_source": true,
+          "search": {
+            "method": "Full-text reading of the specification and review of all figures",
+            "terms": [
+              "adjacent to"
+            ]
+          },
+          "verification": {
+            "status": "unchecked"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s93",
+      "type": "argument",
+      "section": "R2",
+      "text": "Neither Friedebach nor Strempke teaches or suggests “the top abutting plate has at least one first through hole formed through a top side and the bottom side of the top abutting plate adjacent to one of two ends of the top abutting plate”, so the proposed combination does not teach or suggest every limitation of claim 11",
+      "challenges": [
+        "s90"
+      ]
+    },
+    {
+      "id": "s94",
+      "type": "examiner_position",
+      "section": "R2",
+      "text": "The Office Action asserts that Friedebach discloses “the top abutting plate has at least one second through hole formed through the top side and the bottom side of the top abutting plate adjacent to the other one of the two ends of the top abutting plate”",
+      "support": [
+        {
+          "source": "oa",
+          "locator": {
+            "scheme": "pinpoint",
+            "text": "7-6"
+          },
+          "verification": {
+            "status": "unchecked"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s95",
+      "type": "claim_language",
+      "section": "R2",
+      "text": "Claim 16 recites “the top abutting plate has at least one second through hole formed through the top side and the bottom side of the top abutting plate adjacent to the other one of the two ends of the top abutting plate”",
+      "support": [
+        {
+          "source": "claims",
+          "locator": {
+            "scheme": "pinpoint",
+            "text": "16"
+          },
+          "quote": "the top abutting plate has at least one second through hole formed through the top side and the bottom side of the top abutting plate adjacent to the other one of the two ends of the top abutting plate",
+          "verification": {
+            "status": "verified"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s96",
+      "type": "absence",
+      "section": "R2",
+      "text": "Action does not disclose any passage, figure or reference numeral of Strempke or Friedebach for a second through hole adjacent to the other one of the two ends of the top abutting plate",
+      "support": [
+        {
+          "source": "action",
+          "whole_source": true,
+          "search": {
+            "method": "Full-text reading of the specification and review of all figures",
+            "terms": [
+              "second through hole"
+            ]
+          },
+          "verification": {
+            "status": "unchecked"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s97",
+      "type": "argument",
+      "section": "R2",
+      "text": "The Office Action does not establish the §103 rejection as to “the top abutting plate has at least one second through hole formed through the top side and the bottom side of the top abutting plate adjacent to the other one of the two ends of the top abutting plate” in claim 16",
+      "challenges": [
+        "s94"
+      ]
+    },
+    {
+      "id": "s98",
+      "type": "conclusion",
+      "section": "R2",
+      "text": "Claims 11–15 therefore would not have been obvious over Strempke in view of Friedebach"
+    },
+    {
+      "id": "s99",
+      "type": "claim_language",
+      "section": "R2",
+      "text": "Claim 16 recites “The vertical clamping device for circular saw machines as claimed in claim 11”",
+      "support": [
+        {
+          "source": "claims",
+          "locator": {
+            "scheme": "pinpoint",
+            "text": "16"
+          },
+          "quote": "The vertical clamping device for circular saw machines as claimed in claim 11",
+          "verification": {
+            "status": "verified"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s100",
+      "type": "claim_language",
+      "section": "R2",
+      "text": "Claim 17 recites “The vertical clamping device for circular saw machines as claimed in claim 12”",
+      "support": [
+        {
+          "source": "claims",
+          "locator": {
+            "scheme": "pinpoint",
+            "text": "17"
+          },
+          "quote": "The vertical clamping device for circular saw machines as claimed in claim 12",
+          "verification": {
+            "status": "verified"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s101",
+      "type": "claim_language",
+      "section": "R2",
+      "text": "Claim 18 recites “The vertical clamping device for circular saw machines as claimed in claim 16”",
+      "support": [
+        {
+          "source": "claims",
+          "locator": {
+            "scheme": "pinpoint",
+            "text": "18"
+          },
+          "quote": "The vertical clamping device for circular saw machines as claimed in claim 16",
+          "verification": {
+            "status": "verified"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s102",
+      "type": "conclusion",
+      "section": "R2",
+      "text": "Claims 16–18 depend from the claims addressed above and are patentable over Strempke in view of Friedebach for at least the same reasons",
+      "resolves": [
+        "R2"
+      ]
+    },
+    {
+      "id": "s103",
+      "type": "examiner_position",
+      "section": "R3",
+      "text": "The Office Action rejects claim 19 under 35 U.S.C. § 103 as unpatentable over Strempke",
+      "support": [
+        {
+          "source": "oa",
+          "locator": {
+            "scheme": "page",
+            "page": "8"
+          },
+          "verification": {
+            "status": "unchecked"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s104",
+      "type": "rule",
+      "section": "R3",
+      "text": "[T]he Director shall notify the applicant thereof, stating the reasons for such rejection, or objection or requirement, together with such information and references as may be useful in judging of the propriety of continuing the prosecution of his application",
+      "support": [
+        {
+          "source": "usc",
+          "locator": {
+            "scheme": "section",
+            "section": "132(a)"
+          },
+          "verification": {
+            "status": "verified",
+            "note": "checked against 35 U.S.C. 132(a) by a model, not a person (2026-12-08); text sha256 29216c5a9a3f"
+          },
+          "quote": "[T]he Director shall notify the applicant thereof, stating the reasons for such rejection, or objection or requirement, together with such information and references as may be useful in judging of the propriety of continuing the prosecution of his application"
+        }
+      ]
+    },
+    {
+      "id": "s105",
+      "type": "rule",
+      "section": "R3",
+      "text": "When a reference is complex or shows or describes inventions other than that claimed by the applicant, the particular part relied on must be designated as nearly as practicable",
+      "support": [
+        {
+          "source": "cfr",
+          "locator": {
+            "scheme": "section",
+            "section": "1.104(c)(2)"
+          },
+          "verification": {
+            "status": "verified",
+            "note": "checked against 37 C.F.R. 1.104(c)(2) by a model, not a person (2026-12-08); text sha256 9e2aa4c18d4a"
+          },
+          "quote": "When a reference is complex or shows or describes inventions other than that claimed by the applicant, the particular part relied on must be designated as nearly as practicable"
+        }
+      ]
+    },
+    {
+      "id": "s106",
+      "type": "claim_language",
+      "section": "R3",
+      "text": "Claim 1 recites “a side abutting plate connected to a side face of the top abutting plate along the first direction such that an inner side of the side abutting plate is perpendicular to a bottom side of the top abutting plate”",
+      "support": [
+        {
+          "source": "claims",
+          "locator": {
+            "scheme": "pinpoint",
+            "text": "1"
+          },
+          "quote": "a side abutting plate connected to a side face of the top abutting plate along the first direction such that an inner side of the side abutting plate is perpendicular to a bottom side of the top abutting plate",
+          "verification": {
+            "status": "verified"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s107",
+      "type": "fact",
+      "section": "R3",
+      "text": "Strempke describes support member 180 as including an elongated main body 183 that has a generally cylindrical shape",
+      "support": [
+        {
+          "source": "strempke",
+          "locator": {
+            "scheme": "paragraph",
+            "para": "[0147]"
+          },
+          "quote": "support member 180 includes an elongated body or main body 183 , that has a generally cylindrical shape",
+          "verification": {
+            "status": "verified",
+            "note": "quote found at the pinpoint; quote checked against the passage at [0147]"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s108",
+      "type": "fact",
+      "section": "R3",
+      "text": "Strempke positions support 180 in rear section 70 on one side of measuring bar 20",
+      "support": [
+        {
+          "source": "strempke",
+          "locator": {
+            "scheme": "paragraph",
+            "para": "[0147]"
+          },
+          "quote": "support 180 is positioned in rear section 70 on one side of measuring bar 20",
+          "verification": {
+            "status": "verified",
+            "note": "quote found at the pinpoint; quote checked against the passage at [0147]"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s109",
+      "type": "absence",
+      "section": "R3",
+      "text": "Action does not disclose any finding that Friedebach supplies, or any proposed modification of Strempke that would supply, the side abutting plate of claim 1",
+      "support": [
+        {
+          "source": "action",
+          "whole_source": true,
+          "search": {
+            "method": "Full-text reading of the specification and review of all figures",
+            "terms": [
+              "side abutting plate"
+            ]
+          },
+          "verification": {
+            "status": "unchecked"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s110",
+      "type": "argument",
+      "section": "R3",
+      "text": "The Office Action does not establish the §103 rejection as to “a side abutting plate connected to a side face of the top abutting plate along the first direction such that an inner side of the side abutting plate is perpendicular to a bottom side of the top abutting plate” in claim 1",
+      "challenges": [
+        "s3"
+      ]
+    },
+    {
+      "id": "s111",
+      "type": "rule",
+      "section": "R3",
+      "text": "[R]ejections on obviousness grounds cannot be sustained by mere conclusory statements; instead, there must be some articulated reasoning with some rational underpinning to support the legal conclusion of obviousness",
+      "support": [
+        {
+          "source": "ksr",
+          "locator": {
+            "scheme": "page",
+            "page": "418"
+          },
+          "verification": {
+            "status": "verified",
+            "note": "checked against KSR Int'l Co. v. Teleflex Inc., 550 U.S. 398, 418 (2007) (quoting In re Kahn, 441 F.3d 977, 988 (Fed. Cir. 2006)) by a model, not a person (2026-12-08); text sha256 722ad3243f39"
+          },
+          "quote": "[R]ejections on obviousness grounds cannot be sustained by mere conclusory statements; instead, there must be some articulated reasoning with some rational underpinning to support the legal conclusion of obviousness"
+        }
+      ]
+    },
+    {
+      "id": "s112",
+      "type": "examiner_position",
+      "section": "R3",
+      "text": "The Office Action asserts that it would have been obvious to one of ordinary skill in the art to modify the device of Strempke to make other parts of the device also out of aluminum, as taught by Strempke, in order to make the tool (citing the abstract and MPEP 2144.04 VII)",
+      "support": [
+        {
+          "source": "oa",
+          "locator": {
+            "scheme": "pinpoint",
+            "text": "7-8"
+          },
+          "verification": {
+            "status": "unchecked"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s113",
+      "type": "fact",
+      "section": "R3",
+      "text": "In one arrangement, Strempke's housing 62 is formed of a plastic or composite material molded as a single component, such as by injection molding",
+      "support": [
+        {
+          "source": "strempke",
+          "locator": {
+            "scheme": "paragraph",
+            "para": "[0098]"
+          },
+          "quote": "housing 62 is formed of a plastic or composite material that is molded as a single component, such as through an injection molding process",
+          "verification": {
+            "status": "verified",
+            "note": "quote found at the pinpoint; quote checked against the passage at [0098]"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s114",
+      "type": "fact",
+      "section": "R3",
+      "text": "The aluminum Strempke describes at paragraph [0086] is the material of track 12",
+      "support": [
+        {
+          "source": "strempke",
+          "locator": {
+            "scheme": "paragraph",
+            "para": "[0086]"
+          },
+          "quote": "track 12 is formed of a metallic material such as aluminum or an aluminum alloy",
+          "verification": {
+            "status": "verified",
+            "note": "quote found at the pinpoint; quote checked against the passage at [0086]"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s115",
+      "type": "argument",
+      "section": "R3",
+      "text": "The stated reason does not support the §103 rejection",
+      "challenges": [
+        "s112"
+      ]
+    },
+    {
+      "id": "s116",
+      "type": "rule",
+      "section": "R3",
+      "text": "The structure implied by the process steps should be considered when assessing the patentability of product-by-process claims over the prior art",
+      "support": [
+        {
+          "source": "mpep",
+          "locator": {
+            "scheme": "section",
+            "section": "2113, subsection I"
+          },
+          "verification": {
+            "status": "verified",
+            "note": "checked against MPEP 2113, subsection I by a model, not a person (2026-12-08); text sha256 2549d2103765"
+          },
+          "quote": "The structure implied by the process steps should be considered when assessing the patentability of product-by-process claims over the prior art"
+        }
+      ]
+    },
+    {
+      "id": "s117",
+      "type": "claim_language",
+      "section": "R3",
+      "text": "Claim 19 recites “the body is a strip-shaped body made by aluminum extrusion”",
+      "support": [
+        {
+          "source": "claims",
+          "locator": {
+            "scheme": "pinpoint",
+            "text": "19"
+          },
+          "quote": "the body is a strip-shaped body made by aluminum extrusion",
+          "verification": {
+            "status": "verified"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s118",
+      "type": "fact",
+      "section": "R3",
+      "text": "Strempke explains that track 12, being an extruded member, has features that extend in a consistent or relatively consistent manner from first end 24 to second end 26",
+      "support": [
+        {
+          "source": "strempke",
+          "locator": {
+            "scheme": "paragraph",
+            "para": "[0082]"
+          },
+          "quote": "track 12 is formed of an extruded member, meaning that the features of track 12 extend in a consistent or relatively consistent manner from first end 24 to second end 26",
+          "verification": {
+            "status": "verified",
+            "note": "quote found at the pinpoint; quote checked against the passage at [0082]"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s119",
+      "type": "fact",
+      "section": "R3",
+      "text": "Spec. states: “through the aluminum extrusion manufacturing method of the body 10 and the connector 20 of the vertical clamping device, a vertical clamping device with accurate dimensions is provided”",
+      "support": [
+        {
+          "source": "app",
+          "locator": {
+            "scheme": "pinpoint",
+            "text": "p. 11, ll. 4-6"
+          },
+          "quote": "through the aluminum extrusion manufacturing method of the body 10 and the connector 20 of the vertical clamping device, a vertical clamping device with accurate dimensions is provided",
+          "verification": {
+            "status": "verified",
+            "note": "the fact is the quotation itself, found by code; no judge was asked; quote checked against the passage at p. 11, ll. 4-6"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s120",
+      "type": "argument",
+      "section": "R3",
+      "text": "The Office Action does not establish the §103 rejection as to “the body is a strip-shaped body made by aluminum extrusion” in claim 19"
+    },
+    {
+      "id": "s121",
+      "type": "conclusion",
+      "section": "R3",
+      "text": "Claim 19 therefore would not have been obvious over Strempke",
+      "resolves": [
+        "R3"
+      ]
+    },
+    {
+      "id": "s122",
+      "type": "request",
+      "section": "closing",
+      "text": "Applicant requests withdrawal of the rejection of claims 1–10 and 20 under 35 U.S.C. § 102(a)(1)"
+    },
+    {
+      "id": "s123",
+      "type": "request",
+      "section": "closing",
+      "text": "Applicant requests withdrawal of the rejection of claims 11–18 under 35 U.S.C. § 103"
+    },
+    {
+      "id": "s124",
+      "type": "request",
+      "section": "closing",
+      "text": "Applicant requests withdrawal of the rejection of claim 19 under 35 U.S.C. § 103"
+    }
+  ],
+  "inferences": [
+    {
+      "id": "i1",
+      "conclusion": "s7",
+      "premises": [
+        "s4",
+        "s5",
+        "s3",
+        "s6"
+      ],
+      "scheme": "no-anticipation-mischaracterized"
+    },
+    {
+      "id": "i2",
+      "conclusion": "s11",
+      "premises": [
+        "s8",
+        "s5",
+        "s9",
+        "s10"
+      ],
+      "scheme": "no-anticipation-not-arranged-as-claimed"
+    },
+    {
+      "id": "i3",
+      "conclusion": "s16",
+      "premises": [
+        "s4",
+        "s13",
+        "s12",
+        "s14",
+        "s15"
+      ],
+      "scheme": "no-anticipation-mischaracterized"
+    },
+    {
+      "id": "i4",
+      "conclusion": "s21",
+      "premises": [
+        "s4",
+        "s18",
+        "s17",
+        "s19",
+        "s20"
+      ],
+      "scheme": "no-anticipation-mischaracterized"
+    },
+    {
+      "id": "i5",
+      "conclusion": "s27",
+      "premises": [
+        "s4",
+        "s23",
+        "s22",
+        "s24",
+        "s25",
+        "s26"
+      ],
+      "scheme": "no-anticipation-mischaracterized"
+    },
+    {
+      "id": "i6",
+      "conclusion": "s31",
+      "premises": [
+        "s4",
+        "s29"
+      ],
+      "side_premises": [
+        "s30"
+      ],
+      "scheme": "no-anticipation-missing-element"
+    },
+    {
+      "id": "i7",
+      "conclusion": "s36",
+      "premises": [
+        "s4",
+        "s33",
+        "s32",
+        "s34",
+        "s35"
+      ],
+      "scheme": "no-anticipation-mischaracterized"
+    },
+    {
+      "id": "i8",
+      "conclusion": "s39",
+      "premises": [
+        "s4",
+        "s38",
+        "s37",
+        "s35",
+        "s34"
+      ],
+      "scheme": "no-anticipation-mischaracterized"
+    },
+    {
+      "id": "i9",
+      "conclusion": "s43",
+      "premises": [
+        "s4",
+        "s41",
+        "s40",
+        "s42",
+        "s25"
+      ],
+      "scheme": "no-anticipation-mischaracterized"
+    },
+    {
+      "id": "i10",
+      "conclusion": "s49",
+      "premises": [
+        "s45",
+        "s46",
+        "s47"
+      ],
+      "side_premises": [
+        "s48"
+      ],
+      "scheme": "prima-facie-case-not-made"
+    },
+    {
+      "id": "i11",
+      "conclusion": "s53",
+      "premises": [
+        "s4",
+        "s51",
+        "s50",
+        "s24",
+        "s52"
+      ],
+      "scheme": "no-anticipation-mischaracterized"
+    },
+    {
+      "id": "i12",
+      "conclusion": "s54",
+      "premises": [
+        "s7",
+        "s11",
+        "s16",
+        "s21",
+        "s27",
+        "s31",
+        "s36",
+        "s39",
+        "s43",
+        "s49",
+        "s53"
+      ]
+    },
+    {
+      "id": "i13",
+      "conclusion": "s65",
+      "premises": [
+        "s54",
+        "s7",
+        "s11",
+        "s16",
+        "s21",
+        "s27",
+        "s31",
+        "s36",
+        "s39",
+        "s43",
+        "s49",
+        "s53",
+        "s55",
+        "s56",
+        "s57",
+        "s58",
+        "s59",
+        "s60",
+        "s61",
+        "s62",
+        "s63",
+        "s64"
+      ],
+      "scheme": "allowable-by-dependency"
+    },
+    {
+      "id": "i14",
+      "conclusion": "s73",
+      "premises": [
+        "s67",
+        "s68",
+        "s69",
+        "s70",
+        "s71"
+      ],
+      "side_premises": [
+        "s72"
+      ],
+      "scheme": "prima-facie-case-not-made"
+    },
+    {
+      "id": "i15",
+      "conclusion": "s78",
+      "premises": [
+        "s74",
+        "s75",
+        "s76",
+        "s77"
+      ],
+      "scheme": "no-rationale-to-combine"
+    },
+    {
+      "id": "i16",
+      "conclusion": "s83",
+      "premises": [
+        "s79",
+        "s80",
+        "s75",
+        "s81",
+        "s82"
+      ],
+      "scheme": "combination-defeats-reference"
+    },
+    {
+      "id": "i17",
+      "conclusion": "s89",
+      "premises": [
+        "s85",
+        "s86",
+        "s87"
+      ],
+      "side_premises": [
+        "s88"
+      ],
+      "scheme": "no-obviousness-missing-limitation"
+    },
+    {
+      "id": "i18",
+      "conclusion": "s93",
+      "premises": [
+        "s85",
+        "s86",
+        "s91"
+      ],
+      "side_premises": [
+        "s92"
+      ],
+      "scheme": "no-obviousness-missing-limitation"
+    },
+    {
+      "id": "i19",
+      "conclusion": "s97",
+      "premises": [
+        "s67",
+        "s68",
+        "s95"
+      ],
+      "side_premises": [
+        "s96"
+      ],
+      "scheme": "prima-facie-case-not-made"
+    },
+    {
+      "id": "i20",
+      "conclusion": "s98",
+      "premises": [
+        "s73",
+        "s78",
+        "s83",
+        "s89",
+        "s93",
+        "s97"
+      ]
+    },
+    {
+      "id": "i21",
+      "conclusion": "s102",
+      "premises": [
+        "s98",
+        "s73",
+        "s78",
+        "s83",
+        "s89",
+        "s93",
+        "s97",
+        "s99",
+        "s100",
+        "s101"
+      ],
+      "scheme": "allowable-by-dependency"
+    },
+    {
+      "id": "i22",
+      "conclusion": "s110",
+      "premises": [
+        "s104",
+        "s105",
+        "s106",
+        "s107",
+        "s108"
+      ],
+      "side_premises": [
+        "s109"
+      ],
+      "scheme": "prima-facie-case-not-made"
+    },
+    {
+      "id": "i23",
+      "conclusion": "s115",
+      "premises": [
+        "s111",
+        "s112",
+        "s113",
+        "s114"
+      ],
+      "scheme": "no-rationale-to-combine"
+    },
+    {
+      "id": "i24",
+      "conclusion": "s120",
+      "premises": [
+        "s116",
+        "s117",
+        "s118",
+        "s119"
+      ],
+      "scheme": "product-differs-in-structure"
+    },
+    {
+      "id": "i25",
+      "conclusion": "s121",
+      "premises": [
+        "s110",
+        "s115",
+        "s120"
+      ]
+    },
+    {
+      "id": "i26",
+      "conclusion": "s122",
+      "premises": [
+        "s65"
+      ]
+    },
+    {
+      "id": "i27",
+      "conclusion": "s123",
+      "premises": [
+        "s102"
+      ]
+    },
+    {
+      "id": "i28",
+      "conclusion": "s124",
+      "premises": [
+        "s121"
+      ]
+    }
+  ],
+  "issues": [
+    {
+      "id": "R1",
+      "raised_by": [
+        "s2"
+      ],
+      "title": "Claims 1–10 and 20, §102(a)(1) over Strempke",
+      "ground": "102"
+    },
+    {
+      "id": "R2",
+      "raised_by": [
+        "s66"
+      ],
+      "title": "Claims 11–18, §103 over Strempke in view of Friedebach",
+      "ground": "103"
+    },
+    {
+      "id": "R3",
+      "raised_by": [
+        "s103"
+      ],
+      "title": "Claim 19, §103 over Strempke",
+      "ground": "103"
+    }
+  ]
+}

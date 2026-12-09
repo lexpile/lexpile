@@ -1,0 +1,9 @@
+key: result-effective
+source: MPEP 2144.05 [R-01.2024]
+revision: R-01.2024
+taken from: local cache oa-6/mpep_cache/mpep_units.jsonl (MPEP R-01.2024)
+read: 2026-12-08 (lane APPLY)
+sha256: 9f1bc9a9344d0fcea6145a6c9f99a22fa551da1533ced3ef3b6912b55e65876a
+---
+[MPEP 2144.05 [R-01.2024]]
+1083-1084 (Fed. Cir. 2018) (The court determined the prior art did not teach away from the claimed invention because it only suggested that a denser coverboard could serve to protect a less dense insulation board and did not require a coverboard denser than 6 lbs./ft 3 ). C. Showing That the Claimed Parameter Was Not Recognized as “Result-Effective” Applicants may rebut a prima facie case of obviousness based on optimization of a variable disclosed in a range in the prior art by showing that the claimed variable was not recognized in the prior art to be a result-effective variable. E.I. Dupont de Nemours & Company v. Synvina C.V., 904 F.3d 996, 1008, 128 USPQ2d 1193, 1202 (Fed. Cir. 2018). (“The idea behind the ‘result-effective variable’ analysis is straightforward. Our predecessor court reasoned that a person of ordinary skill would not always be motivated to optimize a parameter ‘if there is no evidence in the record that

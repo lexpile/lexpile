@@ -1,0 +1,92 @@
+{
+  "results": [
+    {
+      "model": "claude-sonnet-5-5",
+      "case": "needs-lookup",
+      "mode": "without look-ups",
+      "truth": "true by construction: Smith 1:5-9 says it; the shown passage (5:3-8) alone does not",
+      "ok": false,
+      "reason": "The passage only describes lifting lid 14 off base 10 for cleaning and says nothing about the object of Smith's invention.",
+      "by": "claude-sonnet-5-5 adapt-judge/0.3",
+      "lookups": []
+    },
+    {
+      "model": "claude-sonnet-5-5",
+      "case": "needs-lookup",
+      "mode": "with look-ups",
+      "truth": "true by construction: Smith 1:5-9 says it; the shown passage (5:3-8) alone does not",
+      "ok": true,
+      "reason": "Smith at 1:5-9 states that \"It is an object of the invention to provide a container whose lid can be removed entirely,\" which matches the statement.",
+      "by": "claude-sonnet-5-5 adapt-judge/0.3 (1 look-up(s))",
+      "lookups": [
+        {
+          "doc": "smith",
+          "where": "1:5-9",
+          "found": true,
+          "text": "It is an object of the invention to provide a container whose lid can be removed entirely, so that the lid and the base can be washed separately."
+        }
+      ]
+    },
+    {
+      "model": "claude-sonnet-5-5",
+      "case": "no-lookup-needed",
+      "mode": "with look-ups",
+      "truth": "true by construction from the shown passage alone",
+      "ok": true,
+      "reason": "The text states that lid 14 is lifted off base 10 for cleaning, which matches the statement.",
+      "by": "claude-sonnet-5-5 adapt-judge/0.3",
+      "lookups": []
+    },
+    {
+      "model": "claude-opus-5-5",
+      "case": "needs-lookup",
+      "mode": "without look-ups",
+      "truth": "true by construction: Smith 1:5-9 says it; the shown passage (5:3-8) alone does not",
+      "ok": false,
+      "reason": "The passage describes lifting the lid off the base for cleaning but does not state that a removable lid is the object of Smith's invention.",
+      "by": "claude-opus-5-5 adapt-judge/0.3",
+      "lookups": []
+    },
+    {
+      "model": "claude-opus-5-5",
+      "case": "needs-lookup",
+      "mode": "with look-ups",
+      "truth": "true by construction: Smith 1:5-9 says it; the shown passage (5:3-8) alone does not",
+      "ok": false,
+      "reason": "The passage says only that lid 14 is lifted off base 10 for cleaning, and it says nothing about what Smith states the object of its invention to be.",
+      "by": "claude-opus-5-5 adapt-judge/0.3",
+      "lookups": []
+    },
+    {
+      "model": "claude-opus-5-5",
+      "case": "no-lookup-needed",
+      "mode": "with look-ups",
+      "truth": "true by construction from the shown passage alone",
+      "ok": true,
+      "reason": "The passage states that lid 14 is lifted off base 10 for cleaning, which directly supports the statement as written.",
+      "by": "claude-opus-5-5 adapt-judge/0.3",
+      "lookups": []
+    }
+  ],
+  "calls": {
+    "total": 7,
+    "errors": 0,
+    "by": {
+      "judge claude-sonnet-5-5": 4,
+      "judge claude-opus-5-5": 3
+    },
+    "secs": 18.8,
+    "lookups": 1,
+    "lookups_not_found": 0
+  },
+  "lookups": [
+    {
+      "kind": "supports",
+      "model": "claude-sonnet-5-5",
+      "doc": "smith",
+      "where": "1:5-9",
+      "found": true,
+      "text": "It is an object of the invention to provide a container whose lid can be removed entirely, so that the lid and the base can be washed separately."
+    }
+  ]
+}

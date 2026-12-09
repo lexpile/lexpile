@@ -1,0 +1,9 @@
+key: title-descriptive
+source: MPEP 606.01 [R-01.2024]
+revision: R-01.2024
+taken from: local cache oa-6/mpep_cache/mpep_units.jsonl (MPEP R-01.2024)
+read: 2026-12-08 (lane OBJ)
+sha256: 7055d0d260ab338cd549e23ab1af2b7e02df28bdf191db9f0327aae4e5fe7889
+---
+[MPEP 606.01 [R-01.2024]]
+606.01 Examiner May Require Change in Title [R-01.2024] Where the title is not descriptive of the invention claimed, the examiner should require the substitution of a new title that is clearly indicative of the invention to which the claims are directed. Form paragraphs 6.11 and 6.11.01 may be used. ¶ 6.11 Title of Invention Is Not Descriptive The title of the invention is not descriptive. A new title is required that is clearly indicative of the invention to which the claims are directed. Examiner Note: If a change in the title of the invention is being suggested by the examiner, follow with form paragraph 6.11.01 . ¶ 6.11.01 Title of Invention, Suggested Change The following title is suggested: “ [1] ” This may result in slightly longer titles,

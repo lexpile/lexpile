@@ -1,0 +1,9 @@
+key: title-specific
+source: 37 C.F.R. 1.72 (R-01.2024 Appendix R)
+revision: R-01.2024 Appendix R
+taken from: local cache oa-6/mpep_cache/cfr_units.jsonl (MPEP Appendix R)
+read: 2026-12-08 (lane OBJ)
+sha256: ca68fabfeee0e780d47a49450ed6125fa1500c81723c0a39cdd746d6af5b2fef
+---
+[37 C.F.R. 1.72 (R-01.2024 Appendix R)]
+§ 1.72 Title and abstract. (a) The title of the invention may not exceed 500 characters in length and must be as short and specific as possible. Characters that cannot be captured and recorded in the Office’s automated information systems may not be reflected in the Office’s records in such systems or in documents created by the Office. Unless the title is supplied in an application data sheet (§ 1.76), the title of the invention should appear as a heading on the first page of the specification. (b) A brief abstract of the technical disclosure in the specification must commence on a separate sheet, preferably following the claims, under

@@ -1,0 +1,440 @@
+{
+  "id": "philosophy",
+  "version": "0.1.1",
+  "extends": "core",
+  "description": "Philosophical argument in the analytic style: positions reported from the literature, premises, thought experiments, objections and replies. First draft; built to test whether the format works outside law.",
+  "source_kinds": {
+    "article": {
+      "description": "A journal article or book chapter"
+    },
+    "book": {
+      "description": "A monograph"
+    },
+    "preprint": {
+      "description": "An unreviewed manuscript (arXiv, PhilArchive)"
+    },
+    "reference_work": {
+      "description": "An encyclopedia or handbook entry (e.g. the Stanford Encyclopedia of Philosophy). Good for locating a debate; cite the primary text for what an author said"
+    },
+    "study": {
+      "description": "An empirical study or dataset"
+    }
+  },
+  "types": {
+    "exposition": {
+      "description": "Reports what an author or a named position holds.",
+      "exportable": true,
+      "signal": "See",
+      "requires": [
+        {
+          "support": {
+            "kinds": [
+              "article",
+              "book",
+              "preprint",
+              "reference_work"
+            ],
+            "min": 1,
+            "locator": true
+          }
+        }
+      ],
+      "protocol": {
+        "test": "Does the sentence say what someone else claims or argues, without endorsing it?",
+        "examples": [
+          "Searle answers that the person could memorize the rulebook"
+        ],
+        "near_misses": [
+          "'Searle is right that syntax is not semantics' endorses the claim; split the report from the endorsement."
+        ]
+      },
+      "kind": "sourced"
+    },
+    "definition": {
+      "description": "Fixes how a term is used in this document.",
+      "exportable": true,
+      "forbids": [
+        "inference"
+      ],
+      "protocol": {
+        "test": "Does the sentence stipulate or adopt a meaning, so that it cannot be false, only unhelpful?",
+        "examples": [
+          "By 'understanding' I mean grasping what the symbols are about"
+        ],
+        "near_misses": [
+          "A claim about what a term 'really' means is a premise, and can be false."
+        ]
+      },
+      "kind": "stipulated"
+    },
+    "premise": {
+      "description": "A claim put forward as a starting point, not argued for in this document.",
+      "exportable": true,
+      "protocol": {
+        "test": "Is the claim asserted in the author's own voice, with no argument for it given here?",
+        "examples": [
+          "Both manipulate symbols according to rules that refer only to the symbols' form"
+        ],
+        "near_misses": [
+          "If an argument for it appears in the document, it is a lemma. If it reports the world and can be checked, it is empirical."
+        ]
+      },
+      "kind": "posited"
+    },
+    "empirical": {
+      "description": "A claim about how the world is that observation could confirm or refute.",
+      "exportable": true,
+      "signal": "See",
+      "requires": [
+        {
+          "support": {
+            "kinds": [
+              "study",
+              "article",
+              "book",
+              "preprint",
+              "reference_work"
+            ],
+            "min": 1,
+            "locator": true
+          }
+        }
+      ],
+      "protocol": {
+        "test": "Could an experiment or observation show the sentence false?",
+        "examples": [
+          "Models of this kind are trained only to predict the next token"
+        ],
+        "near_misses": [
+          "'Prediction is not understanding' cannot be settled by observation; it is a premise or a lemma."
+        ]
+      },
+      "kind": "sourced"
+    },
+    "scenario": {
+      "description": "Describes a hypothetical case constructed for the argument.",
+      "exportable": true,
+      "forbids": [
+        "inference"
+      ],
+      "protocol": {
+        "test": "Does the sentence stipulate the facts of an imagined case, asserting nothing about the actual world?",
+        "examples": [
+          "Suppose the person memorizes the rulebook and leaves the room"
+        ],
+        "near_misses": [
+          "A case another author constructed is reported with an exposition."
+        ]
+      },
+      "kind": "stipulated"
+    },
+    "intuition": {
+      "description": "A judgment about a case, offered as evidence.",
+      "exportable": true,
+      "forbids": [
+        "inference"
+      ],
+      "protocol": {
+        "test": "Is the sentence a verdict about a particular case that the reader is expected to share on reflection, with no argument given?",
+        "examples": [
+          "The person in the room does not come to understand Chinese"
+        ],
+        "near_misses": [
+          "If the verdict is argued for, it is a lemma."
+        ]
+      },
+      "kind": "posited"
+    },
+    "lemma": {
+      "description": "An intermediate conclusion, argued for in this document.",
+      "exportable": true,
+      "forbids": [
+        "support"
+      ],
+      "requires": [
+        {
+          "premises": {
+            "types": [
+              "premise",
+              "lemma",
+              "empirical",
+              "definition",
+              "intuition",
+              "exposition",
+              "scenario",
+              "reply",
+              "objection"
+            ],
+            "min": 1
+          }
+        }
+      ],
+      "protocol": {
+        "test": "Is the sentence concluded from other sentences here, and then used to reach something further?",
+        "examples": [
+          "Running a program is not by itself sufficient for understanding a language"
+        ]
+      },
+      "kind": "derived"
+    },
+    "thesis": {
+      "description": "The conclusion the document argues for.",
+      "exportable": true,
+      "standalone": true,
+      "forbids": [
+        "support"
+      ],
+      "requires": [
+        {
+          "premises": {
+            "types": [
+              "premise",
+              "lemma",
+              "empirical",
+              "definition",
+              "intuition",
+              "exposition",
+              "scenario",
+              "reply",
+              "objection"
+            ],
+            "min": 1
+          }
+        }
+      ],
+      "protocol": {
+        "test": "Is this what the document as a whole is trying to establish?",
+        "examples": [
+          "A model's fluent answers are not by themselves sufficient for understanding"
+        ]
+      },
+      "kind": "derived"
+    },
+    "objection": {
+      "description": "States an objection to a sentence or a step. Set `challenges` to what it attacks.",
+      "exportable": true,
+      "standalone": true,
+      "protocol": {
+        "test": "Does the sentence give a reason to reject another sentence, or to deny that a step follows?",
+        "examples": [
+          "The systems reply holds that the whole system understands, though the person does not"
+        ],
+        "near_misses": [
+          "A worry about the draft itself (a gap, a missing source) is a doubt, not an objection. Objections are part of the text; doubts are part of the review."
+        ]
+      }
+    },
+    "reply": {
+      "description": "Answers an objection. Set `challenges` to the objection.",
+      "exportable": true,
+      "standalone": true,
+      "forbids": [
+        "support"
+      ],
+      "requires": [
+        {
+          "premises": {
+            "types": [
+              "premise",
+              "lemma",
+              "empirical",
+              "definition",
+              "intuition",
+              "exposition",
+              "scenario",
+              "reply",
+              "objection"
+            ],
+            "min": 1
+          }
+        }
+      ],
+      "protocol": {
+        "test": "Does the sentence conclude that an objection fails or is limited, from reasons given here?",
+        "examples": [
+          "The systems reply therefore does not show that the room understands"
+        ]
+      },
+      "kind": "derived"
+    }
+  },
+  "schemes": {
+    "deductive": {
+      "description": "The premises are claimed to entail the conclusion.",
+      "premises": [
+        {
+          "types": [
+            "premise",
+            "lemma",
+            "empirical",
+            "definition",
+            "intuition",
+            "exposition",
+            "scenario",
+            "reply",
+            "objection"
+          ],
+          "min": 2,
+          "description": "that jointly entail the conclusion"
+        }
+      ],
+      "critical_questions": [
+        "Is the form valid: could the premises be true and the conclusion false?",
+        "Does a term shift meaning between premises?",
+        "Which premise would an opponent reject, and is it defended anywhere?"
+      ]
+    },
+    "thought-experiment": {
+      "description": "A verdict about an imagined case is used as evidence for a general claim.",
+      "premises": [
+        {
+          "types": [
+            "scenario",
+            "exposition"
+          ],
+          "min": 1,
+          "description": "setting out the case"
+        },
+        {
+          "types": [
+            "intuition"
+          ],
+          "min": 1,
+          "description": "giving the verdict about the case"
+        }
+      ],
+      "side_premises": [
+        {
+          "types": [
+            "premise",
+            "lemma",
+            "empirical"
+          ],
+          "min": 1,
+          "description": "saying the case is like the target in the respect that matters"
+        }
+      ],
+      "critical_questions": [
+        "Is the case coherent, and described fully enough to judge?",
+        "Is the verdict widely shared, and stable when the case is varied?",
+        "Does the case isolate the feature at issue, or does something else in it drive the verdict?",
+        "Is the case like the real target in the respect that matters?"
+      ]
+    },
+    "analogy": {
+      "description": "What holds of one case is claimed to hold of another because they are alike.",
+      "premises": [
+        {
+          "types": [
+            "premise",
+            "lemma",
+            "empirical",
+            "definition",
+            "intuition",
+            "exposition",
+            "scenario",
+            "reply",
+            "objection"
+          ],
+          "min": 2,
+          "description": "stating what holds of the source case, and the likeness"
+        }
+      ],
+      "critical_questions": [
+        "Is the likeness relevant to the property carried over?",
+        "Is there a difference that blocks the transfer?",
+        "Would the same reasoning prove too much in a third case?"
+      ]
+    },
+    "best-explanation": {
+      "description": "A claim is accepted because it explains the data better than its rivals.",
+      "premises": [
+        {
+          "types": [
+            "empirical",
+            "intuition",
+            "exposition",
+            "premise"
+          ],
+          "min": 1,
+          "description": "stating what is to be explained"
+        }
+      ],
+      "side_premises": [
+        {
+          "types": [
+            "premise",
+            "lemma"
+          ],
+          "min": 1,
+          "description": "saying no rival explains it as well"
+        }
+      ],
+      "critical_questions": [
+        "Which rival explanations were considered?",
+        "By what standard is this one better (simplicity, scope, fit with what else is known)?",
+        "Is the best available explanation good enough to believe?"
+      ]
+    },
+    "counterexample": {
+      "description": "A general claim is rejected because a case falsifies it.",
+      "premises": [
+        {
+          "types": [
+            "scenario",
+            "exposition",
+            "empirical"
+          ],
+          "min": 1,
+          "description": "setting out the case"
+        },
+        {
+          "types": [
+            "intuition",
+            "empirical",
+            "lemma"
+          ],
+          "min": 1,
+          "description": "showing the case goes against the general claim"
+        }
+      ],
+      "critical_questions": [
+        "Does the case really fall under the general claim?",
+        "Can the claim be restricted to avoid the case without becoming ad hoc?"
+      ]
+    },
+    "interpretation": {
+      "description": "A claim about what an author is committed to, drawn from what the author wrote.",
+      "premises": [
+        {
+          "types": [
+            "exposition"
+          ],
+          "min": 1,
+          "description": "reporting the text"
+        }
+      ],
+      "critical_questions": [
+        "Is the reading consistent with the rest of the text?",
+        "Is there a more charitable reading?",
+        "Did the author later revise the view?"
+      ]
+    },
+    "reductio": {
+      "description": "An assumption is rejected because a contradiction or an unacceptable result follows from it. Put the assumption in a scope.",
+      "premises": [
+        {
+          "types": [
+            "lemma"
+          ],
+          "min": 1,
+          "description": "stating the contradiction or unacceptable result derived under the assumption"
+        }
+      ],
+      "critical_questions": [
+        "Is the result really unacceptable, or only surprising?",
+        "Which of the assumptions in play should be given up?"
+      ]
+    }
+  }
+}

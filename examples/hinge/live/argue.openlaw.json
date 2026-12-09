@@ -1,0 +1,469 @@
+{
+  "openlaw": "0.3",
+  "id": "00-000000-(fictional)-argue",
+  "title": "Response to Office Action",
+  "pack": "us-patent-prosecution@0.3",
+  "metadata": {
+    "application": "00/000,000 (fictional)",
+    "strategy": "argue",
+    "generator": "patents 0.1",
+    "compiled_with_errors": true
+  },
+  "sections": [
+    {
+      "id": "rej-102",
+      "heading": "Rejection of Claims 1–2 under 35 U.S.C. § 102(a)(1)"
+    },
+    {
+      "id": "rej-103",
+      "heading": "Rejection of Claims 3–4 under 35 U.S.C. § 103"
+    },
+    {
+      "id": "closing",
+      "heading": "Conclusion"
+    }
+  ],
+  "sources": [
+    {
+      "id": "oa",
+      "kind": "office_action",
+      "citation": "Office Action",
+      "short": "Office Action"
+    },
+    {
+      "id": "verdegaal",
+      "kind": "case",
+      "citation": "Verdegaal Bros. v. Union Oil Co. of Cal., 814 F.2d 628, {pin} (Fed. Cir. 1987)",
+      "short": "Verdegaal, 814 F.2d at {pin}"
+    },
+    {
+      "id": "mpep",
+      "kind": "mpep",
+      "citation": "MPEP",
+      "version": "as published on uspto.gov, read 8 December 2026 (sections 2143.01 and 2143.03 are marked R-01.2024)"
+    },
+    {
+      "id": "claims",
+      "kind": "claims",
+      "citation": "claim {pin}"
+    },
+    {
+      "id": "smith",
+      "kind": "prior_art",
+      "citation": "Smith, U.S. Pat. No. X,XXX,XXX (fictional)",
+      "short": "Smith"
+    },
+    {
+      "id": "jones",
+      "kind": "prior_art",
+      "citation": "Jones, U.S. Pub. No. XXXX/XXXXXXX (fictional)",
+      "short": "Jones"
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s1",
+      "type": "examiner_position",
+      "section": "rej-102",
+      "text": "The Office Action rejects claims 1–2 under 35 U.S.C. § 102(a)(1) as anticipated by Smith",
+      "support": [
+        {
+          "source": "oa",
+          "locator": {
+            "scheme": "page",
+            "page": "2"
+          },
+          "verification": {
+            "status": "unchecked"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "type": "rule",
+      "section": "rej-102",
+      "text": "A claim is anticipated only if each and every element as set forth in the claim is found, either expressly or inherently described, in a single prior art reference",
+      "support": [
+        {
+          "source": "verdegaal",
+          "locator": {
+            "scheme": "page",
+            "page": "631"
+          },
+          "verification": {
+            "status": "unchecked"
+          }
+        },
+        {
+          "source": "mpep",
+          "locator": {
+            "scheme": "section",
+            "section": "2131"
+          },
+          "verification": {
+            "status": "unchecked"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "type": "claim_language",
+      "section": "rej-102",
+      "text": "Claim 1 recites “a hinge pivotally coupling the lid to the base”",
+      "support": [
+        {
+          "source": "claims",
+          "locator": {
+            "scheme": "pinpoint",
+            "text": "1"
+          },
+          "quote": "a hinge pivotally coupling the lid to the base",
+          "verification": {
+            "status": "unchecked"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "type": "examiner_position",
+      "section": "rej-102",
+      "text": "The Office Action asserts that Smith's latch 22 corresponds to the claimed “a hinge pivotally coupling the lid to the base”",
+      "support": [
+        {
+          "source": "oa",
+          "locator": {
+            "scheme": "page",
+            "page": "3"
+          },
+          "verification": {
+            "status": "unchecked"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "type": "absence",
+      "section": "rej-102",
+      "text": "Smith does not disclose any hinge or other pivotal coupling between the lid and the base",
+      "support": [
+        {
+          "source": "smith",
+          "whole_source": true,
+          "search": {
+            "method": "Full-text reading of the specification and review of all figures",
+            "terms": [
+              "hinge",
+              "pivot",
+              "rotat",
+              "swing"
+            ]
+          },
+          "verification": {
+            "status": "hunch",
+            "note": "unanimous pass. [claude-sonnet-5-5 adapt-judge/0.3] pass: The text describes the lid resting on the base, held closed by a sliding latch and lifted off for washing, with no hinge, pivot, or other pivotal coupling mentioned or described in other words. | [claude-opus-5-5 adapt-judge/0.3] pass: The text describes lid 14 resting on the base rim, held by a sliding latch, and lifted off entirely for cleaning, so it discloses no hinge or other pivotal coupling between lid and base."
+          }
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "type": "argument",
+      "section": "rej-102",
+      "text": "Because Smith does not disclose any hinge or other pivotal coupling between the lid and the base, Smith does not describe every element of claim 1",
+      "challenges": [
+        "s4"
+      ]
+    },
+    {
+      "id": "s7",
+      "type": "conclusion",
+      "section": "rej-102",
+      "text": "Smith therefore does not anticipate claim 1"
+    },
+    {
+      "id": "s8",
+      "type": "claim_language",
+      "section": "rej-102",
+      "text": "Claim 2 recites “The container of claim 1”",
+      "support": [
+        {
+          "source": "claims",
+          "locator": {
+            "scheme": "pinpoint",
+            "text": "2"
+          },
+          "quote": "The container of claim 1",
+          "verification": {
+            "status": "unchecked"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s9",
+      "type": "conclusion",
+      "section": "rej-102",
+      "text": "Claim 2 depends from claim 1 and is patentable over Smith for at least the same reasons",
+      "resolves": [
+        "rej-102"
+      ]
+    },
+    {
+      "id": "s10",
+      "type": "examiner_position",
+      "section": "rej-103",
+      "text": "The Office Action rejects claims 3–4 under 35 U.S.C. § 103 as unpatentable over Smith in view of Jones",
+      "support": [
+        {
+          "source": "oa",
+          "locator": {
+            "scheme": "page",
+            "page": "4"
+          },
+          "verification": {
+            "status": "unchecked"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s11",
+      "type": "rule",
+      "section": "rej-103",
+      "text": "If a proposed modification would render the prior art invention being modified unsatisfactory for its intended purpose, there may be no suggestion or motivation to make the proposed modification",
+      "support": [
+        {
+          "source": "mpep",
+          "locator": {
+            "scheme": "section",
+            "section": "2143.01"
+          },
+          "verification": {
+            "status": "unchecked"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s12",
+      "type": "examiner_position",
+      "section": "rej-103",
+      "text": "The Office Action asserts that it would have been obvious to mount Smith's lid on Jones's rod and spring so that the lid opens automatically",
+      "support": [
+        {
+          "source": "oa",
+          "locator": {
+            "scheme": "page",
+            "page": "5"
+          },
+          "verification": {
+            "status": "unchecked"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s13",
+      "type": "fact",
+      "section": "rej-103",
+      "text": "Smith's lid is lifted off the base for cleaning",
+      "support": [
+        {
+          "source": "smith",
+          "locator": {
+            "scheme": "col-line",
+            "col": 5,
+            "lines": "3–8"
+          },
+          "quote": "the lid 14 is lifted off the base 10 for cleaning",
+          "verification": {
+            "status": "hunch",
+            "note": "unanimous pass. [claude-sonnet-5-5 adapt-judge/0.3] pass: The passage, taken as from Smith, states that the lid 14 is lifted off the base 10 for cleaning, which matches the statement. | [claude-opus-5-5 adapt-judge/0.3] pass: The passage explicitly states that lid 14 is lifted off base 10 for cleaning, which matches the statement."
+          }
+        }
+      ]
+    },
+    {
+      "id": "s14",
+      "type": "fact",
+      "section": "rej-103",
+      "text": "In Jones, the cover cannot be separated from the tray once it is mounted on the rod",
+      "support": [
+        {
+          "source": "jones",
+          "locator": {
+            "scheme": "paragraph",
+            "para": "[0034]"
+          },
+          "quote": "the cover 12 cannot be separated from the tray 8",
+          "verification": {
+            "status": "hunch",
+            "note": "unanimous pass. [claude-sonnet-5-5 adapt-judge/0.3] pass: The passage states that the cover 12 is permanently retained on the rod 40 and therefore cannot be separated from the tray 8, which bears out the statement. | [claude-opus-5-5 adapt-judge/0.3] pass: The passage states that because cover 12 is permanently retained on rod 40, it cannot be separated from tray 8, which matches the statement."
+          }
+        }
+      ]
+    },
+    {
+      "id": "s15",
+      "type": "argument",
+      "section": "rej-103",
+      "text": "The proposed modification would render Smith unsatisfactory for its intended purpose",
+      "challenges": [
+        "s12"
+      ]
+    },
+    {
+      "id": "s16",
+      "type": "request",
+      "section": "closing",
+      "text": "Applicant requests withdrawal of the rejection of claims 1–2 under 35 U.S.C. § 102(a)(1)"
+    }
+  ],
+  "inferences": [
+    {
+      "id": "i1",
+      "conclusion": "s6",
+      "premises": [
+        "s2",
+        "s3"
+      ],
+      "side_premises": [
+        "s5"
+      ],
+      "scheme": "no-anticipation-missing-element"
+    },
+    {
+      "id": "i2",
+      "conclusion": "s7",
+      "premises": [
+        "s6"
+      ]
+    },
+    {
+      "id": "i3",
+      "conclusion": "s9",
+      "premises": [
+        "s7",
+        "s8"
+      ],
+      "scheme": "allowable-by-dependency"
+    },
+    {
+      "id": "i4",
+      "conclusion": "s15",
+      "premises": [
+        "s11",
+        "s12",
+        "s13",
+        "s14"
+      ],
+      "scheme": "combination-defeats-reference"
+    },
+    {
+      "id": "i5",
+      "conclusion": "s16",
+      "premises": [
+        "s9"
+      ]
+    }
+  ],
+  "issues": [
+    {
+      "id": "rej-102",
+      "ground": "102",
+      "raised_by": [
+        "s1"
+      ],
+      "title": "Claims 1–2, § 102 over Smith"
+    },
+    {
+      "id": "rej-103",
+      "ground": "103",
+      "raised_by": [
+        "s10"
+      ],
+      "title": "Claims 3–4, § 103 over Smith in view of Jones"
+    }
+  ],
+  "judgments": [
+    {
+      "target": {
+        "kind": "question",
+        "id": "4a9f490ba0946dae"
+      },
+      "by": {
+        "kind": "model",
+        "name": "panel(all): claude-sonnet-5-5 adapt-judge/0.3 + claude-opus-5-5 adapt-judge/0.3"
+      },
+      "answer": "supported",
+      "shown": "The container includes a base 10 having four side walls.\nA lid 14 rests on the upper rim of the base 10.\nThe lid 14 is molded from clear acrylic so that the contents remain visible.\nA latch 22 is mounted on the front wall. The latch 22 is a sliding catch that engages a slot in the lid 14 to hold the lid closed.\nTo clean the container, the lid 14 is lifted off the base 10 for cleaning and washed separately.\n",
+      "flag": false,
+      "prompt_version": "patents-judge/0.1",
+      "note": "unanimous pass. [claude-sonnet-5-5 adapt-judge/0.3] pass: The text describes the lid resting on the base, held closed by a sliding latch and lifted off for washing, with no hinge, pivot, or other pivotal coupling mentioned or described in other words. | [claude-opus-5-5 adapt-judge/0.3] pass: The text describes lid 14 resting on the base rim, held by a sliding latch, and lifted off entirely for cleaning, so it discloses no hinge or other pivotal coupling between lid and base."
+    },
+    {
+      "target": {
+        "kind": "question",
+        "id": "ae77cb858f4fe50d"
+      },
+      "by": {
+        "kind": "model",
+        "name": "panel(all): claude-sonnet-5-5 adapt-judge/0.3 + claude-opus-5-5 adapt-judge/0.3"
+      },
+      "answer": "supported",
+      "shown": "To clean the container, the lid 14 is lifted off the base 10 for cleaning and washed separately.",
+      "flag": false,
+      "prompt_version": "patents-judge/0.1",
+      "note": "unanimous pass. [claude-sonnet-5-5 adapt-judge/0.3] pass: The passage, taken as from Smith, states that the lid 14 is lifted off the base 10 for cleaning, which matches the statement. | [claude-opus-5-5 adapt-judge/0.3] pass: The passage explicitly states that lid 14 is lifted off base 10 for cleaning, which matches the statement."
+    },
+    {
+      "target": {
+        "kind": "question",
+        "id": "0309aebe800556b0"
+      },
+      "by": {
+        "kind": "model",
+        "name": "panel(all): claude-sonnet-5-5 adapt-judge/0.3 + claude-opus-5-5 adapt-judge/0.3"
+      },
+      "answer": "supported",
+      "shown": "Because the cover 12 is permanently retained on the rod 40, the cover 12 cannot be separated from the tray 8.",
+      "flag": false,
+      "prompt_version": "patents-judge/0.1",
+      "note": "unanimous pass. [claude-sonnet-5-5 adapt-judge/0.3] pass: The passage states that the cover 12 is permanently retained on the rod 40 and therefore cannot be separated from the tray 8, which bears out the statement. | [claude-opus-5-5 adapt-judge/0.3] pass: The passage states that because cover 12 is permanently retained on rod 40, it cannot be separated from tray 8, which matches the statement."
+    },
+    {
+      "target": {
+        "kind": "question",
+        "id": "c658ed2bace1e371"
+      },
+      "by": {
+        "kind": "model",
+        "name": "panel(all): claude-sonnet-5-5 adapt-judge/0.3 + claude-opus-5-5 adapt-judge/0.3"
+      },
+      "answer": "supported",
+      "shown": "- A claim is anticipated only if each and every element as set forth in the claim is found, either expressly or inherently described, in a single prior art reference\n- Claim 1 recites “a hinge pivotally coupling the lid to the base”\n- Smith does not disclose any hinge or other pivotal coupling between the lid and the base",
+      "flag": false,
+      "prompt_version": "patents-judge/0.1",
+      "note": "unanimous pass. [claude-sonnet-5-5 adapt-judge/0.3] pass: Claim 1 expressly recites the hinge and the text states that Smith discloses no hinge or other pivotal coupling (taken as covering the whole reference and inherent disclosure), so it follows that Smith does not describe every element, while a possible obviousness rejection does not affect that conclusion. | [claude-opus-5-5 adapt-judge/0.3] pass: The premises establish that claim 1 recites a hinge pivotally coupling the lid to the base, that anticipation requires every element in a single reference, and that Smith discloses no hinge or other pivotal coupling, which leaves no room for inherency; whether the examiner might switch to obviousness is outside this anticipation-only statement."
+    },
+    {
+      "target": {
+        "kind": "question",
+        "id": "c82e59a8f57520b3"
+      },
+      "by": {
+        "kind": "model",
+        "name": "panel(all): claude-sonnet-5-5 adapt-judge/0.3 + claude-opus-5-5 adapt-judge/0.3"
+      },
+      "answer": "not supported",
+      "shown": "- If a proposed modification would render the prior art invention being modified unsatisfactory for its intended purpose, there may be no suggestion or motivation to make the proposed modification\n- The Office Action asserts that it would have been obvious to mount Smith's lid on Jones's rod and spring so that the lid opens automatically\n- Smith's lid is lifted off the base for cleaning\n- In Jones, the cover cannot be separated from the tray once it is mounted on the rod",
+      "flag": true,
+      "prompt_version": "patents-judge/0.1",
+      "note": "unanimous fail. [claude-sonnet-5-5 adapt-judge/0.3] fail: Although the incompatibility appears functional rather than one of cost or fit, and the Office Action proposes actually mounting Smith's lid on Jones's rod and spring (so inseparability would plausibly carry over), the text never says that removing the lid for cleaning is Smith's intended purpose or necessary to it, so losing that feature is not shown to render Smith unsatisfactory for its purpose. | [claude-opus-5-5 adapt-judge/0.3] fail: The incompatibility is functional rather than cost or fit, and the examiner does propose physically mounting Smith's lid on Jones's rod and spring, but the text never says lid removal for cleaning is Smith's intended purpose (it only describes how the lid is used) or that the Jones mounting would in fact stop Smith's lid from being lifted off, so it does not establish that Smith would be rendered unsatisfactory for its intended purpose."
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+key: step-2b-support
+source: MPEP 2106.07(a) [R-07.2022]
+revision: R-07.2022
+taken from: local cache oa-6/mpep_cache/mpep_units.jsonl (MPEP R-01.2024)
+read: 2026-12-08 (lane APPLY)
+sha256: 23cd5414cdcdee0d4a289a6cc69ac2df81160f9dce490d5621f9422fb5c19fea
+---
+[MPEP 2106.07(a) [R-07.2022]]
+Prong Two or Step 2B, there is no requirement for evidence to support a finding that the exception is not integrated into a practical application or that the additional elements do not amount to significantly more than the exception unless the examiner asserts that additional limitations are well-understood, routine, conventional activities in Step 2B. Examiners should not assert that an additional element (or combination of elements) is well-understood, routine, or conventional unless the examiner finds, and expressly supports the rejection in writing with one or more of the following: (A) A citation to an express statement in the specification or to a statement made by an applicant during prosecution that demonstrates the well-understood, routine, conventional nature of the additional element(s). A specification demonstrates the well-understood, routine, conventional nature of additional elements when it describes the additional

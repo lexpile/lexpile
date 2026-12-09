@@ -1,0 +1,483 @@
+{
+  "openlaw": "0.3",
+  "id": "00-000-000-fictional--argue",
+  "title": "Response to Office Action",
+  "pack": "us-patent-prosecution@0.3",
+  "metadata": {
+    "application": "00/000,000 (fictional)",
+    "strategy": "argue",
+    "generator": "patents 0.3.0",
+    "compiled_with_errors": false,
+    "pack_file": {
+      "id": "us-patent-prosecution",
+      "version": "0.3.3",
+      "sha256": "fa0b0f45b4698fc605d6f8afaa2596952ee2988dcd45e3097cc3de472c8c39b8"
+    }
+  },
+  "sections": [
+    {
+      "id": "rej-102",
+      "heading": "Rejection of Claims 1–2 under 35 U.S.C. § 102(a)(1)"
+    },
+    {
+      "id": "rej-103",
+      "heading": "Rejection of Claims 3–4 under 35 U.S.C. § 103"
+    },
+    {
+      "id": "closing",
+      "heading": "Conclusion"
+    }
+  ],
+  "sources": [
+    {
+      "id": "oa",
+      "kind": "office_action",
+      "citation": "Office Action",
+      "short": "Office Action"
+    },
+    {
+      "id": "verdegaal",
+      "kind": "case",
+      "citation": "Verdegaal Bros. v. Union Oil Co. of Cal., 814 F.2d 628, {pin} (Fed. Cir. 1987)",
+      "short": "Verdegaal, 814 F.2d at {pin}"
+    },
+    {
+      "id": "mpep",
+      "kind": "mpep",
+      "citation": "MPEP",
+      "version": "as published on uspto.gov, read 8 December 2026 (sections 2143.01 and 2143.03 are marked R-01.2024)"
+    },
+    {
+      "id": "claims",
+      "kind": "claims",
+      "citation": "claim {pin}"
+    },
+    {
+      "id": "smith",
+      "kind": "prior_art",
+      "citation": "Smith, U.S. Pat. No. X,XXX,XXX (fictional)",
+      "short": "Smith"
+    },
+    {
+      "id": "jones",
+      "kind": "prior_art",
+      "citation": "Jones, U.S. Pub. No. XXXX/XXXXXXX (fictional)",
+      "short": "Jones"
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s1",
+      "type": "examiner_position",
+      "section": "rej-102",
+      "text": "The Office Action rejects claims 1–2 under 35 U.S.C. § 102(a)(1) as anticipated by Smith",
+      "support": [
+        {
+          "source": "oa",
+          "locator": {
+            "scheme": "page",
+            "page": "2"
+          },
+          "verification": {
+            "status": "unchecked"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "type": "examiner_position",
+      "section": "rej-102",
+      "text": "The Office Action asserts that Smith's latch 22 corresponds to the claimed “a hinge pivotally coupling the lid to the base”",
+      "support": [
+        {
+          "source": "oa",
+          "locator": {
+            "scheme": "page",
+            "page": "3"
+          },
+          "verification": {
+            "status": "unchecked"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "type": "rule",
+      "section": "rej-102",
+      "text": "A claim is anticipated only if each and every element as set forth in the claim is found, either expressly or inherently described, in a single prior art reference",
+      "support": [
+        {
+          "source": "verdegaal",
+          "locator": {
+            "scheme": "page",
+            "page": "631"
+          },
+          "verification": {
+            "status": "unchecked"
+          }
+        },
+        {
+          "source": "mpep",
+          "locator": {
+            "scheme": "section",
+            "section": "2131"
+          },
+          "verification": {
+            "status": "unchecked"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "type": "claim_language",
+      "section": "rej-102",
+      "text": "Claim 1 recites “a hinge pivotally coupling the lid to the base”",
+      "support": [
+        {
+          "source": "claims",
+          "locator": {
+            "scheme": "pinpoint",
+            "text": "1"
+          },
+          "quote": "a hinge pivotally coupling the lid to the base",
+          "verification": {
+            "status": "verified"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "type": "absence",
+      "section": "rej-102",
+      "text": "Smith does not disclose any hinge or other pivotal coupling between the lid and the base",
+      "support": [
+        {
+          "source": "smith",
+          "whole_source": true,
+          "search": {
+            "method": "Full-text reading of the specification and review of all figures",
+            "terms": [
+              "hinge",
+              "pivot",
+              "rotat",
+              "swing"
+            ]
+          },
+          "verification": {
+            "status": "verified"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "type": "argument",
+      "section": "rej-102",
+      "text": "Because Smith does not disclose any hinge or other pivotal coupling between the lid and the base, Smith does not describe every element of claim 1",
+      "challenges": [
+        "s2"
+      ]
+    },
+    {
+      "id": "s7",
+      "type": "conclusion",
+      "section": "rej-102",
+      "text": "Smith therefore does not anticipate claim 1"
+    },
+    {
+      "id": "s8",
+      "type": "claim_language",
+      "section": "rej-102",
+      "text": "Claim 2 recites “The container of claim 1”",
+      "support": [
+        {
+          "source": "claims",
+          "locator": {
+            "scheme": "pinpoint",
+            "text": "2"
+          },
+          "quote": "The container of claim 1",
+          "verification": {
+            "status": "verified"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s9",
+      "type": "conclusion",
+      "section": "rej-102",
+      "text": "Claim 2 depends from claim 1 and is patentable over Smith for at least the same reasons",
+      "resolves": [
+        "rej-102"
+      ]
+    },
+    {
+      "id": "s10",
+      "type": "examiner_position",
+      "section": "rej-103",
+      "text": "The Office Action rejects claims 3–4 under 35 U.S.C. § 103 as unpatentable over Smith in view of Jones",
+      "support": [
+        {
+          "source": "oa",
+          "locator": {
+            "scheme": "page",
+            "page": "4"
+          },
+          "verification": {
+            "status": "unchecked"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s11",
+      "type": "rule",
+      "section": "rej-103",
+      "text": "If a proposed modification would render the prior art invention being modified unsatisfactory for its intended purpose, there may be no suggestion or motivation to make the proposed modification",
+      "support": [
+        {
+          "source": "mpep",
+          "locator": {
+            "scheme": "section",
+            "section": "2143.01"
+          },
+          "verification": {
+            "status": "unchecked"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s12",
+      "type": "examiner_position",
+      "section": "rej-103",
+      "text": "The Office Action asserts that it would have been obvious to mount Smith's lid on Jones's rod and spring so that the lid opens automatically",
+      "support": [
+        {
+          "source": "oa",
+          "locator": {
+            "scheme": "page",
+            "page": "5"
+          },
+          "verification": {
+            "status": "unchecked"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s13",
+      "type": "fact",
+      "section": "rej-103",
+      "text": "Smith states that its object is a container whose lid can be removed entirely, so that the lid and the base can be washed separately",
+      "support": [
+        {
+          "source": "smith",
+          "locator": {
+            "scheme": "col-line",
+            "col": 1,
+            "lines": "5–9"
+          },
+          "quote": "a container whose lid can be removed entirely, so that the lid and the base can be washed separately",
+          "verification": {
+            "status": "verified",
+            "note": "quote found at the pinpoint; quote checked against the passage at 1:5-9"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s14",
+      "type": "fact",
+      "section": "rej-103",
+      "text": "Smith's lid is lifted off the base for cleaning",
+      "support": [
+        {
+          "source": "smith",
+          "locator": {
+            "scheme": "col-line",
+            "col": 5,
+            "lines": "3–8"
+          },
+          "quote": "the lid 14 is lifted off the base 10 for cleaning",
+          "verification": {
+            "status": "verified",
+            "note": "quote found at the pinpoint; quote checked against the passage at 5:3-8"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s15",
+      "type": "fact",
+      "section": "rej-103",
+      "text": "In Jones, the cover cannot be separated from the tray once it is mounted on the rod",
+      "support": [
+        {
+          "source": "jones",
+          "locator": {
+            "scheme": "paragraph",
+            "para": "[0034]"
+          },
+          "quote": "the cover 12 cannot be separated from the tray 8",
+          "verification": {
+            "status": "verified",
+            "note": "quote found at the pinpoint; quote checked against the passage at [0034]"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s16",
+      "type": "argument",
+      "section": "rej-103",
+      "text": "The proposed modification would render Smith unsatisfactory for its intended purpose",
+      "challenges": [
+        "s12"
+      ]
+    },
+    {
+      "id": "s17",
+      "type": "conclusion",
+      "section": "rej-103",
+      "text": "Claim 3 therefore would not have been obvious over Smith in view of Jones"
+    },
+    {
+      "id": "s18",
+      "type": "claim_language",
+      "section": "rej-103",
+      "text": "Claim 4 recites “The container of claim 3”",
+      "support": [
+        {
+          "source": "claims",
+          "locator": {
+            "scheme": "pinpoint",
+            "text": "4"
+          },
+          "quote": "The container of claim 3",
+          "verification": {
+            "status": "verified"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s19",
+      "type": "conclusion",
+      "section": "rej-103",
+      "text": "Claim 4 depends from claim 3 and is patentable over Smith in view of Jones for at least the same reasons",
+      "resolves": [
+        "rej-103"
+      ]
+    },
+    {
+      "id": "s20",
+      "type": "request",
+      "section": "closing",
+      "text": "Applicant requests withdrawal of the rejection of claims 1–2 under 35 U.S.C. § 102(a)(1)"
+    },
+    {
+      "id": "s21",
+      "type": "request",
+      "section": "closing",
+      "text": "Applicant requests withdrawal of the rejection of claims 3–4 under 35 U.S.C. § 103"
+    }
+  ],
+  "inferences": [
+    {
+      "id": "i1",
+      "conclusion": "s6",
+      "premises": [
+        "s3",
+        "s4"
+      ],
+      "side_premises": [
+        "s5"
+      ],
+      "scheme": "no-anticipation-missing-element"
+    },
+    {
+      "id": "i2",
+      "conclusion": "s7",
+      "premises": [
+        "s6"
+      ]
+    },
+    {
+      "id": "i3",
+      "conclusion": "s9",
+      "premises": [
+        "s7",
+        "s6",
+        "s8"
+      ],
+      "scheme": "allowable-by-dependency"
+    },
+    {
+      "id": "i4",
+      "conclusion": "s16",
+      "premises": [
+        "s11",
+        "s12",
+        "s13",
+        "s14",
+        "s15"
+      ],
+      "scheme": "combination-defeats-reference"
+    },
+    {
+      "id": "i5",
+      "conclusion": "s17",
+      "premises": [
+        "s16"
+      ]
+    },
+    {
+      "id": "i6",
+      "conclusion": "s19",
+      "premises": [
+        "s17",
+        "s16",
+        "s18"
+      ],
+      "scheme": "allowable-by-dependency"
+    },
+    {
+      "id": "i7",
+      "conclusion": "s20",
+      "premises": [
+        "s9"
+      ]
+    },
+    {
+      "id": "i8",
+      "conclusion": "s21",
+      "premises": [
+        "s19"
+      ]
+    }
+  ],
+  "issues": [
+    {
+      "id": "rej-102",
+      "raised_by": [
+        "s1"
+      ],
+      "title": "Claims 1–2, §102(a)(1) over Smith",
+      "ground": "102"
+    },
+    {
+      "id": "rej-103",
+      "raised_by": [
+        "s10"
+      ],
+      "title": "Claims 3–4, §103 over Smith in view of Jones",
+      "ground": "103"
+    }
+  ]
+}

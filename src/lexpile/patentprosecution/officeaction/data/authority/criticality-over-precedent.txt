@@ -1,0 +1,9 @@
+key: criticality-over-precedent
+source: MPEP 2144.04 [R-07.2022]
+revision: R-07.2022
+taken from: local cache oa-6/mpep_cache/mpep_units.jsonl (MPEP R-01.2024)
+read: 2026-12-08 (lane APPLY)
+sha256: 22275b1541ec081e98a7c05710104ba85a931eaddb3900467eda401f835bd669
+---
+[MPEP 2144.04 [R-07.2022]]
+In formulating any rejection invoking legal precedent, the examiner must take care to ensure that the rationale is explained and shown to apply to the facts at hand. Examples directed to various common practices which the court has held normally require only ordinary skill in the art and hence are considered routine expedients are discussed below. If the applicant has demonstrated the criticality of a specific limitation, it would not be appropriate to rely solely on case law as the rationale to support an obviousness rejection. I. AESTHETIC DESIGN CHANGES In re Seid, 161 F.2d 229, 73 USPQ 431 (CCPA 1947) (Claim was directed to an advertising display device comprising a bottle and a hollow member in the shape of a human figure from the waist up which was adapted to fit over and cover the neck of the bottle, wherein the hollow member and the bottle together give the impression

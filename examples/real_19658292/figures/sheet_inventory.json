@@ -1,0 +1,416 @@
+{
+ "a6e5c5615c3532c0e5e5e511c02e97b8511aba463018f54c7b852eb6671b4b29": {
+  "claude-sonnet-5-5 sheet-inventory/0.1": {
+   "orientation": 90,
+   "figures": {
+    "Fig. 2": [
+     "200",
+     "201",
+     "202",
+     "204",
+     "206",
+     "208"
+    ]
+   },
+   "unattributed": []
+  },
+  "claude-opus-5-5 sheet-inventory/0.1": {
+   "orientation": 90,
+   "figures": {
+    "Fig. 2": [
+     "200",
+     "201",
+     "202",
+     "204",
+     "206",
+     "208"
+    ]
+   },
+   "unattributed": []
+  }
+ },
+ "a9dde8b942590b7dafdef40af002197884db8cb06c68c13db73ebadf701ef653": {
+  "claude-sonnet-5-5 sheet-inventory/0.1": {
+   "orientation": 90,
+   "figures": {
+    "Fig. 3": [
+     "300",
+     "302",
+     "304",
+     "306",
+     "320",
+     "322",
+     "324",
+     "330",
+     "335",
+     "340",
+     "345",
+     "350"
+    ]
+   },
+   "unattributed": []
+  },
+  "claude-opus-5-5 sheet-inventory/0.1": {
+   "orientation": 90,
+   "figures": {
+    "Fig. 3": [
+     "300",
+     "302",
+     "304",
+     "306",
+     "320",
+     "322",
+     "324",
+     "330",
+     "335",
+     "340",
+     "345",
+     "350"
+    ]
+   },
+   "unattributed": []
+  }
+ },
+ "bac65d2fda7fca2a9ad931bed20a0b664313f4febab12b4f5be0e40cfd06a0b1": {
+  "claude-sonnet-5-5 sheet-inventory/0.1": {
+   "orientation": 90,
+   "figures": {
+    "Fig. 4A": [
+     "400",
+     "402",
+     "402a",
+     "402b",
+     "402c",
+     "402d",
+     "404",
+     "404a",
+     "404b",
+     "404c",
+     "404d",
+     "420"
+    ]
+   },
+   "unattributed": []
+  },
+  "claude-opus-5-5 sheet-inventory/0.1": {
+   "orientation": 90,
+   "figures": {
+    "Fig. 4A": [
+     "400",
+     "402",
+     "402a",
+     "402b",
+     "402c",
+     "402d",
+     "404",
+     "404a",
+     "404b",
+     "404c",
+     "404d",
+     "420"
+    ]
+   },
+   "unattributed": []
+  }
+ },
+ "65b03a06b995412183f26b01c42dc67dd5b28cd9cf1c59b1ee6f86bf668bd813": {
+  "claude-sonnet-5-5 sheet-inventory/0.1": {
+   "orientation": 0,
+   "figures": {
+    "Fig. 4B": [
+     "432",
+     "434",
+     "436",
+     "438",
+     "440",
+     "442"
+    ]
+   },
+   "unattributed": []
+  },
+  "claude-opus-5-5 sheet-inventory/0.1": {
+   "orientation": 0,
+   "figures": {
+    "Fig. 4B": [
+     "432",
+     "434",
+     "436",
+     "438",
+     "440",
+     "442"
+    ]
+   },
+   "unattributed": []
+  }
+ },
+ "d851e77f402a856353f32b3ea99c56812213eb0dd9be1ddd81b6341babeaf19d": {
+  "claude-sonnet-5-5 sheet-inventory/0.1": {
+   "orientation": 90,
+   "figures": {
+    "Fig. 4C": [
+     "450",
+     "452",
+     "453",
+     "454",
+     "455",
+     "456",
+     "457"
+    ]
+   },
+   "unattributed": []
+  },
+  "claude-opus-5-5 sheet-inventory/0.1": {
+   "orientation": 90,
+   "figures": {
+    "Fig. 4C": [
+     "450",
+     "452",
+     "453",
+     "454",
+     "455",
+     "456",
+     "457"
+    ]
+   },
+   "unattributed": []
+  }
+ },
+ "1e5c886d6b3224f26f0e704de85b13246eb2ad812a57fe7755a4c5b16fae26c2": {
+  "claude-sonnet-5-5 sheet-inventory/0.1": {
+   "orientation": 90,
+   "figures": {
+    "Fig. 4E": [
+     "480",
+     "481",
+     "482",
+     "484",
+     "486",
+     "488"
+    ]
+   },
+   "unattributed": []
+  },
+  "claude-opus-5-5 sheet-inventory/0.1": {
+   "orientation": 90,
+   "figures": {
+    "Fig. 4E": [
+     "480",
+     "481",
+     "482",
+     "484",
+     "486",
+     "488"
+    ]
+   },
+   "unattributed": []
+  }
+ },
+ "547e7ee815f16f4a976d61407c85c0d12bdd6501a1a57f7fb70531ffd1c8fb8d": {
+  "claude-sonnet-5-5 sheet-inventory/0.1": {
+   "orientation": 90,
+   "figures": {
+    "Fig. 4F": [
+     "490",
+     "492",
+     "482",
+     "484",
+     "494"
+    ]
+   },
+   "unattributed": []
+  },
+  "claude-opus-5-5 sheet-inventory/0.1": {
+   "orientation": 90,
+   "figures": {
+    "Fig. 4F": [
+     "490",
+     "492",
+     "494",
+     "482",
+     "484"
+    ]
+   },
+   "unattributed": []
+  }
+ },
+ "a8c073a4939dfaf7a62d8bd698c57481702c48bda8c018c84e77f4a9851fec59": {
+  "claude-sonnet-5-5 sheet-inventory/0.1": {
+   "orientation": 0,
+   "figures": {
+    "Fig. 5": [
+     "524",
+     "524a",
+     "524b",
+     "524c",
+     "524d",
+     "524e",
+     "524f",
+     "530",
+     "506",
+     "532",
+     "534",
+     "330",
+     "502",
+     "520",
+     "504",
+     "450",
+     "508",
+     "540",
+     "542",
+     "522",
+     "500"
+    ]
+   },
+   "unattributed": []
+  },
+  "claude-opus-5-5 sheet-inventory/0.1": {
+   "orientation": 0,
+   "figures": {
+    "Fig. 5": [
+     "500",
+     "502",
+     "504",
+     "506",
+     "508",
+     "520",
+     "522",
+     "524",
+     "524a",
+     "524b",
+     "524c",
+     "524d",
+     "524e",
+     "524f",
+     "530",
+     "532",
+     "534",
+     "540",
+     "542",
+     "330",
+     "450"
+    ]
+   },
+   "unattributed": []
+  }
+ },
+ "7d60cb6d3da362918a70ae4649a082057ff392b596604cd8181e559b4969a68c": {
+  "claude-sonnet-5-5 sheet-inventory/0.1": {
+   "orientation": 90,
+   "figures": {
+    "Fig. 6": [
+     "600",
+     "602",
+     "604",
+     "606",
+     "608"
+    ]
+   },
+   "unattributed": []
+  },
+  "claude-opus-5-5 sheet-inventory/0.1": {
+   "orientation": 90,
+   "figures": {
+    "Fig. 6": [
+     "600",
+     "602",
+     "604",
+     "606",
+     "608"
+    ]
+   },
+   "unattributed": []
+  }
+ },
+ "7ca8adced6b7f2e98fe9d1aaf9fe874785378a87bdd009fa00c3326f202f21a6": {
+  "claude-sonnet-5-5 sheet-inventory/0.1": {
+   "orientation": 90,
+   "figures": {
+    "Fig. 7B": [
+     "712",
+     "714",
+     "716"
+    ]
+   },
+   "unattributed": []
+  },
+  "claude-opus-5-5 sheet-inventory/0.1": {
+   "orientation": 90,
+   "figures": {
+    "Fig. 7B": [
+     "712",
+     "714",
+     "716"
+    ]
+   },
+   "unattributed": []
+  }
+ },
+ "addf689e91f090b84bf342d62e95d0d3f2050a10f004cb19d799039f26d63cc1": {
+  "claude-sonnet-5-5 sheet-inventory/0.1": {
+   "orientation": 90,
+   "figures": {
+    "Fig. 7C": [
+     "724",
+     "482",
+     "726",
+     "484"
+    ]
+   },
+   "unattributed": []
+  },
+  "claude-opus-5-5 sheet-inventory/0.1": {
+   "orientation": 90,
+   "figures": {
+    "Fig. 7C": [
+     "724",
+     "726"
+    ]
+   },
+   "unattributed": []
+  }
+ },
+ "9bb8a4b64629597c68cf73764f1f424191eabc169bf04a8fcb16e3241f8ddb59": {
+  "claude-sonnet-5-5 sheet-inventory/0.1": {
+   "orientation": 90,
+   "figures": {
+    "Fig. 8": [
+     "10",
+     "71",
+     "72",
+     "73",
+     "74",
+     "75",
+     "76",
+     "77",
+     "78",
+     "79",
+     "81",
+     "82",
+     "85"
+    ]
+   },
+   "unattributed": []
+  },
+  "claude-opus-5-5 sheet-inventory/0.1": {
+   "orientation": 90,
+   "figures": {
+    "Fig. 8": [
+     "10",
+     "71",
+     "72",
+     "73",
+     "74",
+     "75",
+     "76",
+     "77",
+     "78",
+     "79",
+     "81",
+     "82",
+     "85"
+    ]
+   },
+   "unattributed": []
+  }
+ }
+}

@@ -1,0 +1,9 @@
+key: broadest-reasonable
+source: MPEP 2111 [R-10.2019]
+revision: R-10.2019
+taken from: local cache oa-6/mpep_cache/mpep_units.jsonl (MPEP R-01.2024)
+read: 2026-12-08 (lane APPLY)
+sha256: 632d882ed2dc03d8b03bdd0cd06165947b71b9ef7a17155945e72086d60d8713
+---
+[MPEP 2111 [R-10.2019]]
+2111 Claim Interpretation; Broadest Reasonable Interpretation [R-10.2019] CLAIMS MUST BE GIVEN THEIR BROADEST REASONABLE INTERPRETATION IN LIGHT OF THE SPECIFICATION During patent examination, the pending claims must be “given their broadest reasonable interpretation consistent with the specification.” The Federal Circuit’s en banc decision in Phillips v. AWH Corp., 415 F.3d 1303, 1316, 75 USPQ2d 1321, 1329 (Fed. Cir. 2005) expressly recognized that the USPTO employs the “broadest reasonable interpretation” standard: The Patent and Trademark Office (“PTO”) determines the scope of claims in patent applications not solely on the basis of the claim

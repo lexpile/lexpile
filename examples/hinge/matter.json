@@ -1,0 +1,157 @@
+{
+  "application": "00/000,000 (fictional)",
+  "note": "Fictional application, claims, references and office action, for illustration only.",
+  "effective_filing_date": "2024-03-01",
+  "final": false,
+  "spec": {
+    "citation": "Specification",
+    "short": "Spec.",
+    "passages": {
+      "[0041]": "The hinge 16 defines a pivot axis A that runs parallel to the rear edge 18 of the base 12."
+    },
+    "text_file": "spec.txt"
+  },
+  "claims": [
+    {
+      "number": 1,
+      "text": "A container comprising: a base; a lid; and a hinge pivotally coupling the lid to the base.",
+      "elements": {
+        "a": "a base",
+        "b": "a lid",
+        "c": "a hinge pivotally coupling the lid to the base"
+      }
+    },
+    {
+      "number": 2,
+      "depends_on": 1,
+      "text": "The container of claim 1, wherein the lid is transparent.",
+      "elements": {
+        "a": "the lid is transparent"
+      }
+    },
+    {
+      "number": 3,
+      "depends_on": 1,
+      "text": "The container of claim 1, wherein the hinge defines a pivot axis parallel to a rear edge of the base.",
+      "elements": {
+        "a": "the hinge defines a pivot axis parallel to a rear edge of the base"
+      }
+    },
+    {
+      "number": 4,
+      "depends_on": 3,
+      "text": "The container of claim 3, further comprising a spring biasing the lid toward an open position.",
+      "elements": {
+        "a": "a spring biasing the lid toward an open position"
+      }
+    }
+  ],
+  "references": [
+    {
+      "id": "smith",
+      "citation": "Smith, U.S. Pat. No. X,XXX,XXX (fictional)",
+      "short": "Smith",
+      "date": "2019-05-14",
+      "text_file": "smith.txt",
+      "passages": {
+        "1:5-9": "It is an object of the invention to provide a container whose lid can be removed entirely, so that the lid and the base can be washed separately.",
+        "2:5-10": "The container includes a base 10 having four side walls.",
+        "2:11-15": "A lid 14 rests on the upper rim of the base 10.",
+        "3:1-4": "The lid 14 is molded from clear acrylic so that the contents remain visible.",
+        "4:10-25": "A latch 22 is mounted on the front wall. The latch 22 is a sliding catch that engages a slot in the lid 14 to hold the lid closed.",
+        "5:3-8": "To clean the container, the lid 14 is lifted off the base 10 for cleaning and washed separately."
+      }
+    },
+    {
+      "id": "jones",
+      "citation": "Jones, U.S. Pub. No. XXXX/XXXXXXX (fictional)",
+      "short": "Jones",
+      "date": "2021-09-02",
+      "text_file": "jones.txt",
+      "passages": {
+        "[0021]": "A rod 40 extends along the rear edge of the tray 8 and defines a pivot axis about which the cover 12 rotates.",
+        "[0025]": "A spring 30 urges the cover 12 toward its open position.",
+        "[0034]": "Because the cover 12 is permanently retained on the rod 40, the cover 12 cannot be separated from the tray 8."
+      }
+    }
+  ],
+  "rejections": [
+    {
+      "id": "rej-102",
+      "ground": "102",
+      "statute": "102(a)(1)",
+      "claims": [
+        1,
+        2
+      ],
+      "references": [
+        "smith"
+      ],
+      "oa_page": "2",
+      "mappings": [
+        {
+          "element": "1.a",
+          "reference": "smith",
+          "where": "2:5-10",
+          "feature": "base 10",
+          "oa_page": "2"
+        },
+        {
+          "element": "1.b",
+          "reference": "smith",
+          "where": "2:11-15",
+          "feature": "lid 14",
+          "oa_page": "2"
+        },
+        {
+          "element": "1.c",
+          "reference": "smith",
+          "where": "4:10-25",
+          "feature": "latch 22",
+          "oa_page": "3"
+        },
+        {
+          "element": "2.a",
+          "reference": "smith",
+          "where": "3:1-4",
+          "feature": "clear acrylic lid 14",
+          "oa_page": "3"
+        }
+      ]
+    },
+    {
+      "id": "rej-103",
+      "ground": "103",
+      "statute": "103",
+      "claims": [
+        3,
+        4
+      ],
+      "references": [
+        "jones"
+      ],
+      "builds_on": "rej-102",
+      "oa_page": "4",
+      "mappings": [
+        {
+          "element": "3.a",
+          "reference": "jones",
+          "where": "[0021]",
+          "feature": "rod 40",
+          "oa_page": "4"
+        },
+        {
+          "element": "4.a",
+          "reference": "jones",
+          "where": "[0025]",
+          "feature": "spring 30",
+          "oa_page": "5"
+        }
+      ],
+      "rationale": {
+        "text": "it would have been obvious to mount Smith's lid on Jones's rod and spring so that the lid opens automatically",
+        "oa_page": "5"
+      }
+    }
+  ]
+}

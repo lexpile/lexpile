@@ -1,0 +1,417 @@
+{
+  "pack": "us-patent-prosecution",
+  "question": "Is the pack's list of situations and schemes complete for responses to non-final and final Office Actions?",
+  "status": "open",
+  "updated": "2026-12-07",
+  "how_to_extend": [
+    "Pick a real response (ideally from a file wrapper: the Office Action and the reply together).",
+    "Add an entry under examples: where it came from, how much of it you actually read, and one move per distinct argument or statement.",
+    "Give each move a ground (a key of the pack's grounds, or null) and maps_to (a scheme or sentence type in the pack, or null), with fit: exact, loose or none.",
+    "For every loose or none, either add or adjust a scheme in tools/build_patent_pack.py, or add a candidate below saying why not.",
+    "Run: python tools/build_patent_pack.py . && python tools/coverage_report.py . && pytest",
+    "Stop adding examples when several in a row, across technology areas and action types, produce no new 'none'. State the count when you claim that."
+  ],
+  "sampling_notes": "Four sources so far, chosen by convenience (what a web search returned), not sampled. Two are real filings read through a summarizing fetch, not in full. No final-action reply, no restriction reply, no appeal-stage paper, no chemical or biotech case, and nothing with a declaration has been read. This is far too few to support any claim of completeness.",
+  "examples": [
+    {
+      "id": "ex-17695361",
+      "kind": "real filing",
+      "source": "U.S. Appl. No. 17/695,361, applicant's response dated 27 June 2023",
+      "url": "https://py2.docketalarm.com/patentapps/US/17-695,361/METHOD_FOR_CONTROLLING_FOOD_PRINTER/LJN4NVG2GREENM4",
+      "read": "summary returned by a fetch service on 7 Dec 2026; the Office Action itself was not read",
+      "moves": [
+        {
+          "move": "Notes the action did not say the drawings are accepted; presumes acceptance",
+          "ground": "objection",
+          "maps_to": "procedural",
+          "fit": "loose",
+          "note": "A statement for the record, not an argument."
+        },
+        {
+          "move": "Enablement: the specification teaches the features (paragraph cites)",
+          "ground": "112a-enablement",
+          "maps_to": "enablement-shown",
+          "fit": "exact"
+        },
+        {
+          "move": "Enablement: the claims do not require what the examiner says is not enabled",
+          "ground": "112a-enablement",
+          "maps_to": "claim-construction",
+          "fit": "loose",
+          "note": "Construction used defensively against a 112(a) rejection; added claim-construction to that ground."
+        },
+        {
+          "move": "Enablement: the missing detail is within the skilled person's knowledge",
+          "ground": "112a-enablement",
+          "maps_to": "enablement-shown",
+          "fit": "loose",
+          "note": "Asserted without evidence in the reply; the scheme asks whether a declaration is needed."
+        },
+        {
+          "move": "Indefiniteness: amends the unclear terms",
+          "ground": "112b",
+          "maps_to": "indefiniteness-cured-by-amendment",
+          "fit": "exact",
+          "note": "Scheme added because of this example."
+        },
+        {
+          "move": "101: the identified exception is not an abstract idea or law of nature",
+          "ground": "101",
+          "maps_to": "eligible-no-exception-recited",
+          "fit": "exact"
+        },
+        {
+          "move": "101: the rejection really rests on the 112(a) issue, which is not a 101 basis",
+          "ground": "101",
+          "maps_to": "prima-facie-case-not-made",
+          "fit": "loose",
+          "note": "The scheme is written around a missing claim-element mapping; this is a wider complaint that the rejection is not properly made out. A broader 'rejection rests on the wrong basis' scheme may be needed."
+        },
+        {
+          "move": "103: amends the independent claims and argues the combination lacks the added feature",
+          "ground": "103",
+          "maps_to": "distinguished-by-amendment",
+          "fit": "exact"
+        },
+        {
+          "move": "103: relies on the examiner's own acknowledgment that the primary reference is silent",
+          "ground": "103",
+          "maps_to": "no-obviousness-missing-limitation",
+          "fit": "exact",
+          "note": "Side premise now accepts an examiner_position as well as an absence."
+        },
+        {
+          "move": "103: the secondary reference does not cure the deficiency",
+          "ground": "103",
+          "maps_to": "no-obviousness-missing-limitation",
+          "fit": "exact"
+        },
+        {
+          "move": "103: no articulated rationale for the combination",
+          "ground": "103",
+          "maps_to": "no-rationale-to-combine",
+          "fit": "exact"
+        },
+        {
+          "move": "Dependent claims allowable by dependency",
+          "ground": "any",
+          "maps_to": "allowable-by-dependency",
+          "fit": "exact",
+          "note": "Scheme added because of this example."
+        },
+        {
+          "move": "New dependent claims added, said to be supported and allowable by dependency",
+          "ground": "any",
+          "maps_to": "allowable-by-dependency",
+          "fit": "loose",
+          "note": "No scheme for 'new claim is supported'; the amendment type carries the support cite."
+        },
+        {
+          "move": "Double patenting: terminal disclaimer filed, without conceding obviousness",
+          "ground": "double-patenting",
+          "maps_to": "terminal-disclaimer-filed",
+          "fit": "exact"
+        },
+        {
+          "move": "Statement that amendments are not acquiescence and surrender no equivalents",
+          "ground": null,
+          "maps_to": "procedural",
+          "fit": "loose",
+          "note": "Reservations are now covered by the procedural type's description. Whether such boilerplate is wise is a judgment the pack does not make."
+        },
+        {
+          "move": "Acknowledges priority claim and considered IDSs",
+          "ground": null,
+          "maps_to": "procedural",
+          "fit": "loose"
+        },
+        {
+          "move": "Fee and extension-of-time authorization",
+          "ground": null,
+          "maps_to": "procedural",
+          "fit": "loose"
+        }
+      ]
+    },
+    {
+      "id": "ex-17038753",
+      "kind": "real filing",
+      "source": "U.S. Appl. No. 17/038,753, applicant's response dated 6 Jan 2022",
+      "url": "https://py2.docketalarm.com/patentapps/US/17-38,753/PLAYBACK_DEVICE_PLAYBACK_METHOD_AND_RECORDING_MEDIUM/2-4-US-170387530DP1",
+      "read": "summary returned by a fetch service on 7 Dec 2026",
+      "moves": [
+        {
+          "move": "Double patenting: terminal disclaimer filed",
+          "ground": "double-patenting",
+          "maps_to": "terminal-disclaimer-filed",
+          "fit": "exact"
+        },
+        {
+          "move": "No representation that the claims would be obvious absent the disclaimer",
+          "ground": "double-patenting",
+          "maps_to": "procedural",
+          "fit": "loose"
+        },
+        {
+          "move": "General statement that the claims are patentable over the references, with no specific argument",
+          "ground": null,
+          "maps_to": null,
+          "fit": "none",
+          "note": "An unsupported conclusion. The pack rightly has no scheme for it; a conclusion needs an argument or a procedural act behind it."
+        },
+        {
+          "move": "Invites a telephone call or examiner's amendment",
+          "ground": null,
+          "maps_to": "request",
+          "fit": "exact"
+        }
+      ]
+    },
+    {
+      "id": "ex-uspto-legal-analysis",
+      "kind": "training hypothetical (design applications)",
+      "source": "USPTO, Legal Analysis and Writing workshop, part II answer key",
+      "url": "https://www.uspto.gov/sites/default/files/documents/part2_legal_analysis_answerkey.pdf",
+      "read": "summary returned by a fetch service on 7 Dec 2026. The examples are design applications, which the pack does not cover; used only for the forms of argument.",
+      "moves": [
+        {
+          "move": "Secondary reference is non-analogous art",
+          "ground": "103",
+          "maps_to": "non-analogous-art",
+          "fit": "exact"
+        },
+        {
+          "move": "Nothing suggests the modification",
+          "ground": "103",
+          "maps_to": "no-rationale-to-combine",
+          "fit": "exact"
+        },
+        {
+          "move": "Commercial success asserted by the attorney with no evidence",
+          "ground": "103",
+          "maps_to": "objective-indicia",
+          "fit": "exact",
+          "note": "The answer key calls this unpersuasive for lack of evidence. The scheme now requires the fact to cite a declaration, so the tool reports the same defect."
+        },
+        {
+          "move": "Examiner did not properly determine scope and differences; conclusory",
+          "ground": "any",
+          "maps_to": "prima-facie-case-not-made",
+          "fit": "loose",
+          "note": "The scheme is written around a missing claim-element mapping; this is a wider complaint that the rejection is not properly made out. A broader 'rejection rests on the wrong basis' scheme may be needed."
+        },
+        {
+          "move": "Hindsight",
+          "ground": "103",
+          "maps_to": "no-rationale-to-combine",
+          "fit": "loose",
+          "note": "Listed in the map as an argument that fails on its own."
+        },
+        {
+          "move": "Relies on a non-precedential or non-binding decision as authority",
+          "ground": null,
+          "maps_to": null,
+          "fit": "none",
+          "note": "GAP: the pack does not record how much weight a cited authority carries (precedential, binding on the Office). Candidate: a source field or a critical question on rule sentences."
+        },
+        {
+          "move": "Design-specific tests (overall visual impression; 'so related' secondary reference)",
+          "ground": null,
+          "maps_to": null,
+          "fit": "none",
+          "note": "Out of scope: design applications."
+        }
+      ]
+    },
+    {
+      "id": "ex-patentassist-template",
+      "kind": "template",
+      "source": "PatentAssist templates/oa-response.md (commit 0b57e72)",
+      "url": "https://github.com/kvngnsn/patentassist",
+      "read": "read in full",
+      "moves": [
+        {
+          "move": "Status of the claims, with support for amendments and 'no new matter'",
+          "ground": null,
+          "maps_to": "amendment",
+          "fit": "exact"
+        },
+        {
+          "move": "Interview summary",
+          "ground": null,
+          "maps_to": null,
+          "fit": "none",
+          "note": "GAP: no type or scheme for recording the substance of an interview. Candidate below."
+        },
+        {
+          "move": "Per rejection: examiner's position, then response per independent claim",
+          "ground": "any",
+          "maps_to": "examiner_position",
+          "fit": "exact"
+        },
+        {
+          "move": "Dependent claims allowable for the same reasons and for an additional limitation",
+          "ground": "any",
+          "maps_to": "allowable-by-dependency",
+          "fit": "exact"
+        },
+        {
+          "move": "Petition for extension of time; fee authorization",
+          "ground": null,
+          "maps_to": "procedural",
+          "fit": "loose"
+        },
+        {
+          "move": "Request for allowance and invitation to interview",
+          "ground": null,
+          "maps_to": "request",
+          "fit": "exact"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "id": "official-notice",
+      "title": "Official notice traversal",
+      "authority": "MPEP 2144.03",
+      "status": "built",
+      "added": "2026-12-07",
+      "verified": "V"
+    },
+    {
+      "id": "design-choice",
+      "title": "Case-law rules of thumb (design choice, rearrangement, automation)",
+      "authority": "MPEP 2144.04",
+      "status": "built",
+      "added": "2026-12-07",
+      "verified": "V"
+    },
+    {
+      "id": "ranges",
+      "title": "Ranges and optimization",
+      "authority": "MPEP 2144.05",
+      "status": "built",
+      "added": "2026-12-07",
+      "verified": "V"
+    },
+    {
+      "id": "product-by-process",
+      "title": "Product-by-process claims",
+      "authority": "MPEP 2113",
+      "status": "built",
+      "added": "2026-12-07",
+      "verified": "V"
+    },
+    {
+      "id": "intended-use",
+      "title": "Preamble, intended use, functional and 'adapted to' language",
+      "authority": "MPEP 2111.02, 2111.04, 2114",
+      "status": "built",
+      "added": "2026-12-07",
+      "verified": "V"
+    },
+    {
+      "id": "priority",
+      "title": "Entitlement to an earlier filing date",
+      "authority": "MPEP 211.05",
+      "status": "built",
+      "added": "2026-12-07",
+      "verified": "V for 211.05; perfecting a foreign priority claim not checked"
+    },
+    {
+      "id": "drawings",
+      "title": "Drawing objections",
+      "authority": "37 CFR 1.83(a), 1.84, 1.121(d); MPEP 608.02",
+      "status": "built",
+      "added": "2026-12-07",
+      "verified": "K: MPEP 608.02 was not reached; two general objection schemes cover it"
+    },
+    {
+      "id": "authority-weight",
+      "title": "Weight of a cited authority (precedential, binding on the Office, superseded)",
+      "authority": "",
+      "status": "proposed",
+      "note": "Found in the USPTO training example. Probably a field on case sources plus a mechanical check, not a scheme."
+    },
+    {
+      "id": "interview-summary",
+      "title": "Interview summary in the reply",
+      "authority": "MPEP 713.04 (not read)",
+      "status": "proposed",
+      "note": "Likely a sentence type citing an interview summary in the prosecution history."
+    },
+    {
+      "id": "printed-matter",
+      "title": "Printed matter and nonfunctional descriptive material",
+      "authority": "MPEP 2111.05",
+      "status": "proposed",
+      "note": "Section read; no scheme written. Two-step test: is it printed matter; is it functionally related to the substrate."
+    },
+    {
+      "id": "contingent-limitations",
+      "title": "Contingent limitations in method and system claims",
+      "authority": "MPEP 2111.04(II)",
+      "status": "proposed"
+    },
+    {
+      "id": "markush-species",
+      "title": "Genus-species and Markush issues (102 and 103)",
+      "authority": "MPEP 2131.02, 2144.08",
+      "status": "proposed",
+      "note": "2131.02 read; 2144.08 page was truncated."
+    },
+    {
+      "id": "after-final",
+      "title": "After-final practice as arguments (entry of amendment under 1.116, AFCP, pre-appeal request)",
+      "authority": "37 CFR 1.116; MPEP 714.12-714.13",
+      "status": "proposed",
+      "note": "Only premature finality is built."
+    },
+    {
+      "id": "new-matter",
+      "title": "New matter objection or rejection after amendment",
+      "authority": "35 U.S.C. 132(a); MPEP 2163.06, 608.04",
+      "status": "proposed",
+      "note": "Partly covered by written-description-shown."
+    },
+    {
+      "id": "utility",
+      "title": "Utility rejections (101 and 112(a))",
+      "authority": "MPEP 2107",
+      "status": "proposed"
+    },
+    {
+      "id": "duty-of-disclosure",
+      "title": "IDS and duty-of-disclosure statements",
+      "authority": "37 CFR 1.56, 1.97-1.98",
+      "status": "proposed",
+      "note": "Statements for the record; probably procedural sentences only."
+    },
+    {
+      "id": "pre-aia",
+      "title": "Pre-AIA 102/103 (swearing behind, 1.131 declarations, 102(e) dates)",
+      "authority": "MPEP 715, 2132-2138",
+      "status": "proposed",
+      "note": "Still arises in old families."
+    },
+    {
+      "id": "allowable-subject-matter",
+      "title": "Responding to an indication of allowable subject matter (rewriting objected-to claims in independent form)",
+      "authority": "MPEP 707.07(j)",
+      "status": "proposed"
+    },
+    {
+      "id": "design-plant",
+      "title": "Design and plant applications",
+      "authority": "MPEP 1500, 1600",
+      "status": "out of scope"
+    },
+    {
+      "id": "appeal-ptab",
+      "title": "Appeal briefs, PTAB trials, reexamination, reissue",
+      "authority": "",
+      "status": "out of scope"
+    }
+  ]
+}

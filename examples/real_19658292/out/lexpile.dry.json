@@ -1,0 +1,4989 @@
+{
+  "lexpile": "0.3",
+  "id": "19-658-292-argue-as-filed",
+  "title": "Response to Office Action",
+  "pack": "us-patent-prosecution@0.3",
+  "metadata": {
+    "application": "19/658,292",
+    "strategy": "argue-as-filed",
+    "generator": "patents 0.3.0",
+    "compiled_with_errors": true,
+    "confidence": {
+      "note": "Two figures, never multiplied together. INTEGRITY estimates P(no bad item | every integrity check accepted): citations, quotations, absences, figure readings and amendment support good, the prose saying what the program says, and no sentence characterizing our own specification or claims. PERSUASION is the judge-only estimate that the persuasion points hold; whether the examiner agrees is decided by the examiner's next action, which judge rates alone do not give. Neither covers whether the office action was read into the record correctly.",
+      "gate": {
+        "compared": "integrity P(no bad item | all accepted)",
+        "threshold": 0.99,
+        "all_correct": 0.9773,
+        "floor": 0.9771,
+        "expected_undetected_defects": 0.0229,
+        "status": "integrity NOT MEASURED: figure computed from assumed rates",
+        "require_measured": false
+      },
+      "scores": {
+        "gate": "failed",
+        "persuasiveness": {
+          "score": 1.0,
+          "status": "estimate",
+          "label": "judge only, per rejection; unmeasured (assumed rates); not combined with any base rate"
+        },
+        "robustness": {
+          "score": null,
+          "status": "not estimated (deferred)",
+          "label": null
+        },
+        "assertiveness": {
+          "score": null,
+          "status": "not estimated (deferred)",
+          "label": null
+        }
+      },
+      "integrity": {
+        "judgments": 0,
+        "measured": 0,
+        "assumed": 0,
+        "all_correct": 0.9773,
+        "floor": 0.9771,
+        "expected_undetected_defects": 0.0229,
+        "prior_bad": 0.05,
+        "prior_bad_status": "assumed",
+        "measured_status": "integrity NOT MEASURED: figure computed from assumed rates",
+        "allowance_classes": {
+          "sheet-inventory": 1,
+          "office action page placed by OCR": 2
+        },
+        "catch_all_if_all_bad": 1.0,
+        "exact_checks": {
+          "exact": 98,
+          "allowance_classes": {
+            "sheet-inventory": 1,
+            "office action page placed by OCR": 2
+          },
+          "what": "exact (q = 0): verbatim quotation at a resolved pinpoint after normalization only, claim wording, authority words in a pinned copy; every other match is counted in its allowance class"
+        },
+        "extraction": {
+          "recall": 1.0,
+          "status": "program-built: every citation is in the program (recall 1 by construction)"
+        },
+        "errors": 5
+      },
+      "composition": {
+        "facts_quoted_only": 11,
+        "facts_paraphrased": 4,
+        "own_document_paraphrases": 0,
+        "absences": 6,
+        "claim_recitations": 43,
+        "figure_readings": 2,
+        "authorities": 0,
+        "filed": 0,
+        "examiner_statements": 1,
+        "unsourced_assertions": 0,
+        "arguments": 39,
+        "arguments_by_scheme": {
+          "definite-as-written": 6,
+          "eligible-no-exception-recited": 5,
+          "eligible-practical-application": 4,
+          "eligible-significantly-more": 2,
+          "falls-with": 2,
+          "means-plus-function-supported": 5,
+          "no-anticipation-mischaracterized": 5,
+          "no-obviousness-missing-limitation": 4,
+          "no-rationale-to-combine": 1,
+          "prima-facie-case-not-made": 1,
+          "written-description-shown": 4
+        },
+        "inferences": 0,
+        "inferences_backed": 0,
+        "inferences_unbacked": 0,
+        "inferences_implicit": 0
+      },
+      "persuasion_by_rejection": {
+        "label": "judge only, per rejection; unmeasured (assumed rates); not combined with any base rate",
+        "counts": {
+          "answered-and-carrying": [
+            "R1",
+            "R2",
+            "R3",
+            "R4",
+            "R5",
+            "R6"
+          ],
+          "answered-doubtful": [],
+          "unanswered": [],
+          "held in abeyance": [],
+          "no live claims": []
+        },
+        "weakest": {
+          "rejection": "R1",
+          "status": "answered-and-carrying",
+          "estimate": 1.0
+        }
+      },
+      "persuasion": {
+        "judgments": 0,
+        "measured": 0,
+        "assumed": 0,
+        "all_correct": 1.0,
+        "floor": 1.0,
+        "label": "judge only; no base rate set",
+        "prior": null,
+        "combined": null,
+        "truth_label": "the examiner's next action",
+        "errors": 0
+      }
+    },
+    "pack_file": {
+      "id": "us-patent-prosecution",
+      "version": "0.3.5",
+      "sha256": "ef0fe9b23a9bcab5ac5775e8aa341543f6ad3012b44414d1663aa068d1004b45"
+    }
+  },
+  "sections": [
+    {
+      "id": "amendments",
+      "heading": "Amendments to the Claims"
+    },
+    {
+      "id": "R1",
+      "heading": "Rejection of Claims 1–20 under 35 U.S.C. § 101"
+    },
+    {
+      "id": "R2",
+      "heading": "Rejection of Claims 1–20 under 35 U.S.C. § 112(a)"
+    },
+    {
+      "id": "R3",
+      "heading": "Rejection of Claims 1–20 under 35 U.S.C. § 112(b)"
+    },
+    {
+      "id": "R4",
+      "heading": "Rejection of Claims 1–13, 15–16 and 19–20 under 35 U.S.C. § 102(a)(1)"
+    },
+    {
+      "id": "R5",
+      "heading": "Rejection of Claim 14 under 35 U.S.C. § 103"
+    },
+    {
+      "id": "R6",
+      "heading": "Rejection of Claims 17–18 under 35 U.S.C. § 103"
+    },
+    {
+      "id": "other",
+      "heading": "Other Matters"
+    },
+    {
+      "id": "closing",
+      "heading": "Conclusion"
+    }
+  ],
+  "sources": [
+    {
+      "id": "oa",
+      "kind": "office_action",
+      "citation": "Office Action",
+      "short": "Office Action"
+    },
+    {
+      "id": "mpep",
+      "kind": "mpep",
+      "citation": "MPEP",
+      "version": "Rev. 01.2024 (the latest on uspto.gov on 8 December 2026); each rule's section revision mark is in its verification record"
+    },
+    {
+      "id": "claims",
+      "kind": "claims",
+      "citation": "claim {pin}"
+    },
+    {
+      "id": "app",
+      "kind": "application",
+      "citation": "Specification of 19/658,292 as filed",
+      "short": "Spec."
+    },
+    {
+      "id": "action",
+      "kind": "office_action",
+      "citation": "Office Action mailed 2026-10-29",
+      "short": "Action"
+    },
+    {
+      "id": "verdegaal",
+      "kind": "case",
+      "citation": "Verdegaal Bros. v. Union Oil Co. of Cal., 814 F.2d 628, {pin} (Fed. Cir. 1987)",
+      "short": "Verdegaal, 814 F.2d at {pin}"
+    },
+    {
+      "id": "vladimirova",
+      "kind": "prior_art",
+      "citation": "Vladimirova US 2020/0105413 A1",
+      "short": "Vladimirova"
+    },
+    {
+      "id": "wilson",
+      "kind": "case",
+      "citation": "In re Wilson, 424 F.2d 1382, {pin} (CCPA 1970)",
+      "short": "Wilson, 424 F.2d at {pin}"
+    },
+    {
+      "id": "denton",
+      "kind": "prior_art",
+      "citation": "Denton US 2026/0221221 A1",
+      "short": "Denton"
+    },
+    {
+      "id": "ksr",
+      "kind": "case",
+      "citation": "KSR Int'l Co. v. Teleflex Inc., 550 U.S. 398, {pin} (2007) (quoting In re Kahn, 441 F.3d 977, 988 (Fed. Cir. 2006))",
+      "short": "KSR, 550 U.S. at {pin}"
+    },
+    {
+      "id": "shinde",
+      "kind": "prior_art",
+      "citation": "Shinde US 2026/0301964 A1",
+      "short": "Shinde"
+    },
+    {
+      "id": "usc",
+      "kind": "statute",
+      "citation": "35 U.S.C."
+    },
+    {
+      "id": "cfr",
+      "kind": "regulation",
+      "citation": "37 C.F.R."
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s1",
+      "type": "amendment",
+      "section": "amendments",
+      "text": "Claim 3 is amended to replace “a treatment for a subject” with “a treatment for the subject”",
+      "declaration": "needs_support"
+    },
+    {
+      "id": "s2",
+      "type": "amendment",
+      "section": "amendments",
+      "text": "Claim 7 is amended to replace “the at least one encoder” with “the at least one trained encoder”",
+      "declaration": "needs_support"
+    },
+    {
+      "id": "s3",
+      "type": "examiner_position",
+      "section": "R1",
+      "text": "The Office Action rejects claims 1–20 under 35 U.S.C. § 101",
+      "support": [
+        {
+          "source": "oa",
+          "locator": {
+            "scheme": "page",
+            "page": "2"
+          },
+          "verification": {
+            "status": "unchecked"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "type": "rule",
+      "section": "R1",
+      "text": "If the claim does not recite a judicial exception (a law of nature, natural phenomenon, or abstract idea), then the claim cannot be directed to a judicial exception (Step 2A: NO), and thus the claim is eligible at Pathway B without further analysis",
+      "support": [
+        {
+          "source": "mpep",
+          "locator": {
+            "scheme": "section",
+            "section": "2106.04"
+          },
+          "verification": {
+            "status": "verified",
+            "note": "checked against MPEP 2106.04 by a model, not a person (2026-12-08); text sha256 e7bfa40c9c4d"
+          },
+          "quote": "If the claim does not recite a judicial exception (a law of nature, natural phenomenon, or abstract idea), then the claim cannot be directed to a judicial exception (Step 2A: NO), and thus the claim is eligible at Pathway B without further analysis"
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "type": "examiner_position",
+      "section": "R1",
+      "text": "The Office Action states: “(a) ‘a mental process’ because generating target modality for a subject by processing adapted representations of the input data is a mental process as an observation/evaluation/analysis that can be performed in the human mind or with a pen and paper”",
+      "support": [
+        {
+          "source": "oa",
+          "locator": {
+            "scheme": "page",
+            "page": "4"
+          },
+          "verification": {
+            "status": "unchecked"
+          },
+          "quote": "(a) \"a mental process\" because generating target modality for a subject by processing adapted representations of the input data is a mental process as an observation/evaluation/analysis that can be performed in the human mind or with a pen and paper."
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "type": "claim_language",
+      "section": "R1",
+      "text": "Claim 1 recites “encoding the input data using at least one trained encoder to obtain one or more representations of the input data”",
+      "support": [
+        {
+          "source": "claims",
+          "locator": {
+            "scheme": "pinpoint",
+            "text": "1"
+          },
+          "quote": "encoding the input data using at least one trained encoder to obtain one or more representations of the input data",
+          "verification": {
+            "status": "verified"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s7",
+      "type": "claim_language",
+      "section": "R1",
+      "text": "Claim 1 recites “processing the one or more representations of the input data using at least one trained adapter to obtain one or more adapted representations of the input data adapted for subsequent processing using a trained multimodal generative model”",
+      "support": [
+        {
+          "source": "claims",
+          "locator": {
+            "scheme": "pinpoint",
+            "text": "1"
+          },
+          "quote": "processing the one or more representations of the input data using at least one trained adapter to obtain one or more adapted representations of the input data adapted for subsequent processing using a trained multimodal generative model",
+          "verification": {
+            "status": "verified"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s8",
+      "type": "claim_language",
+      "section": "R1",
+      "text": "Claim 1 recites “generating the data of the target modality by processing, using the trained multimodal generative model, the one or more adapted representations of the input data”",
+      "support": [
+        {
+          "source": "claims",
+          "locator": {
+            "scheme": "pinpoint",
+            "text": "1"
+          },
+          "quote": "generating the data of the target modality by processing, using the trained multimodal generative model, the one or more adapted representations of the input data",
+          "verification": {
+            "status": "verified"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s9",
+      "type": "argument",
+      "section": "R1",
+      "text": "Applicant traverses the position the Office Action takes at page 4",
+      "challenges": [
+        "s5"
+      ]
+    },
+    {
+      "id": "s10",
+      "type": "examiner_position",
+      "section": "R1",
+      "text": "The Office Action states: “Furthermore, the foregoing underlined limitations constitute (b) ‘certain methods of organizing human activity’ because managing targeted modalities selected from genomic data, epigenomic data, transcriptomic data, image data, cytometry data, spatial-omics data, microbiome data, proteomic data, metabolomic data, cell count data, single-cell omics data, liquid biopsy data, immune cell repertoire data, and clinical data a part of a medical workflow and determines how cancers and other diseases develop, progress, and respond to therapy, which are managing human behavior/interactions between people”",
+      "support": [
+        {
+          "source": "oa",
+          "locator": {
+            "scheme": "page",
+            "page": "4"
+          },
+          "verification": {
+            "status": "unchecked"
+          },
+          "quote": "Furthermore, the foregoing underlined limitations constitute (b) \"certain methods of organizing human activity\" because managing targeted modalities selected from genomic data, epigenomic data, transcriptomic data, image data, cytometry data, spatial-omics data, microbiome data, proteomic data, metabolomic data, cell count data, single-cell omics data, liquid biopsy data, immune cell repertoire data, and clinical data a part of a medical workflow and determines how cancers and other diseases develop, progress, and respond to therapy, which are managing human behavior/interactions between people."
+        }
+      ]
+    },
+    {
+      "id": "s11",
+      "type": "procedural",
+      "section": "R1",
+      "text": "As to this position, Applicant relies on the language of claim 1, quoted above"
+    },
+    {
+      "id": "s12",
+      "type": "argument",
+      "section": "R1",
+      "text": "Applicant traverses the position the Office Action takes at page 4",
+      "challenges": [
+        "s10"
+      ]
+    },
+    {
+      "id": "s13",
+      "type": "examiner_position",
+      "section": "R1",
+      "text": "The Office Action states: “The limitations of claims 1, 19 and 20, as drafted is a process that, under its broadest reasonable interpretation, covers performance of the limitations in the human mind but for the recitation of generic computer components”",
+      "support": [
+        {
+          "source": "oa",
+          "locator": {
+            "scheme": "page",
+            "page": "7"
+          },
+          "verification": {
+            "status": "unchecked"
+          },
+          "quote": "The limitations of claims 1, 19 and 20, as drafted is a process that, under its broadest reasonable interpretation, covers performance of the limitations in the human mind but for the recitation of generic computer components."
+        }
+      ]
+    },
+    {
+      "id": "s14",
+      "type": "procedural",
+      "section": "R1",
+      "text": "As to this position, Applicant relies on the language of claim 1, quoted above"
+    },
+    {
+      "id": "s15",
+      "type": "argument",
+      "section": "R1",
+      "text": "Applicant traverses the position the Office Action takes at page 7",
+      "challenges": [
+        "s13"
+      ]
+    },
+    {
+      "id": "s16",
+      "type": "examiner_position",
+      "section": "R1",
+      "text": "The Office Action states: “In relation to claims 2, 7-8, 13-14 and 17, these claims merely recite specific kinds of data”",
+      "support": [
+        {
+          "source": "oa",
+          "locator": {
+            "scheme": "page",
+            "page": "4"
+          },
+          "verification": {
+            "status": "unchecked"
+          },
+          "quote": "In relation to claims 2, 7-8, 13-14 and 17, these claims merely recite specific kinds of data"
+        }
+      ]
+    },
+    {
+      "id": "s17",
+      "type": "claim_language",
+      "section": "R1",
+      "text": "Claim 1 recites “A method for generating data of a target modality for a subject, the method comprising”",
+      "support": [
+        {
+          "source": "claims",
+          "locator": {
+            "scheme": "pinpoint",
+            "text": "1"
+          },
+          "quote": "A method for generating data of a target modality for a subject, the method comprising",
+          "verification": {
+            "status": "verified"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s18",
+      "type": "claim_language",
+      "section": "R1",
+      "text": "Claim 1 recites “using at least one processor to perform”",
+      "support": [
+        {
+          "source": "claims",
+          "locator": {
+            "scheme": "pinpoint",
+            "text": "1"
+          },
+          "quote": "using at least one processor to perform",
+          "verification": {
+            "status": "verified"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s19",
+      "type": "claim_language",
+      "section": "R1",
+      "text": "Claim 1 recites “obtaining input data of one or more modalities, the input data having been previously obtained for the subject”",
+      "support": [
+        {
+          "source": "claims",
+          "locator": {
+            "scheme": "pinpoint",
+            "text": "1"
+          },
+          "quote": "obtaining input data of one or more modalities, the input data having been previously obtained for the subject",
+          "verification": {
+            "status": "verified"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s20",
+      "type": "claim_language",
+      "section": "R1",
+      "text": "Claim 1 recites “the one or more modalities excluding the target modality”",
+      "support": [
+        {
+          "source": "claims",
+          "locator": {
+            "scheme": "pinpoint",
+            "text": "1"
+          },
+          "quote": "the one or more modalities excluding the target modality",
+          "verification": {
+            "status": "verified"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s21",
+      "type": "claim_language",
+      "section": "R1",
+      "text": "Claim 2 recites “the one or more modalities and the target modality are selected from: genomic data, epigenomic data, transcriptomic data, image data”",
+      "support": [
+        {
+          "source": "claims",
+          "locator": {
+            "scheme": "pinpoint",
+            "text": "2"
+          },
+          "quote": "the one or more modalities and the target modality are selected from: genomic data, epigenomic data, transcriptomic data, image data",
+          "verification": {
+            "status": "verified"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s22",
+      "type": "claim_language",
+      "section": "R1",
+      "text": "Claim 2 recites “cytometry data, spatial-omics data, microbiome data, proteomic data, metabolomic data, cell count data, single-cell omics data, liquid biopsy data, immune cell repertoire data, and clinical data”",
+      "support": [
+        {
+          "source": "claims",
+          "locator": {
+            "scheme": "pinpoint",
+            "text": "2"
+          },
+          "quote": "cytometry data, spatial-omics data, microbiome data, proteomic data, metabolomic data, cell count data, single-cell omics data, liquid biopsy data, immune cell repertoire data, and clinical data",
+          "verification": {
+            "status": "verified"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s23",
+      "type": "claim_language",
+      "section": "R1",
+      "text": "Claim 7 recites “the at least one encoder comprises a respective modality-specific encoder for each of the one or more modalities”",
+      "support": [
+        {
+          "source": "claims",
+          "locator": {
+            "scheme": "pinpoint",
+            "text": "7"
+          },
+          "quote": "the at least one encoder comprises a respective modality-specific encoder for each of the one or more modalities",
+          "verification": {
+            "status": "verified"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s24",
+      "type": "claim_language",
+      "section": "R1",
+      "text": "Claim 8 recites “the at least one trained adapter comprises a respective modality-specific trained adapter for each of the one or more modalities”",
+      "support": [
+        {
+          "source": "claims",
+          "locator": {
+            "scheme": "pinpoint",
+            "text": "8"
+          },
+          "quote": "the at least one trained adapter comprises a respective modality-specific trained adapter for each of the one or more modalities",
+          "verification": {
+            "status": "verified"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s25",
+      "type": "claim_language",
+      "section": "R1",
+      "text": "Claim 13 recites “each of the one or more modalities has a respective trained encoder and a respective trained adapter”",
+      "support": [
+        {
+          "source": "claims",
+          "locator": {
+            "scheme": "pinpoint",
+            "text": "13"
+          },
+          "quote": "each of the one or more modalities has a respective trained encoder and a respective trained adapter",
+          "verification": {
+            "status": "verified"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s26",
+      "type": "claim_language",
+      "section": "R1",
+      "text": "Claim 14 recites “wherein the trained multimodal generative model is a trained denoising model”",
+      "support": [
+        {
+          "source": "claims",
+          "locator": {
+            "scheme": "pinpoint",
+            "text": "14"
+          },
+          "quote": "wherein the trained multimodal generative model is a trained denoising model",
+          "verification": {
+            "status": "verified"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s27",
+      "type": "claim_language",
+      "section": "R1",
+      "text": "Claim 17 recites “wherein the at least one trained encoder comprises a vision transformer (ViT)”",
+      "support": [
+        {
+          "source": "claims",
+          "locator": {
+            "scheme": "pinpoint",
+            "text": "17"
+          },
+          "quote": "wherein the at least one trained encoder comprises a vision transformer (ViT)",
+          "verification": {
+            "status": "verified"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s28",
+      "type": "claim_language",
+      "section": "R1",
+      "text": "Claim 17 recites “wherein the at least one trained adapter comprises a gated attention network”",
+      "support": [
+        {
+          "source": "claims",
+          "locator": {
+            "scheme": "pinpoint",
+            "text": "17"
+          },
+          "quote": "wherein the at least one trained adapter comprises a gated attention network",
+          "verification": {
+            "status": "verified"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s29",
+      "type": "claim_language",
+      "section": "R1",
+      "text": "Claim 17 recites “wherein the trained multimodal generative model comprises a trained denoising model conditioned on the adapted representation of the tissue image”",
+      "support": [
+        {
+          "source": "claims",
+          "locator": {
+            "scheme": "pinpoint",
+            "text": "17"
+          },
+          "quote": "wherein the trained multimodal generative model comprises a trained denoising model conditioned on the adapted representation of the tissue image",
+          "verification": {
+            "status": "verified"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s30",
+      "type": "argument",
+      "section": "R1",
+      "text": "Applicant traverses the position the Office Action takes at page 4",
+      "challenges": [
+        "s16"
+      ]
+    },
+    {
+      "id": "s31",
+      "type": "examiner_position",
+      "section": "R1",
+      "text": "The Office Action states: “In relation to claims 3-6, 9-12, 15-16 and 18, these claims merely recite determining steps such as”",
+      "support": [
+        {
+          "source": "oa",
+          "locator": {
+            "scheme": "page",
+            "page": "5"
+          },
+          "verification": {
+            "status": "unchecked"
+          },
+          "quote": "In relation to claims 3-6, 9-12, 15-16 and 18, these claims merely recite determining steps such as"
+        }
+      ]
+    },
+    {
+      "id": "s32",
+      "type": "claim_language",
+      "section": "R1",
+      "text": "Claim 3 recites “identifying a treatment for a subject based on the input data and/or the generated data”",
+      "support": [
+        {
+          "source": "claims",
+          "locator": {
+            "scheme": "pinpoint",
+            "text": "3"
+          },
+          "quote": "identifying a treatment for a subject based on the input data and/or the generated data",
+          "verification": {
+            "status": "verified"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s33",
+      "type": "claim_language",
+      "section": "R1",
+      "text": "Claim 4 recites “administering the identified treatment to the subject”",
+      "support": [
+        {
+          "source": "claims",
+          "locator": {
+            "scheme": "pinpoint",
+            "text": "4"
+          },
+          "quote": "administering the identified treatment to the subject",
+          "verification": {
+            "status": "verified"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s34",
+      "type": "claim_language",
+      "section": "R1",
+      "text": "Claim 5 recites “identifying the subject as a member of a clinical trial cohort based on the input data and/or the generated data”",
+      "support": [
+        {
+          "source": "claims",
+          "locator": {
+            "scheme": "pinpoint",
+            "text": "5"
+          },
+          "quote": "identifying the subject as a member of a clinical trial cohort based on the input data and/or the generated data",
+          "verification": {
+            "status": "verified"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s35",
+      "type": "claim_language",
+      "section": "R1",
+      "text": "Claim 6 recites “prior to generating the data of the target modality, modifying the input data, thereby modeling an altered biological state of the subject”",
+      "support": [
+        {
+          "source": "claims",
+          "locator": {
+            "scheme": "pinpoint",
+            "text": "6"
+          },
+          "quote": "prior to generating the data of the target modality, modifying the input data, thereby modeling an altered biological state of the subject",
+          "verification": {
+            "status": "verified"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s36",
+      "type": "claim_language",
+      "section": "R1",
+      "text": "Claim 9 recites “the at least one trained adapter is trained to map the one or more representations of the input data to a target representation space to obtain the one or more adapted representations of the input data, and wherein the one or more adapted representations share a common dimensionality in the target representation space”",
+      "support": [
+        {
+          "source": "claims",
+          "locator": {
+            "scheme": "pinpoint",
+            "text": "9"
+          },
+          "quote": "the at least one trained adapter is trained to map the one or more representations of the input data to a target representation space to obtain the one or more adapted representations of the input data, and wherein the one or more adapted representations share a common dimensionality in the target representation space",
+          "verification": {
+            "status": "verified"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s37",
+      "type": "claim_language",
+      "section": "R1",
+      "text": "Claim 10 recites “the at least one trained adapter comprises one or more linear projection layers configured to project the one or more representations of the input data into the one or more adapted representations of the input data”",
+      "support": [
+        {
+          "source": "claims",
+          "locator": {
+            "scheme": "pinpoint",
+            "text": "10"
+          },
+          "quote": "the at least one trained adapter comprises one or more linear projection layers configured to project the one or more representations of the input data into the one or more adapted representations of the input data",
+          "verification": {
+            "status": "verified"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s38",
+      "type": "claim_language",
+      "section": "R1",
+      "text": "Claim 11 recites “combining the one or more adapted representations of the input data to obtain a combined representation of the input data, wherein the combining comprises at least one of: concatenating, summing, averaging, or using a learned aggregation function”",
+      "support": [
+        {
+          "source": "claims",
+          "locator": {
+            "scheme": "pinpoint",
+            "text": "11"
+          },
+          "quote": "combining the one or more adapted representations of the input data to obtain a combined representation of the input data, wherein the combining comprises at least one of: concatenating, summing, averaging, or using a learned aggregation function",
+          "verification": {
+            "status": "verified"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s39",
+      "type": "claim_language",
+      "section": "R1",
+      "text": "Claim 11 recites “wherein processing the one or more adapted representations of the input data using the trained multimodal generative model comprises processing the combined representation of the input data using the trained multimodal generative model”",
+      "support": [
+        {
+          "source": "claims",
+          "locator": {
+            "scheme": "pinpoint",
+            "text": "11"
+          },
+          "quote": "wherein processing the one or more adapted representations of the input data using the trained multimodal generative model comprises processing the combined representation of the input data using the trained multimodal generative model",
+          "verification": {
+            "status": "verified"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s40",
+      "type": "claim_language",
+      "section": "R1",
+      "text": "Claim 12 recites “processing each of the one or more adapted representations using a respective set of one or more cross-attention layers”",
+      "support": [
+        {
+          "source": "claims",
+          "locator": {
+            "scheme": "pinpoint",
+            "text": "12"
+          },
+          "quote": "processing each of the one or more adapted representations using a respective set of one or more cross-attention layers",
+          "verification": {
+            "status": "verified"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s41",
+      "type": "claim_language",
+      "section": "R1",
+      "text": "Claim 15 recites “the input data of the one or more modalities comprises RNA expression data”",
+      "support": [
+        {
+          "source": "claims",
+          "locator": {
+            "scheme": "pinpoint",
+            "text": "15"
+          },
+          "quote": "the input data of the one or more modalities comprises RNA expression data",
+          "verification": {
+            "status": "verified"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s42",
+      "type": "claim_language",
+      "section": "R1",
+      "text": "Claim 15 recites “the data of the target modality comprises tissue image data”",
+      "support": [
+        {
+          "source": "claims",
+          "locator": {
+            "scheme": "pinpoint",
+            "text": "15"
+          },
+          "quote": "the data of the target modality comprises tissue image data",
+          "verification": {
+            "status": "verified"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s43",
+      "type": "claim_language",
+      "section": "R1",
+      "text": "Claim 15 recites “encoding the input data using the at least one trained encoder comprises encoding the RNA expression data using the at least one trained encoder to obtain a representation of the RNA expression data”",
+      "support": [
+        {
+          "source": "claims",
+          "locator": {
+            "scheme": "pinpoint",
+            "text": "15"
+          },
+          "quote": "encoding the input data using the at least one trained encoder comprises encoding the RNA expression data using the at least one trained encoder to obtain a representation of the RNA expression data",
+          "verification": {
+            "status": "verified"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s44",
+      "type": "claim_language",
+      "section": "R1",
+      "text": "Claim 15 recites “processing the one or more representations of the input data using the at least one trained adapter comprises processing the representation of the RNA expression data using the at least one trained adapter to obtain an adapted representation of the RNA expression data”",
+      "support": [
+        {
+          "source": "claims",
+          "locator": {
+            "scheme": "pinpoint",
+            "text": "15"
+          },
+          "quote": "processing the one or more representations of the input data using the at least one trained adapter comprises processing the representation of the RNA expression data using the at least one trained adapter to obtain an adapted representation of the RNA expression data",
+          "verification": {
+            "status": "verified"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s45",
+      "type": "claim_language",
+      "section": "R1",
+      "text": "Claim 15 recites “generating the data of the target modality by processing the one or more adapted representations of the input data using the trained multimodal generative model comprises generating the tissue image data by processing the adapted representation of the RNA expression data using the trained multimodal generative model”",
+      "support": [
+        {
+          "source": "claims",
+          "locator": {
+            "scheme": "pinpoint",
+            "text": "15"
+          },
+          "quote": "generating the data of the target modality by processing the one or more adapted representations of the input data using the trained multimodal generative model comprises generating the tissue image data by processing the adapted representation of the RNA expression data using the trained multimodal generative model",
+          "verification": {
+            "status": "verified"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s46",
+      "type": "claim_language",
+      "section": "R1",
+      "text": "Claim 16 recites “the input data of the one or more modalities comprises tissue image data”",
+      "support": [
+        {
+          "source": "claims",
+          "locator": {
+            "scheme": "pinpoint",
+            "text": "16"
+          },
+          "quote": "the input data of the one or more modalities comprises tissue image data",
+          "verification": {
+            "status": "verified"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s47",
+      "type": "claim_language",
+      "section": "R1",
+      "text": "Claim 16 recites “the data of the target modality comprises RNA expression data”",
+      "support": [
+        {
+          "source": "claims",
+          "locator": {
+            "scheme": "pinpoint",
+            "text": "16"
+          },
+          "quote": "the data of the target modality comprises RNA expression data",
+          "verification": {
+            "status": "verified"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s48",
+      "type": "claim_language",
+      "section": "R1",
+      "text": "Claim 16 recites “the tissue image data comprising a tissue image comprising a plurality of image portions”",
+      "support": [
+        {
+          "source": "claims",
+          "locator": {
+            "scheme": "pinpoint",
+            "text": "16"
+          },
+          "quote": "the tissue image data comprising a tissue image comprising a plurality of image portions",
+          "verification": {
+            "status": "verified"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s49",
+      "type": "claim_language",
+      "section": "R1",
+      "text": "Claim 16 recites “wherein encoding the input data using the at least one trained encoder comprises”",
+      "support": [
+        {
+          "source": "claims",
+          "locator": {
+            "scheme": "pinpoint",
+            "text": "16"
+          },
+          "quote": "wherein encoding the input data using the at least one trained encoder comprises",
+          "verification": {
+            "status": "verified"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s50",
+      "type": "claim_language",
+      "section": "R1",
+      "text": "Claim 16 recites “encoding image portions of the plurality of image portions using the at least one trained encoder to obtain respective representations of the image portions”",
+      "support": [
+        {
+          "source": "claims",
+          "locator": {
+            "scheme": "pinpoint",
+            "text": "16"
+          },
+          "quote": "encoding image portions of the plurality of image portions using the at least one trained encoder to obtain respective representations of the image portions",
+          "verification": {
+            "status": "verified"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s51",
+      "type": "claim_language",
+      "section": "R1",
+      "text": "Claim 16 recites “wherein processing the one or more representations of the input data using the at least one trained adapter comprises”",
+      "support": [
+        {
+          "source": "claims",
+          "locator": {
+            "scheme": "pinpoint",
+            "text": "16"
+          },
+          "quote": "wherein processing the one or more representations of the input data using the at least one trained adapter comprises",
+          "verification": {
+            "status": "verified"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s52",
+      "type": "claim_language",
+      "section": "R1",
+      "text": "Claim 16 recites “processing the representations of the image portions using the at least one trained adapter to obtain an adapted representation of the tissue image”",
+      "support": [
+        {
+          "source": "claims",
+          "locator": {
+            "scheme": "pinpoint",
+            "text": "16"
+          },
+          "quote": "processing the representations of the image portions using the at least one trained adapter to obtain an adapted representation of the tissue image",
+          "verification": {
+            "status": "verified"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s53",
+      "type": "claim_language",
+      "section": "R1",
+      "text": "Claim 16 recites “and wherein generating the data of the target modality by processing the one or more adapted representations of the input data using the trained multimodal generative model comprises”",
+      "support": [
+        {
+          "source": "claims",
+          "locator": {
+            "scheme": "pinpoint",
+            "text": "16"
+          },
+          "quote": "and wherein generating the data of the target modality by processing the one or more adapted representations of the input data using the trained multimodal generative model comprises",
+          "verification": {
+            "status": "verified"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s54",
+      "type": "claim_language",
+      "section": "R1",
+      "text": "Claim 16 recites “generating a representation of the RNA expression data by processing the adapted representation of the tissue image using the trained multimodal generative model”",
+      "support": [
+        {
+          "source": "claims",
+          "locator": {
+            "scheme": "pinpoint",
+            "text": "16"
+          },
+          "quote": "generating a representation of the RNA expression data by processing the adapted representation of the tissue image using the trained multimodal generative model",
+          "verification": {
+            "status": "verified"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s55",
+      "type": "claim_language",
+      "section": "R1",
+      "text": "Claim 18 recites “wherein the at least one trained encoder comprises a vision transformer (ViT)”",
+      "support": [
+        {
+          "source": "claims",
+          "locator": {
+            "scheme": "pinpoint",
+            "text": "18"
+          },
+          "quote": "wherein the at least one trained encoder comprises a vision transformer (ViT)",
+          "verification": {
+            "status": "verified"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s56",
+      "type": "claim_language",
+      "section": "R1",
+      "text": "Claim 18 recites “the at least one trained adapter comprises a feature extraction network”",
+      "support": [
+        {
+          "source": "claims",
+          "locator": {
+            "scheme": "pinpoint",
+            "text": "18"
+          },
+          "quote": "the at least one trained adapter comprises a feature extraction network",
+          "verification": {
+            "status": "verified"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s57",
+      "type": "claim_language",
+      "section": "R1",
+      "text": "Claim 18 recites “a feature extraction network and a gated attention network”",
+      "support": [
+        {
+          "source": "claims",
+          "locator": {
+            "scheme": "pinpoint",
+            "text": "18"
+          },
+          "quote": "a feature extraction network and a gated attention network",
+          "verification": {
+            "status": "verified"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s58",
+      "type": "claim_language",
+      "section": "R1",
+      "text": "Claim 18 recites “wherein the trained multimodal generative model comprises a trained regression model comprising a linear output layer configured to output a plurality of values for the subject”",
+      "support": [
+        {
+          "source": "claims",
+          "locator": {
+            "scheme": "pinpoint",
+            "text": "18"
+          },
+          "quote": "wherein the trained multimodal generative model comprises a trained regression model comprising a linear output layer configured to output a plurality of values for the subject",
+          "verification": {
+            "status": "verified"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s59",
+      "type": "argument",
+      "section": "R1",
+      "text": "Applicant traverses the position the Office Action takes at page 5",
+      "challenges": [
+        "s31"
+      ]
+    },
+    {
+      "id": "s60",
+      "type": "rule",
+      "section": "R1",
+      "text": "If the additional elements in the claim integrate the recited exception into a practical application of the exception, then the claim is not directed to the judicial exception (Step 2A: NO) and thus is eligible at Pathway B",
+      "support": [
+        {
+          "source": "mpep",
+          "locator": {
+            "scheme": "section",
+            "section": "2106.04"
+          },
+          "verification": {
+            "status": "verified",
+            "note": "checked against MPEP 2106.04 by a model, not a person (2026-12-08); text sha256 80e8f941cc0c"
+          },
+          "quote": "If the additional elements in the claim integrate the recited exception into a practical application of the exception, then the claim is not directed to the judicial exception (Step 2A: NO) and thus is eligible at Pathway B"
+        }
+      ]
+    },
+    {
+      "id": "s61",
+      "type": "examiner_position",
+      "section": "R1",
+      "text": "The Office Action states: “In particular, the system, at least one processor, and at least one non-transitory computer-readable storage medium storing processor-executable instructions are recited at high levels of generality (i.e., as generic computer components performing generic computer functions of receiving data/inputs, determining and providing data) such that it amounts no more than mere instructions to apply the exception using the generic computer components”",
+      "support": [
+        {
+          "source": "oa",
+          "locator": {
+            "scheme": "page",
+            "page": "7"
+          },
+          "verification": {
+            "status": "unchecked"
+          },
+          "quote": "In particular, the system, at least one processor, and at least one non-transitory computer-readable storage medium storing processor-executable instructions are recited at high levels of generality (i.e., as generic computer components performing generic computer functions of receiving data/inputs, determining and providing data) such that it amounts no more than mere instructions to apply the exception using the generic computer components."
+        }
+      ]
+    },
+    {
+      "id": "s62",
+      "type": "fact",
+      "section": "R1",
+      "text": "Spec. states: “The trained adapter addresses this by learning a mapping between the two spaces, transforming the encoder's representation into an adapted representation of the appropriate dimensionality and format for the generative model's conditioning mechanism”",
+      "support": [
+        {
+          "source": "app",
+          "locator": {
+            "scheme": "pinpoint",
+            "text": "p. 24, ll. 24-26"
+          },
+          "quote": "The trained adapter addresses this by learning a mapping between the two spaces, transforming the encoder's representation into an adapted representation of the appropriate dimensionality and format for the generative model's conditioning mechanism",
+          "verification": {
+            "status": "verified",
+            "note": "the fact is the quotation itself, found by code; no judge was asked; quote checked against the passage at p. 24, ll. 24-26"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s63",
+      "type": "argument",
+      "section": "R1",
+      "text": "Applicant traverses the position the Office Action takes at page 7",
+      "challenges": [
+        "s61"
+      ]
+    },
+    {
+      "id": "s64",
+      "type": "examiner_position",
+      "section": "R1",
+      "text": "The Office Action, at page 8, takes the position that the examiner finds the additional limitations using a (the) trained multimodal generative model to be merely using a computer to perform the abstract idea (MPEP 2106.05(f))",
+      "support": [
+        {
+          "source": "oa",
+          "locator": {
+            "scheme": "page",
+            "page": "8"
+          },
+          "verification": {
+            "status": "unchecked"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s65",
+      "type": "procedural",
+      "section": "R1",
+      "text": "As to this position, Applicant relies on the language of claim 1 and Spec. p. 24, ll. 24-26, quoted above"
+    },
+    {
+      "id": "s66",
+      "type": "argument",
+      "section": "R1",
+      "text": "Applicant traverses the position the Office Action takes at page 8",
+      "challenges": [
+        "s64"
+      ]
+    },
+    {
+      "id": "s67",
+      "type": "examiner_position",
+      "section": "R1",
+      "text": "The Office Action states: “Regarding the additional limitation ‘obtaining input data of one or more modalities, the input data having been previously obtained for the subject, the one or more modalities excluding the target modality’ the Examiner submits that this additional limitation merely adds insignificant pre-solution activity (data gathering; selecting data to be manipulated) to the at least one abstract idea (see MPEP § 2106.05(g))”",
+      "support": [
+        {
+          "source": "oa",
+          "locator": {
+            "scheme": "page",
+            "page": "8"
+          },
+          "verification": {
+            "status": "unchecked"
+          },
+          "quote": "Regarding the additional limitation \"obtaining input data of one or more modalities, the input data having been previously obtained for the subject, the one or more modalities excluding the target modality\" the Examiner submits that this additional limitation merely adds insignificant pre-solution activity (data gathering; selecting data to be manipulated) to the at least one abstract idea (see MPEP § 2106.05(g))."
+        }
+      ]
+    },
+    {
+      "id": "s68",
+      "type": "procedural",
+      "section": "R1",
+      "text": "As to this position, Applicant relies on the language of claim 1 and Spec. p. 24, ll. 24-26, quoted above"
+    },
+    {
+      "id": "s69",
+      "type": "argument",
+      "section": "R1",
+      "text": "Applicant traverses the position the Office Action takes at page 8",
+      "challenges": [
+        "s67"
+      ]
+    },
+    {
+      "id": "s70",
+      "type": "examiner_position",
+      "section": "R1",
+      "text": "The Office Action states: “For instance, there is no indication that the additional elements, when considered as a whole, reflect an improvements in the functioning of a computer or an improvement to another technology or technical field”",
+      "support": [
+        {
+          "source": "oa",
+          "locator": {
+            "scheme": "page",
+            "page": "8"
+          },
+          "verification": {
+            "status": "unchecked"
+          },
+          "quote": "For instance, there is no indication that the additional elements, when considered as a whole, reflect an improvements in the functioning of a computer or an improvement to another technology or technical field"
+        }
+      ]
+    },
+    {
+      "id": "s71",
+      "type": "procedural",
+      "section": "R1",
+      "text": "As to this position, Applicant relies on the language of claim 1 and Spec. p. 24, ll. 24-26, quoted above"
+    },
+    {
+      "id": "s72",
+      "type": "argument",
+      "section": "R1",
+      "text": "Applicant traverses the position the Office Action takes at page 8",
+      "challenges": [
+        "s70"
+      ]
+    },
+    {
+      "id": "s73",
+      "type": "rule",
+      "section": "R1",
+      "text": "Evaluating additional elements to determine whether they amount to an inventive concept requires considering them both individually and in combination to ensure that they amount to significantly more than the judicial exception itself",
+      "support": [
+        {
+          "source": "mpep",
+          "locator": {
+            "scheme": "section",
+            "section": "2106.05, subsection I"
+          },
+          "verification": {
+            "status": "verified",
+            "note": "checked against MPEP 2106.05, subsection I by a model, not a person (2026-12-08); text sha256 4de0e7a43ffc"
+          },
+          "quote": "Evaluating additional elements to determine whether they amount to an inventive concept requires considering them both individually and in combination to ensure that they amount to significantly more than the judicial exception itself"
+        }
+      ]
+    },
+    {
+      "id": "s74",
+      "type": "rule",
+      "section": "R1",
+      "text": "Examiners should not assert that an additional element (or combination of elements) is well-understood, routine, or conventional unless the examiner finds, and expressly supports the rejection in writing with one or more of the following",
+      "support": [
+        {
+          "source": "mpep",
+          "locator": {
+            "scheme": "section",
+            "section": "2106.07(a), subsection III"
+          },
+          "verification": {
+            "status": "verified",
+            "note": "checked against MPEP 2106.07(a), subsection III by a model, not a person (2026-12-08); text sha256 2f854b37d699"
+          },
+          "quote": "Examiners should not assert that an additional element (or combination of elements) is well-understood, routine, or conventional unless the examiner finds, and expressly supports the rejection in writing with one or more of the following"
+        }
+      ]
+    },
+    {
+      "id": "s75",
+      "type": "examiner_position",
+      "section": "R1",
+      "text": "The Office Action states: “Thus, representative independent claim 1 and analogous independent claims 19 and 20 do not include additional elements (considered both individually and as an ordered combination) that are sufficient to amount to significantly more than the judicial exception”",
+      "support": [
+        {
+          "source": "oa",
+          "locator": {
+            "scheme": "page",
+            "page": "9"
+          },
+          "verification": {
+            "status": "unchecked"
+          },
+          "quote": "Thus, representative independent claim 1 and analogous independent claims 19 and 20 do not include additional elements (considered both individually and as an ordered combination) that are sufficient to amount to significantly more than the judicial exception"
+        }
+      ]
+    },
+    {
+      "id": "s76",
+      "type": "absence",
+      "section": "R1",
+      "text": "Action does not disclose any evidence that the claimed trained adapter is well-understood, routine or conventional",
+      "support": [
+        {
+          "source": "action",
+          "whole_source": true,
+          "search": {
+            "method": "Full-text reading of the specification and review of all figures",
+            "terms": [
+              "well-understood",
+              "routine"
+            ]
+          },
+          "verification": {
+            "status": "verified"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s77",
+      "type": "argument",
+      "section": "R1",
+      "text": "Applicant traverses the position the Office Action takes at page 9",
+      "challenges": [
+        "s75"
+      ]
+    },
+    {
+      "id": "s78",
+      "type": "examiner_position",
+      "section": "R1",
+      "text": "The Office Action states: “The dependent claims do not include additional elements (considered both individually and as an ordered combination) that are sufficient to amount to significantly more than the judicial exception for the same reason discussed above”",
+      "support": [
+        {
+          "source": "oa",
+          "locator": {
+            "scheme": "page",
+            "page": "9"
+          },
+          "verification": {
+            "status": "unchecked"
+          },
+          "quote": "The dependent claims do not include additional elements (considered both individually and as an ordered combination) that are sufficient to amount to significantly more than the judicial exception for the same reason discussed above"
+        }
+      ]
+    },
+    {
+      "id": "s79",
+      "type": "argument",
+      "section": "R1",
+      "text": "Applicant traverses the position the Office Action takes at page 9",
+      "challenges": [
+        "s78"
+      ]
+    },
+    {
+      "id": "s80",
+      "type": "conclusion",
+      "section": "R1",
+      "text": "The §101 rejection of claims 1 and 19–20 is therefore answered"
+    },
+    {
+      "id": "s81",
+      "type": "claim_language",
+      "section": "R1",
+      "text": "Claim 2 recites “The method of claim 1”",
+      "support": [
+        {
+          "source": "claims",
+          "locator": {
+            "scheme": "pinpoint",
+            "text": "2"
+          },
+          "quote": "The method of claim 1",
+          "verification": {
+            "status": "verified"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s82",
+      "type": "claim_language",
+      "section": "R1",
+      "text": "Claim 3 recites “The method of claim 1”",
+      "support": [
+        {
+          "source": "claims",
+          "locator": {
+            "scheme": "pinpoint",
+            "text": "3"
+          },
+          "quote": "The method of claim 1",
+          "verification": {
+            "status": "verified"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s83",
+      "type": "claim_language",
+      "section": "R1",
+      "text": "Claim 4 recites “The method of claim 3”",
+      "support": [
+        {
+          "source": "claims",
+          "locator": {
+            "scheme": "pinpoint",
+            "text": "4"
+          },
+          "quote": "The method of claim 3",
+          "verification": {
+            "status": "verified"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s84",
+      "type": "claim_language",
+      "section": "R1",
+      "text": "Claim 5 recites “The method of claim 1”",
+      "support": [
+        {
+          "source": "claims",
+          "locator": {
+            "scheme": "pinpoint",
+            "text": "5"
+          },
+          "quote": "The method of claim 1",
+          "verification": {
+            "status": "verified"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s85",
+      "type": "claim_language",
+      "section": "R1",
+      "text": "Claim 6 recites “The method of claim 1”",
+      "support": [
+        {
+          "source": "claims",
+          "locator": {
+            "scheme": "pinpoint",
+            "text": "6"
+          },
+          "quote": "The method of claim 1",
+          "verification": {
+            "status": "verified"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s86",
+      "type": "claim_language",
+      "section": "R1",
+      "text": "Claim 7 recites “The method of claim 1”",
+      "support": [
+        {
+          "source": "claims",
+          "locator": {
+            "scheme": "pinpoint",
+            "text": "7"
+          },
+          "quote": "The method of claim 1",
+          "verification": {
+            "status": "verified"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s87",
+      "type": "claim_language",
+      "section": "R1",
+      "text": "Claim 8 recites “The method of claim 1”",
+      "support": [
+        {
+          "source": "claims",
+          "locator": {
+            "scheme": "pinpoint",
+            "text": "8"
+          },
+          "quote": "The method of claim 1",
+          "verification": {
+            "status": "verified"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s88",
+      "type": "claim_language",
+      "section": "R1",
+      "text": "Claim 9 recites “The method of claim 1”",
+      "support": [
+        {
+          "source": "claims",
+          "locator": {
+            "scheme": "pinpoint",
+            "text": "9"
+          },
+          "quote": "The method of claim 1",
+          "verification": {
+            "status": "verified"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s89",
+      "type": "claim_language",
+      "section": "R1",
+      "text": "Claim 10 recites “The method of claim 1”",
+      "support": [
+        {
+          "source": "claims",
+          "locator": {
+            "scheme": "pinpoint",
+            "text": "10"
+          },
+          "quote": "The method of claim 1",
+          "verification": {
+            "status": "verified"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s90",
+      "type": "claim_language",
+      "section": "R1",
+      "text": "Claim 11 recites “The method of claim 1”",
+      "support": [
+        {
+          "source": "claims",
+          "locator": {
+            "scheme": "pinpoint",
+            "text": "11"
+          },
+          "quote": "The method of claim 1",
+          "verification": {
+            "status": "verified"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s91",
+      "type": "claim_language",
+      "section": "R1",
+      "text": "Claim 12 recites “The method of claim 1”",
+      "support": [
+        {
+          "source": "claims",
+          "locator": {
+            "scheme": "pinpoint",
+            "text": "12"
+          },
+          "quote": "The method of claim 1",
+          "verification": {
+            "status": "verified"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s92",
+      "type": "claim_language",
+      "section": "R1",
+      "text": "Claim 13 recites “The method of claim 1”",
+      "support": [
+        {
+          "source": "claims",
+          "locator": {
+            "scheme": "pinpoint",
+            "text": "13"
+          },
+          "quote": "The method of claim 1",
+          "verification": {
+            "status": "verified"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s93",
+      "type": "claim_language",
+      "section": "R1",
+      "text": "Claim 14 recites “The method of claim 1”",
+      "support": [
+        {
+          "source": "claims",
+          "locator": {
+            "scheme": "pinpoint",
+            "text": "14"
+          },
+          "quote": "The method of claim 1",
+          "verification": {
+            "status": "verified"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s94",
+      "type": "claim_language",
+      "section": "R1",
+      "text": "Claim 15 recites “The method of claim 1”",
+      "support": [
+        {
+          "source": "claims",
+          "locator": {
+            "scheme": "pinpoint",
+            "text": "15"
+          },
+          "quote": "The method of claim 1",
+          "verification": {
+            "status": "verified"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s95",
+      "type": "claim_language",
+      "section": "R1",
+      "text": "Claim 16 recites “The method of claim 1”",
+      "support": [
+        {
+          "source": "claims",
+          "locator": {
+            "scheme": "pinpoint",
+            "text": "16"
+          },
+          "quote": "The method of claim 1",
+          "verification": {
+            "status": "verified"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s96",
+      "type": "claim_language",
+      "section": "R1",
+      "text": "Claim 17 recites “The method of claim 16”",
+      "support": [
+        {
+          "source": "claims",
+          "locator": {
+            "scheme": "pinpoint",
+            "text": "17"
+          },
+          "quote": "The method of claim 16",
+          "verification": {
+            "status": "verified"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s97",
+      "type": "claim_language",
+      "section": "R1",
+      "text": "Claim 18 recites “The method of claim 16”",
+      "support": [
+        {
+          "source": "claims",
+          "locator": {
+            "scheme": "pinpoint",
+            "text": "18"
+          },
+          "quote": "The method of claim 16",
+          "verification": {
+            "status": "verified"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s98",
+      "type": "conclusion",
+      "section": "R1",
+      "text": "Claims 2–18 depend from the claims addressed above, and the §101 rejection of claims 2–18 is answered for at least the same reasons",
+      "resolves": [
+        "R1"
+      ]
+    },
+    {
+      "id": "s99",
+      "type": "examiner_position",
+      "section": "R2",
+      "text": "The Office Action rejects claims 1–20 under 35 U.S.C. § 112(a)",
+      "support": [
+        {
+          "source": "oa",
+          "locator": {
+            "scheme": "page",
+            "page": "11"
+          },
+          "verification": {
+            "status": "unchecked"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s100",
+      "type": "rule",
+      "section": "R2",
+      "text": "To satisfy the written description requirement, a patent specification must describe the claimed invention in sufficient detail that one skilled in the art can reasonably conclude that the inventor had possession of the claimed invention",
+      "support": [
+        {
+          "source": "mpep",
+          "locator": {
+            "scheme": "section",
+            "section": "2163, subsection I"
+          },
+          "verification": {
+            "status": "verified",
+            "note": "checked against MPEP 2163, subsection I by a model, not a person (2026-12-08); text sha256 47c51112cf68"
+          },
+          "quote": "To satisfy the written description requirement, a patent specification must describe the claimed invention in sufficient detail that one skilled in the art can reasonably conclude that the inventor had possession of the claimed invention"
+        }
+      ]
+    },
+    {
+      "id": "s101",
+      "type": "rule",
+      "section": "R2",
+      "text": "A description as filed is presumed to be adequate, unless or until sufficient evidence or reasoning to the contrary has been presented by the examiner to rebut the presumption",
+      "support": [
+        {
+          "source": "mpep",
+          "locator": {
+            "scheme": "section",
+            "section": "2163.04"
+          },
+          "verification": {
+            "status": "verified",
+            "note": "checked against MPEP 2163.04 by a model, not a person (2026-12-08); text sha256 5d7fcd6db011"
+          },
+          "quote": "A description as filed is presumed to be adequate, unless or until sufficient evidence or reasoning to the contrary has been presented by the examiner to rebut the presumption"
+        }
+      ]
+    },
+    {
+      "id": "s102",
+      "type": "examiner_position",
+      "section": "R2",
+      "text": "The Office Action states: “Claims 1, 7, 13, 15-16 and 19-20 use at least one trained encoder to obtain one or more representations of the input data and processing the input data using at least one trained adapter to obtain one or more adapted representations of the input data, but does not specifically disclose what the trained encoder and trained adapter are in order to execute the steps of obtaining input data”",
+      "support": [
+        {
+          "source": "oa",
+          "locator": {
+            "scheme": "page",
+            "page": "12"
+          },
+          "verification": {
+            "status": "unchecked"
+          },
+          "quote": "Claims 1, 7, 13, 15-16 and 19-20 use at least one trained encoder to obtain one or more representations of the input data and processing the input data using at least one trained adapter to obtain one or more adapted representations of the input data, but does not specifically disclose what the trained encoder and trained adapter are in order to execute the steps of obtaining input data."
+        }
+      ]
+    },
+    {
+      "id": "s103",
+      "type": "claim_language",
+      "section": "R2",
+      "text": "Claim 1 recites “encoding the input data using at least one trained encoder to obtain one or more representations of the input data”",
+      "support": [
+        {
+          "source": "claims",
+          "locator": {
+            "scheme": "pinpoint",
+            "text": "1"
+          },
+          "quote": "encoding the input data using at least one trained encoder to obtain one or more representations of the input data",
+          "verification": {
+            "status": "verified"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s104",
+      "type": "claim_language",
+      "section": "R2",
+      "text": "Claim 1 recites “processing the one or more representations of the input data using at least one trained adapter to obtain one or more adapted representations of the input data adapted for subsequent processing using a trained multimodal generative model”",
+      "support": [
+        {
+          "source": "claims",
+          "locator": {
+            "scheme": "pinpoint",
+            "text": "1"
+          },
+          "quote": "processing the one or more representations of the input data using at least one trained adapter to obtain one or more adapted representations of the input data adapted for subsequent processing using a trained multimodal generative model",
+          "verification": {
+            "status": "verified"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s105",
+      "type": "fact",
+      "section": "R2",
+      "text": "Spec. states: “Examples of types of encoders that may be used to encode input data include autoencoders (e.g., VAE, VQ-VAE), masked autoencoder, latent image autoencoder (LIAE), etc.), transformers (e.g., ViT), convolutional neural networks (CNNs), graph neural networks, multilayer perceptrons (MLPs), embedding tables, recurrent neural networks (RNNs)”",
+      "support": [
+        {
+          "source": "app",
+          "locator": {
+            "scheme": "pinpoint",
+            "text": "p. 23, ll. 14-18"
+          },
+          "quote": "Examples of types of encoders that may be used to encode input data include autoencoders (e.g., VAE, VQ-VAE), masked autoencoder, latent image autoencoder (LIAE), etc.), transformers (e.g., ViT), convolutional neural networks (CNNs), graph neural networks, multilayer perceptrons (MLPs), embedding tables, recurrent neural networks (RNNs)",
+          "verification": {
+            "status": "verified",
+            "note": "the fact is the quotation itself, found by code; no judge was asked; quote checked against the passage at p. 23, ll. 14-18"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s106",
+      "type": "fact",
+      "section": "R2",
+      "text": "Spec. states: “The trained adapter may comprise one or more linear projection layers, non-linear activation layers, normalization layers, reshaping operations, and/or attention-based aggregation mechanisms”",
+      "support": [
+        {
+          "source": "app",
+          "locator": {
+            "scheme": "pinpoint",
+            "text": "p. 25, ll. 15-17"
+          },
+          "quote": "The trained adapter may comprise one or more linear projection layers, non-linear activation layers, normalization layers, reshaping operations, and/or attention-based aggregation mechanisms",
+          "verification": {
+            "status": "verified",
+            "note": "the fact is the quotation itself, found by code; no judge was asked; quote checked against the passage at p. 25, ll. 15-17"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s107",
+      "type": "argument",
+      "section": "R2",
+      "text": "Applicant traverses the position the Office Action takes at page 12",
+      "challenges": [
+        "s102"
+      ]
+    },
+    {
+      "id": "s108",
+      "type": "examiner_position",
+      "section": "R2",
+      "text": "The Office Action states: “Applicant's specification only makes broad and general statements of what the trained encoder and trained adapter are”",
+      "support": [
+        {
+          "source": "oa",
+          "locator": {
+            "scheme": "page",
+            "page": "12"
+          },
+          "verification": {
+            "status": "unchecked"
+          },
+          "quote": "Applicant's specification only makes broad and general statements of what the trained encoder and trained adapter are."
+        }
+      ]
+    },
+    {
+      "id": "s109",
+      "type": "fact",
+      "section": "R2",
+      "text": "Spec. states: “as shown in FIG. 4D, a vision transformer (ViT) is used to encode H&E images, while respective vector-quantized variational autoencoders (VQ-VAEs) are used to encode cfRNA and RNA-seq data”",
+      "support": [
+        {
+          "source": "app",
+          "locator": {
+            "scheme": "pinpoint",
+            "text": "p. 23, ll. 6-8"
+          },
+          "quote": "as shown in FIG. 4D, a vision transformer (ViT) is used to encode H&E images, while respective vector-quantized variational autoencoders (VQ-VAEs) are used to encode cfRNA and RNA-seq data",
+          "verification": {
+            "status": "verified",
+            "note": "the fact is the quotation itself, found by code; no judge was asked; quote checked against the passage at p. 23, ll. 6-8"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s110",
+      "type": "fact",
+      "section": "R2",
+      "text": "Spec. states: “an expression projection head is used to process expression embeddings to obtain adapted representations of the expression data, an image projection head is used to process image embeddings to obtain adapted representations of the image data”",
+      "support": [
+        {
+          "source": "app",
+          "locator": {
+            "scheme": "pinpoint",
+            "text": "p. 25, ll. 7-10"
+          },
+          "quote": "an expression projection head is used to process expression embeddings to obtain adapted representations of the expression data, an image projection head is used to process image embeddings to obtain adapted representations of the image data",
+          "verification": {
+            "status": "verified",
+            "note": "the fact is the quotation itself, found by code; no judge was asked; quote checked against the passage at p. 25, ll. 7-10"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s111",
+      "type": "argument",
+      "section": "R2",
+      "text": "Applicant traverses the position the Office Action takes at page 12",
+      "challenges": [
+        "s108"
+      ]
+    },
+    {
+      "id": "s112",
+      "type": "examiner_position",
+      "section": "R2",
+      "text": "The Office Action states: “The applicant is not disclosing whether the trained encoder and trained adapter are physical or not physical and does not describe to one of ordinary skill in the art of what the trained encoder and trained adapter are”",
+      "support": [
+        {
+          "source": "oa",
+          "locator": {
+            "scheme": "page",
+            "page": "12"
+          },
+          "verification": {
+            "status": "unchecked"
+          },
+          "quote": "The applicant is not disclosing whether the trained encoder and trained adapter are physical or not physical and does not describe to one of ordinary skill in the art of what the trained encoder and trained adapter are."
+        }
+      ]
+    },
+    {
+      "id": "s113",
+      "type": "claim_language",
+      "section": "R2",
+      "text": "Claim 1 recites “using at least one processor to perform”",
+      "support": [
+        {
+          "source": "claims",
+          "locator": {
+            "scheme": "pinpoint",
+            "text": "1"
+          },
+          "quote": "using at least one processor to perform",
+          "verification": {
+            "status": "verified"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s114",
+      "type": "fact",
+      "section": "R2",
+      "text": "Spec. states: “A module may include processor-executable instructions that, when executed by at least one computer hardware processor, cause the at least one computer hardware processor to perform one or more functions of the module”",
+      "support": [
+        {
+          "source": "app",
+          "locator": {
+            "scheme": "pinpoint",
+            "text": "p. 48, ll. 22-24"
+          },
+          "quote": "A module may include processor-executable instructions that, when executed by at least one computer hardware processor, cause the at least one computer hardware processor to perform one or more functions of the module",
+          "verification": {
+            "status": "verified",
+            "note": "the fact is the quotation itself, found by code; no judge was asked; quote checked against the passage at p. 48, ll. 22-24"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s115",
+      "type": "argument",
+      "section": "R2",
+      "text": "Applicant traverses the position the Office Action takes at page 12",
+      "challenges": [
+        "s112"
+      ]
+    },
+    {
+      "id": "s116",
+      "type": "examiner_position",
+      "section": "R2",
+      "text": "The Office Action states: “The applicant only broadly defines the trained encoder and trained adapter as a tool included in an intelligent question-answering system”",
+      "support": [
+        {
+          "source": "oa",
+          "locator": {
+            "scheme": "page",
+            "page": "12"
+          },
+          "verification": {
+            "status": "unchecked"
+          },
+          "quote": "The applicant only broadly defines the trained encoder and trained adapter as a tool included in an intelligent question-answering system."
+        }
+      ]
+    },
+    {
+      "id": "s117",
+      "type": "fact",
+      "section": "R2",
+      "text": "Spec. states: “The multimodal foundation model comprises one or more trained encoders, one or more trained adapters, and one or more trained generative models”",
+      "support": [
+        {
+          "source": "app",
+          "locator": {
+            "scheme": "pinpoint",
+            "text": "p. 14, ll. 26-28"
+          },
+          "quote": "The multimodal foundation model comprises one or more trained encoders, one or more trained adapters, and one or more trained generative models",
+          "verification": {
+            "status": "verified",
+            "note": "the fact is the quotation itself, found by code; no judge was asked; quote checked against the passage at p. 14, ll. 26-28"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s118",
+      "type": "absence",
+      "section": "R2",
+      "text": "Spec. does not disclose an intelligent question-answering system",
+      "support": [
+        {
+          "source": "app",
+          "whole_source": true,
+          "search": {
+            "method": "Full-text reading of the specification and review of all figures",
+            "terms": [
+              "question-answering",
+              "question answering"
+            ]
+          },
+          "verification": {
+            "status": "verified"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s119",
+      "type": "argument",
+      "section": "R2",
+      "text": "Applicant traverses the position the Office Action takes at page 12",
+      "challenges": [
+        "s116"
+      ]
+    },
+    {
+      "id": "s120",
+      "type": "conclusion",
+      "section": "R2",
+      "text": "The position the Office Action takes as to claims 2–6 and 8–18 (page 12) rests on the positions answered above and falls with them"
+    },
+    {
+      "id": "s121",
+      "type": "conclusion",
+      "section": "R2",
+      "text": "The §112(a) rejection of claims 1 and 19–20 is therefore answered"
+    },
+    {
+      "id": "s122",
+      "type": "conclusion",
+      "section": "R2",
+      "text": "Claims 2–18 depend from the claims addressed above, and the §112(a) rejection of claims 2–18 is answered for at least the same reasons",
+      "resolves": [
+        "R2"
+      ]
+    },
+    {
+      "id": "s123",
+      "type": "examiner_position",
+      "section": "R3",
+      "text": "The Office Action rejects claims 1–20 under 35 U.S.C. § 112(b)",
+      "support": [
+        {
+          "source": "oa",
+          "locator": {
+            "scheme": "pinpoint",
+            "text": "2-13"
+          },
+          "verification": {
+            "status": "unchecked"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s124",
+      "type": "rule",
+      "section": "R3",
+      "text": "[A] claim is indefinite when the boundaries of the protected subject matter are not clearly delineated and the scope is unclear",
+      "support": [
+        {
+          "source": "mpep",
+          "locator": {
+            "scheme": "section",
+            "section": "2173.02, subsection I"
+          },
+          "verification": {
+            "status": "verified",
+            "note": "checked against MPEP 2173.02, subsection I by a model, not a person (2026-12-08); text sha256 539de1922015"
+          },
+          "quote": "[A] claim is indefinite when the boundaries of the protected subject matter are not clearly delineated and the scope is unclear"
+        }
+      ]
+    },
+    {
+      "id": "s125",
+      "type": "examiner_position",
+      "section": "R3",
+      "text": "The Office Action, at pages 13-11, takes the position that the examiner finds it unclear from the specification what \"at least one trained encoder\" refers to; the term is said to invoke 112 sixth paragraph (the action lists all five terms together for claims 1, 7, 13, 15-16 and 19-20; the claims here are those whose text contains this term)",
+      "support": [
+        {
+          "source": "oa",
+          "locator": {
+            "scheme": "pinpoint",
+            "text": "13-11"
+          },
+          "verification": {
+            "status": "unchecked"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s126",
+      "type": "claim_language",
+      "section": "R3",
+      "text": "Claim 1 recites “encoding the input data using at least one trained encoder to obtain one or more representations of the input data”",
+      "support": [
+        {
+          "source": "claims",
+          "locator": {
+            "scheme": "pinpoint",
+            "text": "1"
+          },
+          "quote": "encoding the input data using at least one trained encoder to obtain one or more representations of the input data",
+          "verification": {
+            "status": "verified"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s127",
+      "type": "fact",
+      "section": "R3",
+      "text": "Spec. states: “Examples of types of encoders that may be used to encode input data include autoencoders (e.g., VAE, VQ-VAE), masked autoencoder, latent image autoencoder (LIAE), etc.), transformers (e.g., ViT), convolutional neural networks (CNNs), graph neural networks, multilayer perceptrons (MLPs), embedding tables, recurrent neural networks (RNNs)”",
+      "support": [
+        {
+          "source": "app",
+          "locator": {
+            "scheme": "pinpoint",
+            "text": "p. 23, ll. 14-18"
+          },
+          "quote": "Examples of types of encoders that may be used to encode input data include autoencoders (e.g., VAE, VQ-VAE), masked autoencoder, latent image autoencoder (LIAE), etc.), transformers (e.g., ViT), convolutional neural networks (CNNs), graph neural networks, multilayer perceptrons (MLPs), embedding tables, recurrent neural networks (RNNs)",
+          "verification": {
+            "status": "verified",
+            "note": "the fact is the quotation itself, found by code; no judge was asked; quote checked against the passage at p. 23, ll. 14-18"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s128",
+      "type": "argument",
+      "section": "R3",
+      "text": "Applicant traverses the position the Office Action takes at pages 13-11",
+      "challenges": [
+        "s125"
+      ]
+    },
+    {
+      "id": "s129",
+      "type": "examiner_position",
+      "section": "R3",
+      "text": "The Office Action, at pages 13-11, takes the position that the examiner finds it unclear from the specification what \"at least one trained adapter\" refers to; the term is said to invoke 112 sixth paragraph (the action lists all five terms together for claims 1, 7, 13, 15-16 and 19-20; the claims here are those whose text contains this term)",
+      "support": [
+        {
+          "source": "oa",
+          "locator": {
+            "scheme": "pinpoint",
+            "text": "13-11"
+          },
+          "verification": {
+            "status": "unchecked"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s130",
+      "type": "claim_language",
+      "section": "R3",
+      "text": "Claim 1 recites “processing the one or more representations of the input data using at least one trained adapter to obtain one or more adapted representations of the input data adapted for subsequent processing using a trained multimodal generative model”",
+      "support": [
+        {
+          "source": "claims",
+          "locator": {
+            "scheme": "pinpoint",
+            "text": "1"
+          },
+          "quote": "processing the one or more representations of the input data using at least one trained adapter to obtain one or more adapted representations of the input data adapted for subsequent processing using a trained multimodal generative model",
+          "verification": {
+            "status": "verified"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s131",
+      "type": "fact",
+      "section": "R3",
+      "text": "Spec. states: “The trained adapter may comprise one or more linear projection layers, non-linear activation layers, normalization layers, reshaping operations, and/or attention-based aggregation mechanisms”",
+      "support": [
+        {
+          "source": "app",
+          "locator": {
+            "scheme": "pinpoint",
+            "text": "p. 25, ll. 15-17"
+          },
+          "quote": "The trained adapter may comprise one or more linear projection layers, non-linear activation layers, normalization layers, reshaping operations, and/or attention-based aggregation mechanisms",
+          "verification": {
+            "status": "verified",
+            "note": "the fact is the quotation itself, found by code; no judge was asked; quote checked against the passage at p. 25, ll. 15-17"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s132",
+      "type": "argument",
+      "section": "R3",
+      "text": "Applicant traverses the position the Office Action takes at pages 13-11",
+      "challenges": [
+        "s129"
+      ]
+    },
+    {
+      "id": "s133",
+      "type": "examiner_position",
+      "section": "R3",
+      "text": "The Office Action, at pages 13-11, takes the position that the examiner finds it unclear from the specification what \"a respective modality-specific encoder\" refers to; the term is said to invoke 112 sixth paragraph (the action lists all five terms together for claims 1, 7, 13, 15-16 and 19-20; the claims here are those whose text contains this term)",
+      "support": [
+        {
+          "source": "oa",
+          "locator": {
+            "scheme": "pinpoint",
+            "text": "13-11"
+          },
+          "verification": {
+            "status": "unchecked"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s134",
+      "type": "claim_language",
+      "section": "R3",
+      "text": "Claim 7 recites “the at least one encoder comprises a respective modality-specific encoder for each of the one or more modalities”",
+      "support": [
+        {
+          "source": "claims",
+          "locator": {
+            "scheme": "pinpoint",
+            "text": "7"
+          },
+          "quote": "the at least one encoder comprises a respective modality-specific encoder for each of the one or more modalities",
+          "verification": {
+            "status": "verified"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s135",
+      "type": "fact",
+      "section": "R3",
+      "text": "Spec. states: “as shown in FIG. 4D, a vision transformer (ViT) is used to encode H&E images, while respective vector-quantized variational autoencoders (VQ-VAEs) are used to encode cfRNA and RNA-seq data”",
+      "support": [
+        {
+          "source": "app",
+          "locator": {
+            "scheme": "pinpoint",
+            "text": "p. 23, ll. 6-8"
+          },
+          "quote": "as shown in FIG. 4D, a vision transformer (ViT) is used to encode H&E images, while respective vector-quantized variational autoencoders (VQ-VAEs) are used to encode cfRNA and RNA-seq data",
+          "verification": {
+            "status": "verified",
+            "note": "the fact is the quotation itself, found by code; no judge was asked; quote checked against the passage at p. 23, ll. 6-8"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s136",
+      "type": "argument",
+      "section": "R3",
+      "text": "Applicant traverses the position the Office Action takes at pages 13-11",
+      "challenges": [
+        "s133"
+      ]
+    },
+    {
+      "id": "s137",
+      "type": "examiner_position",
+      "section": "R3",
+      "text": "The Office Action, at pages 13-11, takes the position that the examiner finds it unclear from the specification what \"a respective trained encoder\" refers to; the term is said to invoke 112 sixth paragraph (the action lists all five terms together for claims 1, 7, 13, 15-16 and 19-20; the claims here are those whose text contains this term)",
+      "support": [
+        {
+          "source": "oa",
+          "locator": {
+            "scheme": "pinpoint",
+            "text": "13-11"
+          },
+          "verification": {
+            "status": "unchecked"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s138",
+      "type": "claim_language",
+      "section": "R3",
+      "text": "Claim 13 recites “each of the one or more modalities has a respective trained encoder and a respective trained adapter”",
+      "support": [
+        {
+          "source": "claims",
+          "locator": {
+            "scheme": "pinpoint",
+            "text": "13"
+          },
+          "quote": "each of the one or more modalities has a respective trained encoder and a respective trained adapter",
+          "verification": {
+            "status": "verified"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s139",
+      "type": "argument",
+      "section": "R3",
+      "text": "Applicant traverses the position the Office Action takes at pages 13-11",
+      "challenges": [
+        "s137"
+      ]
+    },
+    {
+      "id": "s140",
+      "type": "examiner_position",
+      "section": "R3",
+      "text": "The Office Action, at pages 13-11, takes the position that the examiner finds it unclear from the specification what \"a respective trained adapter\" refers to; the term is said to invoke 112 sixth paragraph (the action lists all five terms together for claims 1, 7, 13, 15-16 and 19-20; the claims here are those whose text contains this term)",
+      "support": [
+        {
+          "source": "oa",
+          "locator": {
+            "scheme": "pinpoint",
+            "text": "13-11"
+          },
+          "verification": {
+            "status": "unchecked"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s141",
+      "type": "fact",
+      "section": "R3",
+      "text": "Spec. states: “an expression projection head is used to process expression embeddings to obtain adapted representations of the expression data, an image projection head is used to process image embeddings to obtain adapted representations of the image data”",
+      "support": [
+        {
+          "source": "app",
+          "locator": {
+            "scheme": "pinpoint",
+            "text": "p. 25, ll. 7-10"
+          },
+          "quote": "an expression projection head is used to process expression embeddings to obtain adapted representations of the expression data, an image projection head is used to process image embeddings to obtain adapted representations of the image data",
+          "verification": {
+            "status": "verified",
+            "note": "the fact is the quotation itself, found by code; no judge was asked; quote checked against the passage at p. 25, ll. 7-10"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s142",
+      "type": "argument",
+      "section": "R3",
+      "text": "Applicant traverses the position the Office Action takes at pages 13-11",
+      "challenges": [
+        "s140"
+      ]
+    },
+    {
+      "id": "s143",
+      "type": "examiner_position",
+      "section": "R3",
+      "text": "The Office Action states: “Are the trained encoders and trained adapters disclosed as programmed software on a microcontroller, an algorithm, a hardware server or a storage medium?”",
+      "support": [
+        {
+          "source": "oa",
+          "locator": {
+            "scheme": "page",
+            "page": "13"
+          },
+          "verification": {
+            "status": "unchecked"
+          },
+          "quote": "Are the trained encoders and trained adapters disclosed as programmed software on a microcontroller, an algorithm, a hardware server or a storage medium?"
+        }
+      ]
+    },
+    {
+      "id": "s144",
+      "type": "claim_language",
+      "section": "R3",
+      "text": "Claim 1 recites “using at least one processor to perform”",
+      "support": [
+        {
+          "source": "claims",
+          "locator": {
+            "scheme": "pinpoint",
+            "text": "1"
+          },
+          "quote": "using at least one processor to perform",
+          "verification": {
+            "status": "verified"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s145",
+      "type": "fact",
+      "section": "R3",
+      "text": "Spec. states: “A module may include processor-executable instructions that, when executed by at least one computer hardware processor, cause the at least one computer hardware processor to perform one or more functions of the module”",
+      "support": [
+        {
+          "source": "app",
+          "locator": {
+            "scheme": "pinpoint",
+            "text": "p. 48, ll. 22-24"
+          },
+          "quote": "A module may include processor-executable instructions that, when executed by at least one computer hardware processor, cause the at least one computer hardware processor to perform one or more functions of the module",
+          "verification": {
+            "status": "verified",
+            "note": "the fact is the quotation itself, found by code; no judge was asked; quote checked against the passage at p. 48, ll. 22-24"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s146",
+      "type": "argument",
+      "section": "R3",
+      "text": "Applicant traverses the position the Office Action takes at page 13",
+      "challenges": [
+        "s143"
+      ]
+    },
+    {
+      "id": "s147",
+      "type": "conclusion",
+      "section": "R3",
+      "text": "The position the Office Action takes as to claims 2–6 and 8–18 (page 12) rests on the positions answered above and falls with them"
+    },
+    {
+      "id": "s148",
+      "type": "conclusion",
+      "section": "R3",
+      "text": "The §112(b) rejection of claims 1 and 19–20 is therefore answered"
+    },
+    {
+      "id": "s149",
+      "type": "conclusion",
+      "section": "R3",
+      "text": "Claims 2–18 depend from the claims addressed above, and the §112(b) rejection of claims 2–18 is answered for at least the same reasons",
+      "resolves": [
+        "R3"
+      ]
+    },
+    {
+      "id": "s150",
+      "type": "examiner_position",
+      "section": "R4",
+      "text": "The Office Action rejects claims 1–13, 15–16 and 19–20 under 35 U.S.C. § 102(a)(1) as anticipated by Vladimirova",
+      "support": [
+        {
+          "source": "oa",
+          "locator": {
+            "scheme": "page",
+            "page": "14"
+          },
+          "verification": {
+            "status": "unchecked"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s151",
+      "type": "examiner_position",
+      "section": "R4",
+      "text": "The Office Action asserts that Vladimirova's Data reduction and aggregation module 506 corresponds to the claimed “the one or more modalities excluding the target modality”",
+      "support": [
+        {
+          "source": "oa",
+          "locator": {
+            "scheme": "page",
+            "page": "14"
+          },
+          "verification": {
+            "status": "unchecked"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s152",
+      "type": "rule",
+      "section": "R4",
+      "text": "A claim is anticipated only if each and every element as set forth in the claim is found, either expressly or inherently described, in a single prior art reference",
+      "support": [
+        {
+          "source": "verdegaal",
+          "locator": {
+            "scheme": "page",
+            "page": "631"
+          },
+          "verification": {
+            "status": "verified",
+            "note": "checked against Verdegaal Bros. v. Union Oil Co. of Cal., 814 F.2d 628, 631 (Fed. Cir. 1987); MPEP 2131 by a model, not a person (2026-12-08); text sha256 085fa0964377"
+          },
+          "quote": "A claim is anticipated only if each and every element as set forth in the claim is found, either expressly or inherently described, in a single prior art reference"
+        },
+        {
+          "source": "mpep",
+          "locator": {
+            "scheme": "section",
+            "section": "2131"
+          },
+          "verification": {
+            "status": "verified",
+            "note": "checked against Verdegaal Bros. v. Union Oil Co. of Cal., 814 F.2d 628, 631 (Fed. Cir. 1987); MPEP 2131 by a model, not a person (2026-12-08); text sha256 085fa0964377"
+          },
+          "quote": "A claim is anticipated only if each and every element as set forth in the claim is found, either expressly or inherently described, in a single prior art reference"
+        }
+      ]
+    },
+    {
+      "id": "s153",
+      "type": "claim_language",
+      "section": "R4",
+      "text": "Claim 1 recites “the one or more modalities excluding the target modality”",
+      "support": [
+        {
+          "source": "claims",
+          "locator": {
+            "scheme": "pinpoint",
+            "text": "1"
+          },
+          "quote": "the one or more modalities excluding the target modality",
+          "verification": {
+            "status": "verified"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s154",
+      "type": "fact",
+      "section": "R4",
+      "text": "Vladimirova states: “data reduction and aggregation module 506 may perform dimension reduction processing on the input feature vectors”",
+      "support": [
+        {
+          "source": "vladimirova",
+          "locator": {
+            "scheme": "paragraph",
+            "para": "[0073]"
+          },
+          "quote": "data reduction and aggregation module 506 may perform dimension reduction processing on the input feature vectors",
+          "verification": {
+            "status": "verified",
+            "note": "the fact is the quotation itself, found by code; no judge was asked; quote checked against the passage at [0073]"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s155",
+      "type": "fact",
+      "section": "R4",
+      "text": "Vladimirova's module 506 selects molecular and image feature vectors that have common owners",
+      "support": [
+        {
+          "source": "vladimirova",
+          "locator": {
+            "scheme": "paragraph",
+            "para": "[0074]"
+          },
+          "quote": "determine a subset of molecular feature vectors 524 and a subset of image feature vectors 520 that have common owners",
+          "verification": {
+            "status": "verified",
+            "note": "quote found at the pinpoint; quote checked against the passage at [0074]"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s156",
+      "type": "argument",
+      "section": "R4",
+      "text": "The Office Action does not establish the §102(a)(1) rejection as to “the one or more modalities excluding the target modality” in claim 1",
+      "challenges": [
+        "s151"
+      ]
+    },
+    {
+      "id": "s157",
+      "type": "examiner_position",
+      "section": "R4",
+      "text": "The Office Action asserts that Vladimirova's file format conversion and reduction corresponds to the claimed “processing the one or more representations of the input data using at least one trained adapter to obtain one or more adapted representations of the input data adapted for subsequent processing using a trained multimodal generative model”",
+      "support": [
+        {
+          "source": "oa",
+          "locator": {
+            "scheme": "page",
+            "page": "14"
+          },
+          "verification": {
+            "status": "unchecked"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s158",
+      "type": "claim_language",
+      "section": "R4",
+      "text": "Claim 1 recites “processing the one or more representations of the input data using at least one trained adapter to obtain one or more adapted representations of the input data adapted for subsequent processing using a trained multimodal generative model”",
+      "support": [
+        {
+          "source": "claims",
+          "locator": {
+            "scheme": "pinpoint",
+            "text": "1"
+          },
+          "quote": "processing the one or more representations of the input data using at least one trained adapter to obtain one or more adapted representations of the input data adapted for subsequent processing using a trained multimodal generative model",
+          "verification": {
+            "status": "verified"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s159",
+      "type": "fact",
+      "section": "R4",
+      "text": "Vladimirova FIG. 4C shows numeral 450; Vladimirova states: “Machine learning model 450 of FIG. 4C can be used to perform automated feature extraction from the biopsy images data”",
+      "support": [
+        {
+          "source": "vladimirova",
+          "locator": {
+            "scheme": "pinpoint",
+            "text": "Fig. 4C"
+          },
+          "verification": {
+            "status": "verified",
+            "note": "numeral(s) 450 looked up in the sheet inventory (both reads)"
+          }
+        },
+        {
+          "source": "vladimirova",
+          "locator": {
+            "scheme": "paragraph",
+            "para": "[0071]"
+          },
+          "quote": "Machine learning model 450 of FIG. 4C can be used to perform automated feature extraction from the biopsy images data",
+          "verification": {
+            "status": "verified"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s160",
+      "type": "fact",
+      "section": "R4",
+      "text": "Vladimirova FIG. 4C shows numeral 450; Vladimirova states: “FIG. 4C illustrates an example of a machine learning model 450 that can compute feature vectors from a biopsy image”",
+      "support": [
+        {
+          "source": "vladimirova",
+          "locator": {
+            "scheme": "pinpoint",
+            "text": "Fig. 4C"
+          },
+          "verification": {
+            "status": "verified",
+            "note": "numeral(s) 450 looked up in the sheet inventory (both reads)"
+          }
+        },
+        {
+          "source": "vladimirova",
+          "locator": {
+            "scheme": "paragraph",
+            "para": "[0044]"
+          },
+          "quote": "FIG. 4C illustrates an example of a machine learning model 450 that can compute feature vectors from a biopsy image",
+          "verification": {
+            "status": "verified"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s161",
+      "type": "argument",
+      "section": "R4",
+      "text": "The Office Action does not establish the §102(a)(1) rejection as to “processing the one or more representations of the input data using at least one trained adapter to obtain one or more adapted representations of the input data adapted for subsequent processing using a trained multimodal generative model” in claim 1",
+      "challenges": [
+        "s157"
+      ]
+    },
+    {
+      "id": "s162",
+      "type": "examiner_position",
+      "section": "R4",
+      "text": "The Office Action asserts that Vladimirova's generating a clinical prediction 608 using a machine learning model corresponds to the claimed “generating the data of the target modality by processing, using the trained multimodal generative model, the one or more adapted representations of the input data”",
+      "support": [
+        {
+          "source": "oa",
+          "locator": {
+            "scheme": "page",
+            "page": "15"
+          },
+          "verification": {
+            "status": "unchecked"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s163",
+      "type": "claim_language",
+      "section": "R4",
+      "text": "Claim 1 recites “generating the data of the target modality by processing, using the trained multimodal generative model, the one or more adapted representations of the input data”",
+      "support": [
+        {
+          "source": "claims",
+          "locator": {
+            "scheme": "pinpoint",
+            "text": "1"
+          },
+          "quote": "generating the data of the target modality by processing, using the trained multimodal generative model, the one or more adapted representations of the input data",
+          "verification": {
+            "status": "verified"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s164",
+      "type": "fact",
+      "section": "R4",
+      "text": "Vladimirova's machine learning model computes a score of the likelihood that a patient is resistant or sensitive to a drug treatment",
+      "support": [
+        {
+          "source": "vladimirova",
+          "locator": {
+            "scheme": "paragraph",
+            "para": "[0039]"
+          },
+          "quote": "a score that indicates a likelihood of a patient being resistant or sensitive to a drug treatment",
+          "verification": {
+            "status": "verified",
+            "note": "quote found at the pinpoint; quote checked against the passage at [0039]"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s165",
+      "type": "fact",
+      "section": "R4",
+      "text": "Vladimirova states: “prediction engine 330 may generate an output of the clinical prediction”",
+      "support": [
+        {
+          "source": "vladimirova",
+          "locator": {
+            "scheme": "paragraph",
+            "para": "[0083]"
+          },
+          "quote": "prediction engine 330 may generate an output of the clinical prediction",
+          "verification": {
+            "status": "verified",
+            "note": "the fact is the quotation itself, found by code; no judge was asked; quote checked against the passage at [0083]"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s166",
+      "type": "argument",
+      "section": "R4",
+      "text": "The Office Action does not establish the §102(a)(1) rejection as to “generating the data of the target modality by processing, using the trained multimodal generative model, the one or more adapted representations of the input data” in claim 1",
+      "challenges": [
+        "s162"
+      ]
+    },
+    {
+      "id": "s167",
+      "type": "examiner_position",
+      "section": "R4",
+      "text": "The Office Action asserts that Vladimirova's generating a clinical prediction 608 using a machine learning model corresponds to the claimed “generating the data of the target modality by processing, using the trained multimodal generative model, the one or more adapted representations of the input data”",
+      "support": [
+        {
+          "source": "oa",
+          "locator": {
+            "scheme": "page",
+            "page": "15"
+          },
+          "verification": {
+            "status": "unchecked"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s168",
+      "type": "claim_language",
+      "section": "R4",
+      "text": "Claim 19 recites “generating the data of the target modality by processing, using the trained multimodal generative model, the one or more adapted representations of the input data”",
+      "support": [
+        {
+          "source": "claims",
+          "locator": {
+            "scheme": "pinpoint",
+            "text": "19"
+          },
+          "quote": "generating the data of the target modality by processing, using the trained multimodal generative model, the one or more adapted representations of the input data",
+          "verification": {
+            "status": "verified"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s169",
+      "type": "argument",
+      "section": "R4",
+      "text": "The Office Action does not establish the §102(a)(1) rejection as to “generating the data of the target modality by processing, using the trained multimodal generative model, the one or more adapted representations of the input data” in claim 19",
+      "challenges": [
+        "s167"
+      ]
+    },
+    {
+      "id": "s170",
+      "type": "examiner_position",
+      "section": "R4",
+      "text": "The Office Action asserts that Vladimirova's generating a clinical prediction 608 using a machine learning model corresponds to the claimed “generating the data of the target modality by processing, using the trained multimodal generative model, the one or more adapted representations of the input data”",
+      "support": [
+        {
+          "source": "oa",
+          "locator": {
+            "scheme": "page",
+            "page": "15"
+          },
+          "verification": {
+            "status": "unchecked"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s171",
+      "type": "claim_language",
+      "section": "R4",
+      "text": "Claim 20 recites “generating the data of the target modality by processing, using the trained multimodal generative model, the one or more adapted representations of the input data”",
+      "support": [
+        {
+          "source": "claims",
+          "locator": {
+            "scheme": "pinpoint",
+            "text": "20"
+          },
+          "quote": "generating the data of the target modality by processing, using the trained multimodal generative model, the one or more adapted representations of the input data",
+          "verification": {
+            "status": "verified"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s172",
+      "type": "argument",
+      "section": "R4",
+      "text": "The Office Action does not establish the §102(a)(1) rejection as to “generating the data of the target modality by processing, using the trained multimodal generative model, the one or more adapted representations of the input data” in claim 20",
+      "challenges": [
+        "s170"
+      ]
+    },
+    {
+      "id": "s173",
+      "type": "conclusion",
+      "section": "R4",
+      "text": "Vladimirova therefore does not anticipate claims 1 and 19–20"
+    },
+    {
+      "id": "s174",
+      "type": "conclusion",
+      "section": "R4",
+      "text": "Claims 2–13 and 15–16 depend from the claims addressed above and are patentable over Vladimirova for at least the same reasons",
+      "resolves": [
+        "R4"
+      ]
+    },
+    {
+      "id": "s175",
+      "type": "examiner_position",
+      "section": "R5",
+      "text": "The Office Action rejects claim 14 under 35 U.S.C. § 103 as unpatentable over Vladimirova in view of Denton",
+      "support": [
+        {
+          "source": "oa",
+          "locator": {
+            "scheme": "page",
+            "page": "22"
+          },
+          "verification": {
+            "status": "unchecked"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s176",
+      "type": "examiner_position",
+      "section": "R5",
+      "text": "The Office Action asserts that Denton's filtering out batch-specific noise corresponds to the claimed “wherein the trained multimodal generative model is a trained denoising model”",
+      "support": [
+        {
+          "source": "oa",
+          "locator": {
+            "scheme": "page",
+            "page": "22"
+          },
+          "verification": {
+            "status": "unchecked"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s177",
+      "type": "rule",
+      "section": "R5",
+      "text": "All words in a claim must be considered in judging the patentability of that claim against the prior art",
+      "support": [
+        {
+          "source": "wilson",
+          "locator": {
+            "scheme": "page",
+            "page": "1385"
+          },
+          "verification": {
+            "status": "verified",
+            "note": "checked against In re Wilson, 424 F.2d 1382, 1385 (CCPA 1970); MPEP 2143.03 by a model, not a person (2026-12-08); text sha256 e37d36fd9368"
+          },
+          "quote": "All words in a claim must be considered in judging the patentability of that claim against the prior art"
+        },
+        {
+          "source": "mpep",
+          "locator": {
+            "scheme": "section",
+            "section": "2143.03"
+          },
+          "verification": {
+            "status": "verified",
+            "note": "checked against In re Wilson, 424 F.2d 1382, 1385 (CCPA 1970); MPEP 2143.03 by a model, not a person (2026-12-08); text sha256 e37d36fd9368"
+          },
+          "quote": "All words in a claim must be considered in judging the patentability of that claim against the prior art"
+        }
+      ]
+    },
+    {
+      "id": "s178",
+      "type": "rule",
+      "section": "R5",
+      "text": "Office personnel must explain why the difference(s) between the prior art and the claimed invention would have been obvious to one of ordinary skill in the art",
+      "support": [
+        {
+          "source": "mpep",
+          "locator": {
+            "scheme": "section",
+            "section": "2141, subsection III"
+          },
+          "verification": {
+            "status": "verified",
+            "note": "checked against MPEP 2141, subsection III by a model, not a person (2026-12-08); text sha256 ae561f8cd2b6"
+          },
+          "quote": "Office personnel must explain why the difference(s) between the prior art and the claimed invention would have been obvious to one of ordinary skill in the art"
+        }
+      ]
+    },
+    {
+      "id": "s179",
+      "type": "claim_language",
+      "section": "R5",
+      "text": "Claim 14 recites “wherein the trained multimodal generative model is a trained denoising model”",
+      "support": [
+        {
+          "source": "claims",
+          "locator": {
+            "scheme": "pinpoint",
+            "text": "14"
+          },
+          "quote": "wherein the trained multimodal generative model is a trained denoising model",
+          "verification": {
+            "status": "verified"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s180",
+      "type": "fact",
+      "section": "R5",
+      "text": "Denton states: “before feeding them into the adapter ƒ S (e.g., the mapping model 730 ). Since the adapter ƒ S has been trained on these augmented representations, it effectively integrates the distilled knowledge from the teacher modality (e.g., phenomics) while filtering out batch-specific noise”",
+      "support": [
+        {
+          "source": "denton",
+          "locator": {
+            "scheme": "paragraph",
+            "para": "[0090]"
+          },
+          "quote": "before feeding them into the adapter ƒ S (e.g., the mapping model 730 ). Since the adapter ƒ S has been trained on these augmented representations, it effectively integrates the distilled knowledge from the teacher modality (e.g., phenomics) while filtering out batch-specific noise",
+          "verification": {
+            "status": "verified",
+            "note": "the fact is the quotation itself, found by code; no judge was asked; quote checked against the passage at [0090]"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s181",
+      "type": "examiner_position",
+      "section": "R5",
+      "text": "The Office Action states: “Vladimirova does not explicitly teach a trained denoising model”",
+      "support": [
+        {
+          "source": "oa",
+          "locator": {
+            "scheme": "page",
+            "page": "22"
+          },
+          "verification": {
+            "status": "unchecked"
+          },
+          "quote": "Vladimirova does not explicitly teach a trained denoising model"
+        }
+      ]
+    },
+    {
+      "id": "s182",
+      "type": "argument",
+      "section": "R5",
+      "text": "The Office Action does not establish the §103 rejection as to “wherein the trained multimodal generative model is a trained denoising model” in claim 14",
+      "challenges": [
+        "s176"
+      ]
+    },
+    {
+      "id": "s183",
+      "type": "rule",
+      "section": "R5",
+      "text": "[R]ejections on obviousness grounds cannot be sustained by mere conclusory statements; instead, there must be some articulated reasoning with some rational underpinning to support the legal conclusion of obviousness",
+      "support": [
+        {
+          "source": "ksr",
+          "locator": {
+            "scheme": "page",
+            "page": "418"
+          },
+          "verification": {
+            "status": "verified",
+            "note": "checked against KSR Int'l Co. v. Teleflex Inc., 550 U.S. 398, 418 (2007) (quoting In re Kahn, 441 F.3d 977, 988 (Fed. Cir. 2006)) by a model, not a person (2026-12-08); text sha256 722ad3243f39"
+          },
+          "quote": "[R]ejections on obviousness grounds cannot be sustained by mere conclusory statements; instead, there must be some articulated reasoning with some rational underpinning to support the legal conclusion of obviousness"
+        }
+      ]
+    },
+    {
+      "id": "s184",
+      "type": "examiner_position",
+      "section": "R5",
+      "text": "The Office Action asserts that it would have been obvious to one of ordinary skill in the art of unimodal biological embeddings to modify the method, system and software of Vladimirova to include a trained denoising model, as taught by Vladimirova (sic), for accuracy, efficiency, and operational flexibility in implementing machine learning technologies (Vladimirova P0001)",
+      "support": [
+        {
+          "source": "oa",
+          "locator": {
+            "scheme": "page",
+            "page": "22"
+          },
+          "verification": {
+            "status": "unchecked"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s185",
+      "type": "fact",
+      "section": "R5",
+      "text": "Vladimirova states: “The present application claims benefit of priority to U.S. Provisional Patent Application No. 62/739,189”",
+      "support": [
+        {
+          "source": "vladimirova",
+          "locator": {
+            "scheme": "paragraph",
+            "para": "[0001]"
+          },
+          "quote": "The present application claims benefit of priority to U.S. Provisional Patent Application No. 62/739,189",
+          "verification": {
+            "status": "verified",
+            "note": "the fact is the quotation itself, found by code; no judge was asked; quote checked against the passage at [0001]"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s186",
+      "type": "argument",
+      "section": "R5",
+      "text": "The stated reason does not support the §103 rejection",
+      "challenges": [
+        "s184"
+      ]
+    },
+    {
+      "id": "s187",
+      "type": "conclusion",
+      "section": "R5",
+      "text": "Claim 14 therefore would not have been obvious over Vladimirova in view of Denton",
+      "resolves": [
+        "R5"
+      ]
+    },
+    {
+      "id": "s188",
+      "type": "examiner_position",
+      "section": "R6",
+      "text": "The Office Action rejects claims 17–18 under 35 U.S.C. § 103 as unpatentable over Vladimirova in view of Shinde",
+      "support": [
+        {
+          "source": "oa",
+          "locator": {
+            "scheme": "page",
+            "page": "22"
+          },
+          "verification": {
+            "status": "unchecked"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s189",
+      "type": "examiner_position",
+      "section": "R6",
+      "text": "The Office Action asserts that Shinde's vision transformer corresponds to the claimed “wherein the at least one trained adapter comprises a gated attention network”",
+      "support": [
+        {
+          "source": "oa",
+          "locator": {
+            "scheme": "pinpoint",
+            "text": "22-5"
+          },
+          "verification": {
+            "status": "unchecked"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s190",
+      "type": "rule",
+      "section": "R6",
+      "text": "All words in a claim must be considered in judging the patentability of that claim against the prior art",
+      "support": [
+        {
+          "source": "wilson",
+          "locator": {
+            "scheme": "page",
+            "page": "1385"
+          },
+          "verification": {
+            "status": "verified",
+            "note": "checked against In re Wilson, 424 F.2d 1382, 1385 (CCPA 1970); MPEP 2143.03 by a model, not a person (2026-12-08); text sha256 e37d36fd9368"
+          },
+          "quote": "All words in a claim must be considered in judging the patentability of that claim against the prior art"
+        },
+        {
+          "source": "mpep",
+          "locator": {
+            "scheme": "section",
+            "section": "2143.03"
+          },
+          "verification": {
+            "status": "verified",
+            "note": "checked against In re Wilson, 424 F.2d 1382, 1385 (CCPA 1970); MPEP 2143.03 by a model, not a person (2026-12-08); text sha256 e37d36fd9368"
+          },
+          "quote": "All words in a claim must be considered in judging the patentability of that claim against the prior art"
+        }
+      ]
+    },
+    {
+      "id": "s191",
+      "type": "rule",
+      "section": "R6",
+      "text": "Office personnel must explain why the difference(s) between the prior art and the claimed invention would have been obvious to one of ordinary skill in the art",
+      "support": [
+        {
+          "source": "mpep",
+          "locator": {
+            "scheme": "section",
+            "section": "2141, subsection III"
+          },
+          "verification": {
+            "status": "verified",
+            "note": "checked against MPEP 2141, subsection III by a model, not a person (2026-12-08); text sha256 ae561f8cd2b6"
+          },
+          "quote": "Office personnel must explain why the difference(s) between the prior art and the claimed invention would have been obvious to one of ordinary skill in the art"
+        }
+      ]
+    },
+    {
+      "id": "s192",
+      "type": "claim_language",
+      "section": "R6",
+      "text": "Claim 17 recites “wherein the at least one trained adapter comprises a gated attention network”",
+      "support": [
+        {
+          "source": "claims",
+          "locator": {
+            "scheme": "pinpoint",
+            "text": "17"
+          },
+          "quote": "wherein the at least one trained adapter comprises a gated attention network",
+          "verification": {
+            "status": "verified"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s193",
+      "type": "absence",
+      "section": "R6",
+      "text": "Shinde does not disclose a gated attention network",
+      "support": [
+        {
+          "source": "shinde",
+          "whole_source": true,
+          "search": {
+            "method": "Full-text reading of the specification and review of all figures",
+            "terms": [
+              "gated attention",
+              "gating"
+            ]
+          },
+          "verification": {
+            "status": "verified"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s194",
+      "type": "argument",
+      "section": "R6",
+      "text": "Neither Shinde nor Vladimirova teaches or suggests “wherein the at least one trained adapter comprises a gated attention network”, so the proposed combination does not teach or suggest every limitation of claim 17",
+      "challenges": [
+        "s189"
+      ]
+    },
+    {
+      "id": "s195",
+      "type": "examiner_position",
+      "section": "R6",
+      "text": "The Office Action asserts that Shinde's vision transformer corresponds to the claimed “wherein the trained multimodal generative model comprises a trained denoising model conditioned on the adapted representation of the tissue image”",
+      "support": [
+        {
+          "source": "oa",
+          "locator": {
+            "scheme": "page",
+            "page": "22"
+          },
+          "verification": {
+            "status": "unchecked"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s196",
+      "type": "claim_language",
+      "section": "R6",
+      "text": "Claim 17 recites “wherein the trained multimodal generative model comprises a trained denoising model conditioned on the adapted representation of the tissue image”",
+      "support": [
+        {
+          "source": "claims",
+          "locator": {
+            "scheme": "pinpoint",
+            "text": "17"
+          },
+          "quote": "wherein the trained multimodal generative model comprises a trained denoising model conditioned on the adapted representation of the tissue image",
+          "verification": {
+            "status": "verified"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s197",
+      "type": "absence",
+      "section": "R6",
+      "text": "Shinde does not disclose a trained denoising model",
+      "support": [
+        {
+          "source": "shinde",
+          "whole_source": true,
+          "search": {
+            "method": "Full-text reading of the specification and review of all figures",
+            "terms": [
+              "denois",
+              "diffusion"
+            ]
+          },
+          "verification": {
+            "status": "verified"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s198",
+      "type": "argument",
+      "section": "R6",
+      "text": "Neither Shinde nor Vladimirova teaches or suggests “wherein the trained multimodal generative model comprises a trained denoising model conditioned on the adapted representation of the tissue image”, so the proposed combination does not teach or suggest every limitation of claim 17",
+      "challenges": [
+        "s195"
+      ]
+    },
+    {
+      "id": "s199",
+      "type": "examiner_position",
+      "section": "R6",
+      "text": "The Office Action asserts that Shinde's vision transformer and extraction architecture corresponds to the claimed “a feature extraction network and a gated attention network”",
+      "support": [
+        {
+          "source": "oa",
+          "locator": {
+            "scheme": "pinpoint",
+            "text": "22-5"
+          },
+          "verification": {
+            "status": "unchecked"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s200",
+      "type": "claim_language",
+      "section": "R6",
+      "text": "Claim 18 recites “a feature extraction network and a gated attention network”",
+      "support": [
+        {
+          "source": "claims",
+          "locator": {
+            "scheme": "pinpoint",
+            "text": "18"
+          },
+          "quote": "a feature extraction network and a gated attention network",
+          "verification": {
+            "status": "verified"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s201",
+      "type": "absence",
+      "section": "R6",
+      "text": "Vladimirova does not disclose a gated attention network",
+      "support": [
+        {
+          "source": "vladimirova",
+          "whole_source": true,
+          "search": {
+            "method": "Full-text reading of the specification and review of all figures",
+            "terms": [
+              "gated attention",
+              "gating"
+            ]
+          },
+          "verification": {
+            "status": "verified"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s202",
+      "type": "argument",
+      "section": "R6",
+      "text": "Neither Shinde nor Vladimirova teaches or suggests “a feature extraction network and a gated attention network”, so the proposed combination does not teach or suggest every limitation of claim 18",
+      "challenges": [
+        "s199"
+      ]
+    },
+    {
+      "id": "s203",
+      "type": "examiner_position",
+      "section": "R6",
+      "text": "The Office Action asserts that Vladimirova discloses “wherein the trained multimodal generative model comprises a trained regression model comprising a linear output layer configured to output a plurality of values for the subject”",
+      "support": [
+        {
+          "source": "oa",
+          "locator": {
+            "scheme": "pinpoint",
+            "text": "15-6"
+          },
+          "verification": {
+            "status": "unchecked"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s204",
+      "type": "rule",
+      "section": "R6",
+      "text": "[T]he Director shall notify the applicant thereof, stating the reasons for such rejection, or objection or requirement, together with such information and references as may be useful in judging of the propriety of continuing the prosecution of his application",
+      "support": [
+        {
+          "source": "usc",
+          "locator": {
+            "scheme": "section",
+            "section": "132(a)"
+          },
+          "verification": {
+            "status": "verified",
+            "note": "checked against 35 U.S.C. 132(a) by a model, not a person (2026-12-08); text sha256 29216c5a9a3f"
+          },
+          "quote": "[T]he Director shall notify the applicant thereof, stating the reasons for such rejection, or objection or requirement, together with such information and references as may be useful in judging of the propriety of continuing the prosecution of his application"
+        }
+      ]
+    },
+    {
+      "id": "s205",
+      "type": "rule",
+      "section": "R6",
+      "text": "When a reference is complex or shows or describes inventions other than that claimed by the applicant, the particular part relied on must be designated as nearly as practicable",
+      "support": [
+        {
+          "source": "cfr",
+          "locator": {
+            "scheme": "section",
+            "section": "1.104(c)(2)"
+          },
+          "verification": {
+            "status": "verified",
+            "note": "checked against 37 C.F.R. 1.104(c)(2) by a model, not a person (2026-12-08); text sha256 9e2aa4c18d4a"
+          },
+          "quote": "When a reference is complex or shows or describes inventions other than that claimed by the applicant, the particular part relied on must be designated as nearly as practicable"
+        }
+      ]
+    },
+    {
+      "id": "s206",
+      "type": "claim_language",
+      "section": "R6",
+      "text": "Claim 18 recites “wherein the trained multimodal generative model comprises a trained regression model comprising a linear output layer configured to output a plurality of values for the subject”",
+      "support": [
+        {
+          "source": "claims",
+          "locator": {
+            "scheme": "pinpoint",
+            "text": "18"
+          },
+          "quote": "wherein the trained multimodal generative model comprises a trained regression model comprising a linear output layer configured to output a plurality of values for the subject",
+          "verification": {
+            "status": "verified"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s207",
+      "type": "fact",
+      "section": "R6",
+      "text": "The action's paragraph regarding claim 18 says that Vladimirova discloses the method of claim 16 and the trained regression model comprising a linear output layer “mentioned above”, with no citation to Vladimirova within that clause",
+      "support": [
+        {
+          "source": "action",
+          "locator": {
+            "scheme": "page",
+            "page": "23"
+          },
+          "quote": "Regarding claim 18, although Vladimirova discloses the method of claim 16 and wherein the trained multimodal generative model comprises a trained regression model comprising a linear output layer configured to output a plurality of values for the subject mentioned above",
+          "verification": {
+            "status": "verified",
+            "note": "quote found at the pinpoint; quote checked against the passage at p. 23"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s208",
+      "type": "fact",
+      "section": "R6",
+      "text": "The action's paragraph regarding claim 16 maps claim 16's tissue image data and RNA expression data limitations to Vladimirova",
+      "support": [
+        {
+          "source": "action",
+          "locator": {
+            "scheme": "page",
+            "page": "18"
+          },
+          "quote": "Regarding claim 16, Vladimirova discloses the method of claim 1, wherein the input data of the one or more modalities comprises tissue image data and the data of the target modality comprises RNA expression data",
+          "verification": {
+            "status": "verified",
+            "note": "quote found at the pinpoint; quote checked against the passage at p. 18"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s209",
+      "type": "absence",
+      "section": "R6",
+      "text": "Action does not disclose any passage of Vladimirova cited for a trained regression model comprising a linear output layer",
+      "support": [
+        {
+          "source": "action",
+          "whole_source": true,
+          "search": {
+            "method": "Full-text reading of the specification and review of all figures",
+            "terms": [
+              "linear output layer"
+            ]
+          },
+          "verification": {
+            "status": "unchecked"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s210",
+      "type": "argument",
+      "section": "R6",
+      "text": "The Office Action does not establish the §103 rejection as to “wherein the trained multimodal generative model comprises a trained regression model comprising a linear output layer configured to output a plurality of values for the subject” in claim 18",
+      "challenges": [
+        "s203"
+      ]
+    },
+    {
+      "id": "s211",
+      "type": "conclusion",
+      "section": "R6",
+      "text": "Claims 17–18 therefore would not have been obvious over Vladimirova in view of Shinde",
+      "resolves": [
+        "R6"
+      ]
+    },
+    {
+      "id": "s212",
+      "type": "rule",
+      "section": "other",
+      "text": "[A] claim limitation that does not use the term \"means\" or \"step\" will trigger the rebuttable presumption that 35 U.S.C. 112(f) does not apply",
+      "support": [
+        {
+          "source": "mpep",
+          "locator": {
+            "scheme": "section",
+            "section": "2181, subsection I"
+          },
+          "verification": {
+            "status": "verified",
+            "note": "checked against MPEP 2181, subsection I by a model, not a person (2026-12-08); text sha256 b928a523e245"
+          },
+          "quote": "[A] claim limitation that does not use the term \"means\" or \"step\" will trigger the rebuttable presumption that 35 U.S.C. 112(f) does not apply"
+        }
+      ]
+    },
+    {
+      "id": "s213",
+      "type": "examiner_position",
+      "section": "other",
+      "text": "The Office Action, at page 11, takes the position that in claims 1, 7, 13, 15-16 and 19-20, elements \"at least one trained encoder\", \"at least one trained adapter\", \"a respective modality-specific encoder\", \"a respective trained encoder\", \"a respective trained adapter\" are a limitation that invokes 35 U.S.C. 112(f) or 35 U.S.C. 112 (pre-AIA), sixth paragraph",
+      "support": [
+        {
+          "source": "oa",
+          "locator": {
+            "scheme": "page",
+            "page": "11"
+          },
+          "verification": {
+            "status": "unchecked"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s214",
+      "type": "claim_language",
+      "section": "other",
+      "text": "Claim 1 recites “using at least one processor to perform”",
+      "support": [
+        {
+          "source": "claims",
+          "locator": {
+            "scheme": "pinpoint",
+            "text": "1"
+          },
+          "quote": "using at least one processor to perform",
+          "verification": {
+            "status": "verified"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s215",
+      "type": "claim_language",
+      "section": "other",
+      "text": "Claim 1 recites “encoding the input data using at least one trained encoder to obtain one or more representations of the input data”",
+      "support": [
+        {
+          "source": "claims",
+          "locator": {
+            "scheme": "pinpoint",
+            "text": "1"
+          },
+          "quote": "encoding the input data using at least one trained encoder to obtain one or more representations of the input data",
+          "verification": {
+            "status": "verified"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s216",
+      "type": "fact",
+      "section": "other",
+      "text": "Spec. states: “Examples of types of encoders that may be used to encode input data include autoencoders (e.g., VAE, VQ-VAE), masked autoencoder, latent image autoencoder (LIAE), etc.), transformers (e.g., ViT), convolutional neural networks (CNNs), graph neural networks, multilayer perceptrons (MLPs), embedding tables, recurrent neural networks (RNNs)”",
+      "support": [
+        {
+          "source": "app",
+          "locator": {
+            "scheme": "pinpoint",
+            "text": "p. 23, ll. 14-18"
+          },
+          "quote": "Examples of types of encoders that may be used to encode input data include autoencoders (e.g., VAE, VQ-VAE), masked autoencoder, latent image autoencoder (LIAE), etc.), transformers (e.g., ViT), convolutional neural networks (CNNs), graph neural networks, multilayer perceptrons (MLPs), embedding tables, recurrent neural networks (RNNs)",
+          "verification": {
+            "status": "verified",
+            "note": "the fact is the quotation itself, found by code; no judge was asked; quote checked against the passage at p. 23, ll. 14-18"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s217",
+      "type": "fact",
+      "section": "other",
+      "text": "Spec. states: “A module may include processor-executable instructions that, when executed by at least one computer hardware processor, cause the at least one computer hardware processor to perform one or more functions of the module”",
+      "support": [
+        {
+          "source": "app",
+          "locator": {
+            "scheme": "pinpoint",
+            "text": "p. 48, ll. 22-24"
+          },
+          "quote": "A module may include processor-executable instructions that, when executed by at least one computer hardware processor, cause the at least one computer hardware processor to perform one or more functions of the module",
+          "verification": {
+            "status": "verified",
+            "note": "the fact is the quotation itself, found by code; no judge was asked; quote checked against the passage at p. 48, ll. 22-24"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s218",
+      "type": "argument",
+      "section": "other",
+      "text": "Applicant traverses the finding the Office Action makes at page 11",
+      "challenges": [
+        "s213"
+      ]
+    },
+    {
+      "id": "s219",
+      "type": "examiner_position",
+      "section": "other",
+      "text": "The Office Action, at page 11, takes the position that in claims 1, 7, 13, 15-16 and 19-20, elements \"at least one trained encoder\", \"at least one trained adapter\", \"a respective modality-specific encoder\", \"a respective trained encoder\", \"a respective trained adapter\" are a limitation that invokes 35 U.S.C. 112(f) or 35 U.S.C. 112 (pre-AIA), sixth paragraph",
+      "support": [
+        {
+          "source": "oa",
+          "locator": {
+            "scheme": "page",
+            "page": "11"
+          },
+          "verification": {
+            "status": "unchecked"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s220",
+      "type": "claim_language",
+      "section": "other",
+      "text": "Claim 1 recites “processing the one or more representations of the input data using at least one trained adapter to obtain one or more adapted representations of the input data adapted for subsequent processing using a trained multimodal generative model”",
+      "support": [
+        {
+          "source": "claims",
+          "locator": {
+            "scheme": "pinpoint",
+            "text": "1"
+          },
+          "quote": "processing the one or more representations of the input data using at least one trained adapter to obtain one or more adapted representations of the input data adapted for subsequent processing using a trained multimodal generative model",
+          "verification": {
+            "status": "verified"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s221",
+      "type": "fact",
+      "section": "other",
+      "text": "Spec. states: “The trained adapter may comprise one or more linear projection layers, non-linear activation layers, normalization layers, reshaping operations, and/or attention-based aggregation mechanisms”",
+      "support": [
+        {
+          "source": "app",
+          "locator": {
+            "scheme": "pinpoint",
+            "text": "p. 25, ll. 15-17"
+          },
+          "quote": "The trained adapter may comprise one or more linear projection layers, non-linear activation layers, normalization layers, reshaping operations, and/or attention-based aggregation mechanisms",
+          "verification": {
+            "status": "verified",
+            "note": "the fact is the quotation itself, found by code; no judge was asked; quote checked against the passage at p. 25, ll. 15-17"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s222",
+      "type": "argument",
+      "section": "other",
+      "text": "Applicant traverses the finding the Office Action makes at page 11",
+      "challenges": [
+        "s219"
+      ]
+    },
+    {
+      "id": "s223",
+      "type": "examiner_position",
+      "section": "other",
+      "text": "The Office Action, at page 11, takes the position that in claims 1, 7, 13, 15-16 and 19-20, elements \"at least one trained encoder\", \"at least one trained adapter\", \"a respective modality-specific encoder\", \"a respective trained encoder\", \"a respective trained adapter\" are a limitation that invokes 35 U.S.C. 112(f) or 35 U.S.C. 112 (pre-AIA), sixth paragraph",
+      "support": [
+        {
+          "source": "oa",
+          "locator": {
+            "scheme": "page",
+            "page": "11"
+          },
+          "verification": {
+            "status": "unchecked"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s224",
+      "type": "claim_language",
+      "section": "other",
+      "text": "Claim 7 recites “the at least one encoder comprises a respective modality-specific encoder for each of the one or more modalities”",
+      "support": [
+        {
+          "source": "claims",
+          "locator": {
+            "scheme": "pinpoint",
+            "text": "7"
+          },
+          "quote": "the at least one encoder comprises a respective modality-specific encoder for each of the one or more modalities",
+          "verification": {
+            "status": "verified"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s225",
+      "type": "fact",
+      "section": "other",
+      "text": "Spec. states: “as shown in FIG. 4D, a vision transformer (ViT) is used to encode H&E images, while respective vector-quantized variational autoencoders (VQ-VAEs) are used to encode cfRNA and RNA-seq data”",
+      "support": [
+        {
+          "source": "app",
+          "locator": {
+            "scheme": "pinpoint",
+            "text": "p. 23, ll. 6-8"
+          },
+          "quote": "as shown in FIG. 4D, a vision transformer (ViT) is used to encode H&E images, while respective vector-quantized variational autoencoders (VQ-VAEs) are used to encode cfRNA and RNA-seq data",
+          "verification": {
+            "status": "verified",
+            "note": "the fact is the quotation itself, found by code; no judge was asked; quote checked against the passage at p. 23, ll. 6-8"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s226",
+      "type": "argument",
+      "section": "other",
+      "text": "Applicant traverses the finding the Office Action makes at page 11",
+      "challenges": [
+        "s223"
+      ]
+    },
+    {
+      "id": "s227",
+      "type": "examiner_position",
+      "section": "other",
+      "text": "The Office Action, at page 11, takes the position that in claims 1, 7, 13, 15-16 and 19-20, elements \"at least one trained encoder\", \"at least one trained adapter\", \"a respective modality-specific encoder\", \"a respective trained encoder\", \"a respective trained adapter\" are a limitation that invokes 35 U.S.C. 112(f) or 35 U.S.C. 112 (pre-AIA), sixth paragraph",
+      "support": [
+        {
+          "source": "oa",
+          "locator": {
+            "scheme": "page",
+            "page": "11"
+          },
+          "verification": {
+            "status": "unchecked"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s228",
+      "type": "claim_language",
+      "section": "other",
+      "text": "Claim 13 recites “each of the one or more modalities has a respective trained encoder and a respective trained adapter”",
+      "support": [
+        {
+          "source": "claims",
+          "locator": {
+            "scheme": "pinpoint",
+            "text": "13"
+          },
+          "quote": "each of the one or more modalities has a respective trained encoder and a respective trained adapter",
+          "verification": {
+            "status": "verified"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s229",
+      "type": "argument",
+      "section": "other",
+      "text": "Applicant traverses the finding the Office Action makes at page 11",
+      "challenges": [
+        "s227"
+      ]
+    },
+    {
+      "id": "s230",
+      "type": "examiner_position",
+      "section": "other",
+      "text": "The Office Action, at page 11, takes the position that in claims 1, 7, 13, 15-16 and 19-20, elements \"at least one trained encoder\", \"at least one trained adapter\", \"a respective modality-specific encoder\", \"a respective trained encoder\", \"a respective trained adapter\" are a limitation that invokes 35 U.S.C. 112(f) or 35 U.S.C. 112 (pre-AIA), sixth paragraph",
+      "support": [
+        {
+          "source": "oa",
+          "locator": {
+            "scheme": "page",
+            "page": "11"
+          },
+          "verification": {
+            "status": "unchecked"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s231",
+      "type": "fact",
+      "section": "other",
+      "text": "Spec. states: “an expression projection head is used to process expression embeddings to obtain adapted representations of the expression data, an image projection head is used to process image embeddings to obtain adapted representations of the image data”",
+      "support": [
+        {
+          "source": "app",
+          "locator": {
+            "scheme": "pinpoint",
+            "text": "p. 25, ll. 7-10"
+          },
+          "quote": "an expression projection head is used to process expression embeddings to obtain adapted representations of the expression data, an image projection head is used to process image embeddings to obtain adapted representations of the image data",
+          "verification": {
+            "status": "verified",
+            "note": "the fact is the quotation itself, found by code; no judge was asked; quote checked against the passage at p. 25, ll. 7-10"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s232",
+      "type": "argument",
+      "section": "other",
+      "text": "Applicant traverses the finding the Office Action makes at page 11",
+      "challenges": [
+        "s230"
+      ]
+    },
+    {
+      "id": "s233",
+      "type": "request",
+      "section": "closing",
+      "text": "Applicant requests withdrawal of the rejection of claims 1–20 under 35 U.S.C. § 101"
+    },
+    {
+      "id": "s234",
+      "type": "request",
+      "section": "closing",
+      "text": "Applicant requests withdrawal of the rejection of claims 1–20 under 35 U.S.C. § 112(a)"
+    },
+    {
+      "id": "s235",
+      "type": "request",
+      "section": "closing",
+      "text": "Applicant requests withdrawal of the rejection of claims 1–20 under 35 U.S.C. § 112(b)"
+    },
+    {
+      "id": "s236",
+      "type": "request",
+      "section": "closing",
+      "text": "Applicant requests withdrawal of the rejection of claims 1–13, 15–16 and 19–20 under 35 U.S.C. § 102(a)(1)"
+    },
+    {
+      "id": "s237",
+      "type": "request",
+      "section": "closing",
+      "text": "Applicant requests withdrawal of the rejection of claim 14 under 35 U.S.C. § 103"
+    },
+    {
+      "id": "s238",
+      "type": "request",
+      "section": "closing",
+      "text": "Applicant requests withdrawal of the rejection of claims 17–18 under 35 U.S.C. § 103"
+    }
+  ],
+  "inferences": [
+    {
+      "id": "i1",
+      "conclusion": "s9",
+      "premises": [
+        "s4",
+        "s5",
+        "s6",
+        "s7",
+        "s8"
+      ],
+      "scheme": "eligible-no-exception-recited"
+    },
+    {
+      "id": "i2",
+      "conclusion": "s12",
+      "premises": [
+        "s4",
+        "s10",
+        "s6",
+        "s7",
+        "s8"
+      ],
+      "scheme": "eligible-no-exception-recited"
+    },
+    {
+      "id": "i3",
+      "conclusion": "s15",
+      "premises": [
+        "s4",
+        "s13",
+        "s6",
+        "s7",
+        "s8"
+      ],
+      "scheme": "eligible-no-exception-recited"
+    },
+    {
+      "id": "i4",
+      "conclusion": "s30",
+      "premises": [
+        "s4",
+        "s16",
+        "s17",
+        "s18",
+        "s19",
+        "s20",
+        "s6",
+        "s7",
+        "s8",
+        "s21",
+        "s22",
+        "s23",
+        "s24",
+        "s25",
+        "s26",
+        "s27",
+        "s28",
+        "s29"
+      ],
+      "scheme": "eligible-no-exception-recited"
+    },
+    {
+      "id": "i5",
+      "conclusion": "s59",
+      "premises": [
+        "s4",
+        "s31",
+        "s17",
+        "s18",
+        "s19",
+        "s20",
+        "s6",
+        "s7",
+        "s8",
+        "s32",
+        "s33",
+        "s34",
+        "s35",
+        "s36",
+        "s37",
+        "s38",
+        "s39",
+        "s40",
+        "s41",
+        "s42",
+        "s43",
+        "s44",
+        "s45",
+        "s46",
+        "s47",
+        "s48",
+        "s49",
+        "s50",
+        "s51",
+        "s52",
+        "s53",
+        "s54",
+        "s55",
+        "s56",
+        "s57",
+        "s58"
+      ],
+      "scheme": "eligible-no-exception-recited"
+    },
+    {
+      "id": "i6",
+      "conclusion": "s63",
+      "premises": [
+        "s60",
+        "s61",
+        "s7",
+        "s62"
+      ],
+      "scheme": "eligible-practical-application"
+    },
+    {
+      "id": "i7",
+      "conclusion": "s66",
+      "premises": [
+        "s60",
+        "s64",
+        "s7",
+        "s62"
+      ],
+      "scheme": "eligible-practical-application"
+    },
+    {
+      "id": "i8",
+      "conclusion": "s69",
+      "premises": [
+        "s60",
+        "s67",
+        "s7",
+        "s62"
+      ],
+      "scheme": "eligible-practical-application"
+    },
+    {
+      "id": "i9",
+      "conclusion": "s72",
+      "premises": [
+        "s60",
+        "s70",
+        "s7",
+        "s62"
+      ],
+      "scheme": "eligible-practical-application"
+    },
+    {
+      "id": "i10",
+      "conclusion": "s77",
+      "premises": [
+        "s73",
+        "s74",
+        "s75",
+        "s76"
+      ],
+      "scheme": "eligible-significantly-more"
+    },
+    {
+      "id": "i11",
+      "conclusion": "s79",
+      "premises": [
+        "s73",
+        "s74",
+        "s78",
+        "s76"
+      ],
+      "scheme": "eligible-significantly-more"
+    },
+    {
+      "id": "i12",
+      "conclusion": "s80",
+      "premises": [
+        "s9",
+        "s12",
+        "s15",
+        "s30",
+        "s59",
+        "s63",
+        "s66",
+        "s69",
+        "s72",
+        "s77",
+        "s79"
+      ]
+    },
+    {
+      "id": "i13",
+      "conclusion": "s98",
+      "premises": [
+        "s80",
+        "s9",
+        "s12",
+        "s15",
+        "s30",
+        "s59",
+        "s63",
+        "s66",
+        "s69",
+        "s72",
+        "s77",
+        "s79",
+        "s81",
+        "s82",
+        "s83",
+        "s84",
+        "s85",
+        "s86",
+        "s87",
+        "s88",
+        "s89",
+        "s90",
+        "s91",
+        "s92",
+        "s93",
+        "s94",
+        "s95",
+        "s96",
+        "s97"
+      ],
+      "scheme": "allowable-by-dependency"
+    },
+    {
+      "id": "i14",
+      "conclusion": "s107",
+      "premises": [
+        "s100",
+        "s101",
+        "s102",
+        "s103",
+        "s104",
+        "s105",
+        "s106"
+      ],
+      "scheme": "written-description-shown"
+    },
+    {
+      "id": "i15",
+      "conclusion": "s111",
+      "premises": [
+        "s100",
+        "s101",
+        "s108",
+        "s103",
+        "s104",
+        "s109",
+        "s110"
+      ],
+      "scheme": "written-description-shown"
+    },
+    {
+      "id": "i16",
+      "conclusion": "s115",
+      "premises": [
+        "s100",
+        "s101",
+        "s112",
+        "s113",
+        "s103",
+        "s114"
+      ],
+      "scheme": "written-description-shown"
+    },
+    {
+      "id": "i17",
+      "conclusion": "s119",
+      "premises": [
+        "s100",
+        "s101",
+        "s116",
+        "s103",
+        "s104",
+        "s117",
+        "s118"
+      ],
+      "scheme": "written-description-shown"
+    },
+    {
+      "id": "i18",
+      "conclusion": "s120",
+      "premises": [
+        "s107",
+        "s111",
+        "s115",
+        "s119"
+      ]
+    },
+    {
+      "id": "i19",
+      "conclusion": "s121",
+      "premises": [
+        "s107",
+        "s111",
+        "s115",
+        "s119",
+        "s120"
+      ]
+    },
+    {
+      "id": "i20",
+      "conclusion": "s122",
+      "premises": [
+        "s121",
+        "s107",
+        "s111",
+        "s115",
+        "s119",
+        "s120",
+        "s81",
+        "s82",
+        "s83",
+        "s84",
+        "s85",
+        "s86",
+        "s87",
+        "s88",
+        "s89",
+        "s90",
+        "s91",
+        "s92",
+        "s93",
+        "s94",
+        "s95",
+        "s96",
+        "s97"
+      ],
+      "scheme": "allowable-by-dependency"
+    },
+    {
+      "id": "i21",
+      "conclusion": "s128",
+      "premises": [
+        "s124",
+        "s125",
+        "s126",
+        "s127"
+      ],
+      "scheme": "definite-as-written"
+    },
+    {
+      "id": "i22",
+      "conclusion": "s132",
+      "premises": [
+        "s124",
+        "s129",
+        "s130",
+        "s131"
+      ],
+      "scheme": "definite-as-written"
+    },
+    {
+      "id": "i23",
+      "conclusion": "s136",
+      "premises": [
+        "s124",
+        "s133",
+        "s134",
+        "s135"
+      ],
+      "scheme": "definite-as-written"
+    },
+    {
+      "id": "i24",
+      "conclusion": "s139",
+      "premises": [
+        "s124",
+        "s137",
+        "s138",
+        "s135"
+      ],
+      "scheme": "definite-as-written"
+    },
+    {
+      "id": "i25",
+      "conclusion": "s142",
+      "premises": [
+        "s124",
+        "s140",
+        "s138",
+        "s141"
+      ],
+      "scheme": "definite-as-written"
+    },
+    {
+      "id": "i26",
+      "conclusion": "s146",
+      "premises": [
+        "s124",
+        "s143",
+        "s144",
+        "s145"
+      ],
+      "scheme": "definite-as-written"
+    },
+    {
+      "id": "i27",
+      "conclusion": "s147",
+      "premises": [
+        "s128",
+        "s132",
+        "s146"
+      ]
+    },
+    {
+      "id": "i28",
+      "conclusion": "s148",
+      "premises": [
+        "s128",
+        "s132",
+        "s136",
+        "s139",
+        "s142",
+        "s146",
+        "s147"
+      ]
+    },
+    {
+      "id": "i29",
+      "conclusion": "s149",
+      "premises": [
+        "s148",
+        "s128",
+        "s132",
+        "s136",
+        "s139",
+        "s142",
+        "s146",
+        "s147",
+        "s81",
+        "s82",
+        "s83",
+        "s84",
+        "s85",
+        "s86",
+        "s87",
+        "s88",
+        "s89",
+        "s90",
+        "s91",
+        "s92",
+        "s93",
+        "s94",
+        "s95",
+        "s96",
+        "s97"
+      ],
+      "scheme": "allowable-by-dependency"
+    },
+    {
+      "id": "i30",
+      "conclusion": "s156",
+      "premises": [
+        "s152",
+        "s153",
+        "s151",
+        "s154",
+        "s155"
+      ],
+      "scheme": "no-anticipation-mischaracterized"
+    },
+    {
+      "id": "i31",
+      "conclusion": "s161",
+      "premises": [
+        "s152",
+        "s158",
+        "s157",
+        "s159",
+        "s160"
+      ],
+      "scheme": "no-anticipation-mischaracterized"
+    },
+    {
+      "id": "i32",
+      "conclusion": "s166",
+      "premises": [
+        "s152",
+        "s163",
+        "s162",
+        "s164",
+        "s165"
+      ],
+      "scheme": "no-anticipation-mischaracterized"
+    },
+    {
+      "id": "i33",
+      "conclusion": "s169",
+      "premises": [
+        "s152",
+        "s168",
+        "s167",
+        "s164",
+        "s165"
+      ],
+      "scheme": "no-anticipation-mischaracterized"
+    },
+    {
+      "id": "i34",
+      "conclusion": "s172",
+      "premises": [
+        "s152",
+        "s171",
+        "s170",
+        "s164",
+        "s165"
+      ],
+      "scheme": "no-anticipation-mischaracterized"
+    },
+    {
+      "id": "i35",
+      "conclusion": "s173",
+      "premises": [
+        "s156",
+        "s161",
+        "s166",
+        "s169",
+        "s172"
+      ]
+    },
+    {
+      "id": "i36",
+      "conclusion": "s174",
+      "premises": [
+        "s173",
+        "s156",
+        "s161",
+        "s166",
+        "s169",
+        "s172",
+        "s81",
+        "s82",
+        "s83",
+        "s84",
+        "s85",
+        "s86",
+        "s87",
+        "s88",
+        "s89",
+        "s90",
+        "s91",
+        "s92",
+        "s94",
+        "s95"
+      ],
+      "scheme": "allowable-by-dependency"
+    },
+    {
+      "id": "i37",
+      "conclusion": "s182",
+      "premises": [
+        "s177",
+        "s178",
+        "s179",
+        "s180"
+      ],
+      "side_premises": [
+        "s181"
+      ],
+      "scheme": "no-obviousness-missing-limitation"
+    },
+    {
+      "id": "i38",
+      "conclusion": "s186",
+      "premises": [
+        "s183",
+        "s184",
+        "s185"
+      ],
+      "scheme": "no-rationale-to-combine"
+    },
+    {
+      "id": "i39",
+      "conclusion": "s187",
+      "premises": [
+        "s182",
+        "s186"
+      ]
+    },
+    {
+      "id": "i40",
+      "conclusion": "s194",
+      "premises": [
+        "s190",
+        "s191",
+        "s192"
+      ],
+      "side_premises": [
+        "s193"
+      ],
+      "scheme": "no-obviousness-missing-limitation"
+    },
+    {
+      "id": "i41",
+      "conclusion": "s198",
+      "premises": [
+        "s190",
+        "s191",
+        "s196"
+      ],
+      "side_premises": [
+        "s197"
+      ],
+      "scheme": "no-obviousness-missing-limitation"
+    },
+    {
+      "id": "i42",
+      "conclusion": "s202",
+      "premises": [
+        "s190",
+        "s191",
+        "s200"
+      ],
+      "side_premises": [
+        "s193",
+        "s201"
+      ],
+      "scheme": "no-obviousness-missing-limitation"
+    },
+    {
+      "id": "i43",
+      "conclusion": "s210",
+      "premises": [
+        "s204",
+        "s205",
+        "s206",
+        "s207",
+        "s208"
+      ],
+      "side_premises": [
+        "s209"
+      ],
+      "scheme": "prima-facie-case-not-made"
+    },
+    {
+      "id": "i44",
+      "conclusion": "s211",
+      "premises": [
+        "s194",
+        "s198",
+        "s202",
+        "s210"
+      ]
+    },
+    {
+      "id": "i45",
+      "conclusion": "s218",
+      "premises": [
+        "s212",
+        "s213",
+        "s214",
+        "s215",
+        "s216",
+        "s217"
+      ],
+      "scheme": "means-plus-function-supported"
+    },
+    {
+      "id": "i46",
+      "conclusion": "s222",
+      "premises": [
+        "s212",
+        "s219",
+        "s220",
+        "s221"
+      ],
+      "scheme": "means-plus-function-supported"
+    },
+    {
+      "id": "i47",
+      "conclusion": "s226",
+      "premises": [
+        "s212",
+        "s223",
+        "s224",
+        "s225"
+      ],
+      "scheme": "means-plus-function-supported"
+    },
+    {
+      "id": "i48",
+      "conclusion": "s229",
+      "premises": [
+        "s212",
+        "s227",
+        "s228",
+        "s225",
+        "s216"
+      ],
+      "scheme": "means-plus-function-supported"
+    },
+    {
+      "id": "i49",
+      "conclusion": "s232",
+      "premises": [
+        "s212",
+        "s230",
+        "s228",
+        "s231",
+        "s221"
+      ],
+      "scheme": "means-plus-function-supported"
+    },
+    {
+      "id": "i50",
+      "conclusion": "s233",
+      "premises": [
+        "s98"
+      ]
+    },
+    {
+      "id": "i51",
+      "conclusion": "s234",
+      "premises": [
+        "s122"
+      ]
+    },
+    {
+      "id": "i52",
+      "conclusion": "s235",
+      "premises": [
+        "s149"
+      ]
+    },
+    {
+      "id": "i53",
+      "conclusion": "s236",
+      "premises": [
+        "s174"
+      ]
+    },
+    {
+      "id": "i54",
+      "conclusion": "s237",
+      "premises": [
+        "s187"
+      ]
+    },
+    {
+      "id": "i55",
+      "conclusion": "s238",
+      "premises": [
+        "s211"
+      ]
+    }
+  ],
+  "issues": [
+    {
+      "id": "R1",
+      "raised_by": [
+        "s3"
+      ],
+      "title": "Claims 1–20, §101",
+      "ground": "101"
+    },
+    {
+      "id": "R2",
+      "raised_by": [
+        "s99"
+      ],
+      "title": "Claims 1–20, §112(a)",
+      "note": "ground: one of 112a-written-description, 112a-enablement (the basis is not recorded)"
+    },
+    {
+      "id": "R3",
+      "raised_by": [
+        "s123"
+      ],
+      "title": "Claims 1–20, §112(b)",
+      "ground": "112b"
+    },
+    {
+      "id": "R4",
+      "raised_by": [
+        "s150"
+      ],
+      "title": "Claims 1–13, 15–16 and 19–20, §102(a)(1) over Vladimirova",
+      "ground": "102"
+    },
+    {
+      "id": "R5",
+      "raised_by": [
+        "s175"
+      ],
+      "title": "Claim 14, §103 over Vladimirova in view of Denton",
+      "ground": "103"
+    },
+    {
+      "id": "R6",
+      "raised_by": [
+        "s188"
+      ],
+      "title": "Claims 17–18, §103 over Vladimirova in view of Shinde",
+      "ground": "103"
+    }
+  ]
+}

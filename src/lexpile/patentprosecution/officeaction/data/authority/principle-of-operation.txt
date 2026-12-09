@@ -1,0 +1,9 @@
+key: principle-of-operation
+source: MPEP 2143.01 [R-01.2024]
+revision: R-01.2024
+taken from: local cache oa-6/mpep_cache/mpep_units.jsonl (MPEP R-01.2024)
+read: 2026-12-08 (lane APPLY)
+sha256: 94bad096e941588838317fb416296715b562a6172b4045f8706b6a5c5240f942
+---
+[MPEP 2143.01 [R-01.2024]]
+‘[a] given course of action often has simultaneous advantages and disadvantages, and this does not necessarily obviate motivation to combine’” (quoting Medichem, S.A. v. Rolabo, S.L., 437 F.3d 1157, 1165, 77 USPQ2d 1865, 1870 (Fed. Cir. 2006) (citation omitted)). VI. THE PROPOSED MODIFICATION CANNOT CHANGE THE PRINCIPLE OF OPERATION OF A REFERENCE If the proposed modification or combination of the prior art would change the principle of operation of the prior art invention being modified, then the teachings of the references are not sufficient to render the claims prima facie obvious. In re Ratti, 270 F.2d 810, 813, 123 USPQ 349, 352 (CCPA 1959) (Claims were directed to an oil seal comprising a bore engaging portion with outwardly biased resilient spring fingers inserted in a resilient sealing member. The primary reference relied upon in a rejection based on a combination of references disclosed an oil seal wherein the bore engaging

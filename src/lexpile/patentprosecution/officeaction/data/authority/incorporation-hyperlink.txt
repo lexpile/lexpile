@@ -1,0 +1,9 @@
+key: incorporation-hyperlink
+source: 37 C.F.R. 1.57 (R-01.2024 Appendix R)
+revision: R-01.2024 Appendix R
+taken from: local cache oa-6/mpep_cache/cfr_units.jsonl (MPEP Appendix R)
+read: 2026-12-08 (lane OBJ)
+sha256: 1cc643618e923c16f3c47efff21ef1ef310dbfff3b8d6fabb14e7b9cddbd7809
+---
+[37 C.F.R. 1.57 (R-01.2024 Appendix R)]
+material, or acts that correspond to a claimed means or step for performing a specified function as required by 35 U.S.C. 112(f). (e) Other material (“Nonessential material”) may be incorporated by reference to U.S. patents, U.S. patent application publications, foreign patents, foreign published applications, prior and concurrently filed commonly owned U.S. applications, or non-patent publications. An incorporation by reference by hyperlink or other form of browser executable code is not permitted. (f) The examiner may require the applicant to supply a copy of the material incorporated by reference. If the Office requires the applicant to supply a copy of material incorporated by reference, the material must be accompanied by a statement that the copy supplied consists of the same material incorporated by reference in the referencing application. (g) Any insertion of material incorporated by reference into the specification or drawings of an application must be by way of an amendment to the

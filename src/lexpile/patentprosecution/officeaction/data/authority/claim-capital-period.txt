@@ -1,0 +1,9 @@
+key: claim-capital-period
+source: MPEP 608.01(m) [R-10.2019]
+revision: R-10.2019
+taken from: local cache oa-6/mpep_cache/mpep_units.jsonl (MPEP R-01.2024)
+read: 2026-12-08 (lane OBJ)
+sha256: c76db7e767b40844682aa3f57ec7ed908eb4eeefaa07e9d264ce54be80731f93
+---
+[MPEP 608.01(m) [R-10.2019]]
+contain any other parts of the application or other material. While there is no set statutory form for claims, the present Office practice is to insist that each claim must be the object of a sentence starting with “I (or we) claim,” “The invention claimed is” (or the equivalent). If, at the time of allowance, the quoted terminology is not present, it is inserted by the Office of Data Management. Each claim begins with a capital letter and ends with a period. Periods may not be used elsewhere in the claims except for abbreviations. See Fressola v. Manbeck, 36 USPQ2d 1211 (D.D.C. 1995). Where a claim sets forth a plurality of elements or steps, each element or step of the claim should be separated by a line indentation, 37 CFR 1.75(i) . There may be plural indentations to further segregate subcombinations or related steps. In general, the printed patent copies will follow the format used but printing difficulties or expense may prevent the duplication

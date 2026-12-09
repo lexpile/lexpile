@@ -1,0 +1,9 @@
+key: amend-ambiguous
+source: MPEP 2173.02 [R-01.2024]
+revision: R-01.2024
+taken from: local cache oa-6/mpep_cache/mpep_units.jsonl (MPEP R-01.2024)
+read: 2026-12-08 (lane APPLY)
+sha256: 60c571138999d7fca30fc7451dcef17f81d28dfb9515f14bbbcfb441e938899b
+---
+[MPEP 2173.02 [R-01.2024]]
+2150 et seq. Many of the court decisions discussed in this section involved applications or patents subject to pre-AIA 35 U.S.C. 102 . These court decisions may be applicable to applications and patents subject to AIA 35 U.S.C. 102 but the relevant time is before the effective filing date of the claimed invention and not at the time of the invention.] During prosecution, applicant has an opportunity and a duty to amend ambiguous claims to clearly and precisely define the metes and bounds of the claimed invention. The claim places the public on notice of the scope of the patentee’s right to exclude. See, e.g., Johnson & Johnston Assoc. Inc. v. R.E. Serv. Co., 285 F.3d 1046, 1052, 62 USPQ2d 1225, 1228 (Fed. Cir. 2002) (en banc) . As the Federal Circuit stated in Halliburton Energy Servs., Inc. v. M-I LLC, 514 F.3d 1244, 1255, 85 USPQ2d 1654, 1663 (Fed. Cir.

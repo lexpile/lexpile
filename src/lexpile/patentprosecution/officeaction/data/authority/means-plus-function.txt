@@ -1,0 +1,9 @@
+key: means-plus-function
+source: 35 U.S.C. 112(f), as reproduced in MPEP 2181 [R-07.2022]
+revision: 35 U.S.C. 112(f)
+taken from: local cache oa-6/mpep_cache/mpep_units.jsonl (MPEP R-01.2024)
+read: 2026-12-08 (lane APPLY)
+sha256: af9b74da0ea83d70288ae1a8830a016bb90f9bc4058747c27fbd7ac601e87939
+---
+[35 U.S.C. 112(f), as reproduced in MPEP 2181 [R-07.2022]]
+pursuant to 37 CFR 1.75(d) and MPEP § 608.01(o) to explicitly state, with reference to the terms and phrases of the claim element, what structure, materials, or acts perform the function recited in the claim element in a manner that does not add prohibited new matter to the specification. See 35 U.S.C. 112(f) or pre-AIA 35 U.S.C. 112 , sixth paragraph (“An element in a claim for a combination may be expressed as a means or step for performing a specified function without the recital of structure, material, or acts in support thereof, and such claim shall be construed to cover the corresponding structure, material, or acts described in the specification and equivalents thereof.” (emphasis added)); see also B. Braun Medical, 124 F.3d at 1424, 43 USPQ2d at 1900 (holding that “pursuant to this provision [ 35 U.S.C. 112, sixth paragraph], structure disclosed in the specification is ‘corresponding’ structure only if the specification or prosecution history clearly links or associates that structure to the function recited in

@@ -1,0 +1,9 @@
+key: abstract-length-check
+source: MPEP 608.01(b) [R-01.2024]
+revision: R-01.2024
+taken from: local cache oa-6/mpep_cache/mpep_units.jsonl (MPEP R-01.2024)
+read: 2026-12-08 (lane OBJ)
+sha256: 8b59dcd05a25e1a5ff8823d08e2f576314dac607bc7136f38836bc9a04b0c57a
+---
+[MPEP 608.01(b) [R-01.2024]]
+separate sheet. Note that the abstract for a national stage application filed under 35 U.S.C. 371 may be found on the front page of the Patent Cooperation Treaty publication (i.e., pamphlet). See MPEP § 1893.03(e) . The abstract should be in narrative form and generally limited to a single paragraph preferably within the range of 50 to 150 words in length. The abstract should not exceed 15 lines of text. Abstracts exceeding 15 lines of text or 150 words should be checked to see that they are as concise as the disclosure permits. The form and legal phraseology often used in patent claims, such as “means” and “said,” should be avoided. The abstract should sufficiently describe the disclosure to assist readers in deciding whether there is a need for consulting the full patent text for details. The language should be clear and concise and should not repeat information given in the title. It should avoid using phrases which can be implied, such as, “This disclosure concerns,” “The disclosure defined by this invention,” “This

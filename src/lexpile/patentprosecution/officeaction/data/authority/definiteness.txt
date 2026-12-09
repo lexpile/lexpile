@@ -1,0 +1,9 @@
+key: definiteness
+source: 35 U.S.C. 112(b), as reproduced in MPEP 2171 [R-11.2013]
+revision: 35 U.S.C. 112(b)
+taken from: local cache oa-6/mpep_cache/mpep_units.jsonl (MPEP R-01.2024)
+read: 2026-12-08 (lane APPLY)
+sha256: 5b683bc20cd2fcedb2d446d71350abaae3ac0bc225bec2ad04db5d575e11ab0e
+---
+[35 U.S.C. 112(b), as reproduced in MPEP 2171 [R-11.2013]]
+2171 Two Separate Requirements for Claims Under 35 U.S.C. 112(b) or Pre-AIA 35 U.S.C. 112, Second Paragraph [R-11.2013] 35 U.S.C. 112 Specification. ***** (b) CONCLUSION.—The specification shall conclude with one or more claims particularly pointing out and distinctly claiming the subject matter which the inventor or a joint inventor regards as the invention. ***** Pre-AIA 35 U.S.C. 112 Specification. ***** The specification shall conclude with one or more claims particularly pointing out and distinctly claiming the subject matter which the applicant regards as his invention. ***** Two separate requirements are set forth in 35 U.S.C. 112(b) and pre-AIA 35 U.S.C. 112 , second paragraph, namely that: (A)

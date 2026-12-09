@@ -1,0 +1,9 @@
+key: abstract-concise
+source: 37 C.F.R. 1.72 (R-01.2024 Appendix R)
+revision: R-01.2024 Appendix R
+taken from: local cache oa-6/mpep_cache/cfr_units.jsonl (MPEP Appendix R)
+read: 2026-12-08 (lane OBJ)
+sha256: f3d4b9bac659e213752ebbef13b58917b444cef878d8bdf0c6506ac1ab3b4433
+---
+[37 C.F.R. 1.72 (R-01.2024 Appendix R)]
+title of the invention should appear as a heading on the first page of the specification. (b) A brief abstract of the technical disclosure in the specification must commence on a separate sheet, preferably following the claims, under the heading “Abstract” or “Abstract of the Disclosure.” The sheet or sheets presenting the abstract may not include other parts of the application or other material. The abstract must be as concise as the disclosure permits, preferably not exceeding 150 words in length. The purpose of the abstract is to enable the Office and the public generally to determine quickly from a cursory inspection the nature and gist of the technical disclosure. [31 FR 12922, Oct. 4, 1966; 43 FR 20464, May 11, 1978; para. (b) amended, 61 FR 42790, Aug. 19, 1996, effective Sept. 23, 1996; revised, 65 FR 54604, Sept. 8, 2000, effective Nov. 7, 2000; para. (a) revised, 65 FR 57024, Sept. 20, 2000, effective Nov. 29, 2000; para. (b) revised, 68 FR 38611, June 30, 2003, effective July 30,

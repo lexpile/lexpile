@@ -1,0 +1,9 @@
+key: breadth-not-indefiniteness
+source: MPEP 2173.04 [R-10.2019]
+revision: R-10.2019
+taken from: local cache oa-6/mpep_cache/mpep_units.jsonl (MPEP R-01.2024)
+read: 2026-12-08 (lane APPLY)
+sha256: 17940c8fe3212d2d69c85502a942113386ce328c35b7ab002ea522984f91789a
+---
+[MPEP 2173.04 [R-10.2019]]
+2173.04 Breadth Is Not Indefiniteness [R-10.2019] Breadth of a claim is not to be equated with indefiniteness. In re Miller, 441 F.2d 689, 169 USPQ 597 (CCPA 1971); In re Gardner, 427 F.2d 786, 788, 166 USPQ 138, 140 (CCPA 1970) ("Breadth is not indefiniteness."). A broad claim is not indefinite merely because it encompasses a wide scope of subject matter provided the scope is clearly defined. But a claim is indefinite when the boundaries of the protected

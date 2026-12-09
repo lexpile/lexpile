@@ -1,0 +1,9 @@
+key: priority
+source: MPEP 211.05 [R-01.2024]
+revision: R-01.2024
+taken from: local cache oa-6/mpep_cache/mpep_units.jsonl (MPEP R-01.2024)
+read: 2026-12-08 (lane APPLY)
+sha256: b7e90a74a5597fc0cd912723f959dc734a47c65b45b3e2e5759accade6174c4c
+---
+[MPEP 211.05 [R-01.2024]]
+I. DISCLOSURE REQUIREMENT To be entitled to the benefit of the filing date of an earlier-filed application, the later-filed application must be an application for a patent for an invention which is also disclosed in the prior application (the parent or earlier-filed nonprovisional application or provisional application for which benefit is claimed); the disclosure of the invention in the prior application and in the later-filed application must be sufficient to comply with the requirements of 35 U.S.C. 112(a) except for the best mode requirement. See Transco Prods., Inc. v. Performance Contracting, Inc., 38 F.3d 551, 32 USPQ2d 1077 (Fed. Cir. 1994). Accordingly, the disclosure of the prior-filed application must provide adequate support and enablement for the claimed subject matter of the later-filed application in compliance with the requirements of 35

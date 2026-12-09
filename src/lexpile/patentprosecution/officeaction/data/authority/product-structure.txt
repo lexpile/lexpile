@@ -1,0 +1,9 @@
+key: product-structure
+source: MPEP 2113 [R-01.2024]
+revision: R-01.2024
+taken from: local cache oa-6/mpep_cache/mpep_units.jsonl (MPEP R-01.2024)
+read: 2026-12-08 (lane APPLY)
+sha256: 06dccf73a30c687465532c4650b779ee88b513b0745bb6cdaf42e66821738221
+---
+[MPEP 2113 [R-01.2024]]
+the context of an infringement analysis, a product-by-process claim is only infringed by a product made by the process recited in the claim. Id. at 1370 (“a product in the prior art made by a different process can anticipate a product-by-process claim, but an accused product made by a different process cannot infringe a product-by-process claim”). The structure implied by the process steps should be considered when assessing the patentability of product-by-process claims over the prior art, especially where the product can only be defined by the process steps by which the product is made, or where the manufacturing process steps would be expected to impart distinctive structural characteristics to the final product. See, e.g., In re Garnero, 412 F.2d 276, 279, 162 USPQ 221, 223 (CCPA 1979) (holding “interbonded by interfusion” to limit

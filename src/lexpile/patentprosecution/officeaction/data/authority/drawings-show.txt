@@ -1,0 +1,9 @@
+key: drawings-show
+source: 37 C.F.R. 1.83 (R-01.2024 Appendix R)
+revision: R-01.2024 Appendix R
+taken from: local cache oa-6/mpep_cache/cfr_units.jsonl (MPEP Appendix R)
+read: 2026-12-08 (lane APPLY)
+sha256: 37a5636f387d0e9ba54ff7be49783fca9fe3028a435632763ad74f3cf3d59830
+---
+[37 C.F.R. 1.83 (R-01.2024 Appendix R)]
+§ 1.83 Content of drawing. (a) The drawing in a nonprovisional application must show every feature of the invention specified in the claims. However, conventional features disclosed in the description and claims, where their detailed illustration is not essential for a proper understanding of the invention, should be illustrated in the drawing in the form of a graphical drawing symbol or a labeled representation ( e.g., a labeled rectangular box). In addition, tables that are included

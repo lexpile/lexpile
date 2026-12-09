@@ -1,0 +1,9 @@
+key: indefiniteness-examination
+source: MPEP 2173.02 [R-01.2024]
+revision: R-01.2024
+taken from: local cache oa-6/mpep_cache/mpep_units.jsonl (MPEP R-01.2024)
+read: 2026-12-08 (lane APPLY)
+sha256: 695f036a6da38f3346e460c08184a1f0a9868ff06fd06f33c13cd3a78f340c1c
+---
+[MPEP 2173.02 [R-01.2024]]
+Indus. Inc. v. Quigg, 822 F.2d 1581, 1583, 3 USPQ2d 1436, 1438 (Fed. Cir. 1987) (“Issues of judicial claim construction such as arise after patent issuance, for example during infringement litigation, have no place in prosecution of pending claims before the PTO, when any ambiguity or excessive breadth may be corrected by merely changing the claim.”). During examination, after applying the broadest reasonable interpretation consistent with the specification to the claim, if the metes and bounds of the claimed invention are not clear, the claim is indefinite and should be rejected. Packard, 751 F.3d at 1311, 110 USPQ2d at 1787 (“[W]hen the USPTO has initially issued a well-grounded rejection that identifies ways in which language in a claim is ambiguous, vague, incoherent, opaque, or otherwise unclear in describing and defining the claimed invention, and thereafter the applicant fails to provide a satisfactory response, the

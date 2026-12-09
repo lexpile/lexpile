@@ -1,0 +1,69 @@
+{
+ "source": "MPEP 2143, subsection I (A to G) [R-01.2024]",
+ "taken from": "local cache oa-6/mpep_cache/mpep_units.jsonl (MPEP R-01.2024), read 2026-12-08 (lane APPLY)",
+ "rationales": {
+  "A": {
+   "name": "Combining Prior Art Elements According to Known Methods To Yield Predictable Results",
+   "findings": [
+    "a finding that the prior art included each element claimed, although not necessarily in a single prior art reference, with the only difference between the claimed invention and the prior art being the lack of actual combination of the elements in a single prior art reference",
+    "a finding that one of ordinary skill in the art could have combined the elements as claimed by known methods, and that in combination, each element merely performs the same function as it does separately",
+    "a finding that one of ordinary skill in the art would have recognized that the results of the combination were predictable",
+    "whatever additional findings based on the Graham factual inquiries may be necessary, in view of the facts of the case under consideration, to explain a conclusion of obviousness"
+   ]
+  },
+  "B": {
+   "name": "Simple Substitution of One Known Element for Another To Obtain Predictable Results",
+   "findings": [
+    "a finding that the prior art contained a device (method, product, etc.) which differed from the claimed device by the substitution of some components (step, element, etc.) with other components",
+    "a finding that the substituted components and their functions were known in the art",
+    "a finding that one of ordinary skill in the art could have substituted one known element for another, and the results of the substitution would have been predictable",
+    "whatever additional findings based on the Graham factual inquiries may be necessary, in view of the facts of the case under consideration, to explain a conclusion of obviousness"
+   ]
+  },
+  "C": {
+   "name": "Use of Known Technique To Improve Similar Devices (Methods, or Products) in the Same Way",
+   "findings": [
+    "a finding that the prior art contained a “base” device (method, or product) upon which the claimed invention can be seen as an “improvement;”",
+    "a finding that the prior art contained a “comparable” device (method, or product that is not the same as the base device) that has been improved in the same way as the claimed invention",
+    "a finding that one of ordinary skill in the art could have applied the known “improvement” technique in the same way to the “base” device (method, or product) and the results would have been predictable to one of ordinary skill in the art",
+    "whatever additional findings based on the Graham factual inquiries may be necessary, in view of the facts of the case under consideration, to explain a conclusion of obviousness"
+   ]
+  },
+  "D": {
+   "name": "Applying a Known Technique to a Known Device (Method, or Product) Ready for Improvement To Yield Predictable Results",
+   "findings": [
+    "a finding that the prior art contained a “base” device (method, or product) upon which the claimed invention can be seen as an “improvement;”",
+    "a finding that the prior art contained a known technique that is applicable to the base device (method, or product)",
+    "a finding that one of ordinary skill in the art would have recognized that applying the known technique would have yielded predictable results and resulted in an improved system",
+    "whatever additional findings based on the Graham factual inquiries may be necessary, in view of the facts of the case under consideration, to explain a conclusion of obviousness"
+   ]
+  },
+  "E": {
+   "name": "\"Obvious To Try\" - Choosing From a Finite Number of Identified, Predictable Solutions, With a Reasonable Expectation of Success",
+   "findings": [
+    "a finding that at the relevant time, there had been a recognized problem or need in the art, which may include a design need or market pressure to solve a problem",
+    "a finding that there had been a finite number of identified, predictable potential solutions to the recognized need or problem",
+    "a finding that one of ordinary skill in the art could have pursued the known potential solutions with a reasonable expectation of success",
+    "whatever additional findings based on the Graham factual inquiries may be necessary, in view of the facts of the case under consideration, to explain a conclusion of obviousness"
+   ]
+  },
+  "F": {
+   "name": "Known Work in One Field of Endeavor May Prompt Variations of It for Use in Either the Same Field or a Different One Based on Design Incentives or Other Market Forces if the Variations Are Predictable to One of Ordinary Skill in the Art",
+   "findings": [
+    "a finding that the scope and content of the prior art, whether in the same field of endeavor as that of the applicant’s invention or a different field of endeavor, included a similar or analogous device (method, or product)",
+    "a finding that there were design incentives or market forces which would have prompted adaptation of the known device (method, or product)",
+    "a finding that the differences between the claimed invention and the prior art were encompassed in known variations or in a principle known in the prior art",
+    "a finding that one of ordinary skill in the art, in view of the identified design incentives or other market forces, could have implemented the claimed variation of the prior art, and the claimed variation would have been predictable to one of ordinary skill in the art",
+    "whatever additional findings based on the Graham factual inquiries may be necessary, in view of the facts of the case under consideration, to explain a conclusion of obviousness"
+   ]
+  },
+  "G": {
+   "name": "Some Teaching, Suggestion, or Motivation in the Prior Art That Would Have Led One of Ordinary Skill To Modify the Prior Art Reference or To Combine Prior Art Reference Teachings To Arrive at the Claimed Invention",
+   "findings": [
+    "a finding that there was some teaching, suggestion, or motivation, either in the references themselves or in the knowledge generally available to one of ordinary skill in the art, to modify the reference or to combine reference teachings",
+    "a finding that there was reasonable expectation of success",
+    "whatever additional findings based on the Graham factual inquiries may be necessary, in view of the facts of the case under consideration, to explain a conclusion of obviousness"
+   ]
+  }
+ }
+}

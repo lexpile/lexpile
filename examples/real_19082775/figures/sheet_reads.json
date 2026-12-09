@@ -1,0 +1,39 @@
+{
+ "55b46a69d1989901aee23511190e7749abd1865abcb6efb0a94c2f1e286ffffb": {
+  "labels": [
+   "1"
+  ],
+  "read_by": "claude-sonnet-5-5 sheet-reader/0.1"
+ },
+ "7ce0613977b14dc5a9784e491b9e9b5808acc376b7dabba793b5a89479f03585": {
+  "labels": [
+   "2"
+  ],
+  "read_by": "claude-sonnet-5-5 sheet-reader/0.1"
+ },
+ "d6d3f9851126dc783a9db7e68516f8c618b3bf067cd4aebf0b9de1baed6d1819": {
+  "labels": [
+   "5"
+  ],
+  "read_by": "claude-sonnet-5-5 sheet-reader/0.1"
+ },
+ "f675b9028c333920eb18742a844e2a62a56ee00cb8353ca6f8fe003323d64d32": {
+  "labels": [
+   "6"
+  ],
+  "read_by": "claude-sonnet-5-5 sheet-reader/0.1"
+ },
+ "91784478eac51ae7ab8bb6f56ed549b6c0536816a1f041565301a3d3bf504f65": {
+  "labels": [
+   "7"
+  ],
+  "read_by": "claude-sonnet-5-5 sheet-reader/0.1"
+ },
+ "17ba33ee9da9db63762353e9215fa3178de37f7a4b9a0794f95d3118002cd169": {
+  "labels": [
+   "8",
+   "8A"
+  ],
+  "read_by": "claude-sonnet-5-5 sheet-reader/0.1"
+ }
+}

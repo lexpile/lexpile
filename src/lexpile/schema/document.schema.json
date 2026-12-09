@@ -1,0 +1,737 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://lexpile.dev/schema/0.3/document.schema.json",
+  "title": "Lexpile document v0.3",
+  "type": "object",
+  "required": [
+    "lexpile",
+    "id",
+    "title",
+    "pack",
+    "sources",
+    "sentences"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "lexpile": {
+      "const": "0.3"
+    },
+    "id": {
+      "$ref": "#/$defs/id"
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1
+    },
+    "pack": {
+      "type": "string",
+      "pattern": "^[a-z0-9][a-z0-9-]*@[0-9]+(\\.[0-9]+)*$"
+    },
+    "metadata": {
+      "type": "object"
+    },
+    "sections": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "heading"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "id": {
+            "$ref": "#/$defs/id"
+          },
+          "heading": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      }
+    },
+    "sources": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/source"
+      }
+    },
+    "sentences": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/sentence"
+      }
+    },
+    "inferences": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/inference"
+      }
+    },
+    "scopes": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/scope"
+      }
+    },
+    "doubts": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/doubt"
+      }
+    },
+    "judgments": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/judgment"
+      }
+    },
+    "issues": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/issue"
+      }
+    }
+  },
+  "$defs": {
+    "id": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9_.-]*$"
+    },
+    "source": {
+      "type": "object",
+      "required": [
+        "id",
+        "kind",
+        "citation"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/id"
+        },
+        "kind": {
+          "type": "string",
+          "minLength": 1
+        },
+        "citation": {
+          "type": "string",
+          "minLength": 1
+        },
+        "short": {
+          "type": "string"
+        },
+        "uri": {
+          "type": "string"
+        },
+        "version": {
+          "type": "string"
+        }
+      }
+    },
+    "locator": {
+      "type": "object",
+      "required": [
+        "scheme"
+      ],
+      "properties": {
+        "scheme": {
+          "enum": [
+            "section",
+            "col-line",
+            "paragraph",
+            "page",
+            "pinpoint"
+          ]
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "scheme": {
+                "const": "section"
+              }
+            }
+          },
+          "then": {
+            "required": [
+              "section"
+            ]
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "scheme": {
+                "const": "col-line"
+              }
+            }
+          },
+          "then": {
+            "required": [
+              "col",
+              "lines"
+            ]
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "scheme": {
+                "const": "paragraph"
+              }
+            }
+          },
+          "then": {
+            "required": [
+              "para"
+            ]
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "scheme": {
+                "const": "page"
+              }
+            }
+          },
+          "then": {
+            "required": [
+              "page"
+            ]
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "scheme": {
+                "const": "pinpoint"
+              }
+            }
+          },
+          "then": {
+            "required": [
+              "text"
+            ]
+          }
+        }
+      ]
+    },
+    "agent": {
+      "type": "object",
+      "required": [
+        "kind",
+        "name"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "kind": {
+          "enum": [
+            "model",
+            "human",
+            "tool"
+          ]
+        },
+        "name": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "verification": {
+      "type": "object",
+      "required": [
+        "status"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "status": {
+          "enum": [
+            "unchecked",
+            "unresolved",
+            "verified",
+            "failed",
+            "hunch",
+            "confirmed",
+            "rejected"
+          ]
+        },
+        "by": {
+          "type": "string"
+        },
+        "at": {
+          "type": "string"
+        },
+        "note": {
+          "type": "string"
+        },
+        "checks": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "exists": {
+              "enum": [
+                "pass",
+                "fail",
+                "na",
+                "unresolved"
+              ]
+            },
+            "identity": {
+              "enum": [
+                "pass",
+                "fail",
+                "na",
+                "unresolved"
+              ]
+            },
+            "locator": {
+              "enum": [
+                "pass",
+                "fail",
+                "na",
+                "unresolved"
+              ]
+            },
+            "quote": {
+              "enum": [
+                "pass",
+                "fail",
+                "na",
+                "unresolved"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "support": {
+      "type": "object",
+      "required": [
+        "source"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "source": {
+          "$ref": "#/$defs/id"
+        },
+        "locator": {
+          "$ref": "#/$defs/locator"
+        },
+        "quote": {
+          "type": "string",
+          "minLength": 1
+        },
+        "verification": {
+          "$ref": "#/$defs/verification"
+        },
+        "quote_context": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "prefix": {
+              "type": "string"
+            },
+            "suffix": {
+              "type": "string"
+            }
+          }
+        },
+        "whole_source": {
+          "type": "boolean"
+        },
+        "search": {
+          "type": "object",
+          "required": [
+            "method"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "method": {
+              "type": "string",
+              "minLength": 1
+            },
+            "terms": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "by": {
+              "$ref": "#/$defs/agent"
+            },
+            "at": {
+              "type": "string"
+            },
+            "note": {
+              "type": "string"
+            }
+          }
+        },
+        "group": {
+          "$ref": "#/$defs/id",
+          "description": "Links on one sentence sharing a group are relied on together and count as one."
+        },
+        "signal": {
+          "type": "string",
+          "description": "Citation signal for this link, overriding the type's (e.g. 'See also', 'Cf.')."
+        }
+      }
+    },
+    "sentence": {
+      "type": "object",
+      "required": [
+        "id",
+        "type",
+        "text"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/id"
+        },
+        "type": {
+          "type": "string",
+          "minLength": 1
+        },
+        "text": {
+          "type": "string",
+          "minLength": 1
+        },
+        "section": {
+          "$ref": "#/$defs/id"
+        },
+        "support": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/support"
+          }
+        },
+        "challenges": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/id"
+          },
+          "uniqueItems": true
+        },
+        "provenance": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "author": {
+              "$ref": "#/$defs/agent"
+            },
+            "typed_by": {
+              "$ref": "#/$defs/agent"
+            },
+            "type_confirmed_by": {
+              "$ref": "#/$defs/agent"
+            },
+            "created": {
+              "type": "string"
+            }
+          }
+        },
+        "declaration": {
+          "enum": [
+            "asserted",
+            "needs_support",
+            "assumed"
+          ]
+        },
+        "attributed_to": {
+          "type": "string",
+          "minLength": 1
+        },
+        "scope": {
+          "$ref": "#/$defs/id"
+        },
+        "attrs": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "string"
+          },
+          "description": "Values for attributes the sentence's type declares in the pack."
+        },
+        "resolves": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/id"
+          },
+          "uniqueItems": true
+        },
+        "para": {
+          "$ref": "#/$defs/id",
+          "description": "Paragraph label. A new paragraph starts where it changes."
+        }
+      }
+    },
+    "inference": {
+      "type": "object",
+      "required": [
+        "id",
+        "conclusion",
+        "premises"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/id"
+        },
+        "conclusion": {
+          "$ref": "#/$defs/id"
+        },
+        "premises": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/id"
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "scheme": {
+          "type": "string",
+          "minLength": 1
+        },
+        "verification": {
+          "$ref": "#/$defs/verification"
+        },
+        "provenance": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "author": {
+              "$ref": "#/$defs/agent"
+            },
+            "typed_by": {
+              "$ref": "#/$defs/agent"
+            },
+            "type_confirmed_by": {
+              "$ref": "#/$defs/agent"
+            },
+            "created": {
+              "type": "string"
+            }
+          }
+        },
+        "side_premises": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/id"
+          },
+          "uniqueItems": true
+        },
+        "declaration": {
+          "enum": [
+            "asserted",
+            "needs_support"
+          ]
+        }
+      }
+    },
+    "target": {
+      "type": "object",
+      "required": [
+        "kind",
+        "id"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "kind": {
+          "enum": [
+            "sentence",
+            "inference",
+            "support",
+            "doubt"
+          ]
+        },
+        "id": {
+          "$ref": "#/$defs/id"
+        },
+        "index": {
+          "type": "integer",
+          "minimum": 0
+        }
+      },
+      "if": {
+        "properties": {
+          "kind": {
+            "const": "support"
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "index"
+        ]
+      }
+    },
+    "scope": {
+      "type": "object",
+      "required": [
+        "id",
+        "assumptions"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/id"
+        },
+        "label": {
+          "type": "string"
+        },
+        "assumptions": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/id"
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "conclusion": {
+          "$ref": "#/$defs/id"
+        }
+      }
+    },
+    "doubt": {
+      "type": "object",
+      "required": [
+        "id",
+        "target",
+        "text",
+        "status"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/id"
+        },
+        "target": {
+          "$ref": "#/$defs/target"
+        },
+        "kind": {
+          "enum": [
+            "undermine",
+            "undercut",
+            "rebut",
+            "unspecified"
+          ]
+        },
+        "text": {
+          "type": "string",
+          "minLength": 1
+        },
+        "status": {
+          "enum": [
+            "open",
+            "sustained",
+            "refuted",
+            "addressed",
+            "accepted"
+          ]
+        },
+        "raised_by": {
+          "$ref": "#/$defs/agent"
+        },
+        "at": {
+          "type": "string"
+        },
+        "target_fingerprint": {
+          "type": "string"
+        },
+        "resolved_by": {
+          "$ref": "#/$defs/agent"
+        },
+        "resolution": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "note": {
+              "type": "string",
+              "minLength": 1
+            },
+            "sentences": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/id"
+              },
+              "uniqueItems": true
+            },
+            "at": {
+              "type": "string"
+            }
+          }
+        }
+      }
+    },
+    "judgment": {
+      "type": "object",
+      "required": [
+        "target",
+        "by",
+        "answer"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "target": {
+          "$ref": "#/$defs/target"
+        },
+        "by": {
+          "$ref": "#/$defs/agent"
+        },
+        "prompt_version": {
+          "type": "string"
+        },
+        "shown": {
+          "type": "string"
+        },
+        "answer": {
+          "type": "string",
+          "minLength": 1
+        },
+        "span": {
+          "type": "string"
+        },
+        "flag": {
+          "type": "boolean"
+        },
+        "at": {
+          "type": "string"
+        }
+      }
+    },
+    "issue": {
+      "type": "object",
+      "required": [
+        "id",
+        "title"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/id"
+        },
+        "title": {
+          "type": "string",
+          "minLength": 1
+        },
+        "ground": {
+          "type": "string",
+          "description": "A situation (ground) declared by the pack."
+        },
+        "raised_by": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/id"
+          },
+          "uniqueItems": true
+        },
+        "note": {
+          "type": "string"
+        }
+      }
+    }
+  }
+}

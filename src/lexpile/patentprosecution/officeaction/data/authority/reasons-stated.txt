@@ -1,0 +1,9 @@
+key: reasons-stated
+source: 35 U.S.C. 132(a), as reproduced in MPEP 608.04 [R-10.2019]
+revision: 35 U.S.C. 132(a)
+taken from: local cache oa-6/mpep_cache/mpep_units.jsonl (MPEP R-01.2024)
+read: 2026-12-08 (lane APPLY)
+sha256: fcd51453b4df569d5306ccbd789115316328a697da956e008a992d2ee124c29a
+---
+[35 U.S.C. 132(a), as reproduced in MPEP 608.04 [R-10.2019]]
+608.04 New Matter [R-10.2019] 35 U.S.C. 132 Notice of rejection; reexamination. (a) Whenever, on examination, any claim for a patent is rejected, or any objection or requirement made, the Director shall notify the applicant thereof, stating the reasons for such rejection, or objection or requirement, together with such information and references as may be useful in judging of the propriety of continuing the prosecution of his application; and if after receiving such notice, the applicant persists in his claim for a patent, with or without amendment, the application shall be reexamined. No amendment shall introduce new matter into the disclosure of the invention. ***** 37 CFR 1.121 Manner of making amendments in applications. ***** (f) No new matter. No amendment may introduce new matter

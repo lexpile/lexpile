@@ -1,0 +1,29 @@
+
+== judge: collecting the questions hinge_response asks  [11:39:22, 0 calls so far]
+  5 questions: absent, sufficient, supports
+
+== judge: building and checking the response  [11:39:22, 0 calls so far]
+  wrote live/argue.check.txt
+argue [draft]: DOES NOT COMPILE (2 errors, 0 warnings)
+  rej-102 (§102, Smith): claims 1–2 overcome
+  rej-103 (§103, Smith in view of Jones): claims 3–4 STAND
+  error   insufficient-argument: rej-103: DefeatsReference: unanimous fail. [claude-sonnet-5-5 adapt-judge/0.3] fail: Although the incompatibility appears functional rather than one of cost or fit, and the Office Action proposes actually mounting Smith's lid on Jones's rod and spring (so inseparability would plausibly carry over), the text never says that removing the lid for cleaning is Smith's intended purpose or necessary to it, so losing that feature is not shown to render Smith unsatisfactory for its purpose. | [claude-opus-5-5 adapt-judge/0.3] fail: The incompatibility is functional rather than cost or fit, and the examiner does propose physically mounting Smith's lid on Jones's rod and spring, but the text never says lid removal for cleaning is Smith's intended purpose (it only describes how the lid is used) or that the Jones mounting would in fact stop Smith's lid from being lifted off, so it does not establish that Smith would be rendered unsatisfactory for its intended purpose.
+  error   claim-still-rejected: rej-103: claims 3–4: no valid argument reaches it
+  the response does not compile; the document, prose, writer and round trip below are FORCED (compiled_with_errors: true)
+  wrote live/argue.openlaw.json
+  wrote live/argue.certificate.json
+  wrote live/argue.template.txt
+
+== round trip: prose(writer) -> exegize(reader) -> compare  [11:39:22, 0 calls so far]
+  wrote live/roundtrip.json
+  same: False; 1 differences, 2 wording notes, 0 paragraphs refused
+    the reading has an error the original does not: not-supported: "Once the cover is mounted on the rod, it cannot be separated from the tray.": SPLIT 1/2 pass, rule all -> fail. [claude-sonnet-5-5 adapt-judge/0.3] pass: The passage states that the cover is permanently retained on the rod and therefore cannot be separated from the tray, which bears out that a cover mounted on the rod cannot be separated from the tray. | [claude-opus-5-5 adapt-judge/0.3] fail: The passage says the cover cannot be separated because it is permanently retained on the rod, but the statement says merely mounting it on the rod is enough, a condition the passage does not establish.
+
+== OpenLaw validator  [11:40:05, 15 calls so far]
+  draft: {'error': 1, 'warning': 1, 'info': 3}
+  review: {'error': 10, 'warning': 1, 'info': 3}
+  file: {'error': 13, 'warning': 1, 'info': 3}
+  wrote live/openlaw.validate.json
+  wrote live/calls.json
+
+{'total': 15, 'errors': 0, 'by': {'writer claude-sonnet-5-5': 6, 'reader claude-opus-5-5': 1, 'judge claude-sonnet-5-5': 4, 'judge claude-opus-5-5': 4}, 'secs': 51.4}

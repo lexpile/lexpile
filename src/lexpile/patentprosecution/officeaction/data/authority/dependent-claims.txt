@@ -1,0 +1,9 @@
+key: dependent-claims
+source: 35 U.S.C. 112(d), as reproduced in MPEP 608.01(n) [R-01.2024]
+revision: 35 U.S.C. 112(d)
+taken from: local cache oa-6/mpep_cache/mpep_units.jsonl (MPEP R-01.2024)
+read: 2026-12-08 (lane APPLY)
+sha256: 442e8e417393d105f26050e26beb4e9d3e1a2482b122aab370759c790f148b38
+---
+[35 U.S.C. 112(d), as reproduced in MPEP 608.01(n) [R-01.2024]]
+subsequent holding by the examiner that a claim is not a proper dependent claim. III. TEST FOR PROPER DEPENDENCY In accordance with 35 U.S.C. 112(d) , or pre-AIA 35 U.S.C. 112, fourth paragraph , a claim in dependent form shall contain: (i) a reference to a claim previously set forth, and (ii) then specify a further limitation of the subject matter claimed. A claim in dependent form shall be construed to incorporate by reference all the limitations of the claim to which it refers. Following the statute, the test as to whether a claim is a proper dependent claim is that it shall include every limitation of the claim from which it depends and specify a further limitation of the subject matter claimed. For example, if claim 1 recites the combination of elements A, B, C, and D, a claim reciting the structure of claim 1 in which

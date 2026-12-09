@@ -1,0 +1,9 @@
+key: duplicate-after-allowance
+source: MPEP 608.01(m) [R-10.2019]
+revision: R-10.2019
+taken from: local cache oa-6/mpep_cache/mpep_units.jsonl (MPEP R-01.2024)
+read: 2026-12-08 (lane OBJ)
+sha256: 1c99d18bf5b49e34866d8798fe090ddaee22bf77bc66f5df9778708a2bcdcfef
+---
+[MPEP 608.01(m) [R-10.2019]]
+be grouped together where possible. Similarly, product and process claims should be separately grouped. Such arrangements are for the purpose of facilitating classification and examination. When two claims in an application comply with the requirements of 35 U.S.C. 112(d) but are duplicates, or else are so close in content that they both cover the same thing, despite a slight difference in wording, it is proper after allowing one claim to object to the other claim under 37 CFR 1.75 as being a substantial duplicate of the allowed claim. Note however, that court decisions have confirmed applicant’s right to restate (i.e., by plural claiming) the invention in a reasonable number of ways. Indeed, a mere difference in scope between claims has been held to be enough. Form paragraphs 7.05.05 and 7.05.06 may be used where duplicate claims are present in an application. See MPEP § 608.01(n) , subsection II, for rejections under 35 U.S.C. 112(d) of dependent claims that do not specify a further limitation of the subject matter claimed.

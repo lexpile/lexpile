@@ -1,0 +1,2239 @@
+{
+  "id": "us-patent-prosecution",
+  "version": "0.3.5",
+  "extends": "core",
+  "description": "Responses to USPTO office actions (rejections under 35 U.S.C. 102, 103, 112).",
+  "source_kinds": {
+    "statute": {
+      "description": "Title 35 U.S.C. and other statutes"
+    },
+    "regulation": {
+      "description": "37 C.F.R. and other regulations"
+    },
+    "mpep": {
+      "description": "Manual of Patent Examining Procedure (pin the revision in source.version)"
+    },
+    "case": {
+      "description": "Judicial or PTAB decisions"
+    },
+    "prior_art": {
+      "description": "References cited by the examiner or applicant"
+    },
+    "application": {
+      "description": "The application as filed (specification and drawings)"
+    },
+    "claims": {
+      "description": "The pending claim set"
+    },
+    "office_action": {
+      "description": "The office action being answered"
+    },
+    "declaration": {
+      "description": "Declarations and affidavits of record (e.g. Rule 132)"
+    },
+    "priority_application": {
+      "description": "An earlier application whose filing date is claimed (provisional, parent, foreign priority document)"
+    },
+    "prosecution_history": {
+      "description": "Earlier papers in this application's file: prior Office Actions, replies, interview summaries"
+    }
+  },
+  "schemes": {
+    "no-anticipation-missing-element": {
+      "ground": "102",
+      "description": "The claim is not anticipated because a recited element is absent from the single reference relied on.",
+      "authority": [
+        "MPEP 2131"
+      ],
+      "premises": [
+        {
+          "types": [
+            "rule"
+          ],
+          "min": 1,
+          "description": "stating the governing standard"
+        },
+        {
+          "types": [
+            "claim_language"
+          ],
+          "min": 1,
+          "description": "stating what the claim recites"
+        }
+      ],
+      "side_premises": [
+        {
+          "types": [
+            "absence"
+          ],
+          "min": 1,
+          "description": "stating that the reference, searched as a whole, does not disclose the element"
+        }
+      ],
+      "critical_questions": [
+        "Is the element one the claim actually recites, as properly construed?",
+        "Was the whole reference searched, including drawings and incorporated material?",
+        "Could the element be inherent in what the reference does disclose?",
+        "Would the examiner simply switch to an obviousness rejection over the same reference?"
+      ]
+    },
+    "no-anticipation-mischaracterized": {
+      "ground": "102",
+      "description": "The passage the examiner maps to a claim element does not disclose that element.",
+      "authority": [
+        "MPEP 2131"
+      ],
+      "premises": [
+        {
+          "types": [
+            "rule"
+          ],
+          "min": 1,
+          "description": "stating the governing standard"
+        },
+        {
+          "types": [
+            "claim_language"
+          ],
+          "min": 1,
+          "description": "stating what the claim recites"
+        },
+        {
+          "types": [
+            "examiner_position"
+          ],
+          "min": 1,
+          "description": "stating what the Office Action asserts"
+        },
+        {
+          "types": [
+            "fact"
+          ],
+          "min": 1,
+          "description": "stating what the cited passage of the reference actually discloses",
+          "kinds": [
+            "prior_art"
+          ]
+        }
+      ],
+      "critical_questions": [
+        "Does the response address the passage the examiner actually cited?",
+        "Does another part of the reference disclose the element?",
+        "Is the difference one of wording only? Identical terminology is not required."
+      ]
+    },
+    "no-anticipation-not-arranged-as-claimed": {
+      "ground": "102",
+      "description": "The reference discloses the elements only in separate embodiments, not arranged as the claim requires.",
+      "authority": [
+        "MPEP 2131"
+      ],
+      "premises": [
+        {
+          "types": [
+            "rule"
+          ],
+          "min": 1,
+          "description": "stating the governing standard"
+        },
+        {
+          "types": [
+            "claim_language"
+          ],
+          "min": 1,
+          "description": "stating what the claim recites"
+        },
+        {
+          "types": [
+            "fact"
+          ],
+          "min": 2,
+          "description": "showing where each element appears in the reference",
+          "kinds": [
+            "prior_art"
+          ]
+        }
+      ],
+      "critical_questions": [
+        "Does the reference itself teach combining the embodiments?",
+        "Would a skilled reader at once envisage the claimed arrangement?"
+      ]
+    },
+    "no-inherency": {
+      "ground": "102/103",
+      "description": "A feature the examiner treats as inherent is not necessarily present in the reference.",
+      "authority": [
+        "MPEP 2112"
+      ],
+      "premises": [
+        {
+          "types": [
+            "rule"
+          ],
+          "min": 1,
+          "description": "stating the governing standard"
+        },
+        {
+          "types": [
+            "examiner_position"
+          ],
+          "min": 1,
+          "description": "stating what the Office Action asserts"
+        },
+        {
+          "types": [
+            "fact"
+          ],
+          "min": 1,
+          "description": "showing, from the reference or a declaration, that the feature does not necessarily follow",
+          "kinds": [
+            "prior_art",
+            "declaration"
+          ]
+        }
+      ],
+      "critical_questions": [
+        "Did the examiner give a basis in fact or technical reasoning? If so the burden has shifted to the applicant.",
+        "Is the rebuttal supported by evidence (comparative data, a declaration) and not argument alone?",
+        "Does the showing address the reference's broader disclosure, not one example?"
+      ]
+    },
+    "reference-not-prior-art": {
+      "ground": "102/103",
+      "description": "The reference does not qualify as prior art: its date is too late, or a 102(b) exception applies.",
+      "authority": [
+        "35 U.S.C. 102(a)-(b)",
+        "MPEP 2152-2154",
+        "37 CFR 1.130"
+      ],
+      "premises": [
+        {
+          "types": [
+            "rule"
+          ],
+          "min": 1,
+          "description": "stating the governing standard"
+        },
+        {
+          "types": [
+            "fact"
+          ],
+          "min": 1,
+          "description": "establishing the reference's date",
+          "kinds": [
+            "prior_art"
+          ]
+        },
+        {
+          "types": [
+            "fact"
+          ],
+          "min": 1,
+          "description": "establishing the claim's effective filing date, or the facts of the exception",
+          "kinds": [
+            "application",
+            "priority_application",
+            "declaration"
+          ]
+        }
+      ],
+      "critical_questions": [
+        "Is the claim entitled to the effective filing date relied on (does the earlier filing support it)?",
+        "If an exception is invoked, is the required declaration or statement of common ownership of record?",
+        "Does the exception cover the same subject matter, or only part of what the reference discloses?"
+      ]
+    },
+    "earlier-filing-supports-claim": {
+      "ground": "priority",
+      "description": "The claim is entitled to the filing date of an earlier application because that application supports it.",
+      "authority": [
+        "35 U.S.C. 119, 120",
+        "MPEP 211.05"
+      ],
+      "premises": [
+        {
+          "types": [
+            "rule"
+          ],
+          "min": 1,
+          "description": "stating the governing standard"
+        },
+        {
+          "types": [
+            "claim_language"
+          ],
+          "min": 1,
+          "description": "stating what the claim recites"
+        },
+        {
+          "types": [
+            "fact"
+          ],
+          "min": 1,
+          "description": "pointing to the supporting disclosure in the earlier application",
+          "kinds": [
+            "priority_application"
+          ]
+        }
+      ],
+      "critical_questions": [
+        "Does the earlier application support this claim under 112(a), including its full scope? Entitlement is decided claim by claim.",
+        "Does every application in the chain disclose the claimed subject matter?",
+        "Was the subject matter first added in a continuation-in-part?"
+      ]
+    },
+    "distinguished-by-amendment": {
+      "ground": "102/103",
+      "description": "As amended, the claim recites a feature the applied references do not disclose or suggest.",
+      "authority": [
+        "37 CFR 1.111(c)",
+        "37 CFR 1.121",
+        "35 U.S.C. 132(a)"
+      ],
+      "premises": [
+        {
+          "types": [
+            "rule"
+          ],
+          "min": 1,
+          "description": "stating the governing standard"
+        },
+        {
+          "types": [
+            "amendment"
+          ],
+          "min": 1,
+          "description": "stating the amendment and its support in the application as filed"
+        }
+      ],
+      "side_premises": [
+        {
+          "types": [
+            "absence",
+            "examiner_position"
+          ],
+          "min": 1,
+          "description": "stating that the applied references do not disclose the feature (an absence), or the examiner's own acknowledgment of that"
+        }
+      ],
+      "critical_questions": [
+        "Is every added word supported by the application as filed (no new matter)?",
+        "Does the reply show how the amendment avoids each applied reference?",
+        "Is this the narrowest amendment that works? Narrowing amendments limit later equivalents.",
+        "If the action is final, will the amendment be entered?"
+      ]
+    },
+    "no-obviousness-missing-limitation": {
+      "ground": "103",
+      "description": "Even combined, the references do not teach or suggest a claim limitation.",
+      "authority": [
+        "MPEP 2143.03"
+      ],
+      "premises": [
+        {
+          "types": [
+            "rule"
+          ],
+          "min": 1,
+          "description": "stating the governing standard"
+        },
+        {
+          "types": [
+            "claim_language"
+          ],
+          "min": 1,
+          "description": "stating what the claim recites"
+        }
+      ],
+      "side_premises": [
+        {
+          "types": [
+            "absence",
+            "examiner_position"
+          ],
+          "min": 1,
+          "description": "stating that the applied references do not disclose the feature (an absence), or the examiner's own acknowledgment of that"
+        }
+      ],
+      "critical_questions": [
+        "Does the response address the combination and not each reference alone?",
+        "Would the limitation be an obvious variation or within ordinary skill even though no reference shows it?",
+        "Is the limitation actually in the claim, not only in the specification?"
+      ]
+    },
+    "no-rationale-to-combine": {
+      "ground": "103",
+      "description": "The Office Action does not articulate a reasoned basis, with the required findings, for combining or modifying the references.",
+      "authority": [
+        "MPEP 2143",
+        "MPEP 2141"
+      ],
+      "premises": [
+        {
+          "types": [
+            "rule"
+          ],
+          "min": 1,
+          "description": "stating the governing standard"
+        },
+        {
+          "types": [
+            "examiner_position"
+          ],
+          "min": 1,
+          "description": "stating what the Office Action asserts"
+        }
+      ],
+      "critical_questions": [
+        "Which rationale does the examiner rely on, and which of its required findings is missing?",
+        "Is the argument only that the references contain no express suggestion to combine? That alone fails.",
+        "Is the argument only that the examiner used hindsight? That alone fails if the reasoning rests on prior knowledge."
+      ]
+    },
+    "combination-defeats-reference": {
+      "ground": "103",
+      "description": "The proposed modification would change the principle of operation of a reference or make it unsatisfactory for its intended purpose.",
+      "authority": [
+        "MPEP 2143.01",
+        "MPEP 2145"
+      ],
+      "premises": [
+        {
+          "types": [
+            "rule"
+          ],
+          "min": 1,
+          "description": "stating the governing standard"
+        },
+        {
+          "types": [
+            "examiner_position"
+          ],
+          "min": 1,
+          "description": "stating what the Office Action asserts"
+        },
+        {
+          "types": [
+            "fact"
+          ],
+          "min": 1,
+          "description": "showing, from the reference, how it operates or what it is for",
+          "kinds": [
+            "prior_art"
+          ]
+        }
+      ],
+      "critical_questions": [
+        "Is the incompatibility technical, not merely a matter of cost or physical fit?",
+        "Does the examiner propose bodily incorporation, or only use of the reference's teaching?"
+      ]
+    },
+    "teaching-away": {
+      "ground": "103",
+      "description": "A reference criticizes, discredits or discourages the claimed approach.",
+      "authority": [
+        "MPEP 2141.02",
+        "MPEP 2145"
+      ],
+      "premises": [
+        {
+          "types": [
+            "rule"
+          ],
+          "min": 1,
+          "description": "stating the governing standard"
+        },
+        {
+          "types": [
+            "fact"
+          ],
+          "min": 1,
+          "description": "quoting or describing the discouraging passage of the reference",
+          "kinds": [
+            "prior_art"
+          ]
+        }
+      ],
+      "critical_questions": [
+        "Does the reference discourage the claimed approach, or only prefer an alternative?",
+        "Is the reference read as a whole, including parts that point the other way?"
+      ]
+    },
+    "no-reasonable-expectation-of-success": {
+      "ground": "103",
+      "description": "A skilled person would not have reasonably expected the combination to succeed.",
+      "authority": [
+        "MPEP 2143.02"
+      ],
+      "premises": [
+        {
+          "types": [
+            "rule"
+          ],
+          "min": 1,
+          "description": "stating the governing standard"
+        },
+        {
+          "types": [
+            "fact"
+          ],
+          "min": 1,
+          "description": "showing unpredictability or prior failure, from the art or a declaration",
+          "kinds": [
+            "prior_art",
+            "declaration"
+          ]
+        }
+      ],
+      "critical_questions": [
+        "Is the showing evidence, not attorney argument?",
+        "Is absolute predictability being demanded? Only a reasonable expectation is required."
+      ]
+    },
+    "non-analogous-art": {
+      "ground": "103",
+      "description": "A reference is neither in the inventor's field of endeavor nor reasonably pertinent to the problem addressed.",
+      "authority": [
+        "MPEP 2141.01(a)"
+      ],
+      "premises": [
+        {
+          "types": [
+            "rule"
+          ],
+          "min": 1,
+          "description": "stating the governing standard"
+        },
+        {
+          "types": [
+            "fact"
+          ],
+          "min": 1,
+          "description": "stating the field and problem of the application, from the specification",
+          "kinds": [
+            "application"
+          ]
+        },
+        {
+          "types": [
+            "fact"
+          ],
+          "min": 1,
+          "description": "stating the field and problem of the reference",
+          "kinds": [
+            "prior_art"
+          ]
+        }
+      ],
+      "critical_questions": [
+        "Are both tests addressed (same field; reasonably pertinent to the problem)?",
+        "Is the problem framed from the specification, not narrowed after the fact?"
+      ]
+    },
+    "objective-indicia": {
+      "ground": "103",
+      "description": "Objective evidence (unexpected results, commercial success, long-felt need, failure of others, copying, praise) weighs against obviousness.",
+      "authority": [
+        "MPEP 716.01-716.06",
+        "37 CFR 1.132",
+        "MPEP 2145"
+      ],
+      "premises": [
+        {
+          "types": [
+            "rule"
+          ],
+          "min": 1,
+          "description": "stating the governing standard"
+        },
+        {
+          "types": [
+            "fact"
+          ],
+          "min": 1,
+          "description": "stating the evidence, from a declaration of record",
+          "kinds": [
+            "declaration"
+          ]
+        }
+      ],
+      "side_premises": [
+        {
+          "types": [
+            "argument",
+            "fact"
+          ],
+          "min": 1,
+          "description": "showing a nexus between the evidence and the claimed features"
+        }
+      ],
+      "critical_questions": [
+        "Is there a nexus between the evidence and what is claimed?",
+        "Are unexpected results commensurate in scope with the claims and compared with the closest prior art?",
+        "Is the evidence in a declaration? An attorney's statement is not evidence."
+      ]
+    },
+    "official-notice-traversed": {
+      "ground": "103",
+      "description": "A fact the examiner took official notice of, or called common knowledge, is not one capable of instant and unquestionable demonstration.",
+      "authority": [
+        "MPEP 2144.03",
+        "37 CFR 1.104(d)(2)",
+        "37 CFR 1.111(b)"
+      ],
+      "premises": [
+        {
+          "types": [
+            "rule"
+          ],
+          "min": 1,
+          "description": "stating the governing standard"
+        },
+        {
+          "types": [
+            "examiner_position"
+          ],
+          "min": 1,
+          "description": "stating what the Office Action asserts"
+        },
+        {
+          "types": [
+            "fact",
+            "absence",
+            "argument"
+          ],
+          "min": 1,
+          "description": "giving a specific reason the noticed fact is not common knowledge or well known"
+        }
+      ],
+      "critical_questions": [
+        "Does the traverse say specifically why the fact is not common knowledge? A bare request for evidence is not an adequate traverse.",
+        "Is the traverse made in this reply? A fact not adequately traversed is taken as admitted prior art.",
+        "Is the noticed fact the principal evidence for the rejection, or does it fill a small gap?"
+      ]
+    },
+    "not-mere-design-choice": {
+      "ground": "103",
+      "description": "A difference the examiner dismissed by a rule of thumb from case law (change of size, shape or sequence, duplication, rearrangement, automation, making integral or separable) matters to how the invention works.",
+      "authority": [
+        "MPEP 2144.04"
+      ],
+      "premises": [
+        {
+          "types": [
+            "rule"
+          ],
+          "min": 1,
+          "description": "stating the governing standard"
+        },
+        {
+          "types": [
+            "examiner_position"
+          ],
+          "min": 1,
+          "description": "stating what the Office Action asserts"
+        },
+        {
+          "types": [
+            "fact"
+          ],
+          "min": 1,
+          "description": "showing, from the specification or a declaration, the function or result the feature produces",
+          "kinds": [
+            "application",
+            "declaration"
+          ]
+        }
+      ],
+      "critical_questions": [
+        "Did the examiner explain why the precedent applies to these facts, or only cite it?",
+        "Does the evidence show the feature is critical, or yields a new or unexpected result?",
+        "Is the function relied on actually required by the claim?"
+      ]
+    },
+    "range-criticality-shown": {
+      "ground": "103",
+      "description": "A claimed range or value that overlaps or lies near the prior art is not obvious because it is critical: it achieves results that are unexpected relative to the prior art range.",
+      "authority": [
+        "MPEP 2144.05",
+        "MPEP 716.02"
+      ],
+      "premises": [
+        {
+          "types": [
+            "rule"
+          ],
+          "min": 1,
+          "description": "stating the governing standard"
+        },
+        {
+          "types": [
+            "claim_language"
+          ],
+          "min": 1,
+          "description": "stating what the claim recites"
+        },
+        {
+          "types": [
+            "fact"
+          ],
+          "min": 1,
+          "description": "stating the comparative results, from the specification or a declaration",
+          "kinds": [
+            "application",
+            "declaration"
+          ]
+        }
+      ],
+      "critical_questions": [
+        "Are the results unexpected, and a difference in kind and not merely in degree?",
+        "Does the showing cover the whole claimed range and compare against the closest prior art?",
+        "Does the prior art range touch or overlap the claimed one? If a prior art example falls inside it, the issue is anticipation."
+      ]
+    },
+    "parameter-not-result-effective": {
+      "ground": "103",
+      "description": "Optimizing a parameter was not routine because the prior art did not recognize it as affecting the result, or the disclosed range is too broad to invite optimization.",
+      "authority": [
+        "MPEP 2144.05"
+      ],
+      "premises": [
+        {
+          "types": [
+            "rule"
+          ],
+          "min": 1,
+          "description": "stating the governing standard"
+        },
+        {
+          "types": [
+            "examiner_position"
+          ],
+          "min": 1,
+          "description": "stating what the Office Action asserts"
+        }
+      ],
+      "side_premises": [
+        {
+          "types": [
+            "absence"
+          ],
+          "min": 1,
+          "description": "stating that the applied references do not recognize the parameter as affecting the result"
+        }
+      ],
+      "critical_questions": [
+        "Is there any recognition in the art that the parameter affects the result? That is enough to make it result-effective.",
+        "Did the examiner explain why optimization was routine and success reasonably expected?",
+        "Was the parameter's effect first disclosed in the applicant's own specification?"
+      ]
+    },
+    "product-differs-in-structure": {
+      "ground": "102/103",
+      "description": "A product claimed by its process differs from the prior art product, because the process steps give it distinct structure or properties.",
+      "authority": [
+        "MPEP 2113"
+      ],
+      "premises": [
+        {
+          "types": [
+            "rule"
+          ],
+          "min": 1,
+          "description": "stating the governing standard"
+        },
+        {
+          "types": [
+            "claim_language"
+          ],
+          "min": 1,
+          "description": "stating what the claim recites"
+        },
+        {
+          "types": [
+            "fact"
+          ],
+          "min": 1,
+          "description": "stating the evidence of a structural or property difference",
+          "kinds": [
+            "declaration",
+            "application",
+            "prior_art"
+          ]
+        }
+      ],
+      "critical_questions": [
+        "Is the difference shown by evidence (normally a comparison), not by argument about the process?",
+        "Do the recited steps imply structure (as 'welded' or 'molded' can)?",
+        "Has the examiner given a rationale that the products appear the same or similar? If so the burden is on the applicant."
+      ]
+    },
+    "functional-language-distinguishes": {
+      "ground": "claim interpretation",
+      "description": "A functional, preamble or 'adapted to' recitation limits the claim, and the prior art structure does not meet it.",
+      "authority": [
+        "MPEP 2111.02",
+        "MPEP 2111.04",
+        "MPEP 2114"
+      ],
+      "premises": [
+        {
+          "types": [
+            "rule"
+          ],
+          "min": 1,
+          "description": "stating the governing standard"
+        },
+        {
+          "types": [
+            "claim_language"
+          ],
+          "min": 1,
+          "description": "stating what the claim recites"
+        },
+        {
+          "types": [
+            "fact"
+          ],
+          "min": 1,
+          "description": "showing the reference's structure is not capable of the recited function, or lacks the structure the recitation implies",
+          "kinds": [
+            "prior_art",
+            "declaration"
+          ]
+        }
+      ],
+      "critical_questions": [
+        "Does the recitation require structure, or only state an intended use? Prior art that is capable of the use meets an intended-use recitation.",
+        "For a preamble: does it give life and meaning to the claim, or was it relied on to distinguish the art?",
+        "Has the examiner explained why the function is inherent? If so the burden has shifted to the applicant."
+      ]
+    },
+    "written-description-shown": {
+      "ground": "112(a)",
+      "description": "The application as filed shows possession of the claimed subject matter.",
+      "authority": [
+        "MPEP 2163"
+      ],
+      "premises": [
+        {
+          "types": [
+            "rule"
+          ],
+          "min": 1,
+          "description": "stating the governing standard"
+        },
+        {
+          "types": [
+            "claim_language"
+          ],
+          "min": 1,
+          "description": "stating what the claim recites"
+        },
+        {
+          "types": [
+            "fact"
+          ],
+          "min": 1,
+          "description": "pointing to the supporting disclosure in the application as filed",
+          "kinds": [
+            "application"
+          ]
+        }
+      ],
+      "critical_questions": [
+        "Is support shown for the limitation as claimed, including its full breadth?",
+        "For a genus: are representative species or identifying characteristics disclosed?",
+        "Did the examiner identify the limitation at issue and give reasons? A general allegation of unpredictability is not enough."
+      ]
+    },
+    "enablement-shown": {
+      "ground": "112(a)",
+      "description": "A skilled person could make and use the full scope of the claim without undue experimentation.",
+      "authority": [
+        "MPEP 2164",
+        "MPEP 2164.01(a)"
+      ],
+      "premises": [
+        {
+          "types": [
+            "rule"
+          ],
+          "min": 1,
+          "description": "stating the governing standard"
+        },
+        {
+          "types": [
+            "claim_language"
+          ],
+          "min": 1,
+          "description": "stating what the claim recites"
+        },
+        {
+          "types": [
+            "fact"
+          ],
+          "min": 1,
+          "description": "addressing the undue-experimentation factors from the specification, the art or a declaration",
+          "kinds": [
+            "application",
+            "prior_art",
+            "declaration"
+          ]
+        }
+      ],
+      "critical_questions": [
+        "Is enablement shown across the full scope of the claim?",
+        "Which factors did the examiner rely on, and is each answered?",
+        "Does the examiner's objection concern something the claim does not require?"
+      ]
+    },
+    "definite-as-written": {
+      "ground": "112(b)",
+      "description": "The claim language, read in light of the specification, has a clear meaning.",
+      "authority": [
+        "MPEP 2173"
+      ],
+      "premises": [
+        {
+          "types": [
+            "rule"
+          ],
+          "min": 1,
+          "description": "stating the governing standard"
+        },
+        {
+          "types": [
+            "claim_language"
+          ],
+          "min": 1,
+          "description": "stating what the claim recites"
+        },
+        {
+          "types": [
+            "fact",
+            "claim_construction"
+          ],
+          "min": 1,
+          "description": "showing the standard or meaning the specification supplies"
+        }
+      ],
+      "critical_questions": [
+        "For a term of degree, does the specification give a standard for measuring it?",
+        "Would amending be cheaper and safer than arguing? During examination the applicant is expected to amend ambiguous claims.",
+        "Is the rejection really about breadth? Breadth is not indefiniteness."
+      ]
+    },
+    "indefiniteness-cured-by-amendment": {
+      "ground": "112(b)",
+      "description": "The language the examiner found unclear has been replaced or clarified by amendment.",
+      "authority": [
+        "37 CFR 1.111(b)-(c)",
+        "37 CFR 1.121",
+        "MPEP 2173"
+      ],
+      "premises": [
+        {
+          "types": [
+            "examiner_position"
+          ],
+          "min": 1,
+          "description": "stating what the Office Action asserts"
+        },
+        {
+          "types": [
+            "amendment"
+          ],
+          "min": 1,
+          "description": "stating the clarifying amendment and its support"
+        }
+      ],
+      "critical_questions": [
+        "Does the amendment remove every term the examiner identified?",
+        "Is the new wording supported by the application as filed?",
+        "Does the clarification narrow the claim more than needed?"
+      ]
+    },
+    "means-plus-function-supported": {
+      "ground": "112(f)",
+      "description": "Either the limitation does not invoke 112(f), or the specification discloses corresponding structure.",
+      "authority": [
+        "MPEP 2181"
+      ],
+      "premises": [
+        {
+          "types": [
+            "rule"
+          ],
+          "min": 1,
+          "description": "stating the governing standard"
+        },
+        {
+          "types": [
+            "claim_language"
+          ],
+          "min": 1,
+          "description": "stating what the claim recites"
+        },
+        {
+          "types": [
+            "fact"
+          ],
+          "min": 1,
+          "description": "identifying the corresponding structure disclosed in the specification",
+          "kinds": [
+            "application"
+          ]
+        }
+      ],
+      "critical_questions": [
+        "Does the term name structure to a skilled person, or is it a generic placeholder?",
+        "For a computer-implemented function, is an algorithm disclosed, not just a general-purpose computer?",
+        "If 112(f) applies, is the narrower scope acceptable?"
+      ]
+    },
+    "eligible-no-exception-recited": {
+      "ground": "101",
+      "description": "The claim does not recite a judicial exception (Step 2A, prong one).",
+      "authority": [
+        "MPEP 2106.04",
+        "MPEP 2106.07(a)-(b)"
+      ],
+      "premises": [
+        {
+          "types": [
+            "rule"
+          ],
+          "min": 1,
+          "description": "stating the governing standard"
+        },
+        {
+          "types": [
+            "claim_language"
+          ],
+          "min": 1,
+          "description": "stating what the claim recites"
+        },
+        {
+          "types": [
+            "examiner_position"
+          ],
+          "min": 1,
+          "description": "stating what the Office Action asserts"
+        }
+      ],
+      "critical_questions": [
+        "Did the examiner identify the exception as recited in the claim and say why it is one?",
+        "For an alleged mental process: can the limitation practically be performed in the human mind?",
+        "Does the claim merely involve an exception, or set it forth?"
+      ]
+    },
+    "eligible-practical-application": {
+      "ground": "101",
+      "description": "The claim as a whole integrates any exception into a practical application (Step 2A, prong two).",
+      "authority": [
+        "MPEP 2106.04(d)",
+        "MPEP 2106.05(a)-(c), (e)"
+      ],
+      "premises": [
+        {
+          "types": [
+            "rule"
+          ],
+          "min": 1,
+          "description": "stating the governing standard"
+        },
+        {
+          "types": [
+            "claim_language"
+          ],
+          "min": 1,
+          "description": "stating what the claim recites"
+        },
+        {
+          "types": [
+            "fact"
+          ],
+          "min": 1,
+          "description": "pointing to the description of the technical improvement, in the specification or a declaration",
+          "kinds": [
+            "application",
+            "declaration"
+          ]
+        }
+      ],
+      "critical_questions": [
+        "Is the improvement described in the specification and reflected in the claim language?",
+        "Do the additional elements do more than say 'apply it', add extra-solution activity, or name a field of use?",
+        "Would a declaration establishing the state of the art at filing help?"
+      ]
+    },
+    "eligible-significantly-more": {
+      "ground": "101",
+      "description": "The additional elements amount to significantly more than the exception, or the examiner has not supported a finding that they are well-understood, routine and conventional (Step 2B).",
+      "authority": [
+        "MPEP 2106.05",
+        "MPEP 2106.07(a)"
+      ],
+      "premises": [
+        {
+          "types": [
+            "rule"
+          ],
+          "min": 1,
+          "description": "stating the governing standard"
+        },
+        {
+          "types": [
+            "examiner_position"
+          ],
+          "min": 1,
+          "description": "stating what the Office Action asserts"
+        }
+      ],
+      "critical_questions": [
+        "Did the examiner support the well-understood, routine, conventional finding in one of the required ways?",
+        "Are the additional elements considered in combination, not only one by one?",
+        "Does the argument rest only on adding a generic computer? That does not overcome the rejection."
+      ]
+    },
+    "claims-patentably-distinct": {
+      "ground": "double patenting",
+      "description": "The pending claims are patentably distinct from the reference claims, so the nonstatutory double patenting rejection is improper.",
+      "authority": [
+        "MPEP 804"
+      ],
+      "premises": [
+        {
+          "types": [
+            "rule"
+          ],
+          "min": 1,
+          "description": "stating the governing standard"
+        },
+        {
+          "types": [
+            "claim_language"
+          ],
+          "min": 1,
+          "description": "stating what the claim recites"
+        },
+        {
+          "types": [
+            "fact"
+          ],
+          "min": 1,
+          "description": "stating what the reference claims recite",
+          "kinds": [
+            "prior_art"
+          ]
+        }
+      ],
+      "critical_questions": [
+        "Is the comparison claim to claim, not claim to the reference's specification?",
+        "Would distinguishing the claims create an admission that matters elsewhere?"
+      ]
+    },
+    "terminal-disclaimer-filed": {
+      "ground": "double patenting",
+      "description": "A terminal disclaimer obviates the nonstatutory double patenting rejection.",
+      "authority": [
+        "37 CFR 1.321(c)-(d)",
+        "MPEP 804.02"
+      ],
+      "premises": [
+        {
+          "types": [
+            "procedural"
+          ],
+          "min": 1,
+          "description": "stating that the terminal disclaimer is filed"
+        }
+      ],
+      "critical_questions": [
+        "Is the rejection statutory (same invention)? A terminal disclaimer cannot cure that.",
+        "Are the application and the reference commonly owned, and will they stay so?",
+        "Does the reply avoid conceding that the claims are obvious over the reference claims?"
+      ]
+    },
+    "allowable-by-dependency": {
+      "ground": "any",
+      "description": "A dependent claim is patentable for at least the reasons given for the claim it depends from.",
+      "authority": [
+        "35 U.S.C. 112(d)"
+      ],
+      "premises": [
+        {
+          "types": [
+            "conclusion"
+          ],
+          "min": 1,
+          "description": "stating that the base claim is patentable over the rejection"
+        },
+        {
+          "types": [
+            "claim_language"
+          ],
+          "min": 1,
+          "description": "stating what the claim recites"
+        }
+      ],
+      "critical_questions": [
+        "Was the dependent claim rejected on an additional reference or ground that the base-claim argument does not reach?",
+        "Does the dependent claim add a limitation worth arguing separately, in case the base claim falls?"
+      ]
+    },
+    "prima-facie-case-not-made": {
+      "ground": "any",
+      "description": "The Office Action does not identify where a claim element is found or otherwise fails to set out the rejection.",
+      "authority": [
+        "35 U.S.C. 132(a)",
+        "37 CFR 1.104(c)(2)",
+        "MPEP 707.07"
+      ],
+      "premises": [
+        {
+          "types": [
+            "rule"
+          ],
+          "min": 1,
+          "description": "stating the governing standard"
+        },
+        {
+          "types": [
+            "claim_language"
+          ],
+          "min": 1,
+          "description": "stating what the claim recites"
+        }
+      ],
+      "side_premises": [
+        {
+          "types": [
+            "absence"
+          ],
+          "min": 1,
+          "description": "stating that the Office Action, read as a whole, identifies no basis for the element",
+          "kinds": [
+            "office_action"
+          ]
+        }
+      ],
+      "critical_questions": [
+        "Is the omission real, or is the mapping elsewhere in the action (an earlier paragraph, a claim chart)?",
+        "Will this only buy a better-explained rejection? Consider pairing it with a substantive argument."
+      ]
+    },
+    "restriction-traversed": {
+      "ground": "restriction",
+      "description": "The restriction or election requirement is improper: the inventions are not independent or distinct, or examining them together imposes no serious burden.",
+      "authority": [
+        "35 U.S.C. 121",
+        "37 CFR 1.143",
+        "MPEP 803"
+      ],
+      "premises": [
+        {
+          "types": [
+            "rule"
+          ],
+          "min": 1,
+          "description": "stating the governing standard"
+        },
+        {
+          "types": [
+            "examiner_position"
+          ],
+          "min": 1,
+          "description": "stating what the Office Action asserts"
+        },
+        {
+          "types": [
+            "procedural"
+          ],
+          "min": 1,
+          "description": "stating the election made"
+        }
+      ],
+      "critical_questions": [
+        "Is an election made? A traverse without an election is not a complete reply.",
+        "Does arguing the inventions are not distinct risk an admission that one is obvious over the other?",
+        "Is a divisional the better course?"
+      ]
+    },
+    "finality-premature": {
+      "ground": "final rejection",
+      "description": "The action should not have been made final because it contains a new ground not necessitated by the applicant's amendment.",
+      "authority": [
+        "MPEP 706.07(a)",
+        "37 CFR 1.113"
+      ],
+      "premises": [
+        {
+          "types": [
+            "rule"
+          ],
+          "min": 1,
+          "description": "stating the governing standard"
+        },
+        {
+          "types": [
+            "fact"
+          ],
+          "min": 1,
+          "description": "stating what the earlier action and reply contained",
+          "kinds": [
+            "prosecution_history"
+          ]
+        },
+        {
+          "types": [
+            "fact"
+          ],
+          "min": 1,
+          "description": "stating the new ground in the present action",
+          "kinds": [
+            "office_action"
+          ]
+        }
+      ],
+      "critical_questions": [
+        "Was the new ground necessitated by an amendment or by a late IDS?",
+        "Is the request made promptly, and is a full reply still filed in time?"
+      ]
+    },
+    "objection-cured-by-amendment": {
+      "ground": "objection",
+      "description": "An objection to the claims, specification or drawings is overcome by amendment or replacement drawing sheets.",
+      "authority": [
+        "37 CFR 1.111(b)",
+        "37 CFR 1.121"
+      ],
+      "premises": [
+        {
+          "types": [
+            "examiner_position"
+          ],
+          "min": 1,
+          "description": "stating what the Office Action asserts"
+        },
+        {
+          "types": [
+            "amendment"
+          ],
+          "min": 1,
+          "description": "stating the correcting amendment"
+        }
+      ],
+      "critical_questions": [
+        "Does the amendment add new matter?",
+        "Should the objection be held in abeyance until allowable subject matter is indicated?"
+      ]
+    },
+    "objection-traversed": {
+      "ground": "objection",
+      "description": "An objection is wrong on the record: the feature is shown, the term has antecedent basis, the form is correct.",
+      "authority": [
+        "37 CFR 1.111(b)",
+        "37 CFR 1.83(a)"
+      ],
+      "premises": [
+        {
+          "types": [
+            "rule"
+          ],
+          "min": 1,
+          "description": "stating the form requirement the objection invokes, e.g. 37 CFR 1.83(a)",
+          "kinds": [
+            "statute",
+            "regulation",
+            "mpep"
+          ]
+        },
+        {
+          "types": [
+            "examiner_position"
+          ],
+          "min": 1,
+          "description": "stating what the Office Action asserts"
+        },
+        {
+          "types": [
+            "fact"
+          ],
+          "min": 1,
+          "description": "pointing to where the application shows what the examiner says is missing",
+          "kinds": [
+            "application"
+          ]
+        }
+      ],
+      "critical_questions": [
+        "Is correcting it cheaper than arguing?",
+        "For a drawing objection: is the claimed feature actually illustrated, or only described?"
+      ]
+    },
+    "objection-defect-not-in-record": {
+      "ground": "objection",
+      "description": "The Office Action says the paper contains a defect at a named place, and the paper of record at that place does not contain it: the objection does not apply to the paper of record. No rule is applied.",
+      "authority": [
+        "37 CFR 1.111(b)",
+        "MPEP 714.02"
+      ],
+      "premises": [
+        {
+          "types": [
+            "examiner_position"
+          ],
+          "min": 1,
+          "description": "quoting the words the Office Action says are in the paper, and the place it names",
+          "kinds": [
+            "office_action"
+          ]
+        },
+        {
+          "types": [
+            "fact",
+            "claim_language"
+          ],
+          "min": 1,
+          "description": "quoting the paper of record at the place the Office Action names",
+          "kinds": [
+            "application",
+            "claims",
+            "prosecution_history"
+          ]
+        }
+      ],
+      "critical_questions": [
+        "Is the paper quoted the paper of record (the claims or specification as last entered), at the very place the Office Action names?",
+        "Is correcting it cheaper than arguing?"
+      ]
+    },
+    "held-in-abeyance": {
+      "ground": "objection",
+      "description": "A request that an objection or requirement as to form, not necessary to further consideration of the claims, be held in abeyance until allowable subject matter is indicated (37 CFR 1.111(b)). Rarely the right move: a rejection is never held in abeyance, nor (unless the Office action says otherwise) an objection to the drawings.",
+      "authority": [
+        "37 CFR 1.111(b)",
+        "MPEP 714.02",
+        "MPEP 804, subsection I.B.1",
+        "37 CFR 1.85(a)"
+      ],
+      "premises": [
+        {
+          "types": [
+            "rule"
+          ],
+          "min": 1,
+          "description": "stating 37 CFR 1.111(b), which allows the request for matters of form only",
+          "kinds": [
+            "regulation"
+          ]
+        },
+        {
+          "types": [
+            "examiner_position"
+          ],
+          "min": 1,
+          "description": "stating the objection or requirement as to form",
+          "kinds": [
+            "office_action"
+          ]
+        }
+      ],
+      "critical_questions": [
+        "Is the objection or requirement one of form, not necessary to further consideration of the claims?",
+        "Is it an objection to the drawings? Unless the Office action says otherwise, objections to the drawings in a utility or plant application are not held in abeyance (37 CFR 1.85(a)).",
+        "Is it a rejection rather than an objection? A rejection, double patenting included, is not held in abeyance (MPEP 804, subsection I.B.1).",
+        "Would correcting the matter now cost less than carrying it to allowance?"
+      ]
+    },
+    "claim-construction": {
+      "ground": "claim interpretation",
+      "description": "A claim term has a stated meaning under the broadest reasonable interpretation consistent with the specification.",
+      "authority": [
+        "MPEP 2111",
+        "MPEP 2111.01"
+      ],
+      "premises": [
+        {
+          "types": [
+            "claim_language"
+          ],
+          "min": 1,
+          "description": "stating what the claim recites"
+        },
+        {
+          "types": [
+            "fact"
+          ],
+          "min": 1,
+          "description": "pointing to how the specification uses or defines the term",
+          "kinds": [
+            "application"
+          ]
+        }
+      ],
+      "critical_questions": [
+        "Is a limitation being imported from the specification into the claim?",
+        "Is the examiner's reading unreasonably broad in light of the specification, or merely broader than preferred?",
+        "Will the construction argued here limit the claim later (prosecution disclaimer)?"
+      ]
+    }
+  },
+  "types": {
+    "examiner_position": {
+      "description": "Restates what the examiner asserted in the office action.",
+      "exportable": true,
+      "requires": [
+        {
+          "support": {
+            "kinds": [
+              "office_action"
+            ],
+            "min": 1,
+            "locator": true
+          }
+        }
+      ],
+      "protocol": {
+        "test": "Does the sentence report what the office action says, without agreeing or disagreeing?",
+        "examples": [
+          "The Office Action asserts that Smith's latch 22 corresponds to the claimed hinge"
+        ],
+        "near_misses": [
+          "'The Office Action wrongly equates the latch with a hinge' mixes a report with an argument; split it."
+        ]
+      },
+      "standalone": true,
+      "attributes": {
+        "mapping": {
+          "description": "How well the Office Action maps this claim element to the prior art.",
+          "values": [
+            "mapped",
+            "uncharted",
+            "mischaracterized",
+            "assumed"
+          ],
+          "needs_answer": [
+            "uncharted",
+            "mischaracterized",
+            "assumed"
+          ]
+        }
+      },
+      "kind": "sourced"
+    },
+    "rule": {
+      "description": "States a legal rule or standard.",
+      "exportable": true,
+      "requires": [
+        {
+          "support": {
+            "kinds": [
+              "statute",
+              "regulation",
+              "mpep",
+              "case"
+            ],
+            "min": 1,
+            "locator": true
+          }
+        }
+      ],
+      "protocol": {
+        "test": "Is the sentence true of every application, with no reference to this claim, this reference or this record?",
+        "examples": [
+          "A claim is anticipated only if each and every element is found in a single prior art reference"
+        ],
+        "near_misses": [
+          "'Smith must therefore disclose a hinge' applies the rule to this case; that is an argument."
+        ]
+      },
+      "kind": "sourced"
+    },
+    "claim_language": {
+      "description": "States what a pending claim recites.",
+      "exportable": true,
+      "requires": [
+        {
+          "support": {
+            "kinds": [
+              "claims"
+            ],
+            "min": 1,
+            "locator": true,
+            "quote": true
+          }
+        }
+      ],
+      "protocol": {
+        "test": "Does the sentence only report the words of a pending claim, quoted?",
+        "examples": [
+          "Claim 1 recites “a hinge pivotally coupling the lid to the base”"
+        ],
+        "near_misses": [
+          "'Claim 1 requires a pivoting connection' paraphrases; that is claim construction and needs an argument."
+        ]
+      },
+      "kind": "sourced"
+    },
+    "fact": {
+      "description": "States what the record shows: prior art, the specification, the office action, a declaration.",
+      "exportable": true,
+      "signal": "See",
+      "requires": [
+        {
+          "support": {
+            "kinds": [
+              "prior_art",
+              "application",
+              "office_action",
+              "declaration",
+              "priority_application",
+              "prosecution_history"
+            ],
+            "min": 1,
+            "locator": true
+          }
+        }
+      ],
+      "protocol": {
+        "test": "Can a reader confirm the sentence by reading one identified passage of the record?",
+        "examples": [
+          "Smith describes the lid as removable"
+        ],
+        "near_misses": [
+          "'Smith does not disclose a hinge' cannot be confirmed from one passage; it is an absence."
+        ]
+      },
+      "kind": "sourced"
+    },
+    "absence": {
+      "description": "States that a source, read as a whole, does not disclose or contain something.",
+      "exportable": true,
+      "signal": "See generally",
+      "requires": [
+        {
+          "support": {
+            "kinds": [
+              "prior_art",
+              "application",
+              "office_action",
+              "declaration",
+              "priority_application",
+              "prosecution_history"
+            ],
+            "min": 1,
+            "search": true
+          }
+        }
+      ],
+      "protocol": {
+        "test": "Does confirming the sentence require reading the whole source rather than one passage?",
+        "examples": [
+          "Smith does not disclose any pivotal coupling between the lid and the base"
+        ],
+        "near_misses": [
+          "'Smith's latch slides' is confirmed by one passage; that is a fact."
+        ]
+      },
+      "kind": "sourced"
+    },
+    "argument": {
+      "description": "Applies a rule to the facts or claim language.",
+      "exportable": true,
+      "requires": [
+        {
+          "premises": {
+            "types": [
+              "rule"
+            ],
+            "min": 1
+          }
+        },
+        {
+          "premises": {
+            "types": [
+              "fact",
+              "claim_language",
+              "examiner_position",
+              "claim_construction",
+              "amendment"
+            ],
+            "min": 1
+          }
+        }
+      ],
+      "forbids": [
+        "support"
+      ],
+      "protocol": {
+        "test": "Does the sentence say what a rule means for this claim, reference or record?",
+        "examples": [
+          "Because Smith's latch does not pivotally couple the lid to the base, Smith does not describe every element of claim 1"
+        ]
+      },
+      "kind": "derived"
+    },
+    "conclusion": {
+      "description": "States what follows from one or more arguments.",
+      "exportable": true,
+      "requires": [
+        {
+          "any_of": [
+            {
+              "premises": {
+                "types": [
+                  "argument",
+                  "procedural",
+                  "conclusion",
+                  "amendment"
+                ],
+                "min": 1
+              }
+            },
+            {
+              "premises": {
+                "types": [
+                  "examiner_position"
+                ],
+                "min": 1
+              }
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "premises": {
+                "types": [
+                  "argument",
+                  "procedural",
+                  "conclusion",
+                  "amendment"
+                ],
+                "min": 1
+              }
+            },
+            {
+              "premises": {
+                "types": [
+                  "fact",
+                  "claim_language"
+                ],
+                "min": 1
+              }
+            }
+          ]
+        }
+      ],
+      "forbids": [
+        "support"
+      ],
+      "protocol": {
+        "test": "Does the sentence state the legal result on an issue, adding no new reason?",
+        "examples": [
+          "Smith therefore does not anticipate claim 1"
+        ]
+      },
+      "kind": "derived"
+    },
+    "amendment": {
+      "description": "States a claim amendment and where the specification supports it.",
+      "exportable": true,
+      "signal": "Support for the amendment appears at",
+      "requires": [
+        {
+          "support": {
+            "kinds": [
+              "application"
+            ],
+            "min": 1,
+            "locator": true
+          }
+        }
+      ],
+      "protocol": {
+        "test": "Does the sentence state a change to the claims?",
+        "examples": [
+          "Claim 1 is amended to recite that the hinge defines a pivot axis"
+        ]
+      },
+      "kind": "sourced"
+    },
+    "request": {
+      "description": "Asks for relief (withdrawal of a rejection, allowance, an interview).",
+      "exportable": true,
+      "requires": [
+        {
+          "any_of": [
+            {
+              "premises": {
+                "types": [
+                  "conclusion"
+                ],
+                "min": 1
+              }
+            },
+            {
+              "support": {
+                "kinds": [
+                  "regulation",
+                  "mpep"
+                ],
+                "min": 1,
+                "locator": true
+              }
+            }
+          ]
+        }
+      ],
+      "protocol": {
+        "test": "Does the sentence ask the Office to do something?",
+        "examples": [
+          "Applicant requests withdrawal of the rejection of claim 1"
+        ]
+      },
+      "kind": "act"
+    },
+    "claim_construction": {
+      "description": "States what a claim term or limitation means, read in light of the specification.",
+      "exportable": true,
+      "requires": [
+        {
+          "premises": {
+            "types": [
+              "claim_language"
+            ],
+            "min": 1
+          }
+        }
+      ],
+      "forbids": [
+        "support"
+      ],
+      "protocol": {
+        "test": "Does the sentence say what claim words mean or require, going beyond quoting them?",
+        "examples": [
+          "A “hinge pivotally coupling” two parts requires that one part rotate relative to the other about an axis"
+        ],
+        "near_misses": [
+          "Quoting the claim is claim_language. Saying what a reference shows is a fact."
+        ]
+      },
+      "kind": "derived"
+    },
+    "procedural": {
+      "description": "States a procedural act taken with the reply, or a statement for the record: an election, a terminal disclaimer, a declaration filed, a petition, a reservation of rights.",
+      "exportable": true,
+      "forbids": [
+        "inference"
+      ],
+      "protocol": {
+        "test": "Does the sentence record something the applicant does by filing this paper, not a reason?",
+        "examples": [
+          "Applicant elects Group I, claims 1–10, with traverse",
+          "A terminal disclaimer over U.S. Patent No. X is filed herewith",
+          "No acquiescence in the rejection is made by this response"
+        ],
+        "near_misses": [
+          "'The restriction requirement is improper' is an argument."
+        ]
+      },
+      "kind": "act"
+    }
+  },
+  "grounds": {
+    "102": {
+      "title": "Anticipation",
+      "authority": [
+        "35 U.S.C. 102",
+        "MPEP 2131",
+        "MPEP 2112"
+      ],
+      "examiner_must_show": [
+        "A single reference that qualifies as prior art",
+        "Every claim element disclosed in it, expressly or inherently",
+        "The elements arranged as the claim requires",
+        "For inherency: a basis in fact or technical reasoning that the feature necessarily follows"
+      ],
+      "moves": [
+        "argue",
+        "amend",
+        "declaration (1.130 exception; evidence against inherency)",
+        "interview"
+      ],
+      "schemes": [
+        "no-anticipation-missing-element",
+        "no-anticipation-mischaracterized",
+        "no-anticipation-not-arranged-as-claimed",
+        "no-inherency",
+        "reference-not-prior-art",
+        "product-differs-in-structure",
+        "distinguished-by-amendment"
+      ],
+      "review": "appeal",
+      "verified": "V: MPEP 2131, 2112, 2113. P: 102(b) exceptions and 1.130 practice."
+    },
+    "103": {
+      "title": "Obviousness",
+      "authority": [
+        "35 U.S.C. 103",
+        "MPEP 2141-2145"
+      ],
+      "examiner_must_show": [
+        "The scope and content of the prior art, from analogous references",
+        "The differences from the claim, taken as a whole",
+        "The level of ordinary skill",
+        "An articulated rationale with its required findings",
+        "A reasonable expectation of success",
+        "Consideration of any objective evidence of record"
+      ],
+      "moves": [
+        "argue",
+        "amend",
+        "declaration (1.132 evidence)",
+        "interview"
+      ],
+      "schemes": [
+        "no-obviousness-missing-limitation",
+        "no-rationale-to-combine",
+        "combination-defeats-reference",
+        "teaching-away",
+        "no-reasonable-expectation-of-success",
+        "non-analogous-art",
+        "objective-indicia",
+        "no-inherency",
+        "reference-not-prior-art",
+        "product-differs-in-structure",
+        "distinguished-by-amendment"
+      ],
+      "review": "appeal",
+      "verified": "V: MPEP 2143 rationales A-E and their findings, 2145 rebuttal arguments. P: 2141, 2143.01-.03, 716."
+    },
+    "103-official-notice": {
+      "title": "Obviousness resting on official notice or common knowledge",
+      "authority": [
+        "MPEP 2144.03",
+        "37 CFR 1.104(d)(2)"
+      ],
+      "examiner_must_show": [
+        "That the noticed fact is capable of instant and unquestionable demonstration",
+        "The explicit basis and technical reasoning for the notice",
+        "After an adequate traverse: documentary evidence, or an affidavit if relying on personal knowledge"
+      ],
+      "moves": [
+        "traverse specifically in this reply",
+        "amend",
+        "interview"
+      ],
+      "schemes": [
+        "official-notice-traversed"
+      ],
+      "review": "appeal",
+      "verified": "V: MPEP 2144.03."
+    },
+    "103-design-choice": {
+      "title": "Obviousness resting on a case-law rule of thumb",
+      "authority": [
+        "MPEP 2144.04"
+      ],
+      "examiner_must_show": [
+        "Why the precedent applies to the facts of this claim, not just a citation to it"
+      ],
+      "moves": [
+        "argue with evidence of criticality or function",
+        "declaration",
+        "amend"
+      ],
+      "schemes": [
+        "not-mere-design-choice",
+        "objective-indicia"
+      ],
+      "review": "appeal",
+      "verified": "V: MPEP 2144.04."
+    },
+    "103-ranges": {
+      "title": "Obviousness of ranges and optimization",
+      "authority": [
+        "MPEP 2144.05",
+        "MPEP 2131.03"
+      ],
+      "examiner_must_show": [
+        "An overlapping, enclosing or close prior art range; or general conditions plus a reason optimization was routine",
+        "A reasonable expectation of success"
+      ],
+      "moves": [
+        "argue criticality with comparative data",
+        "argue teaching away",
+        "argue the parameter was not recognized as result-effective",
+        "amend the range"
+      ],
+      "schemes": [
+        "range-criticality-shown",
+        "parameter-not-result-effective",
+        "teaching-away",
+        "objective-indicia"
+      ],
+      "review": "appeal",
+      "verified": "V: MPEP 2144.05, 2131.03."
+    },
+    "claim-interpretation": {
+      "title": "Disputes about what the claim requires",
+      "authority": [
+        "MPEP 2111-2111.05",
+        "MPEP 2114",
+        "MPEP 2113"
+      ],
+      "examiner_must_show": [
+        "The broadest reasonable interpretation consistent with the specification",
+        "For a functional recitation treated as met: why the prior art structure is capable of, or inherently performs, the function"
+      ],
+      "moves": [
+        "argue construction",
+        "amend to recite structure",
+        "declaration"
+      ],
+      "schemes": [
+        "claim-construction",
+        "functional-language-distinguishes",
+        "product-differs-in-structure"
+      ],
+      "review": "appeal",
+      "verified": "V: MPEP 2111, 2111.01, 2111.02, 2111.04, 2111.05, 2113, 2114."
+    },
+    "priority": {
+      "title": "Entitlement to an earlier filing date",
+      "authority": [
+        "35 U.S.C. 119, 120",
+        "MPEP 211.05"
+      ],
+      "examiner_must_show": [
+        "Which claims the earlier application does not support under 112(a)"
+      ],
+      "moves": [
+        "argue support in the earlier application",
+        "amend to supported subject matter",
+        "perfect the priority or benefit claim",
+        "accept the later date and distinguish the intervening art"
+      ],
+      "schemes": [
+        "earlier-filing-supports-claim",
+        "reference-not-prior-art"
+      ],
+      "review": "appeal (when it underlies a rejection)",
+      "verified": "V: MPEP 211.05. K: how a foreign priority claim is perfected."
+    },
+    "112a-written-description": {
+      "title": "Written description",
+      "authority": [
+        "35 U.S.C. 112(a)",
+        "MPEP 2163"
+      ],
+      "examiner_must_show": [
+        "The claim limitation at issue",
+        "Reasons a skilled person would not recognize possession of it in the application as filed"
+      ],
+      "moves": [
+        "argue (point to support)",
+        "amend to supported language",
+        "declaration"
+      ],
+      "schemes": [
+        "written-description-shown",
+        "distinguished-by-amendment"
+      ],
+      "review": "appeal",
+      "verified": "V: MPEP 2163 part III.A and 2163.03 (page truncated before 2163.04-.07). P: genus rules."
+    },
+    "112a-enablement": {
+      "title": "Enablement",
+      "authority": [
+        "35 U.S.C. 112(a)",
+        "MPEP 2164"
+      ],
+      "examiner_must_show": [
+        "Why the full scope could not be made and used without undue experimentation, by reference to the Wands factors"
+      ],
+      "moves": [
+        "argue",
+        "amend to narrow scope",
+        "declaration"
+      ],
+      "schemes": [
+        "enablement-shown",
+        "claim-construction"
+      ],
+      "review": "appeal",
+      "verified": "P: MPEP 2164, 2164.01(a). Not re-read."
+    },
+    "112b": {
+      "title": "Indefiniteness",
+      "authority": [
+        "35 U.S.C. 112(b)",
+        "MPEP 2173"
+      ],
+      "examiner_must_show": [
+        "The claim language that is unclear and why"
+      ],
+      "moves": [
+        "amend (usual)",
+        "argue",
+        "interview"
+      ],
+      "schemes": [
+        "indefiniteness-cured-by-amendment",
+        "definite-as-written",
+        "means-plus-function-supported",
+        "claim-construction"
+      ],
+      "review": "appeal",
+      "verified": "P: MPEP 2173, 2181. Not re-read."
+    },
+    "101": {
+      "title": "Subject-matter eligibility",
+      "authority": [
+        "35 U.S.C. 101",
+        "MPEP 2106",
+        "MPEP 2106.07"
+      ],
+      "examiner_must_show": [
+        "Step 2A prong one: the judicial exception as recited in the claim, and why it is one",
+        "Step 2A prong two: the additional elements, and why they do not integrate it into a practical application",
+        "Step 2B: why the additional elements are not significantly more",
+        "Support for any finding that elements are well-understood, routine and conventional"
+      ],
+      "moves": [
+        "argue",
+        "amend",
+        "declaration (1.132)",
+        "interview"
+      ],
+      "schemes": [
+        "eligible-no-exception-recited",
+        "eligible-practical-application",
+        "eligible-significantly-more"
+      ],
+      "review": "appeal",
+      "verified": "V: MPEP 2106.07(a)-(b). P: step structure and considerations; 2025-2026 developments (Desjardins, eligibility declarations) not checked."
+    },
+    "double-patenting": {
+      "title": "Double patenting",
+      "authority": [
+        "35 U.S.C. 101 (statutory)",
+        "MPEP 804"
+      ],
+      "examiner_must_show": [
+        "Statutory: the same invention claimed twice",
+        "Nonstatutory: claims not patentably distinct from claims of a commonly owned patent or application"
+      ],
+      "moves": [
+        "argue",
+        "terminal disclaimer (nonstatutory only)",
+        "amend"
+      ],
+      "schemes": [
+        "claims-patentably-distinct",
+        "terminal-disclaimer-filed"
+      ],
+      "review": "appeal",
+      "verified": "P: MPEP 804, 804.02. Recent decisions not checked."
+    },
+    "restriction": {
+      "title": "Restriction or election of species",
+      "authority": [
+        "35 U.S.C. 121",
+        "37 CFR 1.141-1.146",
+        "MPEP 803"
+      ],
+      "examiner_must_show": [
+        "Independent or distinct inventions",
+        "A serious search or examination burden"
+      ],
+      "moves": [
+        "elect without traverse",
+        "elect with traverse",
+        "petition after the requirement is made final"
+      ],
+      "schemes": [
+        "restriction-traversed"
+      ],
+      "review": "petition",
+      "verified": "P: 37 CFR 1.142-1.146, MPEP 803. Not re-read."
+    },
+    "objection": {
+      "title": "Objections (form), including drawings",
+      "authority": [
+        "37 CFR 1.111(b)",
+        "37 CFR 1.83(a)",
+        "37 CFR 1.121(d)",
+        "37 CFR 1.181"
+      ],
+      "examiner_must_show": [
+        "The informality in the claims, specification or drawings"
+      ],
+      "moves": [
+        "amend or file replacement sheets",
+        "argue",
+        "hold in abeyance",
+        "petition"
+      ],
+      "schemes": [
+        "objection-cured-by-amendment",
+        "objection-traversed",
+        "objection-defect-not-in-record",
+        "held-in-abeyance"
+      ],
+      "review": "petition",
+      "verified": "P: PatentAssist prosecution reference. K: drawing practice (MPEP 608.02 not reached)."
+    },
+    "final": {
+      "title": "Final rejection",
+      "authority": [
+        "37 CFR 1.113",
+        "37 CFR 1.114",
+        "37 CFR 1.116",
+        "MPEP 706.07"
+      ],
+      "examiner_must_show": [
+        "That any new ground was necessitated by the applicant's amendment or a late IDS"
+      ],
+      "moves": [
+        "after-final amendment (1.116)",
+        "request for continued examination",
+        "notice of appeal, with or without pre-appeal request",
+        "continuation",
+        "request withdrawal of finality",
+        "interview"
+      ],
+      "schemes": [
+        "finality-premature"
+      ],
+      "review": "petition (finality); appeal (merits)",
+      "verified": "P: PatentAssist prosecution reference. MPEP 706.07 not re-read."
+    },
+    "any": {
+      "title": "Across all grounds",
+      "authority": [
+        "35 U.S.C. 132(a)",
+        "35 U.S.C. 112(d)",
+        "37 CFR 1.104",
+        "MPEP 707.07"
+      ],
+      "examiner_must_show": [
+        "The reasons for the rejection, and the particular part of each reference relied on"
+      ],
+      "moves": [
+        "argue",
+        "interview"
+      ],
+      "schemes": [
+        "prima-facie-case-not-made",
+        "allowable-by-dependency"
+      ],
+      "review": "appeal",
+      "verified": "K: not checked this pass."
+    }
+  }
+}

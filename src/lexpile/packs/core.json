@@ -1,0 +1,50 @@
+{
+  "id": "core",
+  "version": "0.3.1",
+  "description": "Domain-neutral base types every pack inherits.",
+  "source_kinds": {},
+  "citation_templates": {
+    "section": "{cite} § {section}",
+    "col-line": "{cite}, col. {col}, ll. {lines}",
+    "paragraph": "{cite} ¶ [{para}]",
+    "page": "{cite} at {page}",
+    "pinpoint": "{cite}, {text}"
+  },
+  "schemes": {
+    "default": {
+      "description": "A step that fits no more specific scheme. Use it deliberately: it is checked for structure only."
+    }
+  },
+  "types": {
+    "connective": {
+      "description": "Transitions and boilerplate that assert nothing needing support.",
+      "exportable": true,
+      "forbids": [
+        "support",
+        "challenges",
+        "inference"
+      ],
+      "protocol": {
+        "test": "If the sentence were deleted, would any claim about the world, the record or the law be lost? If no, it is a connective.",
+        "examples": [
+          "Applicant respectfully traverses the rejection"
+        ],
+        "near_misses": [
+          "'The rejection is improper' asserts something and needs an argument behind it."
+        ]
+      },
+      "kind": "non_assertive"
+    },
+    "note": {
+      "description": "Internal reasoning, strategy or a hunch. Never appears in the filing render.",
+      "exportable": false,
+      "protocol": {
+        "test": "Is this written for the drafting team rather than the reader of the filing? If yes, it is a note.",
+        "examples": [
+          "If the examiner maintains the rejection, consider amending claim 1."
+        ]
+      },
+      "kind": "non_assertive"
+    }
+  }
+}

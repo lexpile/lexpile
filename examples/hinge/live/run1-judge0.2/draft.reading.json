@@ -1,0 +1,111 @@
+{
+  "reader": "claude-opus-5-5 adapt-reader/0.1",
+  "attempts": 1,
+  "items": [
+    {
+      "kind": "boilerplate",
+      "source": "Applicant respectfully traverses the rejections."
+    },
+    {
+      "kind": "absent",
+      "id": "f1",
+      "ref": "smith",
+      "what": "any hinge or other pivotal coupling between the lid and the base",
+      "terms": [
+        "hinge",
+        "hinged",
+        "pivot",
+        "pivotal",
+        "pivotally",
+        "coupling"
+      ],
+      "source": "Smith does not disclose any hinge or other pivotal coupling between the lid and the base."
+    },
+    {
+      "kind": "teaches",
+      "id": "f2",
+      "ref": "smith",
+      "where": "4:10-25",
+      "quote": "The latch 22 is a sliding catch",
+      "text": "Smith's latch 22 is a sliding catch that holds the lid closed",
+      "source": "Smith's latch 22 is a sliding catch that holds the lid closed. Smith, col. 4, ll. 10–25 (“The latch 22 is a sliding catch”)."
+    },
+    {
+      "kind": "attack",
+      "rejection": "rej-102",
+      "argument": "MissingElement",
+      "element": "1.c",
+      "facts": [
+        "f1",
+        "f2"
+      ],
+      "source": "Claim 1 recites “a hinge pivotally coupling the lid to the base”. Smith therefore does not anticipate claim 1, and claim 2 is patentable for the same reasons."
+    },
+    {
+      "kind": "teaches",
+      "id": "f3",
+      "ref": "smith",
+      "where": "5:3-8",
+      "quote": "the lid 14 is hinged for easy removal",
+      "text": "Smith's lid 14 is hinged for easy removal",
+      "source": "Smith explains that “the lid 14 is hinged for easy removal”. Smith, col. 5, ll. 3–8."
+    },
+    {
+      "kind": "teaches",
+      "id": "f4",
+      "ref": "jones",
+      "where": "[0034]",
+      "quote": "cannot be separated from the tray 8",
+      "text": "Jones's cover cannot be separated from the tray 8",
+      "source": "Jones's cover “cannot be separated from the tray 8”. Jones ¶ [0034]."
+    },
+    {
+      "kind": "asserted",
+      "id": "f5",
+      "text": "Smith's lid is biased by a torsion spring that Jones lacks",
+      "source": "Moreover, Smith's lid is biased by a torsion spring that Jones lacks."
+    },
+    {
+      "kind": "attack",
+      "rejection": "rej-103",
+      "argument": "DefeatsReference",
+      "element": "",
+      "facts": [
+        "f3",
+        "f4",
+        "f5"
+      ],
+      "source": "As to claims 3 and 4, the proposed combination would defeat the purpose of Smith."
+    },
+    {
+      "kind": "boilerplate",
+      "source": "Applicant requests withdrawal of the rejections."
+    }
+  ],
+  "code": "smith = m.references[\"smith\"]\nf1 = Absent(smith, 'any hinge or other pivotal coupling between the lid and the base', terms=('hinge', 'hinged', 'pivot', 'pivotal', 'pivotally', 'coupling'))\nf2 = Teaches(smith.cite('The latch 22 is a sliding catch', '4:10-25'), \"Smith's latch 22 is a sliding catch that holds the lid closed\")\nf3 = Teaches(smith.cite('the lid 14 is hinged for easy removal', '5:3-8'), \"Smith's lid 14 is hinged for easy removal\")\njones = m.references[\"jones\"]\nf4 = Teaches(jones.cite('cannot be separated from the tray 8', '[0034]'), \"Jones's cover cannot be separated from the tray 8\")\nf5 = Asserted(\"Smith's lid is biased by a torsion spring that Jones lacks\")\nrej_102 = m.rejection(\"rej-102\")\ne1 = m.claims[1].element(\"c\")   # a hinge pivotally coupling the lid to the base\nrej_103 = m.rejection(\"rej-103\")\n\nr = m.respond(name=\"draft\")\nr.attack(rej_102, MissingElement(e1, f1))\nr.attack(rej_103, DefeatsReference(f3, f4, f5))\n",
+  "check": "draft [draft]: DOES NOT COMPILE (3 errors, 5 warnings)\n  rej-102 (§102, Smith): claims 1–2 overcome\n  rej-103 (§103, Smith in view of Jones): claims 3–4 STAND\n  warning source-not-in-draft: an item claims to read words the draft does not contain: \"Claim 1 recites “a hinge pivotally coupling the lid to the base”. Smith therefor\"\n  warning misread: the item does not say what the draft says: unanimous fail. [claude-sonnet-5-5 adapt-judge/0.2] fail: The text quotes claim 1's hinge limitation and concludes Smith does not anticipate, but never states that Smith discloses no hinge or other pivotal coupling between the lid and base, so the statement adds a factual assertion about Smith that the text does not contain. | [claude-opus-5-5 adapt-judge/0.2] fail: The text says claim 1 recites a hinge and concludes Smith does not anticipate it, but it never states that Smith lacks a hinge or any other pivotal coupling, so the statement's premise goes beyond the text.\n  warning misread: the item does not say what the draft says: unanimous fail. [claude-sonnet-5-5 adapt-judge/0.2] fail: The text limits the point to claims 3 and 4, while the statement drops that limitation and so reads more broadly than the text supports. | [claude-opus-5-5 adapt-judge/0.2] fail: The text says the proposed combination would defeat Smith's purpose only as to claims 3 and 4, while the statement drops that limit and applies the argument generally.\n  warning absence-contradicted: \"Smith does not disclose any hinge or other pivotal coupling between the lid and the base\", yet the response quotes Smith 5:3-8: \"the lid 14 is hinged for easy removal\"\n  error   quote-not-found: rej-103: Smith 5:3-8: the quoted words do not appear in Smith\n  error   not-supported: rej-103: \"Jones's cover cannot be separated from the tray 8\": unanimous fail. [claude-sonnet-5-5 adapt-judge/0.2] fail: The passage says cover 12 cannot be separated from tray 8, but it never mentions Jones, so it does not show that this cover and tray are Jones's. | [claude-opus-5-5 adapt-judge/0.2] fail: The passage does say cover 12 cannot be separated from tray 8 because it is permanently retained on rod 40, but it never names Jones, so the attribution to Jones is not supported.\n  warning unsupported-assertion: rej-103: \"Smith's lid is biased by a torsion spring that Jones lacks\" has no source; an examiner may discount it\n  error   claim-still-rejected: rej-103: claims 3–4: no valid argument reaches it",
+  "issues": [
+    "warning source-not-in-draft: an item claims to read words the draft does not contain: \"Claim 1 recites “a hinge pivotally coupling the lid to the base”. Smith therefor\"",
+    "warning misread: the item does not say what the draft says: unanimous fail. [claude-sonnet-5-5 adapt-judge/0.2] fail: The text quotes claim 1's hinge limitation and concludes Smith does not anticipate, but never states that Smith discloses no hinge or other pivotal coupling between the lid and base, so the statement adds a factual assertion about Smith that the text does not contain. | [claude-opus-5-5 adapt-judge/0.2] fail: The text says claim 1 recites a hinge and concludes Smith does not anticipate it, but it never states that Smith lacks a hinge or any other pivotal coupling, so the statement's premise goes beyond the text.",
+    "warning misread: the item does not say what the draft says: unanimous fail. [claude-sonnet-5-5 adapt-judge/0.2] fail: The text limits the point to claims 3 and 4, while the statement drops that limitation and so reads more broadly than the text supports. | [claude-opus-5-5 adapt-judge/0.2] fail: The text says the proposed combination would defeat Smith's purpose only as to claims 3 and 4, while the statement drops that limit and applies the argument generally.",
+    "warning absence-contradicted: \"Smith does not disclose any hinge or other pivotal coupling between the lid and the base\", yet the response quotes Smith 5:3-8: \"the lid 14 is hinged for easy removal\"",
+    "error quote-not-found: Smith 5:3-8: the quoted words do not appear in Smith",
+    "error not-supported: \"Jones's cover cannot be separated from the tray 8\": unanimous fail. [claude-sonnet-5-5 adapt-judge/0.2] fail: The passage says cover 12 cannot be separated from tray 8, but it never mentions Jones, so it does not show that this cover and tray are Jones's. | [claude-opus-5-5 adapt-judge/0.2] fail: The passage does say cover 12 cannot be separated from tray 8 because it is permanently retained on rod 40, but it never names Jones, so the attribution to Jones is not supported.",
+    "warning unsupported-assertion: \"Smith's lid is biased by a torsion spring that Jones lacks\" has no source; an examiner may discount it",
+    "error claim-still-rejected: claims 3–4: no valid argument reaches it"
+  ],
+  "hold_to_draft_issues": [
+    "source-not-in-draft: an item claims to read words the draft does not contain: \"Claim 1 recites “a hinge pivotally coupling the lid to the base”. Smith therefor\""
+  ],
+  "planted_fault_1_quote_not_found_error": true,
+  "planted_fault_2_torsion_spring": [
+    "warning unsupported-assertion"
+  ],
+  "differences_from_hand_reading": [
+    "attack lost or changed: {'rejection': 'rej-103', 'argument': 'DefeatsReference', 'scheme': 'combination-defeats-reference', 'element': None, 'facts': [('Teaches', 'jones', '[0034]', 'cannot be separated from the tray 8'), ('Teaches', 'smith', '5:3-8', 'the lid 14 is hinged for easy removal')]}; read back as [{'rejection': 'rej-103', 'argument': 'DefeatsReference', 'scheme': 'combination-defeats-reference', 'element': None, 'facts': [('Asserted',), ('Teaches', 'jones', '[0034]', 'cannot be separated from the tray 8'), ('Teaches', 'smith', '5:3-8', 'the lid 14 is hinged for easy removal')]}]",
+    "attack added in the reading: {'rejection': 'rej-103', 'argument': 'DefeatsReference', 'scheme': 'combination-defeats-reference', 'element': None, 'facts': [('Asserted',), ('Teaches', 'jones', '[0034]', 'cannot be separated from the tray 8'), ('Teaches', 'smith', '5:3-8', 'the lid 14 is hinged for easy removal')]}"
+  ],
+  "wording_differences": [],
+  "hand_code": "smith = m.references[\"smith\"]\na1 = Absent(smith, 'any hinge or other pivotal coupling between the lid and the base', terms=('hinge', 'pivot'))\nf1 = Teaches(smith.cite('The latch 22 is a sliding catch', '4:10-25'), \"Smith's latch 22 is a sliding catch that holds the lid closed\")\nf2 = Teaches(smith.cite('the lid 14 is hinged for easy removal', '5:3-8'), \"Smith's lid is made to be removed\")\njones = m.references[\"jones\"]\nf3 = Teaches(jones.cite('cannot be separated from the tray 8', '[0034]'), 'In Jones, the cover cannot be separated from the tray')\nrej_102 = m.rejection(\"rej-102\")\ne1 = m.claims[1].element(\"c\")   # a hinge pivotally coupling the lid to the base\nrej_103 = m.rejection(\"rej-103\")\n\nr = m.respond(name=\"draft\")\nr.attack(rej_102, MissingElement(e1, a1))\nr.attack(rej_103, DefeatsReference(f2, f3))\n",
+  "raw": "```json\n[\n  {\n    \"kind\": \"boilerplate\",\n    \"source\": \"Applicant respectfully traverses the rejections.\"\n  },\n  {\n    \"kind\": \"absent\",\n    \"id\": \"f1\",\n    \"ref\": \"smith\",\n    \"what\": \"any hinge or other pivotal coupling between the lid and the base\",\n    \"terms\": [\"hinge\", \"hinged\", \"pivot\", \"pivotal\", \"pivotally\", \"coupling\"],\n    \"source\": \"Smith does not disclose any hinge or other pivotal coupling between the lid and the base.\"\n  },\n  {\n    \"kind\": \"teaches\",\n    \"id\": \"f2\",\n    \"ref\": \"smith\",\n    \"where\": \"4:10-25\",\n    \"quote\": \"The latch 22 is a sliding catch\",\n    \"text\": \"Smith's latch 22 is a sliding catch that holds the lid closed\",\n    \"source\": \"Smith's latch 22 is a sliding catch that holds the lid closed. Smith, col. 4, ll. 10–25 (“The latch 22 is a sliding catch”).\"\n  },\n  {\n    \"kind\": \"attack\",\n    \"rejection\": \"rej-102\",\n    \"argument\": \"MissingElement\",\n    \"element\": \"1.c\",\n    \"facts\": [\"f1\", \"f2\"],\n    \"source\": \"Claim 1 recites “a hinge pivotally coupling the lid to the base”. Smith therefore does not anticipate claim 1, and claim 2 is patentable for the same reasons.\"\n  },\n  {\n    \"kind\": \"teaches\",\n    \"id\": \"f3\",\n    \"ref\": \"smith\",\n    \"where\": \"5:3-8\",\n    \"quote\": \"the lid 14 is hinged for easy removal\",\n    \"text\": \"Smith's lid 14 is hinged for easy removal\",\n    \"source\": \"Smith explains that “the lid 14 is hinged for easy removal”. Smith, col. 5, ll. 3–8.\"\n  },\n  {\n    \"kind\": \"teaches\",\n    \"id\": \"f4\",\n    \"ref\": \"jones\",\n    \"where\": \"[0034]\",\n    \"quote\": \"cannot be separated from the tray 8\",\n    \"text\": \"Jones's cover cannot be separated from the tray 8\",\n    \"source\": \"Jones's cover “cannot be separated from the tray 8”. Jones ¶ [0034].\"\n  },\n  {\n    \"kind\": \"asserted\",\n    \"id\": \"f5\",\n    \"text\": \"Smith's lid is biased by a torsion spring that Jones lacks\",\n    \"source\": \"Moreover, Smith's lid is biased by a torsion spring that Jones lacks.\"\n  },\n  {\n    \"kind\": \"attack\",\n    \"rejection\": \"rej-103\",\n    \"argument\": \"DefeatsReference\",\n    \"element\": \"\",\n    \"facts\": [\"f3\", \"f4\", \"f5\"],\n    \"source\": \"As to claims 3 and 4, the proposed combination would defeat the purpose of Smith.\"\n  },\n  {\n    \"kind\": \"boilerplate\",\n    \"source\": \"Applicant requests withdrawal of the rejections.\"\n  }\n]\n```"
+}

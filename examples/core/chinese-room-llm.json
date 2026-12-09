@@ -1,0 +1,229 @@
+{
+  "lexpile": "0.3",
+  "id": "chinese-room-llm",
+  "pack": "philosophy@0.1",
+  "title": "Does the Chinese room argument reach large language models? (worked example)",
+  "metadata": {
+    "status": "Worked example, not a finished paper. It is deliberately left with two open doubts.",
+    "verification_note": "The reports of Searle's argument and of the systems and virtual-mind replies were checked on 7 Dec 2026 against a summary of the Stanford Encyclopedia entry returned by a fetch service, not against the full text and not against Searle's paper. All support links are therefore left unchecked. The page pin for Searle 1980 is from memory."
+  },
+  "sections": [
+    {
+      "id": "argument",
+      "heading": "The argument"
+    },
+    {
+      "id": "objection",
+      "heading": "An objection and a reply"
+    }
+  ],
+  "sources": [
+    {
+      "id": "cole-sep",
+      "kind": "reference_work",
+      "citation": "David Cole, The Chinese Room Argument, Stanford Encyclopedia of Philosophy (rev. Oct. 23, 2024)",
+      "short": "Cole, Chinese Room",
+      "uri": "https://plato.stanford.edu/entries/chinese-room/",
+      "version": "substantive revision 2024-10-23"
+    },
+    {
+      "id": "searle-1980",
+      "kind": "article",
+      "citation": "John R. Searle, Minds, Brains, and Programs, 3 Behavioral and Brain Sciences 417 (1980)",
+      "short": "Searle 1980"
+    }
+  ],
+  "sentences": [
+    {
+      "id": "e1",
+      "type": "exposition",
+      "section": "argument",
+      "attributed_to": "John Searle",
+      "text": "Searle imagines a person who understands no Chinese and who, by following a rulebook, gives Chinese answers to Chinese questions",
+      "support": [
+        {
+          "source": "cole-sep",
+          "locator": {
+            "scheme": "section",
+            "section": "3"
+          }
+        },
+        {
+          "source": "searle-1980",
+          "locator": {
+            "scheme": "page",
+            "page": "417–418"
+          }
+        }
+      ],
+      "para": "case"
+    },
+    {
+      "id": "n1",
+      "type": "intuition",
+      "section": "argument",
+      "text": "The person in the room does not come to understand Chinese by following the rulebook",
+      "para": "case"
+    },
+    {
+      "id": "p1",
+      "type": "premise",
+      "section": "argument",
+      "text": "A computer running a program does nothing the person in the room does not also do: both manipulate symbols by rules that refer only to the symbols' form",
+      "para": "step"
+    },
+    {
+      "id": "l1",
+      "type": "lemma",
+      "section": "argument",
+      "text": "Running a program is therefore not by itself sufficient for understanding a language",
+      "para": "step"
+    },
+    {
+      "id": "p2",
+      "type": "premise",
+      "section": "argument",
+      "text": "A large language model produces its answers by operations defined over token representations, without reference to what the tokens are about",
+      "para": "llm"
+    },
+    {
+      "id": "t1",
+      "type": "thesis",
+      "section": "argument",
+      "text": "If large language models operate on form alone, their fluent answers are not by themselves sufficient for understanding the language",
+      "para": "llm",
+      "resolves": [
+        "q-reach"
+      ]
+    },
+    {
+      "id": "o1",
+      "type": "objection",
+      "section": "objection",
+      "attributed_to": "the systems reply",
+      "challenges": [
+        "l1"
+      ],
+      "text": "The systems reply holds that although the person does not understand Chinese, the whole system of person, rulebook and notes does",
+      "support": [
+        {
+          "source": "cole-sep",
+          "locator": {
+            "scheme": "section",
+            "section": "4.1"
+          }
+        }
+      ],
+      "para": "reply"
+    },
+    {
+      "id": "e2",
+      "type": "exposition",
+      "section": "objection",
+      "attributed_to": "John Searle",
+      "text": "Searle answers that the person could memorize the rulebook and work entirely in his head, and would still not understand Chinese",
+      "support": [
+        {
+          "source": "cole-sep",
+          "locator": {
+            "scheme": "section",
+            "section": "4.1"
+          }
+        }
+      ],
+      "para": "answer"
+    },
+    {
+      "id": "r1",
+      "type": "reply",
+      "section": "objection",
+      "attributed_to": "John Searle",
+      "challenges": [
+        "o1"
+      ],
+      "text": "Searle's memorization answer, if accepted, means the systems reply does not show that anything in the room understands Chinese",
+      "para": "answer",
+      "resolves": [
+        "q-systems"
+      ]
+    }
+  ],
+  "inferences": [
+    {
+      "id": "i1",
+      "conclusion": "l1",
+      "premises": [
+        "e1",
+        "n1"
+      ],
+      "side_premises": [
+        "p1"
+      ],
+      "scheme": "thought-experiment"
+    },
+    {
+      "id": "i2",
+      "conclusion": "t1",
+      "premises": [
+        "l1",
+        "p2"
+      ],
+      "scheme": "deductive"
+    },
+    {
+      "id": "i3",
+      "conclusion": "r1",
+      "premises": [
+        "e2",
+        "n1"
+      ],
+      "scheme": "thought-experiment",
+      "side_premises": [
+        "p1"
+      ]
+    }
+  ],
+  "doubts": [
+    {
+      "id": "d1",
+      "target": {
+        "kind": "inference",
+        "id": "i3"
+      },
+      "kind": "undercut",
+      "status": "open",
+      "raised_by": {
+        "kind": "model",
+        "name": "drafting-agent"
+      },
+      "text": "The step runs from 'the person does not understand' to 'nothing understands'. The virtual mind reply denies exactly that: running the program might create a mind distinct from the person's (Cole, § 4.1.1). The reply needs a premise ruling that out."
+    },
+    {
+      "id": "d2",
+      "target": {
+        "kind": "sentence",
+        "id": "p2"
+      },
+      "kind": "undermine",
+      "status": "open",
+      "raised_by": {
+        "kind": "model",
+        "name": "drafting-agent"
+      },
+      "text": "Stated without argument or source. Whether a model's operations bear any relation to what its tokens are about is the point in dispute, so the thesis is only as strong as this premise."
+    }
+  ],
+  "issues": [
+    {
+      "id": "q-reach",
+      "title": "Does the Chinese room argument reach large language models?"
+    },
+    {
+      "id": "q-systems",
+      "title": "Does the systems reply defeat the argument?",
+      "raised_by": [
+        "o1"
+      ]
+    }
+  ]
+}

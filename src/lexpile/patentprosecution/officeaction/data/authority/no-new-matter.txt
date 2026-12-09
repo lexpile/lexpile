@@ -1,0 +1,9 @@
+key: no-new-matter
+source: 35 U.S.C. 132(a), as reproduced in MPEP 608.04 [R-10.2019]
+revision: 35 U.S.C. 132(a)
+taken from: local cache oa-6/mpep_cache/mpep_units.jsonl (MPEP R-01.2024)
+read: 2026-12-08 (lane APPLY)
+sha256: b7fce66e3f44106d3162fa5c36d48f5db768253a544aea6742016c8e0b123728
+---
+[35 U.S.C. 132(a), as reproduced in MPEP 608.04 [R-10.2019]]
+the reasons for such rejection, or objection or requirement, together with such information and references as may be useful in judging of the propriety of continuing the prosecution of his application; and if after receiving such notice, the applicant persists in his claim for a patent, with or without amendment, the application shall be reexamined. No amendment shall introduce new matter into the disclosure of the invention. ***** 37 CFR 1.121 Manner of making amendments in applications. ***** (f) No new matter. No amendment may introduce new matter into the disclosure of an application. ***** In establishing a disclosure, applicant may rely not only on the specification and drawing as filed but also on the claims present on the filing date of the application if their

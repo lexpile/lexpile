@@ -1,0 +1,9 @@
+key: new-matter-any-part
+source: MPEP 2163.06 [R-07.2022]
+revision: R-07.2022
+taken from: local cache oa-6/mpep_cache/mpep_units.jsonl (MPEP R-01.2024)
+read: 2026-12-08 (lane OBJ)
+sha256: 066b8121379ba3c632902eca57abeff29c2ac38733282e424cd3804f9782046d
+---
+[MPEP 2163.06 [R-07.2022]]
+Written Description Requirement to New Matter [R-07.2022] Lack of written description is an issue that generally arises with respect to the subject matter of a claim. If an applicant amends or attempts to amend the abstract, specification or drawings of an application, an issue of new matter will arise if the content of the amendment is not described in the application as filed. Stated another way, information contained in any one of the specification, claims or drawings of the application as filed may be added to any other part of the application without introducing new matter. There are two statutory provisions that prohibit the introduction of new matter. The first provision is 35 U.S.C. 132 , which provides that no amendment shall introduce new matter into the disclosure of the invention. The second provision is 35 U.S.C. 251 , which provides that no new matter shall be introduced into the application for reissue. I. TREATMENT OF NEW MATTER If new subject matter is added to the disclosure, whether it be in the abstract, the specification, or the drawings, the examiner

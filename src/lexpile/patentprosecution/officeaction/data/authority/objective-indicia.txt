@@ -1,0 +1,9 @@
+key: objective-indicia
+source: MPEP 716.01(a) [R-08.2017]
+revision: R-08.2017
+taken from: local cache oa-6/mpep_cache/mpep_units.jsonl (MPEP R-01.2024)
+read: 2026-12-08 (lane APPLY)
+sha256: ef555c0be3a194d7a0ec8854957ed29d45fcb7fa851a4096463494eb53944f39
+---
+[MPEP 716.01(a) [R-08.2017]]
+716.01(a) Objective Evidence of Nonobviousness [R-08.2017] OBJECTIVE EVIDENCE MUST BE CONSIDERED WHEN TIMELY PRESENT Affidavits or declarations, when timely presented, containing evidence of criticality or unexpected results, commercial success, long-felt but unsolved needs, failure of others, skepticism of experts, etc., must be considered by the examiner in determining the issue of obviousness of claims for patentability under 35 U.S.C. 103 . The Court of Appeals for the Federal Circuit stated in Stratoflex, Inc. v. Aeroquip Corp., 713 F.2d 1530, 1538, 218 USPQ 871, 879 (Fed. Cir. 1983) that “evidence rising out of the so-called ‘secondary considerations’ must always when present be considered en route to a determination of obviousness.” Such evidence might give light to circumstances

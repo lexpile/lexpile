@@ -1,0 +1,368 @@
+{
+  "5759f5b527ae57b2": {
+    "question": {
+      "kind": "supports",
+      "statement": "Claim 1 of the '559 patent recites an aperture unit with a fixed portion and a guiding element movably connected to it, having an opening the optical axis passes through",
+      "shown": "[Wang, claim 1] An aperture unit having an optical axis, comprising: a fixed portion; a guiding element, movably connected to the fixed portion, having an opening which is passed through by the optical axis; a first blade, movably connected to the guiding element and the fixed portion, the first blade comprising: a shielding portion, when the first blade is in a shielding state, the shielding portion at least partially overlaps the opening and the shielding portion does not overlap the guiding element when observed along the optical axis; a connecting portion, when the first blade is in the shielding state, the connecting portion overlaps the guiding element when observed along the optical axis; and a protruding portion, connected to the shielding portion via the connecting portion, when the first blade is in the shielding state, the protruding portion does not overlap the guiding element when observed along the optical axis, and the shortest distance between the connecting portion and the optical axis is longer than the shortest distance between the protruding portion and the optical axis; and a driving assembly, disposed on the fixed portion for driving the guiding element to move relative to the fixed portion in a first moving dimension, wherein when the guiding element moves in the first moving dimension relative to the fixed portion, the first blade is driven by the guiding element to move relative to the fixed portion in a second moving dimension, and the first moving dimension and the second moving dimension are different.",
+      "rubric": [],
+      "label": "Wang claim 1",
+      "lookups": []
+    },
+    "ok": false,
+    "reason": "The passage's claim 1 recites every stated element, but it is labeled only \"Wang\" and nothing shows that Wang is the '559 patent, so the attribution cannot be confirmed without the patent number.",
+    "by": "claude-sonnet-5-5 adapt-judge/0.4"
+  },
+  "a8992943ace1e874": {
+    "question": {
+      "kind": "absent",
+      "statement": "Wang does not disclose in any claim, a bottom of the fixed portion that forms a recess for receiving the guiding element",
+      "shown": "[Wang, full text] Wang US 10,928,559 B2 (the double-patenting reference patent) (full text; [NNNN] = the publication's own paragraph numbers)\n\n=== ABSTRACT ===\nAbstract The present invention relates to an aperture unit having an optical axis. The aperture unit includes a fixed portion, a guiding element, a first blade and a driving assembly. The guiding element is movably connected to the fixed portion, and the first blade is movably connected to the guiding element and the fixed portion. The driving assembly is disposed on the guiding element for driving the guiding element to move relative to the fixed portion in a first moving dimension. When the guiding element moves relative to the fixed portion in the first moving dimension, the first blade is driven by the guiding element to move relative to the fixed portion in a second moving dimension, and the first moving dimension and the second moving dimension are different.\n\n=== CLAIMS ===\nClaims ( 19 ) What is claimed is: 1. An aperture unit having an optical axis, comprising: a fixed portion; a guiding element, movably connected to the fixed portion, having an opening which is passed through by the optical axis; a first blade, movably connected to the guiding element and the fixed portion, the first blade comprising: a shielding portion, when the first blade is in a shielding state, the shielding portion at least partially overlaps the opening and the shielding portion does not overlap the guiding element when observed along the optical axis; a connecting portion, when the first blade is in the shielding state, the connecting portion overlaps the guiding element when observed along the optical axis; and a protruding portion, connected to the shielding portion via the connecting portion, when the first blade is in the shielding state, the protruding portion does not overlap the guiding element when observed along the optical axis, and the shortest distance between the connecting portion and the optical axis is longer than the shortest distance between the protruding portion and the optical axis; and a driving assembly, disposed on the fixed portion for driving the guiding element to move relative to the fixed portion in a first moving dimension, wherein when the guiding element moves in the first moving dimension relative to the fixed portion, the first blade is driven by the guiding element to move relative to the fixed portion in a second moving dimension, and the first moving dimension and the second moving dimension are different. 2. The aperture unit as claimed in claim 1 , wherein the first blade contacts to and is slidably connected to the fixed portion and the guiding element by different portions. 3. The aperture unit as claimed in claim 2 , wherein the fixed portion comprises a protrusion extending toward the first blade, and the guiding element comprises a column that extends toward the first blade. 4. The aperture unit as claimed in claim 3 , wherein the first blade comprises a first trench that extends in a direction that is parallel to the second moving dimension. 5. The aperture unit as claimed in claim 4 , wherein the fixed portion further comprises another protrusion that extends toward the first blade, and the protrusions are arranged in a direction that is parallel to the second moving dimension. 6. The aperture unit as claimed in claim 4 , wherein the first blade further comprises a second trench that extends in a different direction than the first trench. 7. The aperture unit as claimed in claim 1 , further comprising a second blade movably connected to the guiding element and the fixed portion, wherein the first blade and the second blade have a shape like a plate, and the first blade and the second blade are positioned on different planes. 8. The aperture unit as claimed in claim 7 , wherein at least a portion of the first blade overlaps the second blade when viewed along the optical axis. 9. The aperture unit as claimed in claim 8 , wherein the first blade comprises an outer edge, and at least a portion of the outer edge overlaps the second blade when viewed along the optical axis. 10. An aperture unit having an optical axis, comprising: a fixed portion a guiding element, movably connected to the fixed portion; a first blade, movably connected to the guiding element and the fixed portion; a second blade movably connected to the guiding element and the fixed portion; and a driving assembly, disposed on the fixed portion for driving the guiding element to move relative to the fixed portion in a first moving dimension, wherein when the guiding element moves in the first moving dimension relative to the fixed portion, the first blade is driven by the guiding element to move relative to the fixed portion in a second moving dimension, wherein when the guiding element moves relative to the fixed portion in the first moving dimension, the second blade moves relative to the fixed portion in a third moving dimension; and wherein the first moving dimension, the second moving dimension, and the third moving dimension are different. 11. The aperture unit as claimed in claim 10 , wherein the first blade moves in the second moving dimension within a first range, the second blade moves in the third moving dimension within a second range, and the first range and the second range are different. 12. The aperture unit as claimed in claim 11 , wherein the first blade comprises a first window edge positioned at one side of the first blade, the second blade comprises a second window edge positioned at one side of the second blade, and the first window edge and the second window edge are connected to each other to form a window. 13. The aperture unit as claimed in claim 10 , further comprising a sensor disposed on the fixed portion, wherein the driving assembly further comprises a driving substrate disposed in the fixed portion, and a minimum distance between the driving substrate and the guiding element is less than a minimum distance between the sensor and the guiding element. 14. The aperture unit as claimed in claim 10 , wherein the fixed portion comprises a bottom, the bottom comprises a bottom opening and a protective structure, the optical axis passes through the bottom opening, and the protective structure surrounds the bottom opening and extends along the optical axis. 15. The aperture unit as claimed in claim 14 , wherein at least a portion of the protective structure overlaps the driving assembly when viewed in a direction that is perpendicular to the optical axis. 16. The aperture unit as claimed in claim 10 , further comprising a sliding element disposed between the guiding element and the fixed portion. 17. The aperture unit as claimed in claim 16 , wherein the relative position between the sliding element and the guiding element is fixed, and the sliding element directly and movably contacts the fixed portion. 18. An aperture unit having an optical axis, comprising: a fixed portion; a guiding element, movably connected to the fixed portion, having an opening which is passed through by the optical axis; a first blade, movably connected to the guiding element and the fixed portion, the first blade comprising: a shielding portion, when the first blade is in a shielding state, the shielding portion at least partially overlaps the opening and the shielding portion does not overlap the guiding element when observed along the optical axis; a connecting portion, when the first blade is in the shielding state, the connecting portion overlaps the guiding element when observed along the optical axis; and a protruding portion, connected to the shielding portion via the connecting portion, when the first blade is in the shielding state, the protruding portion does not overlap the guiding element when observed along the optical axis, and the shortest distance between the connecting portion and the optical axis is longer than the shortest distance between the protruding portion and the optical axis; a second blade, movably connected to the guiding element and the fixed portion; and a driving assembly, disposed on the guiding element for driving the guiding element to move relative to the fixed portion in a first moving dimension, wherein a portion of the aperture unit forms a first moving connecting portion, another portion of the aperture unit forms a second moving connecting portion, the first blade contacts and is slidably connected to the fixed portion in the first moving connecting portion, and the second blade contacts and is slidably connected to the guiding element in the second moving connecting portion, wherein when the guiding element moves in the first moving dimension relative to the fixed portion, the first blade is driven by the guiding element to move relative to the fixed portion in a second moving dimension, and the first moving dimension and the second moving dimension are different, and the first moving dimension is a rotation which rotating about a rotating axis, and wherein when the guiding element moves relative to the fixed portion in the first moving dimension, the second blade moves relative to the fixed portion in a third moving dimension. 19. The aperture unit as claimed in claim 18 , wherein another portion of the aperture unit forms another first moving connecting portion, the second blade contacts and is slidably connected to the fixed portion in the other first moving connecting portion, and the second moving connecting portion is disposed between the first moving connecting portions.\n",
+      "rubric": [],
+      "label": "Wang (whole)",
+      "lookups": []
+    },
+    "ok": true,
+    "reason": "Only claim 14 (with dependent claim 15) recites a bottom of the fixed portion, describing a bottom opening and a protective structure surrounding it and extending along the optical axis, and no claim recites, in these or other words, a recess, cavity or groove in that bottom that receives the guiding element.",
+    "by": "claude-sonnet-5-5 adapt-judge/0.4"
+  },
+  "f552bf97a734fa5b": {
+    "question": {
+      "kind": "absent",
+      "statement": "Wang does not disclose in any claim, a protruding structure of the guiding element that extends toward the bottom in a direction perpendicular to the optical axis",
+      "shown": "[Wang, full text] Wang US 10,928,559 B2 (the double-patenting reference patent) (full text; [NNNN] = the publication's own paragraph numbers)\n\n=== ABSTRACT ===\nAbstract The present invention relates to an aperture unit having an optical axis. The aperture unit includes a fixed portion, a guiding element, a first blade and a driving assembly. The guiding element is movably connected to the fixed portion, and the first blade is movably connected to the guiding element and the fixed portion. The driving assembly is disposed on the guiding element for driving the guiding element to move relative to the fixed portion in a first moving dimension. When the guiding element moves relative to the fixed portion in the first moving dimension, the first blade is driven by the guiding element to move relative to the fixed portion in a second moving dimension, and the first moving dimension and the second moving dimension are different.\n\n=== CLAIMS ===\nClaims ( 19 ) What is claimed is: 1. An aperture unit having an optical axis, comprising: a fixed portion; a guiding element, movably connected to the fixed portion, having an opening which is passed through by the optical axis; a first blade, movably connected to the guiding element and the fixed portion, the first blade comprising: a shielding portion, when the first blade is in a shielding state, the shielding portion at least partially overlaps the opening and the shielding portion does not overlap the guiding element when observed along the optical axis; a connecting portion, when the first blade is in the shielding state, the connecting portion overlaps the guiding element when observed along the optical axis; and a protruding portion, connected to the shielding portion via the connecting portion, when the first blade is in the shielding state, the protruding portion does not overlap the guiding element when observed along the optical axis, and the shortest distance between the connecting portion and the optical axis is longer than the shortest distance between the protruding portion and the optical axis; and a driving assembly, disposed on the fixed portion for driving the guiding element to move relative to the fixed portion in a first moving dimension, wherein when the guiding element moves in the first moving dimension relative to the fixed portion, the first blade is driven by the guiding element to move relative to the fixed portion in a second moving dimension, and the first moving dimension and the second moving dimension are different. 2. The aperture unit as claimed in claim 1 , wherein the first blade contacts to and is slidably connected to the fixed portion and the guiding element by different portions. 3. The aperture unit as claimed in claim 2 , wherein the fixed portion comprises a protrusion extending toward the first blade, and the guiding element comprises a column that extends toward the first blade. 4. The aperture unit as claimed in claim 3 , wherein the first blade comprises a first trench that extends in a direction that is parallel to the second moving dimension. 5. The aperture unit as claimed in claim 4 , wherein the fixed portion further comprises another protrusion that extends toward the first blade, and the protrusions are arranged in a direction that is parallel to the second moving dimension. 6. The aperture unit as claimed in claim 4 , wherein the first blade further comprises a second trench that extends in a different direction than the first trench. 7. The aperture unit as claimed in claim 1 , further comprising a second blade movably connected to the guiding element and the fixed portion, wherein the first blade and the second blade have a shape like a plate, and the first blade and the second blade are positioned on different planes. 8. The aperture unit as claimed in claim 7 , wherein at least a portion of the first blade overlaps the second blade when viewed along the optical axis. 9. The aperture unit as claimed in claim 8 , wherein the first blade comprises an outer edge, and at least a portion of the outer edge overlaps the second blade when viewed along the optical axis. 10. An aperture unit having an optical axis, comprising: a fixed portion a guiding element, movably connected to the fixed portion; a first blade, movably connected to the guiding element and the fixed portion; a second blade movably connected to the guiding element and the fixed portion; and a driving assembly, disposed on the fixed portion for driving the guiding element to move relative to the fixed portion in a first moving dimension, wherein when the guiding element moves in the first moving dimension relative to the fixed portion, the first blade is driven by the guiding element to move relative to the fixed portion in a second moving dimension, wherein when the guiding element moves relative to the fixed portion in the first moving dimension, the second blade moves relative to the fixed portion in a third moving dimension; and wherein the first moving dimension, the second moving dimension, and the third moving dimension are different. 11. The aperture unit as claimed in claim 10 , wherein the first blade moves in the second moving dimension within a first range, the second blade moves in the third moving dimension within a second range, and the first range and the second range are different. 12. The aperture unit as claimed in claim 11 , wherein the first blade comprises a first window edge positioned at one side of the first blade, the second blade comprises a second window edge positioned at one side of the second blade, and the first window edge and the second window edge are connected to each other to form a window. 13. The aperture unit as claimed in claim 10 , further comprising a sensor disposed on the fixed portion, wherein the driving assembly further comprises a driving substrate disposed in the fixed portion, and a minimum distance between the driving substrate and the guiding element is less than a minimum distance between the sensor and the guiding element. 14. The aperture unit as claimed in claim 10 , wherein the fixed portion comprises a bottom, the bottom comprises a bottom opening and a protective structure, the optical axis passes through the bottom opening, and the protective structure surrounds the bottom opening and extends along the optical axis. 15. The aperture unit as claimed in claim 14 , wherein at least a portion of the protective structure overlaps the driving assembly when viewed in a direction that is perpendicular to the optical axis. 16. The aperture unit as claimed in claim 10 , further comprising a sliding element disposed between the guiding element and the fixed portion. 17. The aperture unit as claimed in claim 16 , wherein the relative position between the sliding element and the guiding element is fixed, and the sliding element directly and movably contacts the fixed portion. 18. An aperture unit having an optical axis, comprising: a fixed portion; a guiding element, movably connected to the fixed portion, having an opening which is passed through by the optical axis; a first blade, movably connected to the guiding element and the fixed portion, the first blade comprising: a shielding portion, when the first blade is in a shielding state, the shielding portion at least partially overlaps the opening and the shielding portion does not overlap the guiding element when observed along the optical axis; a connecting portion, when the first blade is in the shielding state, the connecting portion overlaps the guiding element when observed along the optical axis; and a protruding portion, connected to the shielding portion via the connecting portion, when the first blade is in the shielding state, the protruding portion does not overlap the guiding element when observed along the optical axis, and the shortest distance between the connecting portion and the optical axis is longer than the shortest distance between the protruding portion and the optical axis; a second blade, movably connected to the guiding element and the fixed portion; and a driving assembly, disposed on the guiding element for driving the guiding element to move relative to the fixed portion in a first moving dimension, wherein a portion of the aperture unit forms a first moving connecting portion, another portion of the aperture unit forms a second moving connecting portion, the first blade contacts and is slidably connected to the fixed portion in the first moving connecting portion, and the second blade contacts and is slidably connected to the guiding element in the second moving connecting portion, wherein when the guiding element moves in the first moving dimension relative to the fixed portion, the first blade is driven by the guiding element to move relative to the fixed portion in a second moving dimension, and the first moving dimension and the second moving dimension are different, and the first moving dimension is a rotation which rotating about a rotating axis, and wherein when the guiding element moves relative to the fixed portion in the first moving dimension, the second blade moves relative to the fixed portion in a third moving dimension. 19. The aperture unit as claimed in claim 18 , wherein another portion of the aperture unit forms another first moving connecting portion, the second blade contacts and is slidably connected to the fixed portion in the other first moving connecting portion, and the second moving connecting portion is disposed between the first moving connecting portions.\n",
+      "rubric": [],
+      "label": "Wang (whole)",
+      "lookups": []
+    },
+    "ok": true,
+    "reason": "No claim recites such a structure: the guiding element's only protruding feature is the column in claim 3, which extends toward the first blade (not the bottom, with no perpendicular direction stated), while the protective structure of claim 14 belongs to the bottom and extends along the optical axis, and the sliding element of claim 16 is given no protrusion or extension direction.",
+    "by": "claude-sonnet-5-5 adapt-judge/0.4"
+  },
+  "814a451f75f3363e": {
+    "question": {
+      "kind": "absent",
+      "statement": "Wang does not disclose in any claim, a guiding groove formed in a recess",
+      "shown": "[Wang, full text] Wang US 10,928,559 B2 (the double-patenting reference patent) (full text; [NNNN] = the publication's own paragraph numbers)\n\n=== ABSTRACT ===\nAbstract The present invention relates to an aperture unit having an optical axis. The aperture unit includes a fixed portion, a guiding element, a first blade and a driving assembly. The guiding element is movably connected to the fixed portion, and the first blade is movably connected to the guiding element and the fixed portion. The driving assembly is disposed on the guiding element for driving the guiding element to move relative to the fixed portion in a first moving dimension. When the guiding element moves relative to the fixed portion in the first moving dimension, the first blade is driven by the guiding element to move relative to the fixed portion in a second moving dimension, and the first moving dimension and the second moving dimension are different.\n\n=== CLAIMS ===\nClaims ( 19 ) What is claimed is: 1. An aperture unit having an optical axis, comprising: a fixed portion; a guiding element, movably connected to the fixed portion, having an opening which is passed through by the optical axis; a first blade, movably connected to the guiding element and the fixed portion, the first blade comprising: a shielding portion, when the first blade is in a shielding state, the shielding portion at least partially overlaps the opening and the shielding portion does not overlap the guiding element when observed along the optical axis; a connecting portion, when the first blade is in the shielding state, the connecting portion overlaps the guiding element when observed along the optical axis; and a protruding portion, connected to the shielding portion via the connecting portion, when the first blade is in the shielding state, the protruding portion does not overlap the guiding element when observed along the optical axis, and the shortest distance between the connecting portion and the optical axis is longer than the shortest distance between the protruding portion and the optical axis; and a driving assembly, disposed on the fixed portion for driving the guiding element to move relative to the fixed portion in a first moving dimension, wherein when the guiding element moves in the first moving dimension relative to the fixed portion, the first blade is driven by the guiding element to move relative to the fixed portion in a second moving dimension, and the first moving dimension and the second moving dimension are different. 2. The aperture unit as claimed in claim 1 , wherein the first blade contacts to and is slidably connected to the fixed portion and the guiding element by different portions. 3. The aperture unit as claimed in claim 2 , wherein the fixed portion comprises a protrusion extending toward the first blade, and the guiding element comprises a column that extends toward the first blade. 4. The aperture unit as claimed in claim 3 , wherein the first blade comprises a first trench that extends in a direction that is parallel to the second moving dimension. 5. The aperture unit as claimed in claim 4 , wherein the fixed portion further comprises another protrusion that extends toward the first blade, and the protrusions are arranged in a direction that is parallel to the second moving dimension. 6. The aperture unit as claimed in claim 4 , wherein the first blade further comprises a second trench that extends in a different direction than the first trench. 7. The aperture unit as claimed in claim 1 , further comprising a second blade movably connected to the guiding element and the fixed portion, wherein the first blade and the second blade have a shape like a plate, and the first blade and the second blade are positioned on different planes. 8. The aperture unit as claimed in claim 7 , wherein at least a portion of the first blade overlaps the second blade when viewed along the optical axis. 9. The aperture unit as claimed in claim 8 , wherein the first blade comprises an outer edge, and at least a portion of the outer edge overlaps the second blade when viewed along the optical axis. 10. An aperture unit having an optical axis, comprising: a fixed portion a guiding element, movably connected to the fixed portion; a first blade, movably connected to the guiding element and the fixed portion; a second blade movably connected to the guiding element and the fixed portion; and a driving assembly, disposed on the fixed portion for driving the guiding element to move relative to the fixed portion in a first moving dimension, wherein when the guiding element moves in the first moving dimension relative to the fixed portion, the first blade is driven by the guiding element to move relative to the fixed portion in a second moving dimension, wherein when the guiding element moves relative to the fixed portion in the first moving dimension, the second blade moves relative to the fixed portion in a third moving dimension; and wherein the first moving dimension, the second moving dimension, and the third moving dimension are different. 11. The aperture unit as claimed in claim 10 , wherein the first blade moves in the second moving dimension within a first range, the second blade moves in the third moving dimension within a second range, and the first range and the second range are different. 12. The aperture unit as claimed in claim 11 , wherein the first blade comprises a first window edge positioned at one side of the first blade, the second blade comprises a second window edge positioned at one side of the second blade, and the first window edge and the second window edge are connected to each other to form a window. 13. The aperture unit as claimed in claim 10 , further comprising a sensor disposed on the fixed portion, wherein the driving assembly further comprises a driving substrate disposed in the fixed portion, and a minimum distance between the driving substrate and the guiding element is less than a minimum distance between the sensor and the guiding element. 14. The aperture unit as claimed in claim 10 , wherein the fixed portion comprises a bottom, the bottom comprises a bottom opening and a protective structure, the optical axis passes through the bottom opening, and the protective structure surrounds the bottom opening and extends along the optical axis. 15. The aperture unit as claimed in claim 14 , wherein at least a portion of the protective structure overlaps the driving assembly when viewed in a direction that is perpendicular to the optical axis. 16. The aperture unit as claimed in claim 10 , further comprising a sliding element disposed between the guiding element and the fixed portion. 17. The aperture unit as claimed in claim 16 , wherein the relative position between the sliding element and the guiding element is fixed, and the sliding element directly and movably contacts the fixed portion. 18. An aperture unit having an optical axis, comprising: a fixed portion; a guiding element, movably connected to the fixed portion, having an opening which is passed through by the optical axis; a first blade, movably connected to the guiding element and the fixed portion, the first blade comprising: a shielding portion, when the first blade is in a shielding state, the shielding portion at least partially overlaps the opening and the shielding portion does not overlap the guiding element when observed along the optical axis; a connecting portion, when the first blade is in the shielding state, the connecting portion overlaps the guiding element when observed along the optical axis; and a protruding portion, connected to the shielding portion via the connecting portion, when the first blade is in the shielding state, the protruding portion does not overlap the guiding element when observed along the optical axis, and the shortest distance between the connecting portion and the optical axis is longer than the shortest distance between the protruding portion and the optical axis; a second blade, movably connected to the guiding element and the fixed portion; and a driving assembly, disposed on the guiding element for driving the guiding element to move relative to the fixed portion in a first moving dimension, wherein a portion of the aperture unit forms a first moving connecting portion, another portion of the aperture unit forms a second moving connecting portion, the first blade contacts and is slidably connected to the fixed portion in the first moving connecting portion, and the second blade contacts and is slidably connected to the guiding element in the second moving connecting portion, wherein when the guiding element moves in the first moving dimension relative to the fixed portion, the first blade is driven by the guiding element to move relative to the fixed portion in a second moving dimension, and the first moving dimension and the second moving dimension are different, and the first moving dimension is a rotation which rotating about a rotating axis, and wherein when the guiding element moves relative to the fixed portion in the first moving dimension, the second blade moves relative to the fixed portion in a third moving dimension. 19. The aperture unit as claimed in claim 18 , wherein another portion of the aperture unit forms another first moving connecting portion, the second blade contacts and is slidably connected to the fixed portion in the other first moving connecting portion, and the second moving connecting portion is disposed between the first moving connecting portions.\n",
+      "rubric": [],
+      "label": "Wang (whole)",
+      "lookups": []
+    },
+    "ok": true,
+    "reason": "The closest language is the first and second \"trenches\" in the first blade (claims 4 and 6), which may be read as grooves, but no claim recites any recess, depression or equivalent in which a trench or guiding groove is formed.",
+    "by": "claude-sonnet-5-5 adapt-judge/0.4"
+  },
+  "5c19cbabbfdbccd4": {
+    "question": {
+      "kind": "relevant",
+      "statement": "Claim 1 of the '559 patent recites an aperture unit with a fixed portion and a guiding element movably connected to it, having an opening the optical axis passes through",
+      "shown": "THE EXAMINER'S DOUBLE PATENTING (Office Action p. 4): claims [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19]\nTHE FACT IS FROM: [Wang, claim 1]",
+      "rubric": [],
+      "label": "R1 relevance",
+      "lookups": []
+    },
+    "ok": false,
+    "reason": "It cannot be told from what is shown, because the double patenting excerpt lists only claims 1-19 and does not name the reference patent or the examiner's reasoning, so I cannot confirm that the '559 patent (apparently Wang) is what the rejection relies on; the text of the rejection on Office Action p. 4 is needed.",
+    "by": "claude-sonnet-5-5 adapt-judge/0.4"
+  },
+  "735bdf1f2873125e": {
+    "question": {
+      "kind": "relevant",
+      "statement": "Wang does not disclose in any claim, a bottom of the fixed portion that forms a recess for receiving the guiding element",
+      "shown": "THE EXAMINER'S DOUBLE PATENTING (Office Action p. 4): claims [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19]\nTHE FACT IS FROM: [Wang, full text]",
+      "rubric": [],
+      "label": "R1 relevance",
+      "lookups": []
+    },
+    "ok": false,
+    "reason": "The fact is about Wang's claims, which is the right comparison for double patenting, but the text gives only claim numbers 1\u201319, so without the pending claim language or the examiner's reasoning it cannot be told whether any rejected claim requires, or the rejection addresses, a recess in the bottom of the fixed portion for receiving the guiding element.",
+    "by": "claude-sonnet-5-5 adapt-judge/0.4"
+  },
+  "69ce0e0fcd3933c3": {
+    "question": {
+      "kind": "relevant",
+      "statement": "Wang does not disclose in any claim, a protruding structure of the guiding element that extends toward the bottom in a direction perpendicular to the optical axis",
+      "shown": "THE EXAMINER'S DOUBLE PATENTING (Office Action p. 4): claims [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19]\nTHE FACT IS FROM: [Wang, full text]",
+      "rubric": [],
+      "label": "R1 relevance",
+      "lookups": []
+    },
+    "ok": false,
+    "reason": "A fact about what Wang's claims omit is the right kind of point against double patenting, but the text gives only claim numbers 1-19, so whether the rejection relies on Wang and whether any rejected claim or the examiner's reasoning involves this protruding structure cannot be told without the claim language and the rejection on Office Action p. 4.",
+    "by": "claude-sonnet-5-5 adapt-judge/0.4"
+  },
+  "1035c69eb0019b25": {
+    "question": {
+      "kind": "relevant",
+      "statement": "Wang does not disclose in any claim, a guiding groove formed in a recess",
+      "shown": "THE EXAMINER'S DOUBLE PATENTING (Office Action p. 4): claims [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19]\nTHE FACT IS FROM: [Wang, full text]",
+      "rubric": [],
+      "label": "R1 relevance",
+      "lookups": []
+    },
+    "ok": false,
+    "reason": "It cannot be told from what is shown, because although a feature missing from a reference's claims can matter to double patenting, the text lists only the rejected claim numbers and does not show that any of claims 1-19 recites a guiding groove in a recess, that Wang is the reference patent, or how the examiner reasoned about that feature.",
+    "by": "claude-sonnet-5-5 adapt-judge/0.4"
+  },
+  "8767e5f485eb7f34": {
+    "question": {
+      "kind": "sufficient",
+      "statement": "Applicant traverses the double patenting rejection",
+      "shown": "- A nonstatutory double patenting rejection may be overcome by showing that the claims are patentably distinct from the reference claims, or by filing a terminal disclaimer\n- Claim 1 recites \u201cwherein the fixed portion comprises a bottom that forms a recess for receiving the guiding element\u201d\n- Claim 1 recites \u201cthe guiding element forms a protruding structure that extends toward the bottom in a direction that is perpendicular to the optical axis\u201d\n- Claim 1 recites \u201cwherein a guiding groove is formed in the recess and located corresponding to the protruding structure\u201d\n- Claim 1 of the '559 patent recites an aperture unit with a fixed portion and a guiding element movably connected to it, having an opening the optical axis passes through\n- Wang does not disclose in any claim, a bottom of the fixed portion that forms a recess for receiving the guiding element\n- Wang does not disclose in any claim, a protruding structure of the guiding element that extends toward the bottom in a direction perpendicular to the optical axis\n- Wang does not disclose in any claim, a guiding groove formed in a recess",
+      "rubric": [
+        "Is the comparison claim to claim, not claim to the reference's specification?",
+        "Would distinguishing the claims create an admission that matters elsewhere?"
+      ],
+      "label": "R1 claims-patentably-distinct",
+      "lookups": []
+    },
+    "ok": false,
+    "reason": "The comparison is properly claim to claim and the premises show no clear harmful admission (they speak only to what Wang's claims recite), but the argument is incomplete because nothing states that Wang is the '559 patent, and the mere absence of the three limitations from its claims does not show patentable distinctness without also showing they would not have been obvious variants of the reference claims.",
+    "by": "claude-sonnet-5-5 adapt-judge/0.4"
+  },
+  "1ee35144270227b4": {
+    "question": {
+      "kind": "sufficient",
+      "statement": "Applicant traverses the objection issue obj-1",
+      "shown": "- An objection that does not go to the merits of the claims may be overcome by correcting the matter objected to\n- The Office Action states: Claim 10 is objected to for typographic and grammatical errors in lines 2 and 3, which read \"wherein , and when\".",
+      "rubric": [
+        "Does the amendment add new matter?",
+        "Should the objection be held in abeyance until allowable subject matter is indicated?"
+      ],
+      "label": "X1 objection-cured-by-amendment",
+      "lookups": []
+    },
+    "ok": false,
+    "reason": "The premises give only a general rule that correction may overcome an objection and quote the objection to claim 10, but show no corrective amendment or any error in the objection, so the traversal is not made out, whether new matter is added cannot be told without the amended claim text and its support, and nothing shown provides a basis for holding the objection in abeyance until allowable subject matter is indicated.",
+    "by": "claude-sonnet-5-5 adapt-judge/0.4"
+  },
+  "ca0f53aa3af72db2": {
+    "question": {
+      "kind": "sufficient",
+      "statement": "Applicant requests that the objection issue obj-2 be held in abeyance until the double patenting rejection of base claims 1 and 19 is withdrawn",
+      "shown": "- The reply must reply to every ground of objection and rejection in the prior Office action, except that a request may be made that objections or requirements as to form not necessary to further consideration of the claims be held in abeyance until allowable subject matter is indicated\n- The Office Action states: Claim 20 is objected to as depending from a rejected base claim, and would be allowable if rewritten in independent form with all limitations of the base claim and any intervening claims.",
+      "rubric": [
+        "Is the matter one of form, not necessary to further consideration of the claims?"
+      ],
+      "label": "X2 held-in-abeyance",
+      "lookups": []
+    },
+    "ok": false,
+    "reason": "Although the objection to claim 20's dependency appears to be one of form not necessary to further consideration, the quoted exception allows abeyance only until allowable subject matter is indicated, which the Office Action has already done for claim 20, and nothing shown permits deferral until the double patenting rejection of claims 1 and 19 is withdrawn.",
+    "by": "claude-sonnet-5-5 adapt-judge/0.4"
+  },
+  "104b1593b71649fd": {
+    "question": {
+      "kind": "supports",
+      "statement": "Claim 1 of the '559 patent recites an aperture unit with a fixed portion and a guiding element movably connected to it, having an opening the optical axis passes through",
+      "shown": "[Wang, Wang US 10,928,559 B2 (the double-patenting reference patent), claim 1] An aperture unit having an optical axis, comprising: a fixed portion; a guiding element, movably connected to the fixed portion, having an opening which is passed through by the optical axis; a first blade, movably connected to the guiding element and the fixed portion, the first blade comprising: a shielding portion, when the first blade is in a shielding state, the shielding portion at least partially overlaps the opening and the shielding portion does not overlap the guiding element when observed along the optical axis; a connecting portion, when the first blade is in the shielding state, the connecting portion overlaps the guiding element when observed along the optical axis; and a protruding portion, connected to the shielding portion via the connecting portion, when the first blade is in the shielding state, the protruding portion does not overlap the guiding element when observed along the optical axis, and the shortest distance between the connecting portion and the optical axis is longer than the shortest distance between the protruding portion and the optical axis; and a driving assembly, disposed on the fixed portion for driving the guiding element to move relative to the fixed portion in a first moving dimension, wherein when the guiding element moves in the first moving dimension relative to the fixed portion, the first blade is driven by the guiding element to move relative to the fixed portion in a second moving dimension, and the first moving dimension and the second moving dimension are different.",
+      "rubric": [],
+      "label": "Wang claim 1",
+      "lookups": []
+    },
+    "ok": true,
+    "reason": "The passage's claim 1 of US 10,928,559 B2 recites an aperture unit comprising a fixed portion and a guiding element movably connected to the fixed portion, having an opening which is passed through by the optical axis.",
+    "by": "claude-sonnet-5-5 adapt-judge/0.4"
+  },
+  "02655d05f95f131f": {
+    "question": {
+      "kind": "sufficient",
+      "statement": "Applicant traverses the objection issue obj-1",
+      "shown": "- An objection that does not go to the merits of the claims may be overcome by correcting the matter objected to\n- The Office Action states: Claim 10 is objected to for typographic and grammatical errors in lines 2 and 3, which read \"wherein , and when\".\n- Claim 10 is amended: the words \u201c, and\u201d are deleted",
+      "rubric": [
+        "Does the amendment add new matter?",
+        "Should the objection be held in abeyance until allowable subject matter is indicated?"
+      ],
+      "label": "X1 objection-cured-by-amendment",
+      "lookups": []
+    },
+    "ok": false,
+    "reason": "The premises show that the objection is overcome by amendment (deleting \", and\" adds no apparent new matter, and nothing supports or requires holding the objection in abeyance), but they identify no error in the objection and so do not make out a traverse; the statement should instead say the objection is overcome or rendered moot by the amendment.",
+    "by": "claude-sonnet-5-5 adapt-judge/0.4"
+  },
+  "3f1091bc5729c18e": {
+    "question": {
+      "kind": "relevant",
+      "statement": "Claim 1 of the '559 patent recites an aperture unit with a fixed portion and a guiding element movably connected to it, having an opening the optical axis passes through",
+      "shown": "THE EXAMINER'S DOUBLE PATENTING (Office Action p. 4): claims [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19]; although the claims at issue are not identical, they are not patentably distinct from each other because the table presents a comparison between the claim limitations of the instant application and corresponding claim limitations of U.S. Patent No. 10,928,559\nTHE FACT IS FROM: [Wang, claim 1]",
+      "rubric": [],
+      "label": "R1 relevance",
+      "lookups": []
+    },
+    "ok": true,
+    "reason": "The double patenting rejection rests on comparing the application's claims with those of U.S. Patent No. 10,928,559, so what claim 1 of the '559 patent recites bears directly on that reasoning (taking the cited \"Wang\" to be the '559 patent, as the statement indicates).",
+    "by": "claude-sonnet-5-5 adapt-judge/0.4"
+  },
+  "2db2b853733f7ece": {
+    "question": {
+      "kind": "relevant",
+      "statement": "Wang does not disclose in any claim, a bottom of the fixed portion that forms a recess for receiving the guiding element",
+      "shown": "THE EXAMINER'S DOUBLE PATENTING (Office Action p. 4): claims [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19]; although the claims at issue are not identical, they are not patentably distinct from each other because the table presents a comparison between the claim limitations of the instant application and corresponding claim limitations of U.S. Patent No. 10,928,559\nTHE FACT IS FROM: [Wang, full text]",
+      "rubric": [],
+      "label": "R1 relevance",
+      "lookups": []
+    },
+    "ok": false,
+    "reason": "The double patenting rejection rests on the claims of U.S. Patent No. 10,928,559, and nothing shown identifies Wang as that patent (its patent number is missing), so it cannot be told whether a fact about Wang's claims bears on this rejection.",
+    "by": "claude-sonnet-5-5 adapt-judge/0.4"
+  },
+  "1b91c21a837abbf6": {
+    "question": {
+      "kind": "relevant",
+      "statement": "Wang does not disclose in any claim, a protruding structure of the guiding element that extends toward the bottom in a direction perpendicular to the optical axis",
+      "shown": "THE EXAMINER'S DOUBLE PATENTING (Office Action p. 4): claims [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19]; although the claims at issue are not identical, they are not patentably distinct from each other because the table presents a comparison between the claim limitations of the instant application and corresponding claim limitations of U.S. Patent No. 10,928,559\nTHE FACT IS FROM: [Wang, full text]",
+      "rubric": [],
+      "label": "R1 relevance",
+      "lookups": []
+    },
+    "ok": false,
+    "reason": "The material does not show that Wang is U.S. Patent No. 10,928,559, the patent whose claims the double patenting rejection relies on, or that the protruding-structure limitation is among the instant claim limitations compared in the examiner's table, so its bearing cannot be determined.",
+    "by": "claude-sonnet-5-5 adapt-judge/0.4"
+  },
+  "f0b6cb9e30bd7fbd": {
+    "question": {
+      "kind": "relevant",
+      "statement": "Wang does not disclose in any claim, a guiding groove formed in a recess",
+      "shown": "THE EXAMINER'S DOUBLE PATENTING (Office Action p. 4): claims [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19]; although the claims at issue are not identical, they are not patentably distinct from each other because the table presents a comparison between the claim limitations of the instant application and corresponding claim limitations of U.S. Patent No. 10,928,559\nTHE FACT IS FROM: [Wang, full text]",
+      "rubric": [],
+      "label": "R1 relevance",
+      "lookups": []
+    },
+    "ok": false,
+    "reason": "A fact about what Wang's claims lack would bear on this double patenting rejection only if Wang is U.S. Patent No. 10,928,559 and the guiding-groove-in-a-recess limitation is among the rejected claims, and the material shows neither.",
+    "by": "claude-sonnet-5-5 adapt-judge/0.4"
+  },
+  "7966d49e3fed73e0": {
+    "question": {
+      "kind": "relevant",
+      "statement": "Claim 1 of the '559 patent recites an aperture unit with a fixed portion and a guiding element movably connected to it, having an opening the optical axis passes through",
+      "shown": "THE EXAMINER'S DOUBLE PATENTING (Office Action p. 4): claims [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19]; although the claims at issue are not identical, they are not patentably distinct from each other because the table presents a comparison between the claim limitations of the instant application and corresponding claim limitations of U.S. Patent No. 10,928,559\nTHE FACT IS FROM: [Wang, claim 1] (Wang is Wang US 10,928,559 B2 (the double-patenting reference patent))",
+      "rubric": [],
+      "label": "R1 relevance",
+      "lookups": []
+    },
+    "ok": true,
+    "reason": "The double patenting rejection rests on a limitation-by-limitation comparison of the application's claims with those of U.S. Patent No. 10,928,559, so what claim 1 of that patent recites bears directly on the examiner's reasoning, though the text shown does not settle whether the claims are patentably distinct.",
+    "by": "claude-sonnet-5-5 adapt-judge/0.4"
+  },
+  "fd1d76dd76555487": {
+    "question": {
+      "kind": "relevant",
+      "statement": "Wang does not disclose in any claim, a bottom of the fixed portion that forms a recess for receiving the guiding element",
+      "shown": "THE EXAMINER'S DOUBLE PATENTING (Office Action p. 4): claims [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19]; although the claims at issue are not identical, they are not patentably distinct from each other because the table presents a comparison between the claim limitations of the instant application and corresponding claim limitations of U.S. Patent No. 10,928,559\nTHE FACT IS FROM: [Wang, full text] (Wang is Wang US 10,928,559 B2 (the double-patenting reference patent))",
+      "rubric": [],
+      "label": "R1 relevance",
+      "lookups": []
+    },
+    "ok": true,
+    "reason": "Double patenting turns on what the claims of U.S. 10,928,559 recite, so the absence from those claims of a recess in the bottom of the fixed portion for receiving the guiding element bears directly on the examiner's claim-by-claim comparison, assuming the instant claims recite that limitation (their text is not shown).",
+    "by": "claude-sonnet-5-5 adapt-judge/0.4"
+  },
+  "d2dd36ea475482a7": {
+    "question": {
+      "kind": "relevant",
+      "statement": "Wang does not disclose in any claim, a protruding structure of the guiding element that extends toward the bottom in a direction perpendicular to the optical axis",
+      "shown": "THE EXAMINER'S DOUBLE PATENTING (Office Action p. 4): claims [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19]; although the claims at issue are not identical, they are not patentably distinct from each other because the table presents a comparison between the claim limitations of the instant application and corresponding claim limitations of U.S. Patent No. 10,928,559\nTHE FACT IS FROM: [Wang, full text] (Wang is Wang US 10,928,559 B2 (the double-patenting reference patent))",
+      "rubric": [],
+      "label": "R1 relevance",
+      "lookups": []
+    },
+    "ok": true,
+    "reason": "Double patenting turns on what the reference patent's claims recite, so the asserted absence of this protruding structure from Wang's claims bears on the examiner's claim comparison, though the text shown does not establish which instant claims require that structure or whether it would have been an obvious variation.",
+    "by": "claude-sonnet-5-5 adapt-judge/0.4"
+  },
+  "9dd7d84a709f8d1c": {
+    "question": {
+      "kind": "relevant",
+      "statement": "Wang does not disclose in any claim, a guiding groove formed in a recess",
+      "shown": "THE EXAMINER'S DOUBLE PATENTING (Office Action p. 4): claims [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19]; although the claims at issue are not identical, they are not patentably distinct from each other because the table presents a comparison between the claim limitations of the instant application and corresponding claim limitations of U.S. Patent No. 10,928,559\nTHE FACT IS FROM: [Wang, full text] (Wang is Wang US 10,928,559 B2 (the double-patenting reference patent))",
+      "rubric": [],
+      "label": "R1 relevance",
+      "lookups": []
+    },
+    "ok": false,
+    "reason": "The fact concerns Wang's claims, which are the right comparison for double patenting, but the material omits the instant claims 1-19 and the examiner's comparison table, so it cannot be told whether any rejected claim recites a guiding groove formed in a recess.",
+    "by": "claude-sonnet-5-5 adapt-judge/0.4"
+  },
+  "69716e13cecd98e0": {
+    "question": {
+      "kind": "sufficient",
+      "statement": "Applicant traverses the double patenting rejection",
+      "shown": "- A terminal disclaimer filed to obviate a judicially created double patenting rejection must comply with 37 CFR 1.321(c)\n- A terminal disclaimer over U.S. Patent 10,928,559 is attached herewith",
+      "rubric": [
+        "Is the rejection statutory (same invention)? A terminal disclaimer cannot cure that.",
+        "Are the application and the reference commonly owned, and will they stay so?",
+        "Does the reply avoid conceding that the claims are obvious over the reference claims?"
+      ],
+      "label": "R1 terminal-disclaimer-filed",
+      "lookups": []
+    },
+    "ok": false,
+    "reason": "Attaching a terminal disclaimer seeks to obviate the rejection and gives no ground for traversing it, and the material does not show that the rejection is nonstatutory rather than same-invention, that the application and U.S. Patent 10,928,559 are commonly owned and the disclaimer carries the 1.321(c)(3) common-ownership enforceability provision, or that the reply expressly reserves non-concession of obviousness (although filing a disclaimer is not by itself an admission).",
+    "by": "claude-sonnet-5-5 adapt-judge/0.4"
+  },
+  "11dedd1058bc26b0": {
+    "question": {
+      "kind": "sufficient",
+      "statement": "Applicant requests that the objection issue obj-2 be held in abeyance until allowable subject matter is indicated",
+      "shown": "- The reply must reply to every ground of objection and rejection in the prior Office action, except that a request may be made that objections or requirements as to form not necessary to further consideration of the claims be held in abeyance until allowable subject matter is indicated\n- The Office Action states: Claim 20 is objected to as depending from a rejected base claim, and would be allowable if rewritten in independent form with all limitations of the base claim and any intervening claims.",
+      "rubric": [
+        "Is the matter one of form, not necessary to further consideration of the claims?"
+      ],
+      "label": "X2 held-in-abeyance",
+      "lookups": []
+    },
+    "ok": false,
+    "reason": "The premises do not show that this objection is a matter of form unnecessary to further consideration: it turns on claim 20's dependence from a rejected base claim and offers allowability if rewritten, so it concerns patentability, and the Office Action has already indicated the allowable subject matter that the requested abeyance would wait for.",
+    "by": "claude-sonnet-5-5 adapt-judge/0.4"
+  },
+  "57efb1be389fb41d": {
+    "question": {
+      "kind": "sufficient",
+      "statement": "Claim 10 is amended to address the objection issue obj-1",
+      "shown": "- An objection that does not go to the merits of the claims may be overcome by correcting the matter objected to\n- The Office Action states: Claim 10 is objected to for typographic and grammatical errors in lines 2 and 3, which read \"wherein , and when\".\n- Claim 10 is amended: the words \u201c, and\u201d are deleted",
+      "rubric": [
+        "Does the amendment add new matter?",
+        "Should the objection be held in abeyance until allowable subject matter is indicated?"
+      ],
+      "label": "X1 objection-cured-by-amendment",
+      "lookups": []
+    },
+    "ok": true,
+    "reason": "Deleting \", and\" from \"wherein , and when\" leaves \"wherein when\", which corrects the quoted error by removal only, with no new matter apparent, and leaves no reason to hold the already-addressed formal objection in abeyance.",
+    "by": "claude-sonnet-5-5 adapt-judge/0.4"
+  },
+  "836fcad944e945e8": {
+    "question": {
+      "kind": "sufficient",
+      "statement": "A terminal disclaimer is filed with this reply to obviate the double patenting rejection",
+      "shown": "- A terminal disclaimer filed to obviate a judicially created double patenting rejection must comply with 37 CFR 1.321(c)\n- A terminal disclaimer over U.S. Patent 10,928,559 is attached herewith",
+      "rubric": [
+        "Is the rejection statutory (same invention)? A terminal disclaimer cannot cure that.",
+        "Are the application and the reference commonly owned, and will they stay so?",
+        "Does the reply avoid conceding that the claims are obvious over the reference claims?"
+      ],
+      "label": "R1 terminal-disclaimer-filed",
+      "lookups": []
+    },
+    "ok": false,
+    "reason": "The premises show a terminal disclaimer over U.S. Patent 10,928,559 is attached and concede no obviousness, but they do not show that the rejection is nonstatutory rather than statutory same-invention (the general 37 CFR 1.321(c) sentence does not characterize this rejection or identify its reference), nor that the application and patent are commonly owned and will remain so, such as through the common-ownership enforceability provision required by 1.321(c)(3) (or the joint research agreement equivalent under 1.321(d)).",
+    "by": "claude-sonnet-5-5 adapt-judge/0.4"
+  },
+  "39a03dd146006cfe": {
+    "question": {
+      "kind": "sufficient",
+      "statement": "A terminal disclaimer is filed with this reply to obviate the double patenting rejection",
+      "shown": "- A terminal disclaimer filed to obviate a judicially created double patenting rejection must comply with 37 CFR 1.321(c)\n- The Office Action states: although the claims at issue are not identical, they are not patentably distinct from each other because the table presents a comparison between the claim limitations of the instant application and corresponding claim limitations of U.S. Patent No. 10,928,559\n- A terminal disclaimer over U.S. Patent 10,928,559 is attached herewith",
+      "rubric": [
+        "Is the rejection statutory (same invention)? A terminal disclaimer cannot cure that.",
+        "Are the application and the reference commonly owned, and will they stay so?",
+        "Does the reply avoid conceding that the claims are obvious over the reference claims?"
+      ],
+      "label": "R1 terminal-disclaimer-filed",
+      "lookups": []
+    },
+    "ok": false,
+    "reason": "The rejection appears nonstatutory (\"not identical\" but not patentably distinct) and the text concedes no obviousness, but nothing shows that the application and U.S. Patent 10,928,559 are commonly owned, or that the attached disclaimer complies with 37 CFR 1.321(c), including the provision under 1.321(c)(3) that any resulting patent is enforceable only while common ownership continues.",
+    "by": "claude-sonnet-5-5 adapt-judge/0.4"
+  }
+}

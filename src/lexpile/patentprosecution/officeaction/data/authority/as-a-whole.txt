@@ -1,0 +1,9 @@
+key: as-a-whole
+source: MPEP 2141.02 [R-01.2024]
+revision: R-01.2024
+taken from: local cache oa-6/mpep_cache/mpep_units.jsonl (MPEP R-01.2024)
+read: 2026-12-08 (lane APPLY)
+sha256: ce82cd69952928a4f8fdb0b56db410ca3d5b1ba58e28853fc643f7401cedcc27
+---
+[MPEP 2141.02 [R-01.2024]]
+on what is not known at the relevant time, even if the inherency of a certain feature is later established. See In re Rijckaert, 9 F.3d 1531, 28 USPQ2d 1955 (Fed. Cir. 1993). See MPEP § 2112 for the requirements of rejections based on inherency. VI. PRIOR ART MUST BE CONSIDERED IN ITS ENTIRETY, INCLUDING DISCLOSURES THAT TEACH AWAY FROM THE CLAIMS A prior art reference must be considered in its entirety, i.e., as a whole , including portions that would lead away from the claimed invention. W.L. Gore & Assoc., Inc. v. Garlock, Inc., 721 F.2d 1540, 220 USPQ 303 (Fed. Cir. 1983), cert. denied, 469 U.S. 851 (1984) (Claims were directed to a process of producing a porous article by expanding shaped, unsintered, highly crystalline poly(tetrafluoroethylene) (PTFE) by stretching said PTFE at a 10% per second rate to more than five times the

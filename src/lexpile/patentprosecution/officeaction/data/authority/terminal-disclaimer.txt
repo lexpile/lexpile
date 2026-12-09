@@ -1,0 +1,9 @@
+key: terminal-disclaimer
+source: MPEP 804.02 [R-07.2022]
+revision: R-07.2022
+taken from: local cache oa-6/mpep_cache/mpep_units.jsonl (MPEP R-01.2024)
+read: 2026-12-08 (lane APPLY)
+sha256: f508951be58dafbaa19396ad63b7943a1a8a1b268110920758d29c19d76328c9
+---
+[MPEP 804.02 [R-07.2022]]
+patenting rejection is inappropriate. In re Dunn, 349 F.2d 433, 146 USPQ 479 (CCPA 1965). Knell v. Muller, 174 USPQ 460 (Comm’r. Pat. 1971) (citing the CCPA decisions in In re Ward, 236 F.2d 428, 111 USPQ 101 (CCPA 1956); In re Teague, 254 F.2d 145, 117 USPQ 284 (CCPA 1958); and In re Hidy, 303 F.2d 954, 133 USPQ 650 (CCPA 1962)). II. NONSTATUTORY A rejection based on a nonstatutory type of double patenting can be avoided by filing a terminal disclaimer in the application or proceeding in which the rejection is made. In re Vogel, 422 F.2d 438, 164 USPQ 619 (CCPA 1970); In re Knohl, 386 F.2d 476, 155 USPQ 586 (CCPA 1967); and In re Griswold, 365 F.2d 834, 150 USPQ 804 (CCPA 1966). The use of a terminal disclaimer in overcoming a nonstatutory double patenting rejection is in the public interest because it encourages the disclosure of additional developments, the

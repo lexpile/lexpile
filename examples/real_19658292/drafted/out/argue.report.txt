@@ -1,0 +1,52 @@
+argue-as-filed [draft]: compiles on assumed rates (estimated) (0 errors, 0 warnings, 2 persuasion advice)
+  GATE: integrity P(no bad item | all accepted) 0.9956 (floor 0.9956) against 0.99: met [integrity partly measured: absent measured; 1 kinds assumed (absence-hit); prior pi assumed]
+  LOOK-UPS: off: no record installed; 0 look-up(s) used in 0 judgment(s)
+  INTEGRITY: 0.9956 (floor 0.9956) = P(no bad item | all accepted) over 5 judgments, expected undetected defects 0.0044; pi 0.05 (assumed); integrity partly measured: absent measured; 1 kinds assumed (absence-hit); prior pi assumed; 25 exact code checks, allowance classes none; diagnostic catch_all_if_all_bad 0.9412
+    facts: 15 quoted only (exact), 0 paraphrased and judged, 0 own-document paraphrase(s); integrity 0.9956 as is, 0.9956 if every paraphrase were its quotation
+    q upper by kind: absence-hit 3 x 0.00111, absent 2 x 0.00055
+    rates by kind: absence-hit assumed (a 0.02, b 0.05); absent MEASURED (a 0.0000, upper 0.0099 of 300 bad; b 0.0000, upper 0.0487 of 60 sound; shipped: claude-sonnet-5-5 main (read 1); figure uses the upper bounds); on point estimates the figure would be 0.9967
+  PERSUASION (judge only; no base rate set; truth label: the examiner's next action): 46 judgments (0 measured, 46 on assumed rates); all-correct estimate 0.00, floor 0.00
+  SCORES (estimates, never multiplied together): persuasiveness 0.00 = the weakest answered rejection, R1 (answered-doubtful; judge only, per rejection; unmeasured (assumed rates); not combined with any base rate); robustness not estimated (deferred); assertiveness not estimated (deferred)
+  PERSUASION BY REJECTION (judge only, per rejection; unmeasured (assumed rates); not combined with any base rate): answered-and-carrying 5, answered-doubtful 1, unanswered 0; weakest: R1 0.00 (answered-doubtful)
+    R1 (§101): answered-doubtful, estimate 0.00 over 11 persuasion judgment(s); refused: sufficient (734eb3a3841261cf), sufficient (1dfac76eddac3531)
+    R2 (§112(a)): answered-and-carrying, estimate 0.78 over 12 persuasion judgment(s)
+    R3 (§112(b)): answered-and-carrying, estimate 0.92 over 7 persuasion judgment(s)
+    R4 (§102(a)(1)): answered-and-carrying, estimate 0.92 over 12 persuasion judgment(s)
+    R5 (§103): answered-and-carrying, estimate 0.96 over 2 persuasion judgment(s)
+    R6 (§103): answered-and-carrying, estimate 0.98 over 2 persuasion judgment(s)
+  COMPOSITION: facts quoted only 15, paraphrased 0, absences 2, claim recitations 5, figure readings 0, authorities 0, filed 0; arguments 29 (definite-as-written 1, eligible-no-exception-recited 3, eligible-practical-application 2, eligible-significantly-more 1, falls-with 7, means-plus-function-supported 5, no-anticipation-mischaracterized 3, no-obviousness-missing-limitation 2, no-rationale-to-combine 1, written-description-shown 4); INFERENCES (the author's own sentences) 0: backed 0, unbacked 0
+    R1: quoted only 3, paraphrased 0, absences 0, arguments 11, inferences 0 (backed 0, unbacked 0)
+    R2: quoted only 6, paraphrased 0, absences 0, arguments 5, inferences 0 (backed 0, unbacked 0)
+    R3: quoted only 7, paraphrased 0, absences 0, arguments 7, inferences 0 (backed 0, unbacked 0)
+    R4: quoted only 3, paraphrased 0, absences 0, arguments 3, inferences 0 (backed 0, unbacked 0)
+    R5: quoted only 1, paraphrased 0, absences 0, arguments 1, inferences 0 (backed 0, unbacked 0)
+    R6: quoted only 0, paraphrased 0, absences 2, arguments 2, inferences 0 (backed 0, unbacked 0)
+  R1 (§101): claims 1–20 overcome
+  R2 (§112(a)): claims 1–20 overcome
+  R3 (§112(b)): claims 1–20 overcome
+  R4 (§102(a)(1), Vladimirova): claims 1–13, 15–16 and 19–20 overcome
+  R5 (§103, Vladimirova in view of Denton): claim 14 overcome
+  R6 (§103, Vladimirova in view of Shinde): claims 17–18 overcome
+  integrity (citations, quotations, support, no characterization of our own specification or claims; gates compiling): 0 error(s), 0 advice
+    info    absence-term-found-cleared: "Shinde does not disclose a gated attention network", but Shinde's text contains: gated, attention; the judge found the text does not disclose it: The only passage shown, [0144], describes aggregating raw and scaled probabilities across selected models and discloses no gated attention network ("gated" appears only inside "aggregated"), though this check covers just that excerpt and not the rest of Shinde.
+    info    figure-not-read: the figure itself was not read (no figure judgment; the argument asserts nothing about it): R4 1.f (Vladimirova figure(s) cited): the dispute rests on the reference's text; R4 19.h (Vladimirova figure(s) cited): the dispute rests on the reference's text; R4 20.g (Vladimirova figure(s) cited): the dispute rests on the reference's text
+  persuasion (do the arguments carry; the examiner decides; a refusal is scored advice, an unanswered ground is still an error): 0 error(s), 2 advice
+    advice  insufficient-argument: R1: EligiblePracticalApplication: Although claim 1 recites the encoder, adapter and generative model stages that the specification calls an improvement, it recites them only generically and by result, without limits that deliver the stated benefits (such as adding a modality by training only a new encoder-adapter pair), so the premises do not show more than applying the exception with trained models, and the full claim and the exception identified for item 101-7 are not provided.
+    advice  insufficient-argument: R1: EligiblePracticalApplication: Although the quoted limitations mirror the specification's encoder-adapter-generative model decomposition, they recite generic trained components by the results they achieve, without saying how the adapter adapts or requiring handling of arbitrary modality subsets or inference of a missing modality, so the premises do not show more than 'apply it' (the full claim 1 and the identified exception are also not provided).
+    info    basis-not-recorded: R2: the record does not say whether this 112(a) point is written description or enablement; either scheme family is accepted
+    info    basis-not-recorded: R2: the record does not say whether this 112(a) point is written description or enablement; either scheme family is accepted
+    info    basis-not-recorded: R2: the record does not say whether this 112(a) point is written description or enablement; either scheme family is accepted
+    info    basis-not-recorded: R2: the record does not say whether this 112(a) point is written description or enablement; either scheme family is accepted
+    info    basis-not-recorded: R2: the record does not say whether this 112(a) point is written description or enablement; either scheme family is accepted
+    info    author-note: eligible-practical-application: for the author to weigh (not a test): Would a declaration establishing the state of the art at filing help?
+    info    author-note: means-plus-function-supported: for the author to weigh (not a test): If 112(f) applies, is the narrower scope acceptable?
+    info    author-note: definite-as-written: for the author to weigh (not a test): Would amending be cheaper and safer than arguing? During examination the applicant is expected to amend ambiguous claims.
+    info    not-judged: no judge answered the 'sufficient' question (R4 no-anticipation-mischaracterized)
+    info    not-judged: no judge answered the 'claimed' question (R6 17.b)
+    info    not-judged: no judge answered the 'relevant' question (R6 relevance)
+    info    not-judged: no judge answered the 'sufficient' question (R6 no-obviousness-missing-limitation)
+    info    not-judged: no judge answered the 'claimed' question (R6 18.c)
+    info    not-judged: no judge answered the 'relevant' question (R3 relevance)
+  refusals by the judge, most likely wrong first (false-reject rate):
+    0.05 [persuasion] insufficient-argument (sufficient): EligiblePracticalApplication: Although claim 1 recites the encoder, adapter and generative
+    0.05 [persuasion] insufficient-argument (sufficient): EligiblePracticalApplication: Although the quoted limitations mirror the specification's e

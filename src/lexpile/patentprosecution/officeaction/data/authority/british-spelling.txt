@@ -1,0 +1,9 @@
+key: british-spelling
+source: MPEP 608.01 [R-01.2024]
+revision: R-01.2024
+taken from: local cache oa-6/mpep_cache/mpep_units.jsonl (MPEP R-01.2024)
+read: 2026-12-08 (lane OBJ)
+sha256: 1ead8ba2518e5f2790322616bce213c2aa20367119c839410427193e045be2db
+---
+[MPEP 608.01 [R-01.2024]]
+be canceled. U.S. applications identified only by the attorney’s docket number may be amended to properly identify the earlier application(s). See 37 CFR 1.78 . As the specification is never returned to applicant under any circumstances, the applicant should retain an accurate copy thereof. In amending the specification, the attorney or the applicant must comply with 37 CFR 1.121 (see MPEP § 714 ). Examiners should not object to the specification and/or claims in patent applications merely because applicants are using British English spellings (e.g., colour) rather than American English spellings. It is not necessary to replace the British English spellings with the equivalent American English spellings in the U.S. patent applications. Note that 37 CFR 1.52(b)(1)(ii) only requires the application to be in the English language. There is no additional requirement that the English must be American English. Form paragraph 7.29 may be used where the disclosure contains minor informalities. ¶ 7.29 Disclosure Objected to, Minor Informalities The disclosure is objected to because of the following

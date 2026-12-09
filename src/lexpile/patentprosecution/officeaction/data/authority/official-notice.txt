@@ -1,0 +1,9 @@
+key: official-notice
+source: MPEP 2144.03 [R-01.2024]
+revision: R-01.2024
+taken from: local cache oa-6/mpep_cache/mpep_units.jsonl (MPEP R-01.2024)
+read: 2026-12-08 (lane APPLY)
+sha256: ff4e550e81a2d7ca92e09d608e579eecd894573604bdf0e380a6e07b13df4b27
+---
+[MPEP 2144.03 [R-01.2024]]
+applicant that the examiner provide documentary evidence in support of an officially-noticed fact is not a proper traversal. See 37 CFR 1.111(b) . See also Chevenard, 139 F.2d at 713, 60 USPQ at 241. A general allegation that the claims define a patentable invention without any reference to the examiner’s assertion of official notice would be inadequate. If applicant adequately traverses the examiner’s assertion of official notice, the examiner must provide documentary evidence in the next Office action if the rejection is to be maintained. If the examiner is relying on personal knowledge to support the finding of what is known in the art, the examiner must provide an affidavit or declaration setting forth specific factual statements and explanation to support the finding. See 37 CFR 1.104(d)(2) . If applicant does not traverse the examiner’s assertion of official notice or applicant’s

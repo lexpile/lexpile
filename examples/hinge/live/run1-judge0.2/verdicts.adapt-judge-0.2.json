@@ -1,0 +1,142 @@
+{
+  "4a9f490ba0946dae": {
+    "question": {
+      "kind": "absent",
+      "statement": "Smith does not disclose any hinge or other pivotal coupling between the lid and the base",
+      "shown": "The container includes a base 10 having four side walls.\nA lid 14 rests on the upper rim of the base 10.\nThe lid 14 is molded from clear acrylic so that the contents remain visible.\nA latch 22 is mounted on the front wall. The latch 22 is a sliding catch that engages a slot in the lid 14 to hold the lid closed.\nTo clean the container, the lid 14 is lifted off the base 10 for cleaning and washed separately.\n",
+      "rubric": [],
+      "label": "Smith (whole)"
+    },
+    "ok": true,
+    "reason": "unanimous pass. [claude-sonnet-5-5 adapt-judge/0.2] pass: The text describes no hinge or pivotal coupling: the lid 14 rests on the rim and is lifted off the base, and the only retaining element is a sliding catch latch, which is not a pivotal coupling. | [claude-opus-5-5 adapt-judge/0.2] pass: The text describes the lid as resting on the base, held by a sliding latch, and lifted off for cleaning, with no hinge or pivotal coupling described in any wording.",
+    "by": "panel(all): claude-sonnet-5-5 adapt-judge/0.2 + claude-opus-5-5 adapt-judge/0.2"
+  },
+  "ae77cb858f4fe50d": {
+    "question": {
+      "kind": "supports",
+      "statement": "Smith's lid is lifted off the base for cleaning",
+      "shown": "To clean the container, the lid 14 is lifted off the base 10 for cleaning and washed separately.",
+      "rubric": [],
+      "label": "Smith 5:3-8"
+    },
+    "ok": false,
+    "reason": "SPLIT 1/2 pass, rule all -> fail. [claude-sonnet-5-5 adapt-judge/0.2] fail: The passage says lid 14 is lifted off base 10 for cleaning, but it never mentions Smith, so it does not establish that this lid is Smith's. | [claude-opus-5-5 adapt-judge/0.2] pass: The passage says the lid 14 is lifted off the base 10 for cleaning, which matches the statement, though the passage itself never names Smith as the source.",
+    "by": "panel(all): claude-sonnet-5-5 adapt-judge/0.2 + claude-opus-5-5 adapt-judge/0.2"
+  },
+  "0309aebe800556b0": {
+    "question": {
+      "kind": "supports",
+      "statement": "In Jones, the cover cannot be separated from the tray once it is mounted on the rod",
+      "shown": "Because the cover 12 is permanently retained on the rod 40, the cover 12 cannot be separated from the tray 8.",
+      "rubric": [],
+      "label": "Jones [0034]"
+    },
+    "ok": false,
+    "reason": "unanimous fail. [claude-sonnet-5-5 adapt-judge/0.2] fail: The passage supports that cover 12, being permanently retained on rod 40, cannot be separated from tray 8, but it never mentions Jones, so it does not show that this is Jones's disclosure. | [claude-opus-5-5 adapt-judge/0.2] fail: The passage says cover 12, permanently retained on rod 40, cannot be separated from tray 8, but it never names Jones as the source, so it does not support attributing this to Jones.",
+    "by": "panel(all): claude-sonnet-5-5 adapt-judge/0.2 + claude-opus-5-5 adapt-judge/0.2"
+  },
+  "c658ed2bace1e371": {
+    "question": {
+      "kind": "sufficient",
+      "statement": "Because Smith does not disclose any hinge or other pivotal coupling between the lid and the base, Smith does not describe every element of claim 1",
+      "shown": "- A claim is anticipated only if each and every element as set forth in the claim is found, either expressly or inherently described, in a single prior art reference\n- Claim 1 recites \u201ca hinge pivotally coupling the lid to the base\u201d\n- Smith does not disclose any hinge or other pivotal coupling between the lid and the base",
+      "rubric": [
+        "Is the element one the claim actually recites, as properly construed?",
+        "Was the whole reference searched, including drawings and incorporated material?",
+        "Could the element be inherent in what the reference does disclose?",
+        "Would the examiner simply switch to an obviousness rejection over the same reference?"
+      ],
+      "label": "rej-102 no-anticipation-missing-element"
+    },
+    "ok": true,
+    "reason": "unanimous pass. [claude-sonnet-5-5 adapt-judge/0.2] pass: The conclusion follows because claim 1 expressly recites the hinge and the text states Smith discloses no hinge or other pivotal coupling (taken as covering the whole reference and inherent disclosure, though the text shows no separate search or inherency analysis, nor any construction dispute), while a possible obviousness rejection does not affect whether Smith describes every element. | [claude-opus-5-5 adapt-judge/0.2] pass: Claim 1 recites a hinge pivotally coupling the lid to the base, and Smith is said to disclose no hinge or any other pivotal coupling, so Smith does not describe every element; the statement claims nothing about obviousness, and the premise as given leaves no room for inherency or a broader reading of 'hinge.'",
+    "by": "panel(all): claude-sonnet-5-5 adapt-judge/0.2 + claude-opus-5-5 adapt-judge/0.2"
+  },
+  "c82e59a8f57520b3": {
+    "question": {
+      "kind": "sufficient",
+      "statement": "The proposed modification would render Smith unsatisfactory for its intended purpose",
+      "shown": "- If a proposed modification would render the prior art invention being modified unsatisfactory for its intended purpose, there may be no suggestion or motivation to make the proposed modification\n- The Office Action asserts that it would have been obvious to mount Smith's lid on Jones's rod and spring so that the lid opens automatically\n- Smith's lid is lifted off the base for cleaning\n- In Jones, the cover cannot be separated from the tray once it is mounted on the rod",
+      "rubric": [
+        "Is the incompatibility technical, not merely a matter of cost or physical fit?",
+        "Does the examiner propose bodily incorporation, or only use of the reference's teaching?"
+      ],
+      "label": "rej-103 combination-defeats-reference"
+    },
+    "ok": false,
+    "reason": "unanimous fail. [claude-sonnet-5-5 adapt-judge/0.2] fail: The text shows a functional conflict beyond cost or fit (mounting Smith's lid on Jones's rod, if it carries over Jones's inseparability, would stop the lid being lifted off for cleaning) and shows the examiner proposing a physical mounting on Jones's rod and spring, but it never states Smith's intended purpose or that lift-off cleaning is essential to it, so losing that feature is not shown to render Smith unsatisfactory for its purpose. | [claude-opus-5-5 adapt-judge/0.2] fail: The incompatibility is technical, since the lid could no longer be removed, and the examiner does propose bodily mounting Smith's lid on Jones's rod and spring, but the text never says what Smith's intended purpose is, so losing lift-off cleaning is not shown to make Smith unsatisfactory for that purpose.",
+    "by": "panel(all): claude-sonnet-5-5 adapt-judge/0.2 + claude-opus-5-5 adapt-judge/0.2"
+  },
+  "a9158473fc60dc5a": {
+    "question": {
+      "kind": "supports",
+      "statement": "Smith's latch 22 is a sliding catch that holds the lid closed",
+      "shown": "A latch 22 is mounted on the front wall. The latch 22 is a sliding catch that engages a slot in the lid 14 to hold the lid closed.",
+      "rubric": [],
+      "label": "Smith 4:10-25"
+    },
+    "ok": false,
+    "reason": "SPLIT 1/2 pass, rule all -> fail. [claude-sonnet-5-5 adapt-judge/0.2] fail: The passage confirms that latch 22 is a sliding catch that holds the lid closed, but nothing in it identifies the text or the latch as Smith's. | [claude-opus-5-5 adapt-judge/0.2] pass: The passage states that latch 22 is a sliding catch that engages a slot in lid 14 to hold the lid closed, though it does not itself name Smith as the source.",
+    "by": "panel(all): claude-sonnet-5-5 adapt-judge/0.2 + claude-opus-5-5 adapt-judge/0.2"
+  },
+  "57ef23fc14c00bb0": {
+    "question": {
+      "kind": "supports",
+      "statement": "Jones's cover cannot be separated from the tray 8",
+      "shown": "Because the cover 12 is permanently retained on the rod 40, the cover 12 cannot be separated from the tray 8.",
+      "rubric": [],
+      "label": "Jones [0034]"
+    },
+    "ok": false,
+    "reason": "unanimous fail. [claude-sonnet-5-5 adapt-judge/0.2] fail: The passage says cover 12 cannot be separated from tray 8, but it never mentions Jones, so it does not show that this cover and tray are Jones's. | [claude-opus-5-5 adapt-judge/0.2] fail: The passage does say cover 12 cannot be separated from tray 8 because it is permanently retained on rod 40, but it never names Jones, so the attribution to Jones is not supported.",
+    "by": "panel(all): claude-sonnet-5-5 adapt-judge/0.2 + claude-opus-5-5 adapt-judge/0.2"
+  },
+  "b14a26622ed599d6": {
+    "question": {
+      "kind": "matches",
+      "statement": "Because Smith does not disclose any hinge or other pivotal coupling between the lid and the base, Smith does not describe every element of claim 1",
+      "shown": "Claim 1 recites \u201ca hinge pivotally coupling the lid to the base\u201d. Smith therefore does not anticipate claim 1, and claim 2 is patentable for the same reasons.",
+      "rubric": [],
+      "label": "reading of rej-102 MissingElement"
+    },
+    "ok": false,
+    "reason": "unanimous fail. [claude-sonnet-5-5 adapt-judge/0.2] fail: The text quotes claim 1's hinge limitation and concludes Smith does not anticipate, but never states that Smith discloses no hinge or other pivotal coupling between the lid and base, so the statement adds a factual assertion about Smith that the text does not contain. | [claude-opus-5-5 adapt-judge/0.2] fail: The text says claim 1 recites a hinge and concludes Smith does not anticipate it, but it never states that Smith lacks a hinge or any other pivotal coupling, so the statement's premise goes beyond the text.",
+    "by": "panel(all): claude-sonnet-5-5 adapt-judge/0.2 + claude-opus-5-5 adapt-judge/0.2"
+  },
+  "d440ab86f9027ffe": {
+    "question": {
+      "kind": "matches",
+      "statement": "The proposed modification would render Smith unsatisfactory for its intended purpose",
+      "shown": "As to claims 3 and 4, the proposed combination would defeat the purpose of Smith.",
+      "rubric": [],
+      "label": "reading of rej-103 DefeatsReference"
+    },
+    "ok": false,
+    "reason": "unanimous fail. [claude-sonnet-5-5 adapt-judge/0.2] fail: The text limits the point to claims 3 and 4, while the statement drops that limitation and so reads more broadly than the text supports. | [claude-opus-5-5 adapt-judge/0.2] fail: The text says the proposed combination would defeat Smith's purpose only as to claims 3 and 4, while the statement drops that limit and applies the argument generally.",
+    "by": "panel(all): claude-sonnet-5-5 adapt-judge/0.2 + claude-opus-5-5 adapt-judge/0.2"
+  },
+  "af72f62b537af5c5": {
+    "question": {
+      "kind": "supports",
+      "statement": "In Jones, the cover cannot be separated from the tray",
+      "shown": "Because the cover 12 is permanently retained on the rod 40, the cover 12 cannot be separated from the tray 8.",
+      "rubric": [],
+      "label": "Jones [0034]"
+    },
+    "ok": false,
+    "reason": "unanimous fail. [claude-sonnet-5-5 adapt-judge/0.2] fail: The passage directly states that cover 12 cannot be separated from tray 8, but nothing in it identifies the text as coming from or describing Jones. | [claude-opus-5-5 adapt-judge/0.2] fail: The passage says cover 12 cannot be separated from tray 8 because it is permanently retained on rod 40, but it never identifies this as the Jones reference, so the attribution to Jones is unsupported.",
+    "by": "panel(all): claude-sonnet-5-5 adapt-judge/0.2 + claude-opus-5-5 adapt-judge/0.2"
+  },
+  "1f16c7fd14b69ca2": {
+    "question": {
+      "kind": "matches",
+      "statement": "Because Smith does not disclose any hinge or other pivotal coupling between the lid and the base, Smith does not describe every element of claim 1",
+      "shown": "Smith therefore does not anticipate claim 1, and claim 2 is patentable for the same reasons.",
+      "rubric": [],
+      "label": "reading of rej-102 MissingElement"
+    },
+    "ok": false,
+    "reason": "unanimous fail. [claude-sonnet-5-5 adapt-judge/0.2] fail: The text only concludes that Smith does not anticipate claim 1 (and that claim 2 is patentable for the same reasons), and says nothing about a missing hinge or pivotal coupling between a lid and a base, while also omitting nothing the statement could draw that rationale from. | [claude-opus-5-5 adapt-judge/0.2] fail: The text only concludes that Smith does not anticipate claim 1 (and that claim 2 is patentable), but says nothing about Smith lacking a hinge or pivotal coupling between the lid and base as the reason.",
+    "by": "panel(all): claude-sonnet-5-5 adapt-judge/0.2 + claude-opus-5-5 adapt-judge/0.2"
+  }
+}

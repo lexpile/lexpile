@@ -1,0 +1,9 @@
+key: marks-capitalized
+source: MPEP 608.01(v), subsection II [R-01.2024]
+revision: R-01.2024
+taken from: local cache oa-6/mpep_cache/mpep_units.jsonl (MPEP R-01.2024)
+read: 2026-12-08 (lane OBJ)
+sha256: 768719e34086ecd93e690e08f25cae72deb4483e5fcc91bdf2173dc54e50c7e7
+---
+[MPEP 608.01(v), subsection II [R-01.2024]]
+must be supported by satisfactory showings establishing that the specific nature or process of manufacture of the product as set forth in the amendment was known at the time of filing of the application. II. PROPRIETARY NATURE OF MARKS USED IN COMMERCE Although the use of marks having definite meanings is permissible in patent applications, the proprietary nature of the marks should be respected. Marks should be identified by capitalizing each letter of the mark (in the case of word or letter marks) or otherwise indicating the description of the mark (in the case of marks in the form of a symbol or device or other nontextual form). Every effort should be made to prevent their use in any manner which might adversely affect their validity as marks. Examiners may conduct a search for registered marks by using Trademark Search which is available on the USPTO website to determine whether an apparent or identified mark in the patent application is a registered mark or to what particular goods a registered mark applies. Form paragraph 6.20 may be used to inform applicant of the proprietary nature of marks used in commerce. ¶ 6.20

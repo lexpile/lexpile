@@ -1,0 +1,9 @@
+key: amendment-avoids
+source: 37 C.F.R. 1.111 (eCFR as of 2026-09-24)
+revision: eCFR as of 2026-09-24
+taken from: local cache oa-6/mpep_cache/cfr_units.jsonl (eCFR)
+read: 2026-12-08 (lane APPLY)
+sha256: 800807e94b39d4a529b306c99a66a36ff73c239a119f98a8f8def984e38aa21e
+---
+[37 C.F.R. 1.111 (eCFR as of 2026-09-24)]
+comply with the requirements of this section. (c) In amending in reply to a rejection of claims in an application or patent under reexamination, the applicant or patent owner must clearly point out the patentable novelty which he or she thinks the claims present in view of the state of the art disclosed by the references cited or the objections made. The applicant or patent owner must also show how the amendments avoid such references or objections. [46 FR 29182, May 29, 1981, as amended at 62 FR 53192, Oct. 10, 1997; 65 FR 54672, Sept. 8, 2000; 69 FR 56542, Sept. 21, 2004; 70 FR 3891, Jan. 27, 2005]

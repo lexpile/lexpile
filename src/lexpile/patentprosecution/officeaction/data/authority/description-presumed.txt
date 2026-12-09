@@ -1,0 +1,9 @@
+key: description-presumed
+source: MPEP 2163.04 [R-11.2013]
+revision: R-11.2013
+taken from: local cache oa-6/mpep_cache/mpep_units.jsonl (MPEP R-01.2024)
+read: 2026-12-08 (lane APPLY)
+sha256: 1f48be772f0565bfff13659a7e4494db26421d400573e31c0854308296ba92dd
+---
+[MPEP 2163.04 [R-11.2013]]
+2163.04 Burden on the Examiner with Regard to the Written Description Requirement [R-11.2013] The inquiry into whether the description requirement is met must be determined on a case-by-case basis and is a question of fact. In re Wertheim, 541 F.2d 257, 262, 191 USPQ 90, 96 (CCPA 1976). A description as filed is presumed to be adequate, unless or until sufficient evidence or reasoning to the contrary has been presented by the examiner to rebut the presumption. See, e.g., In re Marzocchi, 439 F.2d 220, 224, 169 USPQ 367, 370 (CCPA 1971). The examiner, therefore, must have a reasonable basis to challenge the adequacy of the written description. The examiner has the initial burden of presenting by a preponderance of evidence why a person skilled in the art would not recognize in an applicant’s disclosure a

@@ -1,0 +1,9 @@
+key: inherency
+source: MPEP 2112 [R-01.2024]
+revision: R-01.2024
+taken from: local cache oa-6/mpep_cache/mpep_units.jsonl (MPEP R-01.2024)
+read: 2026-12-08 (lane APPLY)
+sha256: 081b19617506850f80600becc779ff3f2b086cd9fa092512b49421fa69e28aaf
+---
+[MPEP 2112 [R-01.2024]]
+430, 433 n.4 (CCPA 1977). This same rationale should also apply to product, apparatus, and process claims claimed in terms of function, property or characteristic. Therefore, a 35 U.S.C. 102 and 103 rejection is appropriate for these types of claims as well as for composition claims. IV. EXAMINER MUST PROVIDE RATIONALE OR EVIDENCE TO SHOW INHERENCY The fact that a certain result or characteristic may occur or be present in the prior art is not sufficient to establish the inherency of that result or characteristic. In re Rijckaert, 9 F.3d 1531, 1534, 28 USPQ2d 1955, 1957 (Fed. Cir. 1993) (reversed rejection because inherency was based on what would result due to optimization of conditions, not what was necessarily present in the prior art); In re Oelrich, 666 F.2d 578, 581-82, 212 USPQ 323, 326 (CCPA 1981). Also, “[a]n invitation to investigate is not an inherent

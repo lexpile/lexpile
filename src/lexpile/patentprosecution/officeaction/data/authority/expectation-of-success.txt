@@ -1,0 +1,9 @@
+key: expectation-of-success
+source: MPEP 2143.02 [R-01.2024]
+revision: R-01.2024
+taken from: local cache oa-6/mpep_cache/mpep_units.jsonl (MPEP R-01.2024)
+read: 2026-12-08 (lane APPLY)
+sha256: 48a411aa83b03ae4cba50400a352e9002e32f50a66864ab2ee361ad397744976
+---
+[MPEP 2143.02 [R-01.2024]]
+section involved applications or patents subject to pre-AIA 35 U.S.C. 102 . These court decisions may be applicable to applications and patents subject to AIA 35 U.S.C. 102 but the relevant time is before the effective filing date of the claimed invention and not at the time of the invention.] I. OBVIOUSNESS REQUIRES A REASONABLE EXPECTATION OF SUCCESS Where there is a reason to modify or combine the prior art to achieve the claimed invention, the claims may be rejected as prima facie obvious provided there is also a reasonable expectation of success. The reasonable expectation of success requirement refers to “the likelihood of success” in combining or modifying prior art disclosures to meet the limitations of the claimed invention. See Elekta Ltd. v. ZAP Surgical Sys., Inc., 81 F.4th 1368, 1375, 2023 USPQ2d 1100 (Fed. Cir. 2023) and Intelligent Bio-Sys., Inc. v. Illumina Cambridge Ltd., 821 F.3d

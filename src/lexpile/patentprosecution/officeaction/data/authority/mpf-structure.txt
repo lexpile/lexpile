@@ -1,0 +1,9 @@
+key: mpf-structure
+source: MPEP 2181 [R-07.2022]
+revision: R-07.2022
+taken from: local cache oa-6/mpep_cache/mpep_units.jsonl (MPEP R-01.2024)
+read: 2026-12-08 (lane APPLY)
+sha256: 25ee37ca319a10b21c88119c730ebdcf822fadb09202ef71dea3485f6feb1037
+---
+[MPEP 2181 [R-07.2022]]
+LLC v. International Trade Commission, 161 F. 3d 696, 704, 48 USPQ2d 1880, 1887 (Fed. Cir. 1998). Instead of using “means” in such cases, a substitute term acts as a generic placeholder for the term “means” and would not be recognized by one of ordinary skill in the art as being sufficiently definite structure for performing the claimed function. "The standard is whether the words of the claim are understood by persons of ordinary skill in the art to have a sufficiently definite meaning as the name for structure." Williamson, 792 F.3d at 1349, 115 USPQ2d at 1111; see also Greenberg v. Ethicon Endo-Surgery, Inc., 91 F.3d 1580, 1583, 39 USPQ2d 1783, 1786 (Fed. Cir. 1996). Accordingly, examiners will apply 35 U.S.C. 112(f) to a claim limitation if it meets the following 3-prong analysis: (A) the claim limitation uses the term “means” or “step” or a term used

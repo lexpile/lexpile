@@ -1,0 +1,9 @@
+key: claims-differ
+source: 37 C.F.R. 1.75 (eCFR as of 2026-09-24)
+revision: eCFR as of 2026-09-24
+taken from: local cache oa-6/mpep_cache/cfr_units.jsonl (eCFR)
+read: 2026-12-08 (lane OBJ)
+sha256: 3648b0d521b5622f31014b75f106803c24de77f451e7ef950cb6fcf4e993d1a1
+---
+[37 C.F.R. 1.75 (eCFR as of 2026-09-24)]
+§ 1.75 Claim(s). (a) The specification must conclude with a claim particularly pointing out and distinctly claiming the subject matter which the applicant regards as his invention or discovery. (b) More than one claim may be presented provided they differ substantially from each other and are not unduly multiplied. (c) One or more claims may be presented in dependent form, referring back to and further limiting another claim or claims in the same application. Any dependent claim which refers to more than one other claim (“multiple dependent claim”) shall refer to such other claims in the alternative only. A multiple dependent claim shall not serve as a basis for any other multiple dependent claim. For fee calculation purposes under § 1.16, a multiple dependent claim will be considered to be that number of

@@ -1,0 +1,9 @@
+key: articulated-reasoning
+source: KSR Int'l Co. v. Teleflex Inc., 550 U.S. 398, 418 (2007)
+revision: opinion
+taken from: the sentence as recorded in lane RULES' verification record (proposal part C: read at law.cornell.edu, 8 Dec 2026); not a fresh copy of the opinion
+read: 2026-12-08 (lane APPLY)
+sha256: 7b0a4990dd01697cc9510afad5f85d0d6e76ce81158b0326eb3eac5ff7dff57b
+---
+[KSR Int'l Co. v. Teleflex Inc., 550 U.S. 398, 418 (2007)]
+[R]ejections on obviousness grounds cannot be sustained by mere conclusory statements; instead, there must be some articulated reasoning with some rational underpinning to support the legal conclusion of obviousness

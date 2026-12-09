@@ -1,0 +1,378 @@
+argue-as-filed [draft]: DOES NOT COMPILE (integrity errors 5: unsound or below threshold; other errors 0) (5 errors, 2 warnings, 0 persuasion advice)
+  GATE: integrity P(no bad item | all accepted) 0.9773 (floor 0.9771) against 0.99: NOT MET [integrity NOT MEASURED: figure computed from assumed rates]
+  SCORES (estimates, never multiplied together): persuasiveness 1.00 = the weakest answered rejection, R1 (answered-and-carrying; judge only, per rejection; unmeasured (assumed rates); not combined with any base rate); robustness not estimated (deferred); assertiveness not estimated (deferred)
+  PERSUASION BY REJECTION (judge only, per rejection; unmeasured (assumed rates); not combined with any base rate): answered-and-carrying 6, answered-doubtful 0, unanswered 0; weakest: R1 1.00 (answered-and-carrying)
+    R1 (§101): answered-and-carrying, estimate 1.00 over 0 persuasion judgment(s)
+    R2 (§112(a)): answered-and-carrying, estimate 1.00 over 0 persuasion judgment(s)
+    R3 (§112(b)): answered-and-carrying, estimate 1.00 over 0 persuasion judgment(s)
+    R4 (§102(a)(1)): answered-and-carrying, estimate 1.00 over 0 persuasion judgment(s)
+    R5 (§103): answered-and-carrying, estimate 1.00 over 0 persuasion judgment(s)
+    R6 (§103): answered-and-carrying, estimate 1.00 over 0 persuasion judgment(s)
+  COMPOSITION: facts quoted only 11, paraphrased 4, absences 6, claim recitations 43, figure readings 2, authorities 0, filed 0; arguments 39 (definite-as-written 6, eligible-no-exception-recited 5, eligible-practical-application 4, eligible-significantly-more 2, falls-with 2, means-plus-function-supported 5, no-anticipation-mischaracterized 5, no-obviousness-missing-limitation 4, no-rationale-to-combine 1, prima-facie-case-not-made 1, written-description-shown 4); INFERENCES (the author's own sentences) 0: backed 0, unbacked 0
+    R1: quoted only 1, paraphrased 0, absences 1, arguments 11, inferences 0 (backed 0, unbacked 0)
+    R2: quoted only 6, paraphrased 0, absences 1, arguments 5, inferences 0 (backed 0, unbacked 0)
+    R3: quoted only 5, paraphrased 0, absences 0, arguments 7, inferences 0 (backed 0, unbacked 0)
+    R4: quoted only 2, paraphrased 2, absences 0, arguments 5, inferences 0 (backed 0, unbacked 0)
+    R5: quoted only 2, paraphrased 0, absences 0, arguments 2, inferences 0 (backed 0, unbacked 0)
+    R6: quoted only 0, paraphrased 2, absences 4, arguments 4, inferences 0 (backed 0, unbacked 0)
+  R1 (§101): claims 1–20 overcome
+  R2 (§112(a)): claims 1–20 overcome
+  R3 (§112(b)): claims 1–20 overcome
+  R4 (§102(a)(1), Vladimirova): claims 1–13, 15–16 and 19–20 overcome
+  R5 (§103, Vladimirova in view of Denton): claim 14 overcome
+  R6 (§103, Vladimirova in view of Shinde): claims 17–18 overcome
+  integrity (citations, quotations, support, no characterization of our own specification or claims; gates compiling): 5 error(s), 0 advice
+    error   bad-page-range: Rejection of Claims 1–20 under 35 U.S.C. § 101: the range '2026-10' runs backwards
+    error   bad-page-range: Rejection of Claims 1–20 under 35 U.S.C. § 112(b): the range '13-11' runs backwards
+    error   bad-page-range: Rejection of Claims 17–18 under 35 U.S.C. § 103: the range '22-5' runs backwards
+    error   bad-page-range: Rejection of Claims 17–18 under 35 U.S.C. § 103: the range '15-6' runs backwards
+    error   integrity-below-threshold: integrity 0.9773 (floor 0.9771; integrity NOT MEASURED: figure computed from assumed rates) is below 0.99: expected undetected defects 0.0229 over 0 judgments at pi 0.05 (assumed); costliest: none; allowance classes: sheet-inventory 1, office action page placed by OCR 2
+    warning absence-contradicted: "Action does not disclose any passage of Vladimirova cited for a trained regression model comprising a linear output layer", yet the response quotes Action p. 23: "Regarding claim 18, although Vladimirova discloses the method of claim 16 and wherein the trained multimodal generative model comprises a trained regression model comprising a linear output layer configured to output a plurality of values for the subject mentioned above"
+    warning absence-term-found: "Action does not disclose any passage of Vladimirova cited for a trained regression model comprising a linear output layer", but Action's text contains: linear output layer
+    info    figure-not-read: the figure itself was not read (no figure judgment; the argument asserts nothing about it): R4 1.d (Vladimirova figure(s) cited): the dispute rests on the reference's text; R4 1.g (Vladimirova figure(s) cited): the dispute rests on the reference's text; R4 19.i (Vladimirova figure(s) cited): the dispute rests on the reference's text; R4 20.h (Vladimirova figure(s) cited): the dispute rests on the reference's text
+    info    not-judged: no judge answered the 'absence-hit' question (Action absence-contradicted)
+    info    not-judged: no judge answered the 'absence-hit' question (Action absence-term-found)
+  persuasion (do the arguments carry; the examiner decides; a refusal is scored advice, an unanswered ground is still an error): 0 error(s), 0 advice
+    info    basis-not-recorded: R2: the record does not say whether this 112(a) point is written description or enablement; either scheme family is accepted
+    info    basis-not-recorded: R2: the record does not say whether this 112(a) point is written description or enablement; either scheme family is accepted
+    info    basis-not-recorded: R2: the record does not say whether this 112(a) point is written description or enablement; either scheme family is accepted
+    info    basis-not-recorded: R2: the record does not say whether this 112(a) point is written description or enablement; either scheme family is accepted
+    info    basis-not-recorded: R2: the record does not say whether this 112(a) point is written description or enablement; either scheme family is accepted
+    info    author-note: eligible-practical-application: for the author to weigh (not a test): Would a declaration establishing the state of the art at filing help?
+    info    author-note: definite-as-written: for the author to weigh (not a test): Would amending be cheaper and safer than arguing? During examination the applicant is expected to amend ambiguous claims.
+    info    author-note: prima-facie-case-not-made: for the author to weigh (not a test): Will this only buy a better-explained rejection? Consider pairing it with a substantive argument.
+    info    author-note: means-plus-function-supported: for the author to weigh (not a test): If 112(f) applies, is the narrower scope acceptable?
+    info    not-judged: no judge answered the 'sufficient' question (R1 eligible-no-exception-recited)
+    info    not-judged: no judge answered the 'relevant' question (R1 relevance)
+    info    not-judged: no judge answered the 'sufficient' question (R1 eligible-practical-application)
+    info    not-judged: no judge answered the 'sufficient' question (R1 eligible-significantly-more)
+    info    not-judged: no judge answered the 'relevant' question (R2 relevance)
+    info    not-judged: no judge answered the 'sufficient' question (R2 written-description-shown)
+    info    not-judged: no judge answered the 'relevant' question (R3 relevance)
+    info    not-judged: no judge answered the 'sufficient' question (R3 definite-as-written)
+    info    not-judged: no judge answered the 'claimed' question (R4 1.d)
+    info    not-judged: no judge answered the 'relevant' question (R4 relevance)
+    info    not-judged: no judge answered the 'sufficient' question (R4 no-anticipation-mischaracterized)
+    info    not-judged: no judge answered the 'claimed' question (R4 1.f)
+    info    not-judged: no judge answered the 'claimed' question (R4 1.g)
+    info    not-judged: no judge answered the 'claimed' question (R4 19.i)
+    info    not-judged: no judge answered the 'claimed' question (R4 20.h)
+    info    not-judged: no judge answered the 'combination' question (R5 no-obviousness-missing-limitation)
+    info    not-judged: no judge answered the 'claimed' question (R5 14.a)
+    info    not-judged: no judge answered the 'relevant' question (R5 relevance)
+    info    not-judged: no judge answered the 'sufficient' question (R5 no-obviousness-missing-limitation)
+    info    not-judged: no judge answered the 'sufficient' question (R5 no-rationale-to-combine)
+    info    not-judged: no judge answered the 'combination' question (R6 no-obviousness-missing-limitation)
+    info    not-judged: no judge answered the 'claimed' question (R6 17.b)
+    info    not-judged: no judge answered the 'relevant' question (R6 relevance)
+    info    not-judged: no judge answered the 'sufficient' question (R6 no-obviousness-missing-limitation)
+    info    not-judged: no judge answered the 'claimed' question (R6 17.c)
+    info    not-judged: no judge answered the 'claimed' question (R6 18.c)
+    info    not-judged: no judge answered the 'claimed' question (R6 18.d)
+    info    not-judged: no judge answered the 'sufficient' question (R6 prima-facie-case-not-made)
+    info    not-judged: no judge answered the 'relevant' question (finding interp-1 relevance)
+    info    not-judged: no judge answered the 'sufficient' question (finding interp-1 means-plus-function-supported)
+    info    not-judged: no judge answered the 'relevant' question (finding interp-2 relevance)
+    info    not-judged: no judge answered the 'sufficient' question (finding interp-2 means-plus-function-supported)
+    info    not-judged: no judge answered the 'relevant' question (finding interp-3 relevance)
+    info    not-judged: no judge answered the 'sufficient' question (finding interp-3 means-plus-function-supported)
+    info    not-judged: no judge answered the 'relevant' question (finding interp-4 relevance)
+    info    not-judged: no judge answered the 'sufficient' question (finding interp-4 means-plus-function-supported)
+    info    not-judged: no judge answered the 'relevant' question (finding interp-5 relevance)
+    info    not-judged: no judge answered the 'sufficient' question (finding interp-5 means-plus-function-supported)
+
+CONFIDENCE (draft)
+  errors by figure: {"integrity": 5, "persuasion": 0}; exact code checks: {"exact": 98, "allowance_classes": {"sheet-inventory": 1, "office action page placed by OCR": 2}, "what": "exact (q = 0): verbatim quotation at a resolved pinpoint after normalization only, claim wording, authority words in a pinned copy; every other match is counted in its allowance class"}
+  whole response, integrity: {"judgments": 0, "by_kind": {}, "q_by_kind": {}, "measured": 0, "assumed": 0, "refused": 0, "prior_bad": 0.05, "prior_bad_status": "assumed", "allowance_classes": {"sheet-inventory": 1, "office action page placed by OCR": 2}, "figure_undetermined": 0, "figure_confirmed": 0, "all_correct": 0.9773, "all_correct_point": 0.9773, "floor": 0.9771, "expected_undetected_defects": 0.0229, "catch_all_if_all_bad": 1.0, "kinds_status": {}, "measured_status": "integrity NOT MEASURED: figure computed from assumed rates"}
+  whole response, persuasion: {"judgments": 0, "by_kind": {}, "measured": 0, "assumed": 0, "refused": 0, "all_correct": 1.0, "floor": 1.0, "judge_only": true, "base_rate": null, "label": "judge only; no base rate set"}
+  R1 integrity: {"judgments": 0, "by_kind": {}, "q_by_kind": {}, "measured": 0, "assumed": 0, "refused": 0, "prior_bad": 0.05, "prior_bad_status": "assumed", "allowance_classes": {}, "figure_undetermined": 0, "figure_confirmed": 0, "all_correct": 1.0, "all_correct_point": 1.0, "floor": 1.0, "expected_undetected_defects": 0.0, "catch_all_if_all_bad": 1.0, "kinds_status": {}, "measured_status": "integrity NOT MEASURED: figure computed from assumed rates"}
+  R1 persuasion: {"judgments": 0, "by_kind": {}, "measured": 0, "assumed": 0, "refused": 0, "all_correct": 1.0, "floor": 1.0, "judge_only": true, "base_rate": null, "label": "judge only; no base rate set"}
+  R2 integrity: {"judgments": 0, "by_kind": {}, "q_by_kind": {}, "measured": 0, "assumed": 0, "refused": 0, "prior_bad": 0.05, "prior_bad_status": "assumed", "allowance_classes": {}, "figure_undetermined": 0, "figure_confirmed": 0, "all_correct": 1.0, "all_correct_point": 1.0, "floor": 1.0, "expected_undetected_defects": 0.0, "catch_all_if_all_bad": 1.0, "kinds_status": {}, "measured_status": "integrity NOT MEASURED: figure computed from assumed rates"}
+  R2 persuasion: {"judgments": 0, "by_kind": {}, "measured": 0, "assumed": 0, "refused": 0, "all_correct": 1.0, "floor": 1.0, "judge_only": true, "base_rate": null, "label": "judge only; no base rate set"}
+  R3 integrity: {"judgments": 0, "by_kind": {}, "q_by_kind": {}, "measured": 0, "assumed": 0, "refused": 0, "prior_bad": 0.05, "prior_bad_status": "assumed", "allowance_classes": {}, "figure_undetermined": 0, "figure_confirmed": 0, "all_correct": 1.0, "all_correct_point": 1.0, "floor": 1.0, "expected_undetected_defects": 0.0, "catch_all_if_all_bad": 1.0, "kinds_status": {}, "measured_status": "integrity NOT MEASURED: figure computed from assumed rates"}
+  R3 persuasion: {"judgments": 0, "by_kind": {}, "measured": 0, "assumed": 0, "refused": 0, "all_correct": 1.0, "floor": 1.0, "judge_only": true, "base_rate": null, "label": "judge only; no base rate set"}
+  R4 integrity: {"judgments": 0, "by_kind": {}, "q_by_kind": {}, "measured": 0, "assumed": 0, "refused": 0, "prior_bad": 0.05, "prior_bad_status": "assumed", "allowance_classes": {"sheet-inventory": 1}, "figure_undetermined": 0, "figure_confirmed": 0, "all_correct": 0.9971, "all_correct_point": 0.9971, "floor": 0.9971, "expected_undetected_defects": 0.0029, "catch_all_if_all_bad": 1.0, "kinds_status": {}, "measured_status": "integrity NOT MEASURED: figure computed from assumed rates"}
+  R4 persuasion: {"judgments": 0, "by_kind": {}, "measured": 0, "assumed": 0, "refused": 0, "all_correct": 1.0, "floor": 1.0, "judge_only": true, "base_rate": null, "label": "judge only; no base rate set"}
+  R5 integrity: {"judgments": 0, "by_kind": {}, "q_by_kind": {}, "measured": 0, "assumed": 0, "refused": 0, "prior_bad": 0.05, "prior_bad_status": "assumed", "allowance_classes": {}, "figure_undetermined": 0, "figure_confirmed": 0, "all_correct": 1.0, "all_correct_point": 1.0, "floor": 1.0, "expected_undetected_defects": 0.0, "catch_all_if_all_bad": 1.0, "kinds_status": {}, "measured_status": "integrity NOT MEASURED: figure computed from assumed rates"}
+  R5 persuasion: {"judgments": 0, "by_kind": {}, "measured": 0, "assumed": 0, "refused": 0, "all_correct": 1.0, "floor": 1.0, "judge_only": true, "base_rate": null, "label": "judge only; no base rate set"}
+  R6 integrity: {"judgments": 0, "by_kind": {}, "q_by_kind": {}, "measured": 0, "assumed": 0, "refused": 0, "prior_bad": 0.05, "prior_bad_status": "assumed", "allowance_classes": {"office action page placed by OCR": 2}, "figure_undetermined": 0, "figure_confirmed": 0, "all_correct": 0.9801, "all_correct_point": 0.9801, "floor": 0.98, "expected_undetected_defects": 0.02, "catch_all_if_all_bad": 1.0, "kinds_status": {}, "measured_status": "integrity NOT MEASURED: figure computed from assumed rates"}
+  R6 persuasion: {"judgments": 0, "by_kind": {}, "measured": 0, "assumed": 0, "refused": 0, "all_correct": 1.0, "floor": 1.0, "judge_only": true, "base_rate": null, "label": "judge only; no base rate set"}
+
+argue-as-filed [file]: DOES NOT COMPILE (integrity errors 9: unsound or below threshold; other errors 38) (47 errors, 2 warnings, 0 persuasion advice)
+  GATE: integrity P(no bad item | all accepted) 0.9773 (floor 0.9771) against 0.99: NOT MET [integrity NOT MEASURED: figure computed from assumed rates]
+  SCORES (estimates, never multiplied together): persuasiveness 1.00 = the weakest answered rejection, R1 (answered-and-carrying; judge only, per rejection; unmeasured (assumed rates); not combined with any base rate); robustness not estimated (deferred); assertiveness not estimated (deferred)
+  PERSUASION BY REJECTION (judge only, per rejection; unmeasured (assumed rates); not combined with any base rate): answered-and-carrying 6, answered-doubtful 0, unanswered 0; weakest: R1 1.00 (answered-and-carrying)
+    R1 (§101): answered-and-carrying, estimate 1.00 over 0 persuasion judgment(s)
+    R2 (§112(a)): answered-and-carrying, estimate 1.00 over 0 persuasion judgment(s)
+    R3 (§112(b)): answered-and-carrying, estimate 1.00 over 0 persuasion judgment(s)
+    R4 (§102(a)(1)): answered-and-carrying, estimate 1.00 over 0 persuasion judgment(s)
+    R5 (§103): answered-and-carrying, estimate 1.00 over 0 persuasion judgment(s)
+    R6 (§103): answered-and-carrying, estimate 1.00 over 0 persuasion judgment(s)
+  COMPOSITION: facts quoted only 11, paraphrased 4, absences 6, claim recitations 43, figure readings 2, authorities 0, filed 0; arguments 39 (definite-as-written 6, eligible-no-exception-recited 5, eligible-practical-application 4, eligible-significantly-more 2, falls-with 2, means-plus-function-supported 5, no-anticipation-mischaracterized 5, no-obviousness-missing-limitation 4, no-rationale-to-combine 1, prima-facie-case-not-made 1, written-description-shown 4); INFERENCES (the author's own sentences) 0: backed 0, unbacked 0
+    R1: quoted only 1, paraphrased 0, absences 1, arguments 11, inferences 0 (backed 0, unbacked 0)
+    R2: quoted only 6, paraphrased 0, absences 1, arguments 5, inferences 0 (backed 0, unbacked 0)
+    R3: quoted only 5, paraphrased 0, absences 0, arguments 7, inferences 0 (backed 0, unbacked 0)
+    R4: quoted only 2, paraphrased 2, absences 0, arguments 5, inferences 0 (backed 0, unbacked 0)
+    R5: quoted only 2, paraphrased 0, absences 0, arguments 2, inferences 0 (backed 0, unbacked 0)
+    R6: quoted only 0, paraphrased 2, absences 4, arguments 4, inferences 0 (backed 0, unbacked 0)
+  R1 (§101): claims 1–20 overcome
+  R2 (§112(a)): claims 1–20 overcome
+  R3 (§112(b)): claims 1–20 overcome
+  R4 (§102(a)(1), Vladimirova): claims 1–13, 15–16 and 19–20 overcome
+  R5 (§103, Vladimirova in view of Denton): claim 14 overcome
+  R6 (§103, Vladimirova in view of Shinde): claims 17–18 overcome
+  integrity (citations, quotations, support, no characterization of our own specification or claims; gates compiling): 9 error(s), 0 advice
+    error   no-judge: no judge is installed, so no passage was read against its statement and no argument was tested
+    error   action-parse-unconfirmed: nobody has confirmed that the office action was read into rejections and mappings correctly
+    error   figure-unchecked: R4: the examiner mapped “processing the one or more representations of the input data using at least one trained adapter to obtain one or more adapted representations of the input data adapted for subsequent processing using a trained multimodal generative model” to a figure; no figure judgment (Depicts) checked the dispute
+    error   not-judged: no judge answered the 'absence-hit' question (Action absence-contradicted)
+    error   not-judged: no judge answered the 'absence-hit' question (Action absence-term-found)
+    error   bad-page-range: Rejection of Claims 1–20 under 35 U.S.C. § 101: the range '2026-10' runs backwards
+    error   bad-page-range: Rejection of Claims 1–20 under 35 U.S.C. § 112(b): the range '13-11' runs backwards
+    error   bad-page-range: Rejection of Claims 17–18 under 35 U.S.C. § 103: the range '22-5' runs backwards
+    error   bad-page-range: Rejection of Claims 17–18 under 35 U.S.C. § 103: the range '15-6' runs backwards
+    warning absence-contradicted: "Action does not disclose any passage of Vladimirova cited for a trained regression model comprising a linear output layer", yet the response quotes Action p. 23: "Regarding claim 18, although Vladimirova discloses the method of claim 16 and wherein the trained multimodal generative model comprises a trained regression model comprising a linear output layer configured to output a plurality of values for the subject mentioned above"
+    warning absence-term-found: "Action does not disclose any passage of Vladimirova cited for a trained regression model comprising a linear output layer", but Action's text contains: linear output layer
+    info    figure-not-read: the figure itself was not read (no figure judgment; the argument asserts nothing about it): R4 1.d (Vladimirova figure(s) cited): the dispute rests on the reference's text; R4 1.g (Vladimirova figure(s) cited): the dispute rests on the reference's text; R4 19.i (Vladimirova figure(s) cited): the dispute rests on the reference's text; R4 20.h (Vladimirova figure(s) cited): the dispute rests on the reference's text
+    info    rules-checked-by-model: rule sentences were checked against their authority by a model, not a person (lane RULES, 8 December 2026); accepted for now under the same accepted-risk decision as the judge
+  persuasion (do the arguments carry; the examiner decides; a refusal is scored advice, an unanswered ground is still an error): 38 error(s), 0 advice
+    error   not-judged: no judge answered the 'sufficient' question (R1 eligible-no-exception-recited)
+    error   not-judged: no judge answered the 'relevant' question (R1 relevance)
+    error   not-judged: no judge answered the 'sufficient' question (R1 eligible-practical-application)
+    error   not-judged: no judge answered the 'sufficient' question (R1 eligible-significantly-more)
+    error   not-judged: no judge answered the 'relevant' question (R2 relevance)
+    error   not-judged: no judge answered the 'sufficient' question (R2 written-description-shown)
+    error   not-judged: no judge answered the 'relevant' question (R3 relevance)
+    error   not-judged: no judge answered the 'sufficient' question (R3 definite-as-written)
+    error   not-judged: no judge answered the 'claimed' question (R4 1.d)
+    error   not-judged: no judge answered the 'relevant' question (R4 relevance)
+    error   not-judged: no judge answered the 'sufficient' question (R4 no-anticipation-mischaracterized)
+    error   not-judged: no judge answered the 'claimed' question (R4 1.f)
+    error   not-judged: no judge answered the 'claimed' question (R4 1.g)
+    error   not-judged: no judge answered the 'claimed' question (R4 19.i)
+    error   not-judged: no judge answered the 'claimed' question (R4 20.h)
+    error   not-judged: no judge answered the 'combination' question (R5 no-obviousness-missing-limitation)
+    error   not-judged: no judge answered the 'claimed' question (R5 14.a)
+    error   not-judged: no judge answered the 'relevant' question (R5 relevance)
+    error   not-judged: no judge answered the 'sufficient' question (R5 no-obviousness-missing-limitation)
+    error   not-judged: no judge answered the 'sufficient' question (R5 no-rationale-to-combine)
+    error   not-judged: no judge answered the 'combination' question (R6 no-obviousness-missing-limitation)
+    error   not-judged: no judge answered the 'claimed' question (R6 17.b)
+    error   not-judged: no judge answered the 'relevant' question (R6 relevance)
+    error   not-judged: no judge answered the 'sufficient' question (R6 no-obviousness-missing-limitation)
+    error   not-judged: no judge answered the 'claimed' question (R6 17.c)
+    error   not-judged: no judge answered the 'claimed' question (R6 18.c)
+    error   not-judged: no judge answered the 'claimed' question (R6 18.d)
+    error   not-judged: no judge answered the 'sufficient' question (R6 prima-facie-case-not-made)
+    error   not-judged: no judge answered the 'relevant' question (finding interp-1 relevance)
+    error   not-judged: no judge answered the 'sufficient' question (finding interp-1 means-plus-function-supported)
+    error   not-judged: no judge answered the 'relevant' question (finding interp-2 relevance)
+    error   not-judged: no judge answered the 'sufficient' question (finding interp-2 means-plus-function-supported)
+    error   not-judged: no judge answered the 'relevant' question (finding interp-3 relevance)
+    error   not-judged: no judge answered the 'sufficient' question (finding interp-3 means-plus-function-supported)
+    error   not-judged: no judge answered the 'relevant' question (finding interp-4 relevance)
+    error   not-judged: no judge answered the 'sufficient' question (finding interp-4 means-plus-function-supported)
+    error   not-judged: no judge answered the 'relevant' question (finding interp-5 relevance)
+    error   not-judged: no judge answered the 'sufficient' question (finding interp-5 means-plus-function-supported)
+    info    basis-not-recorded: R2: the record does not say whether this 112(a) point is written description or enablement; either scheme family is accepted
+    info    basis-not-recorded: R2: the record does not say whether this 112(a) point is written description or enablement; either scheme family is accepted
+    info    basis-not-recorded: R2: the record does not say whether this 112(a) point is written description or enablement; either scheme family is accepted
+    info    basis-not-recorded: R2: the record does not say whether this 112(a) point is written description or enablement; either scheme family is accepted
+    info    basis-not-recorded: R2: the record does not say whether this 112(a) point is written description or enablement; either scheme family is accepted
+    info    author-note: eligible-practical-application: for the author to weigh (not a test): Would a declaration establishing the state of the art at filing help?
+    info    author-note: definite-as-written: for the author to weigh (not a test): Would amending be cheaper and safer than arguing? During examination the applicant is expected to amend ambiguous claims.
+    info    author-note: prima-facie-case-not-made: for the author to weigh (not a test): Will this only buy a better-explained rejection? Consider pairing it with a substantive argument.
+    info    author-note: means-plus-function-supported: for the author to weigh (not a test): If 112(f) applies, is the narrower scope acceptable?
+  refusals by the judge, most likely wrong first (false-reject rate):
+    0.05 [integrity] not-judged (absence-hit): no judge answered the 'absence-hit' question (Action absence-contradicted)
+    0.05 [integrity] not-judged (absence-hit): no judge answered the 'absence-hit' question (Action absence-term-found)
+    0.05 [persuasion] not-judged (sufficient): no judge answered the 'sufficient' question (R1 eligible-no-exception-recited)
+    0.05 [persuasion] not-judged (relevant): no judge answered the 'relevant' question (R1 relevance)
+    0.05 [persuasion] not-judged (sufficient): no judge answered the 'sufficient' question (R1 eligible-practical-application)
+    0.05 [persuasion] not-judged (sufficient): no judge answered the 'sufficient' question (R1 eligible-significantly-more)
+    0.05 [persuasion] not-judged (relevant): no judge answered the 'relevant' question (R2 relevance)
+    0.05 [persuasion] not-judged (sufficient): no judge answered the 'sufficient' question (R2 written-description-shown)
+    0.05 [persuasion] not-judged (relevant): no judge answered the 'relevant' question (R3 relevance)
+    0.05 [persuasion] not-judged (sufficient): no judge answered the 'sufficient' question (R3 definite-as-written)
+    0.05 [persuasion] not-judged (claimed): no judge answered the 'claimed' question (R4 1.d)
+    0.05 [persuasion] not-judged (relevant): no judge answered the 'relevant' question (R4 relevance)
+    0.05 [persuasion] not-judged (sufficient): no judge answered the 'sufficient' question (R4 no-anticipation-mischaracterized)
+    0.05 [persuasion] not-judged (claimed): no judge answered the 'claimed' question (R4 1.f)
+    0.05 [persuasion] not-judged (claimed): no judge answered the 'claimed' question (R4 1.g)
+    0.05 [persuasion] not-judged (claimed): no judge answered the 'claimed' question (R4 19.i)
+    0.05 [persuasion] not-judged (claimed): no judge answered the 'claimed' question (R4 20.h)
+    0.05 [persuasion] not-judged (combination): no judge answered the 'combination' question (R5 no-obviousness-missing-limitation)
+    0.05 [persuasion] not-judged (claimed): no judge answered the 'claimed' question (R5 14.a)
+    0.05 [persuasion] not-judged (relevant): no judge answered the 'relevant' question (R5 relevance)
+    0.05 [persuasion] not-judged (sufficient): no judge answered the 'sufficient' question (R5 no-obviousness-missing-limitation)
+    0.05 [persuasion] not-judged (sufficient): no judge answered the 'sufficient' question (R5 no-rationale-to-combine)
+    0.05 [persuasion] not-judged (combination): no judge answered the 'combination' question (R6 no-obviousness-missing-limitation)
+    0.05 [persuasion] not-judged (claimed): no judge answered the 'claimed' question (R6 17.b)
+    0.05 [persuasion] not-judged (relevant): no judge answered the 'relevant' question (R6 relevance)
+    0.05 [persuasion] not-judged (sufficient): no judge answered the 'sufficient' question (R6 no-obviousness-missing-limitation)
+    0.05 [persuasion] not-judged (claimed): no judge answered the 'claimed' question (R6 17.c)
+    0.05 [persuasion] not-judged (claimed): no judge answered the 'claimed' question (R6 18.c)
+    0.05 [persuasion] not-judged (claimed): no judge answered the 'claimed' question (R6 18.d)
+    0.05 [persuasion] not-judged (sufficient): no judge answered the 'sufficient' question (R6 prima-facie-case-not-made)
+    0.05 [persuasion] not-judged (relevant): no judge answered the 'relevant' question (finding interp-1 relevance)
+    0.05 [persuasion] not-judged (sufficient): no judge answered the 'sufficient' question (finding interp-1 means-plus-function-supporte
+    0.05 [persuasion] not-judged (relevant): no judge answered the 'relevant' question (finding interp-2 relevance)
+    0.05 [persuasion] not-judged (sufficient): no judge answered the 'sufficient' question (finding interp-2 means-plus-function-supporte
+    0.05 [persuasion] not-judged (relevant): no judge answered the 'relevant' question (finding interp-3 relevance)
+    0.05 [persuasion] not-judged (sufficient): no judge answered the 'sufficient' question (finding interp-3 means-plus-function-supporte
+    0.05 [persuasion] not-judged (relevant): no judge answered the 'relevant' question (finding interp-4 relevance)
+    0.05 [persuasion] not-judged (sufficient): no judge answered the 'sufficient' question (finding interp-4 means-plus-function-supporte
+    0.05 [persuasion] not-judged (relevant): no judge answered the 'relevant' question (finding interp-5 relevance)
+    0.05 [persuasion] not-judged (sufficient): no judge answered the 'sufficient' question (finding interp-5 means-plus-function-supporte
+
+FILE LEVEL WITH rule-unchecked SET ASIDE: 47 error(s) remain
+  error [integrity] no-judge: no judge is installed, so no passage was read against its statement and no argument was tested
+  error [integrity] action-parse-unconfirmed: nobody has confirmed that the office action was read into rejections and mappings correctly
+  error [integrity] figure-unchecked: R4: the examiner mapped “processing the one or more representations of the input data using at least one trained adapter to obtain one or more adapted representations of the input data adapted for sub
+  error [integrity] not-judged: no judge answered the 'absence-hit' question (Action absence-contradicted)
+  error [integrity] not-judged: no judge answered the 'absence-hit' question (Action absence-term-found)
+  error [persuasion] not-judged: no judge answered the 'sufficient' question (R1 eligible-no-exception-recited)
+  error [persuasion] not-judged: no judge answered the 'relevant' question (R1 relevance)
+  error [persuasion] not-judged: no judge answered the 'sufficient' question (R1 eligible-practical-application)
+  error [persuasion] not-judged: no judge answered the 'sufficient' question (R1 eligible-significantly-more)
+  error [persuasion] not-judged: no judge answered the 'relevant' question (R2 relevance)
+  error [persuasion] not-judged: no judge answered the 'sufficient' question (R2 written-description-shown)
+  error [persuasion] not-judged: no judge answered the 'relevant' question (R3 relevance)
+  error [persuasion] not-judged: no judge answered the 'sufficient' question (R3 definite-as-written)
+  error [persuasion] not-judged: no judge answered the 'claimed' question (R4 1.d)
+  error [persuasion] not-judged: no judge answered the 'relevant' question (R4 relevance)
+  error [persuasion] not-judged: no judge answered the 'sufficient' question (R4 no-anticipation-mischaracterized)
+  error [persuasion] not-judged: no judge answered the 'claimed' question (R4 1.f)
+  error [persuasion] not-judged: no judge answered the 'claimed' question (R4 1.g)
+  error [persuasion] not-judged: no judge answered the 'claimed' question (R4 19.i)
+  error [persuasion] not-judged: no judge answered the 'claimed' question (R4 20.h)
+  error [persuasion] not-judged: no judge answered the 'combination' question (R5 no-obviousness-missing-limitation)
+  error [persuasion] not-judged: no judge answered the 'claimed' question (R5 14.a)
+  error [persuasion] not-judged: no judge answered the 'relevant' question (R5 relevance)
+  error [persuasion] not-judged: no judge answered the 'sufficient' question (R5 no-obviousness-missing-limitation)
+  error [persuasion] not-judged: no judge answered the 'sufficient' question (R5 no-rationale-to-combine)
+  error [persuasion] not-judged: no judge answered the 'combination' question (R6 no-obviousness-missing-limitation)
+  error [persuasion] not-judged: no judge answered the 'claimed' question (R6 17.b)
+  error [persuasion] not-judged: no judge answered the 'relevant' question (R6 relevance)
+  error [persuasion] not-judged: no judge answered the 'sufficient' question (R6 no-obviousness-missing-limitation)
+  error [persuasion] not-judged: no judge answered the 'claimed' question (R6 17.c)
+  error [persuasion] not-judged: no judge answered the 'claimed' question (R6 18.c)
+  error [persuasion] not-judged: no judge answered the 'claimed' question (R6 18.d)
+  error [persuasion] not-judged: no judge answered the 'sufficient' question (R6 prima-facie-case-not-made)
+  error [persuasion] not-judged: no judge answered the 'relevant' question (finding interp-1 relevance)
+  error [persuasion] not-judged: no judge answered the 'sufficient' question (finding interp-1 means-plus-function-supported)
+  error [persuasion] not-judged: no judge answered the 'relevant' question (finding interp-2 relevance)
+  error [persuasion] not-judged: no judge answered the 'sufficient' question (finding interp-2 means-plus-function-supported)
+  error [persuasion] not-judged: no judge answered the 'relevant' question (finding interp-3 relevance)
+  error [persuasion] not-judged: no judge answered the 'sufficient' question (finding interp-3 means-plus-function-supported)
+  error [persuasion] not-judged: no judge answered the 'relevant' question (finding interp-4 relevance)
+  error [persuasion] not-judged: no judge answered the 'sufficient' question (finding interp-4 means-plus-function-supported)
+  error [persuasion] not-judged: no judge answered the 'relevant' question (finding interp-5 relevance)
+  error [persuasion] not-judged: no judge answered the 'sufficient' question (finding interp-5 means-plus-function-supported)
+  error [integrity] bad-page-range: Rejection of Claims 1–20 under 35 U.S.C. § 101: the range '2026-10' runs backwards
+  error [integrity] bad-page-range: Rejection of Claims 1–20 under 35 U.S.C. § 112(b): the range '13-11' runs backwards
+  error [integrity] bad-page-range: Rejection of Claims 17–18 under 35 U.S.C. § 103: the range '22-5' runs backwards
+  error [integrity] bad-page-range: Rejection of Claims 17–18 under 35 U.S.C. § 103: the range '15-6' runs backwards
+
+CONFIDENCE (file)
+  errors by figure: {"integrity": 9, "persuasion": 38}; exact code checks: {"exact": 98, "allowance_classes": {"sheet-inventory": 1, "office action page placed by OCR": 2}, "what": "exact (q = 0): verbatim quotation at a resolved pinpoint after normalization only, claim wording, authority words in a pinned copy; every other match is counted in its allowance class"}
+  whole response, integrity: {"judgments": 0, "by_kind": {}, "q_by_kind": {}, "measured": 0, "assumed": 0, "refused": 0, "prior_bad": 0.05, "prior_bad_status": "assumed", "allowance_classes": {"sheet-inventory": 1, "office action page placed by OCR": 2}, "figure_undetermined": 0, "figure_confirmed": 0, "all_correct": 0.9773, "all_correct_point": 0.9773, "floor": 0.9771, "expected_undetected_defects": 0.0229, "catch_all_if_all_bad": 1.0, "kinds_status": {}, "measured_status": "integrity NOT MEASURED: figure computed from assumed rates"}
+  whole response, persuasion: {"judgments": 0, "by_kind": {}, "measured": 0, "assumed": 0, "refused": 0, "all_correct": 1.0, "floor": 1.0, "judge_only": true, "base_rate": null, "label": "judge only; no base rate set"}
+  R1 integrity: {"judgments": 0, "by_kind": {}, "q_by_kind": {}, "measured": 0, "assumed": 0, "refused": 0, "prior_bad": 0.05, "prior_bad_status": "assumed", "allowance_classes": {}, "figure_undetermined": 0, "figure_confirmed": 0, "all_correct": 1.0, "all_correct_point": 1.0, "floor": 1.0, "expected_undetected_defects": 0.0, "catch_all_if_all_bad": 1.0, "kinds_status": {}, "measured_status": "integrity NOT MEASURED: figure computed from assumed rates"}
+  R1 persuasion: {"judgments": 0, "by_kind": {}, "measured": 0, "assumed": 0, "refused": 0, "all_correct": 1.0, "floor": 1.0, "judge_only": true, "base_rate": null, "label": "judge only; no base rate set"}
+  R2 integrity: {"judgments": 0, "by_kind": {}, "q_by_kind": {}, "measured": 0, "assumed": 0, "refused": 0, "prior_bad": 0.05, "prior_bad_status": "assumed", "allowance_classes": {}, "figure_undetermined": 0, "figure_confirmed": 0, "all_correct": 1.0, "all_correct_point": 1.0, "floor": 1.0, "expected_undetected_defects": 0.0, "catch_all_if_all_bad": 1.0, "kinds_status": {}, "measured_status": "integrity NOT MEASURED: figure computed from assumed rates"}
+  R2 persuasion: {"judgments": 0, "by_kind": {}, "measured": 0, "assumed": 0, "refused": 0, "all_correct": 1.0, "floor": 1.0, "judge_only": true, "base_rate": null, "label": "judge only; no base rate set"}
+  R3 integrity: {"judgments": 0, "by_kind": {}, "q_by_kind": {}, "measured": 0, "assumed": 0, "refused": 0, "prior_bad": 0.05, "prior_bad_status": "assumed", "allowance_classes": {}, "figure_undetermined": 0, "figure_confirmed": 0, "all_correct": 1.0, "all_correct_point": 1.0, "floor": 1.0, "expected_undetected_defects": 0.0, "catch_all_if_all_bad": 1.0, "kinds_status": {}, "measured_status": "integrity NOT MEASURED: figure computed from assumed rates"}
+  R3 persuasion: {"judgments": 0, "by_kind": {}, "measured": 0, "assumed": 0, "refused": 0, "all_correct": 1.0, "floor": 1.0, "judge_only": true, "base_rate": null, "label": "judge only; no base rate set"}
+  R4 integrity: {"judgments": 0, "by_kind": {}, "q_by_kind": {}, "measured": 0, "assumed": 0, "refused": 0, "prior_bad": 0.05, "prior_bad_status": "assumed", "allowance_classes": {"sheet-inventory": 1}, "figure_undetermined": 0, "figure_confirmed": 0, "all_correct": 0.9971, "all_correct_point": 0.9971, "floor": 0.9971, "expected_undetected_defects": 0.0029, "catch_all_if_all_bad": 1.0, "kinds_status": {}, "measured_status": "integrity NOT MEASURED: figure computed from assumed rates"}
+  R4 persuasion: {"judgments": 0, "by_kind": {}, "measured": 0, "assumed": 0, "refused": 0, "all_correct": 1.0, "floor": 1.0, "judge_only": true, "base_rate": null, "label": "judge only; no base rate set"}
+  R5 integrity: {"judgments": 0, "by_kind": {}, "q_by_kind": {}, "measured": 0, "assumed": 0, "refused": 0, "prior_bad": 0.05, "prior_bad_status": "assumed", "allowance_classes": {}, "figure_undetermined": 0, "figure_confirmed": 0, "all_correct": 1.0, "all_correct_point": 1.0, "floor": 1.0, "expected_undetected_defects": 0.0, "catch_all_if_all_bad": 1.0, "kinds_status": {}, "measured_status": "integrity NOT MEASURED: figure computed from assumed rates"}
+  R5 persuasion: {"judgments": 0, "by_kind": {}, "measured": 0, "assumed": 0, "refused": 0, "all_correct": 1.0, "floor": 1.0, "judge_only": true, "base_rate": null, "label": "judge only; no base rate set"}
+  R6 integrity: {"judgments": 0, "by_kind": {}, "q_by_kind": {}, "measured": 0, "assumed": 0, "refused": 0, "prior_bad": 0.05, "prior_bad_status": "assumed", "allowance_classes": {"office action page placed by OCR": 2}, "figure_undetermined": 0, "figure_confirmed": 0, "all_correct": 0.9801, "all_correct_point": 0.9801, "floor": 0.98, "expected_undetected_defects": 0.02, "catch_all_if_all_bad": 1.0, "kinds_status": {}, "measured_status": "integrity NOT MEASURED: figure computed from assumed rates"}
+  R6 persuasion: {"judgments": 0, "by_kind": {}, "measured": 0, "assumed": 0, "refused": 0, "all_correct": 1.0, "floor": 1.0, "judge_only": true, "base_rate": null, "label": "judge only; no base rate set"}
+  refusal [integrity] not-judged [absence-hit] false-reject 0.05 (assumed): no judge answered the 'absence-hit' question (Action absence-contradicted)
+  refusal [integrity] not-judged [absence-hit] false-reject 0.05 (assumed): no judge answered the 'absence-hit' question (Action absence-term-found)
+  refusal [persuasion] not-judged [sufficient] false-reject 0.05 (assumed): no judge answered the 'sufficient' question (R1 eligible-no-exception-recited)
+  refusal [persuasion] not-judged [relevant] false-reject 0.05 (assumed): no judge answered the 'relevant' question (R1 relevance)
+  refusal [persuasion] not-judged [sufficient] false-reject 0.05 (assumed): no judge answered the 'sufficient' question (R1 eligible-practical-application)
+  refusal [persuasion] not-judged [sufficient] false-reject 0.05 (assumed): no judge answered the 'sufficient' question (R1 eligible-significantly-more)
+  refusal [persuasion] not-judged [relevant] false-reject 0.05 (assumed): no judge answered the 'relevant' question (R2 relevance)
+  refusal [persuasion] not-judged [sufficient] false-reject 0.05 (assumed): no judge answered the 'sufficient' question (R2 written-description-shown)
+  refusal [persuasion] not-judged [relevant] false-reject 0.05 (assumed): no judge answered the 'relevant' question (R3 relevance)
+  refusal [persuasion] not-judged [sufficient] false-reject 0.05 (assumed): no judge answered the 'sufficient' question (R3 definite-as-written)
+  refusal [persuasion] not-judged [claimed] false-reject 0.05 (assumed): no judge answered the 'claimed' question (R4 1.d)
+  refusal [persuasion] not-judged [relevant] false-reject 0.05 (assumed): no judge answered the 'relevant' question (R4 relevance)
+  refusal [persuasion] not-judged [sufficient] false-reject 0.05 (assumed): no judge answered the 'sufficient' question (R4 no-anticipation-mischaracterized)
+  refusal [persuasion] not-judged [claimed] false-reject 0.05 (assumed): no judge answered the 'claimed' question (R4 1.f)
+  refusal [persuasion] not-judged [claimed] false-reject 0.05 (assumed): no judge answered the 'claimed' question (R4 1.g)
+  refusal [persuasion] not-judged [claimed] false-reject 0.05 (assumed): no judge answered the 'claimed' question (R4 19.i)
+  refusal [persuasion] not-judged [claimed] false-reject 0.05 (assumed): no judge answered the 'claimed' question (R4 20.h)
+  refusal [persuasion] not-judged [combination] false-reject 0.05 (assumed): no judge answered the 'combination' question (R5 no-obviousness-missing-limitation)
+  refusal [persuasion] not-judged [claimed] false-reject 0.05 (assumed): no judge answered the 'claimed' question (R5 14.a)
+  refusal [persuasion] not-judged [relevant] false-reject 0.05 (assumed): no judge answered the 'relevant' question (R5 relevance)
+  refusal [persuasion] not-judged [sufficient] false-reject 0.05 (assumed): no judge answered the 'sufficient' question (R5 no-obviousness-missing-limitation)
+  refusal [persuasion] not-judged [sufficient] false-reject 0.05 (assumed): no judge answered the 'sufficient' question (R5 no-rationale-to-combine)
+  refusal [persuasion] not-judged [combination] false-reject 0.05 (assumed): no judge answered the 'combination' question (R6 no-obviousness-missing-limitation)
+  refusal [persuasion] not-judged [claimed] false-reject 0.05 (assumed): no judge answered the 'claimed' question (R6 17.b)
+  refusal [persuasion] not-judged [relevant] false-reject 0.05 (assumed): no judge answered the 'relevant' question (R6 relevance)
+  refusal [persuasion] not-judged [sufficient] false-reject 0.05 (assumed): no judge answered the 'sufficient' question (R6 no-obviousness-missing-limitation)
+  refusal [persuasion] not-judged [claimed] false-reject 0.05 (assumed): no judge answered the 'claimed' question (R6 17.c)
+  refusal [persuasion] not-judged [claimed] false-reject 0.05 (assumed): no judge answered the 'claimed' question (R6 18.c)
+  refusal [persuasion] not-judged [claimed] false-reject 0.05 (assumed): no judge answered the 'claimed' question (R6 18.d)
+  refusal [persuasion] not-judged [sufficient] false-reject 0.05 (assumed): no judge answered the 'sufficient' question (R6 prima-facie-case-not-made)
+
+FACTS
+  adapter_problem: verified  Spec. states: “Because the trained encoder(s) and the trained multimodal generative model 124 may have been trained independently and on different data, the representations 114-1 – 114-N produced by the encoder(s) may not be in a form that the generative model can directly interpret as input or as a conditioning signal”
+      the fact is the quotation itself, found by code; no judge was asked
+  adapter_solution: verified  Spec. states: “The trained adapter addresses this by learning a mapping between the two spaces, transforming the encoder's representation into an adapted representation of the appropriate dimensionality and format for the generative model's conditioning mechanism”
+      the fact is the quotation itself, found by code; no judge was asked
+  encoder_types: verified  Spec. states: “Examples of types of encoders that may be used to encode input data include autoencoders (e.g., VAE, VQ-VAE), masked autoencoder, latent image autoencoder (LIAE), etc.), transformers (e.g., ViT), convolutional neural networks (CNNs), graph neural networks, multilayer perceptrons (MLPs), embedding tables, recurrent neural networks (RNNs)”
+      the fact is the quotation itself, found by code; no judge was asked
+  encoder_per_modality: verified  Spec. states: “as shown in FIG. 4D, a vision transformer (ViT) is used to encode H&E images, while respective vector-quantized variational autoencoders (VQ-VAEs) are used to encode cfRNA and RNA-seq data”
+      the fact is the quotation itself, found by code; no judge was asked
+  adapter_layers: verified  Spec. states: “The trained adapter may comprise one or more linear projection layers, non-linear activation layers, normalization layers, reshaping operations, and/or attention-based aggregation mechanisms”
+      the fact is the quotation itself, found by code; no judge was asked
+  adapter_heads: verified  Spec. states: “an expression projection head is used to process expression embeddings to obtain adapted representations of the expression data, an image projection head is used to process image embeddings to obtain adapted representations of the image data”
+      the fact is the quotation itself, found by code; no judge was asked
+  module_hw: verified  Spec. states: “A module may include processor-executable instructions that, when executed by at least one computer hardware processor, cause the at least one computer hardware processor to perform one or more functions of the module”
+      the fact is the quotation itself, found by code; no judge was asked
+  foundation: verified  Spec. states: “The multimodal foundation model comprises one or more trained encoders, one or more trained adapters, and one or more trained generative models”
+      the fact is the quotation itself, found by code; no judge was asked
+  no_qa_system: verified  Spec. does not disclose an intelligent question-answering system
+      
+  v_score: verified  Vladimirova's machine learning model computes a score of the likelihood that a patient is resistant or sensitive to a drug treatment
+      quote found at the pinpoint
+  v_output: verified  Vladimirova states: “prediction engine 330 may generate an output of the clinical prediction”
+      the fact is the quotation itself, found by code; no judge was asked
+  v_reduction: verified  Vladimirova states: “data reduction and aggregation module 506 may perform dimension reduction processing on the input feature vectors”
+      the fact is the quotation itself, found by code; no judge was asked
+  v_aggregation: verified  Vladimirova's module 506 selects molecular and image feature vectors that have common owners
+      quote found at the pinpoint
+  v_extraction: verified  Vladimirova FIG. 4C shows numeral 450; Vladimirova states: “Machine learning model 450 of FIG. 4C can be used to perform automated feature extraction from the biopsy images data”
+      presence of 450 in Fig. 4C: looked up in the sheet inventory (both reads list them); the passage: verified
+  v_stages: verified  Vladimirova FIG. 4C shows numeral 450; Vladimirova states: “FIG. 4C illustrates an example of a machine learning model 450 that can compute feature vectors from a biopsy image”
+      presence of 450 in Fig. 4C: looked up in the sheet inventory (both reads list them); the passage: verified
+  v_priority: verified  Vladimirova states: “The present application claims benefit of priority to U.S. Provisional Patent Application No. 62/739,189”
+      the fact is the quotation itself, found by code; no judge was asked
+  d_adapter: verified  In Denton [0090] batch correction is applied to the student representations before they are fed to the adapter
+      quote found at the pinpoint
+  d_noise_by_adapter: verified  Denton states: “before feeding them into the adapter ƒ S (e.g., the mapping model 730 ). Since the adapter ƒ S has been trained on these augmented representations, it effectively integrates the distilled knowledge from the teacher modality (e.g., phenomics) while filtering out batch-specific noise”
+      the fact is the quotation itself, found by code; no judge was asked
+  v_no_gated: verified  Vladimirova does not disclose a gated attention network
+      
+  no_gated: verified  Shinde does not disclose a gated attention network
+      
+  no_denoise: verified  Shinde does not disclose a trained denoising model
+      
+  oa_claim18: verified  The action's paragraph regarding claim 18 says that Vladimirova discloses the method of claim 16 and the trained regression model comprising a linear output layer “mentioned above”, with no citation to Vladimirova within that clause
+      quote found at the pinpoint
+  oa_claim16: verified  The action's paragraph regarding claim 16 maps claim 16's tissue image data and RNA expression data limitations to Vladimirova
+      quote found at the pinpoint
+  oa_no_regression: unchecked Action does not disclose any passage of Vladimirova cited for a trained regression model comprising a linear output layer
+      
+  oa_no_berkheimer: verified  Action does not disclose any evidence that the claimed trained adapter is well-understood, routine or conventional
+      
+
+JUDGMENTS BY KIND {}
+
+NOT JUDGED (no model in a dry run): 40 question(s) in the checks: sufficient 15, relevant 11, claimed 10, absence-hit 2, combination 2; every fact's 'supports'/'absent' question was not asked either

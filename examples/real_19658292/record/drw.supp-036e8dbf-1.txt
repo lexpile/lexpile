@@ -1,0 +1,1799 @@
+Trained Multimodal Generative 
+Model
+...
+Input Data
+Encode Input Data
+Representation(s) 1
+Representation(s) 2
+Representation(s) N
+Process Representation(s) Using At Least One Trained Adapter
+Adapted 
+Representation(s) 1
+Adapted 
+Representation(s) 2
+Adapted 
+Representation(s) N
+...
+...
+Computing Device(s)
+102
+108
+110
+112
+114-1
+114-2
+114-N
+116
+118-1
+118-N
+124
+128
+100
+118-2
+FIG. 1A
+Data of Target 
+Modality
+Input Data of 
+Modality 1
+Input Data of 
+Modality 2
+Input Data of 
+Modality N
+Trained Encoder 1
+Trained Encoder 2
+Trained Encoder N
+...
+Trained Adapter 1
+Trained Adapter 2
+Trained Encoder N
+...
+Perform Downstream Task(s)
+129
+
+Biological Sample(s)
+Sequencing Platform
+102
+104
+132
+RNA 
+Expression Data
+134
+Computing Device(s)
+110
+Representation of RNA 
+Expression Data
+138
+Encode RNA Expression Data
+Process Representation Using A 
+Trained Adapter
+Adapted Representation 
+of RNA Expression Data
+142
+Trained Multimodal Generative Model
+Noise
+146
+148
+Tissue 
+Image
+FIG. 1B
+130
+136
+140
+144
+Input
+Conditioner
+
+Biological Sample(s)
+Imaging Platform
+102
+104
+156
+Tissue Image
+158
+Computing Device(s)
+110
+Representation of
+Image Portion 1
+Encode Image Portions
+Process Representations Using A 
+Trained Adapter
+Adapted Representation 
+Of Tissue Image
+170
+Trained Multimodal Generative Model
+Noise
+174
+Generate Image Portions
+Image Portion 1
+Image Portion 2
+Representation of
+Image Portion 2
+Representation of 
+Image Portion N
+Image Portion N
+176
+Representation of 
+RNA Expression Data
+...
+...
+FIG. 1C
+150
+160
+164
+168
+172
+162-1
+162-2
+162-N
+166-1
+166-2
+166-N
+Conditioner
+Input
+Output
+178
+
+Biological Sample(s)
+Imaging Platform
+102
+104
+156
+Tissue Image
+158
+190
+Output Value(s)
+FIG. 1D
+Computing Device(s)
+Representation of
+Image Portion 1
+Encode Image Portions
+Process Representation(s) Using A 
+Trained Adapter
+Adapted Representation 
+Of Tissue Image
+184
+Trained Multimodal Generative Model
+Generate Image Portions
+Image Portion 1
+Image Portion 2
+Representation of
+Image Portion 2
+Representation of 
+Image Portion N
+Image Portion N
+...
+...
+160
+164
+182
+186
+162-1
+162-2
+162-N
+166-1
+166-2
+166-N
+180
+110
+Conditioner
+
+Data Measurement 
+Platform(s)
+290
+Data Pre-Processing 
+Module
+Encoding Module
+Adapter Module
+Data Generation 
+Module
+Report Generation 
+Module
+Machine Learning 
+Model Training 
+Module
+ML Model 
+Data Store
+Subject 
+Data Store
+Computing Device(s)
+Software
+FIG. 2
+215
+220
+210
+250
+255
+260
+265
+280
+275
+270
+User Interface 
+Module
+285
+220
+
+FIG. 3A
+START
+END
+Obtain Input Data Of One Or More Modalities, The Input Data Having Been 
+Previously Obtained For The Subject, The One Or More Modalities Excluding The 
+Target Modality
+Encode The Input Data Using At Least One Trained Encoder To Obtain One Or 
+More Representations Of The Input Data
+Process The One Or More Representations Of The Input Data Using At Least One 
+Trained Adapter To Obtain One Or More Adapted Representations Of The Input 
+Data Adapted For Subsequent Processing Using A Trained Generative Model
+302
+304
+306
+300
+Generate The Data Of The Target Modality By Processing, Using The Trained 
+Generative Model, The One Or More Adapted Representations Of The Input Data.
+308
+
+FIG. 3B
+START
+END
+Obtain RNA Expression Data Derived From A Biological Sample Previously-
+Obtained From A Subject
+Encode The RNA Expression Data Using A Trained Encoder To Obtain A 
+Representation Of The RNA Expression Data
+Process The Representation Of The RNA Expression Data Using A Trained 
+Adapter To Obtain An Adapted Representation Of The RNA Expression Data For 
+Subsequent Processing Using A Trained Generative Model
+312
+314
+316
+310
+Generate The Tissue Image For The Subject By Processing, Using The Trained 
+Generative Model, The Adapted Representation Of The RNA Expression Data
+318
+
+FIG. 3C
+START
+END
+Obtain A Tissue Image Of A Biological Sample Previously Obtained From A 
+Subject, The Tissue Image Comprising A Plurality Of Image Portions
+Encode Image Portions Of The Plurality Of Image Portions Using A Trained 
+Encoder To Obtain Respective Representations Of The Image Portions
+Process The Representations Of The Image Portions Using A Trained Adapter To 
+Obtain An Adapted Representation Of The Tissue Image For Subsequent 
+Processing Using A Trained Generative Model
+322
+324
+326
+320
+Generate The Representation Of The RNA Expression Data For The Subject By 
+Processing, Using The Trained Generative Model, The Representation Of The 
+Tissue Image
+328
+Generate Output From The Representation Of The RNA Expression Data
+330
+
+FIG. 3D
+START
+END
+Obtain A Tissue Image Of A Biological Sample Previously Obtained From A 
+Subject, The Tissue Image Comprising A Plurality Of Image Portions
+Encode Image Portions Of The Plurality Of Image Portions Using A Trained 
+Encoder To Obtain Respective Representations Of The Image Portions
+Process The Representations Of The Image Portions Using A Trained Adapter To 
+Obtain An Adapted Representation Of The Tissue Image For Subsequent 
+Processing Using A Trained Generative Model
+332
+334
+336
+330
+Generate A Plurality Of Output Values For The Subject By Processing, Using The 
+Trained Generative Model, The Representation Of The Tissue Image
+338
+
+FIG. 3E
+START
+END
+Obtain Target Training Data Of The Target Modality
+Obtain Representations Of Input Training Data Of One Or More Modalities, The 
+One Or More Modalities Excluding The Target Modality
+Process One Or More Of The Representations Of The Input Training Data Using 
+At Least One Trained Adapter To Obtain One Or More Adapted Representations 
+Of The Input Training Data
+342
+344
+346
+340
+Iteratively:
+Apply Noise To The Target Training Data To Obtain Noised Target Training 
+Data 
+Compute A Predicted Noise By Processing, Using A Generative Model, The 
+Noised Target Training Data, The Timestep, And The One Or More Adapted 
+Representations Of The Input Data
+Update Weights Of The Generative Model Based On A Difference Between 
+The Noise Applied To The Target Training Data And The Predicted Noise
+348
+348-2
+348-3
+348-4
+Select A Timestep From A Range Of Timesteps
+348-1
+
+Proprietary
+Feature
+extract
+FIG. 4A
+PATIENT LEVEL
+DATA
+PRE-
+PROCESSING
+EMBEDDING
+INTEGRATION
+FINE
+TUNING
+Project specific fine-tuning
+Interpretation
+Biological
+Context
+Embeddings Aggregation & Conditioning
+Prediction
+IMMUNE SYSTEM
+MOLECULAR LEVEL
+Medical Notes
+Blood
+RNA-seq
+Proprietary
+Normalization
+Proprietary
+Normalization
+Quality
+Filtering
+Proprietary
+RL
+Proprietary
+Feature
+extract
+Pathway
+Graphs
+Blood
+TCR/BCR
+Tissue
+Slide
+IHC
+TCR/BCR
+Genetics
+RNA-seq
+Flow
+Cytometry
+Diffusion Layer
+cfRNA/
+ctDNA
+TISSUE LEVEL
+
+FIG. 4A
+RNA-seq
+Cohort of
+patients
+>300,000
+Data
+Pre-processing
+Gene
+Biology
+Encoder
+Proprietary
+Learning
+With dropouts
+Biological
+Fingerprint of
+data
+
+FIG. 4B
+PATIENT LEVEL
+Medical data
+DATA
+PRE-
+PROCESSING
+Notes/EHR
+Data prep:
+TumorPortraitTM
+recognition of
+treatment history
+Data prep:
+RNA-seq data ->
+protein coding,
+ transcript filtration
+(18,792 genes),
+normalize in TPM
+TP53 CD3 CD8 CD52 CD68
+5.0
+34
+7.1
+5.0
+2.5
+Train set:
+>40,000 samples
+Data prep:
+cfRNA-seq data ->
+protein coding,
+transcript filtration
+(18,792 genes),
+normalize in TPM
+Train set:
+>1000 samples
+Data prep:
+TCR/BCR counts
+from blood RNA seq
+-> clonality indexes,
+diversity indexes,
+TCR/BCR metrics
+Train set:
+>100,000 samples
+RNA-seq (Blood)
+cfRNA (Blood)
+TCR/BCR (Blood)
+IMMUNE SYSTEM LEVEL
+TP53 CD3 CD8 CD52 CD68
+0.0
+3.0
+0.1
+4.0
+2.5
+LLM
+VQ-VAE
+Conv1d Layers
+VQ-VAE
+Conv1d Layers
+VQ-VAE
+
+FIG. 4B
+Encoder
+Data prep:
+RNA-seq data ->
+protein coding,
+transcript filtration
+(18,792 genes),
+normalize in TPM
+Train set:
+>25,000 samples
+Data prep:
+Alignment, variant
+calling, filtering
+low-quality calls
+Train set:
+>20,000 samples
+Data prep:
+>20% of tissue,
+256×256 (0.5 mpp),
+15!20,000 tiles
+Train set:
+>16,000 WSI
+>20,000,000 tiles
+H&E Slide
+RNA-seq (Tissue)
+Genetics
+(somatic)
+Data pre-
+processing
+TUMOR TISSUE LEVEL
+General approach to
+integration of data modality
+TP53 CD3 CD8 CD52 CD68
+1.2
+3.0
+0.1
+5.0
+2.5
+VQ-VAE
+DINOv2
+Conv1d Layers
+VQ-VAE
+WSI = N tiles
+WSI = N tiles
+
+FIG. 4B
+EMBEDDING
+CodeBook vector
+CodeBook vector
+CodeBook vector
+CodeBook vector
+CodeBook vector
+Tile Embeddings
+Average
+1×256
+1×2048
+1×2048
+1×2048
+1×1024
+1×1024
+1×512
+1×512
+1×256
+1×256
+1×1024
+1×512
+1×256
+1×256
+CodeBook vector
+Summarized vector
+1×256
+1×256
+1×256
+Embeddings Aggregation & Conditioning
+Unet-based Diffusion Engine
+Output Vector
+1×256
+1x384
+Diffused Vector
+Noise
+
+FIG. 4C
+Trained Multimodal 
+Generative Model
+
+FIG. 4'
+
+FIG. 4(
+
+Patient state modelling
+Per patient and modality
+Change to 
+simulate in twin
+TP53 CD3 CD8 CD52CD68 ARG
+TP53 CD3 CD8 CD52CD68 ARG
+1.2
+3.0 100
+5
+20
+3.0
+0
+0
+5
+2
+0
+2
+blood
+imaging
+mutations
+DDPM
+model
+VS
+VS
+VS
+Simulated state
+Real state
+Tissue RNA
+Blood RNA
+HE images
+emb
+D
+Encoder
+FIG. 5$
+
+Patient trajectory modelling
+Repeat until close to desired state
+Start
+Modify
+DDPM
+model
+Check
+feedback
+State 1
+1
+2
+3
+1
+Type A
+Type B
+Type C
+Type D
+3
+1
+G
+PBMC
+imaging
+mutations
+bulk-RNA
+PBMC
+imaging
+mutations
+bulk-RNA
+PBMC
+imaging
+mutations
+bulk-RNA
+State 2
+State 3
+FIG. %
+Neg Class[PD]
+Pos. Class[CR + PR]
+0%
+0
+5
+10
+15
+Months
+20
+20%
+40%
+P.F.S %
+100%
+3
+1 1
+
+Imitate Drug Influence
+Analyze predictive changes
+FIG. 5&
+0
+25
+50
+75
+100
+125
+Accuracy
+Clustering coefficient
+Average path length
+
+"Fibrotic" axis
+"Immune" axis
+Immune Escape
+clusters
+IE/Lymph
+4
+2
+0
+-2
+-4
+-8
+8
+-6
+6
+-4
+4
+-2
+2
+0
+IE/B
+IE/Hyp
+IE/Inf
+IE/F
+F/Ang/Myel
+F/Hyp
+D
+D/Ang
+Potentially
+transient patients
+Possibility B2
+Before Treatment (A)
+FIG. 5'
+
+FIG. 5(
+cfRNA-seq
+ Collect!large,!diverse!datasets:!DNA,!RNA,
+!!!imaging,!immune!profiling,
+ Integrate!all!data!types!into!a!single!AI-driven
+multimodal!engine,
+ Reconstruct!tissue!images!from!blood-based
+cell-free!RNA!profiling.
+ Established!a!"tissue!from!blood#!diagnostic
+approach!to!analyze!the!intratumoral!tissue
+properties!using!a!cell-free!RNA!assay,
+ Enabled!real-time,!non-invasive!monitoring
+of!disease!progression,!allowing!for!adaptive
+trial!strategies!to!optimize!outcomes.
+Non-lnvasive Disease Profiling Using Blood
+Ground truth
+Digital pathology
+H&E
+AI
+CHALLENGE
+Repeated!tissue!biopsies!for!dynamic!patient!monitoring
+in!clinical!trials!are!often!infeasible!due!to!invasiveness,!risks
+for!advanced!patients!and!limitations!from!certain!tumor
+locations!(e!g.,!brain).
+APPROACH
+RESULT
+0ulti-modal AI engine reconstructs missingpathology 
+data from blood analysis.
+AI reconstruction
+20m
+9853
+patients
+
+0ulti-modal AI engine reconstructs missing 
+genomic data from H&E image analysis.
+low
+high
+Lorem 
+Impact!to!HRD-positivity
+ Collect!large,!diverse!datasets:!DNA,!RNA
+imaging,!immune!profiling,
+ Integrate!all!data!types!in!a!single!AI-driven
+multimodal!engine,
+ Reconstruct!HRD!status!from!H&E!slides.
+Patient Molecular Screening from H&E Slides
+H&E
+Digital!pathology
+WES
+AI
+CHALLENGE
+Genomic!profiling!for!clinical!trials!requires!sufficient
+biopsy!material!for!analysis,!which!is!not!always
+feasible.
+APPROACH
+ Developed!a!pipeline!that!can!predict!breast!cancer
+HRD!status!from!H&E!slides!with!80%!accuracy,
+ Enabled!potential!pre-screening!assays!for!patient
+selection!in!clinical!trials.
+RESULT
+Input H&E slide
+HRD score prediction: positive
+ROC!AUC:!0.81
+ipsum 
+FIG. 5)
+
+Original Cross-
+Attention Layers
+Denoising Diffusion Model
+Trained Encoder
+Trained Adapter
+Representation of RNA 
+Expression Data
+Adapted Representation of 
+RNA Expression Data
+Decoder
+RNA Expression Data
+Representation of Tissue Image
+FIG. 6A
+601
+602
+603
+604
+605
+606
+607
+608-1
+609
+610
+611
+Supplementary Cross-
+Attention Layers
+608-2
+
+Downsampling With Cross-Attention
+Q = 320, K/V = 768  !320
+Cross-Attention Bottleneck
+Q = 1280, K/V = 768  !1280
+Residual Blocks
+Residual Blocks
+Downsampling With Cross-Attention
+Q = 640, K/V = 768  !640
+Downsampling With Cross-Attention
+Q = 1280, K/V = 768  !1280
+Upsampling With Cross-Attention
+Q = 1280, K/V = 768  !1280
+Upsampling With Cross-Attention
+Q = 640, K/V = 768  !640
+Upsampling With Cross-Attention
+Q = 320, K/V = 768  !320
+2D Convolution
+2D Convolution
+Input Feature Representation
+Adapted Representation of RNA 
+Expression Data
+Representation of Tissue 
+Image
+Time Embedding
+FIG. 6B
+607
+612
+613
+614
+615
+616
+617
+618
+619
+620
+621
+622
+623
+609
+625
+626
+
+Downsampling With Cross-Attention
+Residual Block
+Self-Attention
+Cross-Attention
+Feed-Forward Network
+Self-Attention
+Cross-Attention
+Downsample
+Residual Block
+Output of Preceding Layer
+Adapted Representation of 
+RNA Expression Data
+Output
+Feed-Forward Network
+Time 
+Embedding
+FIG. 6C
+625
+626
+627
+628
+627-1
+627-2
+627-3
+627-4
+627-5
+627-6
+627-7
+627-8
+627-9
+
+Cross-Attention Bottleneck
+Residual Block
+Self-Attention
+Cross-Attention
+Feed-Forward Network
+Residual Block
+Output of Preceding Layer
+Adapted Representation of 
+RNA Expression Data
+Output
+Time 
+Embedding
+FIG. 6D
+625
+626
+618
+628
+618-1
+618-2
+618-3
+618-4
+618-5
+629
+
+Upsampling With Cross-Attention
+Concatenate
+Self-Attention
+Cross-Attention
+Output of Preceding Layer
+Adapted Representation of 
+RNA Expression Data
+Output
+Skip States
+Residual Block
+Self-Attention
+Cross-Attention
+Residual Block
+Self-Attention
+Cross-Attention
+Residual Block
+Feed-Forward Network
+Feed-Forward Network
+Feed-Forward Network
+Upsample
+Time 
+Embedding
+FIG. 6E
+625
+626
+630
+631
+631-1
+631-2
+631-3
+631-4
+631-5
+631-6
+631-7
+631-8
+631-9
+631-10
+631-11
+631-12
+631-13
+631-14
+632
+633
+
+Cross-Attention
+Adapted Representation 
+of RNA Expression Data
+Original Cross-
+Attention Layers
+Supplementary Cross-
+Attention Layers
++
+Output Feature 
+Representation
+Input Feature Representation
+1st Tokens
+2nd Tokens
+FIG. 6F
+625
+634
+636
+638-1
+638-2
+640-1
+640-2
+641
+642
+
+RNA Expression Data
+Regularization 
+Linear
+Normalization
+Activation
+Reshape
+2D Convolution
+Residual Block
+Residual Block
+Residual Block
+Residual Block
+Residual Block
+2D Convolution
+Normalization
+Representation of RNA Expression 
+Data
+1 x 20,062
+1 x 20,062
+1 x 1,024
+1 x 1,024
+1 x 1,024
+1 x 32 x 32
+32 x 32 x 32
+32 x 32 x 32
+64 x 32 x 32
+64 x 32 x 32
+128 x 32 x 32
+64 x 32 x 32
+1 x 32 x 32
+1 x 1,024
+FIG. 6G
+602-1
+601
+643
+644
+645
+646
+647
+648
+649
+650
+651
+652
+653
+654
+655
+603
+
+2D Convolution
+Normalization
+Activation
+2D Convolution
+Normalization
+Activation
++
+1D Convolution
+if Cin = Cout
+Input Feature Representation
+Output Feature Representation
+Cin x 32 x 32
+Cout x 32 x 32
+Cout x 32 x 32
+Cout x 32 x 32
+Cout x 32 x 32
+Cout x 32 x 32
+Cout x 32 x 32
+Cout x 32 x 32
+FIG. 6H
+602-2
+Residual Block
+657
+656
+657-1
+657-2
+657-3
+657-4
+657-5
+657-7
+657-6
+657-8
+658
+
+RNA Expression Data
+1 x 20,062
+Zero-Pad
+1 x Multiple of 8
+1D Convolution
+1D Convolution
+1D Convolution
+1D Convolution
+8 x Length
+8 x Length
+16 x Length
+8 x 2,330
+Activation
+Activation
+Activation
+8 x Length
+8 x Length
+16 x Length
+FIG. 6I
+601
+602-2
+659
+Representation of RNA Expression 
+Data
+603
+660
+661
+662
+663
+664
+665
+666
+
+Linear
+Activation
+Linear
+Reshape
+Normalization
+Adapted Representation of 
+RNA Expression Data
+1x1024
+1x2048
+1x6144
+1x2048
+8x768
+8x768
+FIG. 6J
+604
+Representation of RNA 
+Expression Data
+603
+605
+667
+668
+669
+670
+671
+
+FIG. 7$
+RNA Sequence
+H&E Tile
+
+FIG. 7%
+RNA Sequence
+H&E Tile
+
+FIG. 7&
+RNA Sequence
+H&E Tile
+
+FIG. 7D
+
+FIG. 7E
+
+1.2
+0
+0
+0
+0
+2
+TP53 CD3 CD8 CD52CD68 ARG
+1.2 30
+30
+30
+30
+2
+TP53 CD3 CD8 CD52CD68 ARG
+1.2 60
+60
+60
+60
+2
+TP53 CD3 CD8 CD52CD68 ARG
+1.2 100 100 100 100
+2
+TP53 CD3 CD8 CD52CD68 ARG
+1.2 3.0
+2
+5
+3
+2
+TP53CD3 CD8 CD52CD68 ARG
+Main4_CAF_associated
+Signature increase
+Embed
+model
+Projector
+DDPM
+model
+Create n proposals
+[0, 30, 60, 100]
+FIG. 7)
+
+FIG. 7*
+TRAT1
+CD83
+GZMB
+EOMES
+ZAP70
+KLRK1
+GZMK
+NKG7
+PRF1
+TBX21
+GZMA
+CD8A
+TRAT1
+CD83
+GZMB
+EOMES
+ZAP70
+KLRK1
+GZMK
+NKG7
+PRF1
+TBX21
+GZMA
+CD8A
+TRAT1
+CD83
+GZMB
+CD8 T-cells signature
+EOMES
+ZAP70
+KLRK1
+GZMK
+NKG7
+PRF1
+TBX21
+GZMA
+CD8A
+TRAT1
+CD83
+GZMB
+EOMES
+ZAP70
+KLRK1
+GZMK
+NKG7
+PRF1
+TBX21
+GZMA
+CD8A
+TRAT1
+CD83
+GZMB
+EOMES
+ZAP70
+KLRK1
+GZMK
+NKG7
+PRF1
+TBX21
+GZMA
+CD8A
+1.575
+1.925
+2.324
+1.545
+1.750
+1.939
+1.785
+2.051
+1.907
+1.406
+2.004
+1.906
+3.149
+3.850
+4.648
+3.090
+3.500
+3.879
+3.571
+4.102
+3.814
+2.813
+4.008
+3.811
+4.724
+5.775
+6.973
+4.635
+5.250
+5.815
+5.356
+6.154
+5.722
+4.219
+6.012
+5.717
+6.298
+7.700
+9.297
+6.180
+7.000
+7.756
+7.142
+8.205
+7.629
+5.626
+8.016
+7.622
+7.873
+9.625
+11.621
+7.725
+8.750
+9.697
+8.927
+10.256
+9.536
+7.032
+10.02
+9.528
+log2TPM
+
+FIG. +
+B-cells signature
+Low
+B cell
+fraction
+High
+B cell
+fraction
+
+FIG. 7,
+Low
+vessel
+density
+High
+vessel
+density
+Blood Angiogenesis signature
+
+FIG. 7-
+Scenario 1
+Scenario 2
+
+FIG. .
+UMAP-2 (RNA embedding)
+UMAP-1 (RNA embedding)
+RNA-seq cohort Eurynome
+embeddings
+Real tissue
+Reconstruction
+HE data representation
+Sample RNA-seq
+embedding
+
+Representation of 
+Image Portion N
+Trained Encoder
+Trained Adapter
+Tissue Image
+Tissue Image
+Image Portions
+Image Portions
+Cross-Attention Layers
+Denoising Diffusion Model
+Cross-Attention Layers
+Denoising Diffusion Model
+Representation of Image Portion 1
+Representation of Image Portion 2
+Representation of  Image Portion N
+...
+Representation of Image Portion 1
+Representation of Image Portion 2
+Representation of  Image Portion N
+...
+Noise
+Decoder
+Representation of RNA Expression Data
+Adapted Representation Of 
+Tissue Image
+FIG. 8A
+801
+802
+803
+804
+805
+806-N
+806
+806-1
+806-2
+806-N
+807
+808
+809
+810
+810-1
+811
+812
+800
+Output
+813
+
+2D Convolution
+Transformer Stack
+X24 Transformer Block
+Transformer Block
+Normalization
+Self-Attention
+Scale
+Normalization
+MLP
+Scale
+Normalization
+Output Head
+3x224x224
+257x1024
+1x384
+Representation of 
+Image Portion
+FIG. 8B
+806-N
+815
+804
+816
+817
+817-1
+817-2
+817-3
+817-4
+817-5
+817-6
+818
+819
+
+Linear
+Linear
+Tanh
+Sigmoid
+Regularization
+Regularization
+Gate
+Linear
+Normalization
+Aggregation
+Nx384
+Nx384
+Nx384
+Nx384
+Nx384
+Nx384
+Nx384
+Nx384
+Nx1
+Nx1
+1x384
+Adapted Representation Of 
+Tissue Image
+FIG. 8C
+Representation of Image Portion 1
+Representation of Image Portion 2
+Representation of  Image Portion N
+...
+Representation of Image Portion 1
+Representation of Image Portion 2
+Representation of  Image Portion N
+...
+806
+806-1
+806-2
+806-N
+820
+820-1
+820-2
+820-3
+821
+821-1
+821-2
+821-3
+822
+823
+824
+825
+808
+
+Down Block 1
+Mid Block
+Up Block 1
+Down Block 2
+Down Block 3
+Up Block 2
+Up Block 3
+2D Convolution
+Normalization
+Input Feature 
+Representation
+Adapted Representation of 
+Tissue Image
+Representation of RNA 
+Expression Data
+1x32x32
+32x32x32
+32x16x16
+64x8x8
+128x8x8
+128x8x8
+128x16x16
+64x32x32
+32x32x32
+2D Convolution
+32x32x32
+1x32x32
+Time Embedding
+FIG. 8D
+826
+808
+827
+828
+829
+830
+831
+832
+833
+834
+835
+836
+811
+838
+
+Down Blocks 1 & 2
+Residual Block
+Cross-Attention
+Residual Block
+Cross-Attention
+Downsample
+Down Block 3
+Residual Block
+Residual Block
+Output of Preceding Layer
+Output
+Output of Preceding Layer
+Output
+Adapted 
+Representation of 
+Tissue Image
+Time 
+Embedding
+Time 
+Embedding
+FIG. 8E
+FIG. 8F
+838
+838
+808
+839
+840
+840-1
+840-2
+840-3
+840-4
+840-5
+841
+842
+830
+830-1
+830-2
+843
+
+Mid Block
+Residual Block
+Cross-Attention
+Residual Block
+Output of Preceding Layer
+Output
+Time 
+Embedding
+Adapted 
+Representation of 
+Tissue Image
+Up Block 1
+Concatenate
+Residual Block
+Residual Block
+Residual Block
+Upsample
+Output of Preceding Layer
+Time 
+Embedding
+Output
+Skip State
+FIG. 8G
+FIG. 8H
+838
+838
+808
+838
+844
+845
+845-1
+845-2
+845-3
+846
+847
+832
+832-1
+832-2
+832-3
+832-4
+832-5
+849
+848
+
+Up Block 2
+Concatenate
+Residual Block
+Cross-Attention
+Residual Block
+Upsample
+Output of Preceding Layer
+Time 
+Embedding
+Output
+Cross-Attention
+Residual Block
+Adapted 
+Representation of 
+Tissue Image
+Skip State
+FIG. 8I
+808
+838
+850
+833
+833-1
+833-2
+833-3
+833-4
+833-5
+833-6
+833-7
+851
+852
+
+Up Block 3
+Concatenate
+Residual Block
+Cross-Attention
+Residual Block
+Output of Preceding Layer
+Time 
+Embedding
+Output
+Cross-Attention
+Residual Block
+Adapted 
+Representation of 
+Tissue Image
+Skip State
+FIG. 8J
+808
+838
+834
+853
+834-1
+834-2
+834-3
+834-4
+834-5
+834-6
+854
+855
+
+Sinusoidal(32)
+t
+Linear
+Activation
+Linear
+Time 
+Embedding
+32
+128
+128
+Scalar
+128
+FIG. 8K
+838
+856
+856
+857
+858
+858
+
+FIG. 9
+2.0
+1.5
+1.0
+0.5
+0.0
+-0.5
+-1.0
+-1.5
+-2.0
+-2.0
+-1.5
+-1.0
+-0.5
+0.0
+0.5
+1.0
+1.5
+2.0
+RECON signatures
+Reconstructed Signatures ssGSEA (n=223) vs Ground Truth
+Spearman Ȣ = 0.93
+TRUE signatures
+
+Representation of 
+Image Portion
+Trained Encoder
+Trained Adapter
+Tissue Image
+Tissue Image
+Image Portions
+Image Portions
+Representation of Image Portion 1
+Representation of Image Portion 2
+Representation of Image Portion N
+...
+Representation of Image Portion 1
+Representation of Image Portion 2
+Representation of Image Portion N
+...
+Signature Score(s)
+Adapted Representation Of 
+Tissue Image
+Regression Head(s)
+Linear
+512x512
+T x 1536
+1 x 1536
+1x256
+1x256
+1x55 
+FIG. 10A
+1001
+1002
+1003
+1004
+1005
+1006
+1007
+1008
+1009
+1010
+1010-1
+1011
+1000
+
+Representations of Image 
+Portions
+Feature Extraction 
+Network
+Gated Attention
+Feature Representation
+Attention Weights
+Attention-Weighted 
+Aggregation
+Adapted 
+Representation Of 
+Tissue Image
+Tx1536
+Tx256
+Tx256
+1x256
+FIG. 10B
+1016
+1008
+1007
+1012
+1014
+1013
+1015
+1009
+
+Feature Extraction Network
+Representations of 
+Image Portions
+Feature Representation
+Linear
+Activation
+Regularization
+Gated Attention
+Features
+Linear
+Tanh
+Regularization
+Linear
+Sigmoid
+Regularization
+Attention Scoring 
+Operation
+Linear
+Normalization
+Attention Weights
+Tx1536
+Tx256
+Tx256
+Tx256
+Tx1536
+Tx1536
+TxG
+TxG
+TxG
+TxG
+TxG
+TxG
+TxG
+Tx1
+Tx1
+FIG. 10C
+FIG. 10D
+1007
+1013
+1013
+1012
+1014
+1012-1
+1012-2
+1012-3
+1018-1
+1018-2
+1018-3
+1019-1
+1019-2
+1019-3
+1020
+1021
+1022
+1015
+
+FIG. $
+WSI image
+WSI Metastasis Region Zoomed In
+Metastasis Signature Attention Heatmap
+Main4_Metastasis_signature_SOL ...
+Pred: 2.60 | True: 2.95
+
+FIG. %
+WSI image
+WSI TLS Region Zoomed In
+Main4_B_cells
+Pred: 5.40 | True: 4.82
+Main4_TLS_SOLID
+Pred: 2.41 | True: 2.28
+TLS Signature Attention Heatmap
+
+FIG. &
+WSI image
+WSI CAF Region Zoomed In
+Main4_CAF_associated
+Pred: 2.23 | True: 1.43
+CAF Signature Attention Heatmap
+
+Processor
+Processor
+Network I/O 
+Interface(s)
+User I/O 
+Interface(s)
+Memory
+Non-Volatile 
+Storage
+1200
+1240
+1250
+1210
+1220
+1230
+FIG. 12

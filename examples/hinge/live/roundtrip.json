@@ -1,0 +1,115 @@
+{
+  "forced": true,
+  "same": false,
+  "differences": [
+    "the reading has an error the original does not: not-supported: \"Once the cover is mounted on the rod, it cannot be separated from the tray.\": SPLIT 1/2 pass, rule all -> fail. [claude-sonnet-5-5 adapt-judge/0.3] pass: The passage states that the cover is permanently retained on the rod and therefore cannot be separated from the tray, which bears out that a cover mounted on the rod cannot be separated from the tray. | [claude-opus-5-5 adapt-judge/0.3] fail: The passage says the cover cannot be separated because it is permanently retained on the rod, but the statement says merely mounting it on the rod is enough, a condition the passage does not establish."
+  ],
+  "wording": [
+    "rej-103 DefeatsReference: 'In Jones, the cover cannot be separated from the tray once it is mounted on the rod' read back as 'Once the cover is mounted on the rod, it cannot be separated from the tray.'",
+    "rej-103 DefeatsReference: \"Smith's lid is lifted off the base for cleaning\" read back as \"Smith's lid is lifted off the base for cleaning.\""
+  ],
+  "refused_paragraphs": 0,
+  "code": "smith = m.references[\"smith\"]\nf1 = Absent(smith, 'any hinge or other pivotal coupling between the lid and the base', terms=('hinge', 'pivot', 'pivotal', 'pivotally', 'coupling', 'latch'))\nf2 = Teaches(smith.at('5:3-8'), \"Smith's lid is lifted off the base for cleaning.\")\njones = m.references[\"jones\"]\nf3 = Teaches(jones.at('[0034]'), 'Once the cover is mounted on the rod, it cannot be separated from the tray.')\nrej_102 = m.rejection(\"rej-102\")\ne1 = m.claims[1].element(\"c\")   # a hinge pivotally coupling the lid to the base\nrej_103 = m.rejection(\"rej-103\")\n\nr = m.respond(name=\"argue-roundtrip\")\nr.attack(rej_102, MissingElement(e1, f1))\nr.attack(rej_103, DefeatsReference(f2, f3))\n",
+  "items": [
+    {
+      "kind": "boilerplate",
+      "source": "Response to Office Action"
+    },
+    {
+      "kind": "boilerplate",
+      "source": "Application No. 00/000,000 (fictional)"
+    },
+    {
+      "kind": "boilerplate",
+      "source": "REJECTION OF CLAIMS 1–2 UNDER 35 U.S.C. § 102(A)(1)"
+    },
+    {
+      "kind": "boilerplate",
+      "source": "The Office Action rejects claims 1–2 as anticipated by Smith under 35 U.S.C. § 102(a)(1). Office Action at 2."
+    },
+    {
+      "kind": "boilerplate",
+      "source": "Anticipation requires that each and every element as set forth in a claim be found, either expressly or inherently described, in a single prior art reference. Verdegaal Bros. v. Union Oil Co. of Cal., 814 F.2d 628, 631 (Fed. Cir. 1987); MPEP § 2131."
+    },
+    {
+      "kind": "absent",
+      "id": "f1",
+      "ref": "smith",
+      "what": "any hinge or other pivotal coupling between the lid and the base",
+      "terms": [
+        "hinge",
+        "pivot",
+        "pivotal",
+        "pivotally",
+        "coupling",
+        "latch"
+      ],
+      "source": "Smith, however, does not disclose any hinge or other pivotal coupling between the lid and the base. See generally Smith, U.S. Pat. No. X,XXX,XXX (fictional)."
+    },
+    {
+      "kind": "attack",
+      "rejection": "rej-102",
+      "argument": "MissingElement",
+      "element": "1.c",
+      "facts": [
+        "f1"
+      ],
+      "source": "Claim 1 recites “a hinge pivotally coupling the lid to the base”. According to the Office Action, Smith's latch 22 corresponds to the claimed “a hinge pivotally coupling the lid to the base”. Office Action at 3. Smith therefore does not describe every element of claim 1, because it discloses no hinge or other pivotal coupling between the lid and the base. Accordingly, Smith does not anticipate claim 1. Claim 2, which recites “The container of claim 1”, depends from claim 1 and is therefore patentable over Smith for at least the same reasons."
+    },
+    {
+      "kind": "boilerplate",
+      "source": "REJECTION OF CLAIMS 3–4 UNDER 35 U.S.C. § 103"
+    },
+    {
+      "kind": "boilerplate",
+      "source": "The Office Action rejects claims 3–4 as unpatentable under 35 U.S.C. § 103 over Smith in view of Jones. Office Action at 4."
+    },
+    {
+      "kind": "boilerplate",
+      "source": "There may be no suggestion or motivation to make a proposed modification if it would render the prior art invention being modified unsatisfactory for its intended purpose. MPEP § 2143.01."
+    },
+    {
+      "kind": "teaches",
+      "id": "f2",
+      "ref": "smith",
+      "where": "5:3-8",
+      "quote": "",
+      "text": "Smith's lid is lifted off the base for cleaning.",
+      "source": "However, Smith's lid is lifted off the base for cleaning. Smith, col. 5, ll. 3–8."
+    },
+    {
+      "kind": "teaches",
+      "id": "f3",
+      "ref": "jones",
+      "where": "[0034]",
+      "quote": "",
+      "text": "Once the cover is mounted on the rod, it cannot be separated from the tray.",
+      "source": "In Jones, by contrast, once the cover is mounted on the rod, it cannot be separated from the tray. Jones, U.S. Pub. No. XXXX/XXXXXXX (fictional) ¶ [0034]."
+    },
+    {
+      "kind": "attack",
+      "rejection": "rej-103",
+      "argument": "DefeatsReference",
+      "element": "4.a",
+      "facts": [
+        "f2",
+        "f3"
+      ],
+      "source": "According to the Office Action, it would have been obvious to mount Smith's lid on Jones's rod and spring so that the lid opens automatically. Office Action at 5. The proposed modification would therefore render Smith unsatisfactory for its intended purpose."
+    },
+    {
+      "kind": "boilerplate",
+      "source": "CONCLUSION"
+    },
+    {
+      "kind": "boilerplate",
+      "source": "Applicant respectfully requests that the rejection of claims 1–2 under 35 U.S.C. § 102(a)(1) be withdrawn."
+    }
+  ],
+  "reader_issues": [
+    "warning source-not-in-draft: an item claims to read words the draft does not contain: \"Claim 1 recites “a hinge pivotally coupling the lid to the base”. According to t\"",
+    "warning source-not-in-draft: an item claims to read words the draft does not contain: \"According to the Office Action, it would have been obvious to mount Smith's lid \"",
+    "warning quote-not-carried: the draft quotes “The container of claim 1” but no item carries those words"
+  ],
+  "text": "Response to Office Action\nApplication No. 00/000,000 (fictional)\n\nREJECTION OF CLAIMS 1–2 UNDER 35 U.S.C. § 102(A)(1)\n\nThe Office Action rejects claims 1–2 as anticipated by Smith under 35 U.S.C. § 102(a)(1). Office Action at 2.\n\nAnticipation requires that each and every element as set forth in a claim be found, either expressly or inherently described, in a single prior art reference. Verdegaal Bros. v. Union Oil Co. of Cal., 814 F.2d 628, 631 (Fed. Cir. 1987); MPEP § 2131. Claim 1 recites “a hinge pivotally coupling the lid to the base”. According to the Office Action, Smith's latch 22 corresponds to the claimed “a hinge pivotally coupling the lid to the base”. Office Action at 3. Smith, however, does not disclose any hinge or other pivotal coupling between the lid and the base. See generally Smith, U.S. Pat. No. X,XXX,XXX (fictional). Smith therefore does not describe every element of claim 1, because it discloses no hinge or other pivotal coupling between the lid and the base.\n\nAccordingly, Smith does not anticipate claim 1. Claim 2, which recites “The container of claim 1”, depends from claim 1 and is therefore patentable over Smith for at least the same reasons.\n\nREJECTION OF CLAIMS 3–4 UNDER 35 U.S.C. § 103\n\nThe Office Action rejects claims 3–4 as unpatentable under 35 U.S.C. § 103 over Smith in view of Jones. Office Action at 4.\n\nThere may be no suggestion or motivation to make a proposed modification if it would render the prior art invention being modified unsatisfactory for its intended purpose. MPEP § 2143.01. According to the Office Action, it would have been obvious to mount Smith's lid on Jones's rod and spring so that the lid opens automatically. Office Action at 5. However, Smith's lid is lifted off the base for cleaning. Smith, col. 5, ll. 3–8. In Jones, by contrast, once the cover is mounted on the rod, it cannot be separated from the tray. Jones, U.S. Pub. No. XXXX/XXXXXXX (fictional) ¶ [0034]. The proposed modification would therefore render Smith unsatisfactory for its intended purpose.\n\nCONCLUSION\n\nApplicant respectfully requests that the rejection of claims 1–2 under 35 U.S.C. § 102(a)(1) be withdrawn.\n"
+}

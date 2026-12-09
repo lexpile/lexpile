@@ -1,0 +1,9 @@
+key: new-matter-identified
+source: MPEP 608.04 [R-10.2019]
+revision: R-10.2019
+taken from: local cache oa-6/mpep_cache/mpep_units.jsonl (MPEP R-01.2024)
+read: 2026-12-08 (lane OBJ)
+sha256: f7cd3eae4522ece702dd6f8a84e7cd08f1d99e26c6d85699a3be93e56bd676b1
+---
+[MPEP 608.04 [R-10.2019]]
+specification, claims, or drawings on the application filing date) is required to be canceled from the descriptive portion of the specification, and the claims affected are rejected under 35 U.S.C. 112(a) . When new matter is introduced into the specification, the amendment should be objected to under 35 U.S.C. 132 ( 35 U.S.C. 251 if a reissue application) and a requirement made to cancel the new matter. The subject matter which is considered to be new matter must be clearly identified by the examiner. If the new matter has been entered into the claims or affects the scope of the claims, the claims affected should be rejected under 35 U.S.C. 112(a) because the new matter is not described in the application as originally filed. A “new matter” amendment of the drawing is ordinarily not entered; neither is an additional or substitute sheet containing “new matter” even though provisionally entered by the TC technical support staff. See MPEP § 608.02(h) . The examiner’s holding of new matter may be

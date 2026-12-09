@@ -1,0 +1,9 @@
+key: multiple-dependent-basis
+source: 37 C.F.R. 1.75 (eCFR as of 2026-09-24)
+revision: eCFR as of 2026-09-24
+taken from: local cache oa-6/mpep_cache/cfr_units.jsonl (eCFR)
+read: 2026-12-08 (lane OBJ)
+sha256: 06db31a087a9397a85872ccfba80d1c5a13633b962ce9583876686635598c12a
+---
+[37 C.F.R. 1.75 (eCFR as of 2026-09-24)]
+claim may be presented provided they differ substantially from each other and are not unduly multiplied. (c) One or more claims may be presented in dependent form, referring back to and further limiting another claim or claims in the same application. Any dependent claim which refers to more than one other claim (“multiple dependent claim”) shall refer to such other claims in the alternative only. A multiple dependent claim shall not serve as a basis for any other multiple dependent claim. For fee calculation purposes under § 1.16, a multiple dependent claim will be considered to be that number of claims to which direct reference is made therein. For fee calculation purposes also, any claim depending from a multiple dependent claim will be considered to be that number of claims to which direct reference is made in that multiple dependent claim. In addition to the other filing fees, any original application which is filed with, or is amended to include, multiple dependent claims must

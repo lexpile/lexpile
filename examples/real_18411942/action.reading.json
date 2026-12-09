@@ -1,0 +1,1017 @@
+{
+  "schema": "patents/action-reading@1",
+  "read_by": "Opus sub-session, not confirmed by a person",
+  "final": false,
+  "final_quote": null,
+  "rejections": [
+    {
+      "id": "R1",
+      "ground": "odp",
+      "statute": "nonstatutory double patenting",
+      "claims": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "references": [
+        "Wang"
+      ],
+      "quote": "Claims 1 – 19 are rejected on the ground of nonstatutory double patenting as being unpatentable over claims 1 - 18 of U.S. Patent No. 10,928,559.",
+      "builds_on": null,
+      "by_reference": [],
+      "rationale": {
+        "text": "although the claims at issue are not identical, they are not patentably distinct from each other because the table presents a comparison between the claim limitations of the instant application and corresponding claim limitations of U.S. Patent No. 10,928,559",
+        "quote": "Although the claims at issue are not identical, they are not patentably distinct from each other because the table below presents a comparison between the claim limitations of the instant application with corresponding claim limitations of the reference U. S. patent."
+      },
+      "acknowledged_missing": [],
+      "items": [],
+      "mappings": [
+        {
+          "claim": 1,
+          "element": "An aperture unit having an optical axis",
+          "reference": "Wang",
+          "where": "claim 1",
+          "features": [
+            {
+              "feature": "An aperture unit having an optical axis",
+              "where": "claim 1",
+              "kind": "text"
+            }
+          ],
+          "quote": "1. An aperture unit having an optical axis"
+        },
+        {
+          "claim": 1,
+          "element": "a fixed portion",
+          "reference": "Wang",
+          "where": "claim 1",
+          "features": [
+            {
+              "feature": "a fixed portion",
+              "where": "claim 1",
+              "kind": "text"
+            }
+          ],
+          "quote": "a fixed portion"
+        },
+        {
+          "claim": 1,
+          "element": "a guiding element, movably connected to the fixed portion",
+          "reference": "Wang",
+          "where": "claim 1",
+          "features": [
+            {
+              "feature": "a guiding element, movably connected to the fixed portion",
+              "where": "claim 1",
+              "kind": "text"
+            }
+          ],
+          "quote": "a guiding element, movably connected to the fixed portion"
+        },
+        {
+          "claim": 1,
+          "element": "wherein the guiding element has a guiding element opening, and the optical axis extends through the guiding element opening",
+          "reference": "Wang",
+          "where": "claim 1",
+          "features": [
+            {
+              "feature": "having an opening which is passed through by the optical axis",
+              "where": "claim 1",
+              "kind": "text"
+            }
+          ],
+          "quote": "wherein the guiding element has a guiding element opening, and the optical axis extends through the guiding element opening"
+        },
+        {
+          "claim": 1,
+          "element": "a first blade, movably connected to the guiding element and the fixed portion",
+          "reference": "Wang",
+          "where": "claim 1",
+          "features": [
+            {
+              "feature": "a first blade, movably connected to the guiding element and the fixed portion",
+              "where": "claim 1",
+              "kind": "text"
+            }
+          ],
+          "quote": "a first blade, movably connected to the guiding element and the fixed portion"
+        },
+        {
+          "claim": 1,
+          "element": "a driving assembly, driving the guiding element to move relative to the fixed portion",
+          "reference": "Wang",
+          "where": "claim 1",
+          "features": [
+            {
+              "feature": "a driving assembly, disposed on the fixed portion for driving the guiding element to move relative to the fixed portion in a first moving dimension",
+              "where": "claim 1",
+              "kind": "text"
+            }
+          ],
+          "quote": "a driving assembly, driving the guiding element to move relative to the fixed portion"
+        },
+        {
+          "claim": 1,
+          "element": "wherein the fixed portion comprises a bottom that forms a recess for receiving the guiding element",
+          "reference": "Wang",
+          "where": "claim 1",
+          "features": [],
+          "quote": "wherein the fixed portion comprises a bottom that forms a recess for receiving the guiding element"
+        },
+        {
+          "claim": 1,
+          "element": "the guiding element forms a protruding structure that extends toward the bottom in a direction that is perpendicular to the optical axis",
+          "reference": "Wang",
+          "where": "claim 1",
+          "features": [],
+          "quote": "the guiding element forms a protruding structure that extends toward the bottom in a direction that is perpendicular to the optical axis"
+        },
+        {
+          "claim": 1,
+          "element": "wherein a guiding groove is formed in the recess and located corresponding to the protruding structure",
+          "reference": "Wang",
+          "where": "claim 1",
+          "features": [],
+          "quote": "wherein a guiding groove is formed in the recess and located corresponding to the protruding structure"
+        },
+        {
+          "claim": 2,
+          "element": "The aperture unit as claimed in claim 1",
+          "reference": "Wang",
+          "where": "claim 2",
+          "features": [
+            {
+              "feature": "2. The aperture unit as claimed in claim 1",
+              "where": "claim 2",
+              "kind": "text"
+            }
+          ],
+          "quote": "2. The aperture unit as claimed in claim 1"
+        },
+        {
+          "claim": 2,
+          "element": "wherein the first blade contacts to and is slidably connected to the fixed portion and the guiding element by different portions",
+          "reference": "Wang",
+          "where": "claim 2",
+          "features": [
+            {
+              "feature": "wherein the first blade contacts to and is slidably connected to the fixed portion and the guiding element by different portions",
+              "where": "claim 2",
+              "kind": "text"
+            }
+          ],
+          "quote": "wherein the first blade contacts to and is slidably connected to the fixed portion and the guiding element by different portions"
+        },
+        {
+          "claim": 2,
+          "element": "when the driving assembly drives the guiding element to move relative to the fixed portion in a first moving dimension",
+          "reference": "Wang",
+          "where": "claim 1",
+          "features": [
+            {
+              "feature": "a driving assembly, disposed on the fixed portion for driving the guiding element to move relative to the fixed portion in a first moving dimension",
+              "where": "claim 1",
+              "kind": "text"
+            }
+          ],
+          "quote": "when the driving assembly drives the guiding element to move relative to the fixed portion in a first moving dimension"
+        },
+        {
+          "claim": 2,
+          "element": "the first blade is driven by the guiding element to move relative to the fixed portion in a second moving dimension that is different from the first moving dimension",
+          "reference": "Wang",
+          "where": "claim 1",
+          "features": [
+            {
+              "feature": "the first blade is driven by the guiding element to move relative to the fixed portion in a second moving dimension, and the first moving dimension and the second moving dimension are different",
+              "where": "claim 1",
+              "kind": "text"
+            }
+          ],
+          "quote": "the first blade is driven by the guiding element to move relative to the fixed portion in a second moving dimension that is different from the first moving dimension"
+        },
+        {
+          "claim": 3,
+          "element": "The aperture unit as claimed in claim 2",
+          "reference": "Wang",
+          "where": "claim 3",
+          "features": [
+            {
+              "feature": "The aperture unit as claimed in claim 2",
+              "where": "claim 3",
+              "kind": "text"
+            }
+          ],
+          "quote": "3. The aperture unit as claimed in claim 2"
+        },
+        {
+          "claim": 3,
+          "element": "wherein the fixed portion comprises a protrusion extending toward the first blade",
+          "reference": "Wang",
+          "where": "claim 3",
+          "features": [
+            {
+              "feature": "wherein the fixed portion comprises a protrusion extending toward the first blade",
+              "where": "claim 3",
+              "kind": "text"
+            }
+          ],
+          "quote": "wherein the fixed portion comprises a protrusion extending toward the first blade"
+        },
+        {
+          "claim": 3,
+          "element": "the guiding element comprises a column that extends toward the first blade",
+          "reference": "Wang",
+          "where": "claim 3",
+          "features": [
+            {
+              "feature": "the guiding element comprises a column that extends toward the first blade",
+              "where": "claim 3",
+              "kind": "text"
+            }
+          ],
+          "quote": "the guiding element comprises a column that extends toward the first blade"
+        },
+        {
+          "claim": 4,
+          "element": "The aperture unit as claimed in claim 3",
+          "reference": "Wang",
+          "where": "claim 4",
+          "features": [
+            {
+              "feature": "The aperture unit as claimed in claim 3",
+              "where": "claim 4",
+              "kind": "text"
+            }
+          ],
+          "quote": "4. The aperture unit as claimed in claim 3"
+        },
+        {
+          "claim": 4,
+          "element": "wherein the first blade comprises a first trench that extends in a direction that is parallel to the second moving dimension",
+          "reference": "Wang",
+          "where": "claim 4",
+          "features": [
+            {
+              "feature": "wherein the first blade comprises a first trench that extends in a direction that is parallel to the second moving dimension",
+              "where": "claim 4",
+              "kind": "text"
+            }
+          ],
+          "quote": "wherein the first blade comprises a first trench that extends in a direction that is parallel to the second moving dimension"
+        },
+        {
+          "claim": 5,
+          "element": "The aperture unit as claimed in claim 4",
+          "reference": "Wang",
+          "where": "claim 5",
+          "features": [
+            {
+              "feature": "The aperture unit as claimed in claim 4",
+              "where": "claim 5",
+              "kind": "text"
+            }
+          ],
+          "quote": "5. The aperture unit as claimed in claim 4"
+        },
+        {
+          "claim": 5,
+          "element": "wherein the fixed portion further comprises another protrusion that extends toward the first blade",
+          "reference": "Wang",
+          "where": "claim 5",
+          "features": [
+            {
+              "feature": "wherein the fixed portion further comprises another protrusion that extends toward the first blade",
+              "where": "claim 5",
+              "kind": "text"
+            }
+          ],
+          "quote": "wherein the fixed portion further comprises another protrusion that extends toward the first blade"
+        },
+        {
+          "claim": 5,
+          "element": "the protrusions are arranged in a direction that is parallel to the second moving dimension",
+          "reference": "Wang",
+          "where": "claim 5",
+          "features": [
+            {
+              "feature": "the protrusions are arranged in a direction that is parallel to the second moving dimension",
+              "where": "claim 5",
+              "kind": "text"
+            }
+          ],
+          "quote": "the protrusions are arranged in a direction that is parallel to the second moving dimension"
+        },
+        {
+          "claim": 6,
+          "element": "The aperture unit as claimed in claim 4",
+          "reference": "Wang",
+          "where": "claim 6",
+          "features": [
+            {
+              "feature": "The aperture unit as claimed in claim 4",
+              "where": "claim 6",
+              "kind": "text"
+            }
+          ],
+          "quote": "6. The aperture unit as claimed in claim 4"
+        },
+        {
+          "claim": 6,
+          "element": "wherein the first blade further comprises a second trench that extends in a different direction than the first trench",
+          "reference": "Wang",
+          "where": "claim 6",
+          "features": [
+            {
+              "feature": "wherein the first blade further comprises a second trench that extends in a different direction than the first trench",
+              "where": "claim 6",
+              "kind": "text"
+            }
+          ],
+          "quote": "wherein the first blade further comprises a second trench that extends in a different direction than the first trench"
+        },
+        {
+          "claim": 7,
+          "element": "The aperture unit as claimed in claim 1",
+          "reference": "Wang",
+          "where": "claim 7",
+          "features": [
+            {
+              "feature": "The aperture unit as claimed in claim 1",
+              "where": "claim 7",
+              "kind": "text"
+            }
+          ],
+          "quote": "7. The aperture unit as claimed in claim 1"
+        },
+        {
+          "claim": 7,
+          "element": "further comprising a second blade movably connected to the guiding element and the fixed portion",
+          "reference": "Wang",
+          "where": "claim 7",
+          "features": [
+            {
+              "feature": "further comprising a second blade movably connected to the guiding element and the fixed portion",
+              "where": "claim 7",
+              "kind": "text"
+            }
+          ],
+          "quote": "further comprising a second blade movably connected to the guiding element and the fixed portion"
+        },
+        {
+          "claim": 7,
+          "element": "wherein the first blade and the second blade have a shape like a plate",
+          "reference": "Wang",
+          "where": "claim 7",
+          "features": [
+            {
+              "feature": "wherein the first blade and the second blade have a shape like a plate",
+              "where": "claim 7",
+              "kind": "text"
+            }
+          ],
+          "quote": "wherein the first blade and the second blade have a shape like a plate"
+        },
+        {
+          "claim": 7,
+          "element": "the first blade and the second blade are positioned on different planes",
+          "reference": "Wang",
+          "where": "claim 7",
+          "features": [
+            {
+              "feature": "the first blade and the second blade are positioned on different planes",
+              "where": "claim 7",
+              "kind": "text"
+            }
+          ],
+          "quote": "the first blade and the second blade are positioned on different planes"
+        },
+        {
+          "claim": 8,
+          "element": "The aperture unit as claimed in claim 7",
+          "reference": "Wang",
+          "where": "claim 8",
+          "features": [
+            {
+              "feature": "The aperture unit as claimed in claim 7",
+              "where": "claim 8",
+              "kind": "text"
+            }
+          ],
+          "quote": "8. The aperture unit as claimed in claim 7"
+        },
+        {
+          "claim": 8,
+          "element": "wherein at least a portion of the first blade overlaps the second blade when viewed along the optical axis",
+          "reference": "Wang",
+          "where": "claim 8",
+          "features": [
+            {
+              "feature": "wherein at least a portion of the first blade overlaps the second blade when viewed along the optical axis",
+              "where": "claim 8",
+              "kind": "text"
+            }
+          ],
+          "quote": "wherein at least a portion of the first blade overlaps the second blade when viewed along the optical axis"
+        },
+        {
+          "claim": 9,
+          "element": "The aperture unit as claimed in claim 8",
+          "reference": "Wang",
+          "where": "claim 9",
+          "features": [
+            {
+              "feature": "The aperture unit as claimed in claim 8",
+              "where": "claim 9",
+              "kind": "text"
+            }
+          ],
+          "quote": "9. The aperture unit as claimed in claim 8"
+        },
+        {
+          "claim": 9,
+          "element": "wherein the first blade comprises an outer edge",
+          "reference": "Wang",
+          "where": "claim 9",
+          "features": [
+            {
+              "feature": "wherein the first blade comprises an outer edge",
+              "where": "claim 9",
+              "kind": "text"
+            }
+          ],
+          "quote": "wherein the first blade comprises an outer edge"
+        },
+        {
+          "claim": 9,
+          "element": "at least a portion of the outer edge overlaps the second blade when viewed along the optical axis",
+          "reference": "Wang",
+          "where": "claim 9",
+          "features": [
+            {
+              "feature": "at least a portion of the outer edge overlaps the second blade when viewed along the optical axis",
+              "where": "claim 9",
+              "kind": "text"
+            }
+          ],
+          "quote": "at least a portion of the outer edge overlaps the second blade when viewed along the optical axis"
+        },
+        {
+          "claim": 10,
+          "element": "The aperture unit as claimed in claim 1",
+          "reference": "Wang",
+          "where": "claim 10",
+          "features": [
+            {
+              "feature": "10. An aperture unit having an optical axis, comprising:",
+              "where": "claim 10",
+              "kind": "text"
+            }
+          ],
+          "quote": "10. The aperture unit as claimed in claim 1"
+        },
+        {
+          "claim": 10,
+          "element": "further comprising a second blade movably connected to the guiding element and the fixed portion",
+          "reference": "Wang",
+          "where": "claim 10",
+          "features": [
+            {
+              "feature": "a second blade movably connected to the guiding element and the fixed portion",
+              "where": "claim 10",
+              "kind": "text"
+            }
+          ],
+          "quote": "further comprising a second blade movably connected to the guiding element and the fixed portion"
+        },
+        {
+          "claim": 10,
+          "element": "when the driving assembly drives the guiding element to move relative to the fixed portion in a first moving dimension",
+          "reference": "Wang",
+          "where": "claim 10",
+          "features": [
+            {
+              "feature": "a driving assembly, disposed on the fixed portion for driving the guiding element to move relative to the fixed portion in a first moving dimension",
+              "where": "claim 10",
+              "kind": "text"
+            }
+          ],
+          "quote": "when the driving assembly drives the guiding element to move relative to the fixed portion in a first moving dimension"
+        },
+        {
+          "claim": 10,
+          "element": "the first blade is driven by the guiding element to move relative to the fixed portion in a second moving dimension that is different from the first moving dimension",
+          "reference": "Wang",
+          "where": "claim 10",
+          "features": [
+            {
+              "feature": "the first blade is driven by the guiding element to move relative to the fixed portion in a second moving dimension",
+              "where": "claim 10",
+              "kind": "text"
+            }
+          ],
+          "quote": "the first blade is driven by the guiding element to move relative to the fixed portion in a second moving dimension that is different from the first moving dimension"
+        },
+        {
+          "claim": 10,
+          "element": "the second blade moves relative to the fixed portion in a third moving dimension",
+          "reference": "Wang",
+          "where": "claim 10",
+          "features": [
+            {
+              "feature": "wherein when the guiding element moves relative to the fixed portion in the first moving dimension, the second blade moves relative to the fixed portion in a third moving dimension",
+              "where": "claim 10",
+              "kind": "text"
+            }
+          ],
+          "quote": "the second blade moves relative to the fixed portion in a third moving dimension"
+        },
+        {
+          "claim": 11,
+          "element": "The aperture unit as claimed in claim 10",
+          "reference": "Wang",
+          "where": "claim 10",
+          "features": [
+            {
+              "feature": "10. An aperture unit having an optical axis, comprising:",
+              "where": "claim 10",
+              "kind": "text"
+            }
+          ],
+          "quote": "11. The aperture unit as claimed in claim 10"
+        },
+        {
+          "claim": 11,
+          "element": "wherein the first moving dimension, the second moving dimension and the third moving dimension are different",
+          "reference": "Wang",
+          "where": "claim 10",
+          "features": [
+            {
+              "feature": "wherein the first moving dimension, the second moving dimension, and the third moving dimension are different",
+              "where": "claim 10",
+              "kind": "text"
+            }
+          ],
+          "quote": "wherein the first moving dimension, the second moving dimension and the third moving dimension are different"
+        },
+        {
+          "claim": 12,
+          "element": "The aperture unit as claimed in claim 11",
+          "reference": "Wang",
+          "where": "claim 11",
+          "features": [
+            {
+              "feature": "11. The aperture unit as claimed in claim 10",
+              "where": "claim 11",
+              "kind": "text"
+            }
+          ],
+          "quote": "12. The aperture unit as claimed in claim 11"
+        },
+        {
+          "claim": 12,
+          "element": "wherein the first blade moves in the second moving dimension within a first range, the second blade moves in the third moving dimension within a second range",
+          "reference": "Wang",
+          "where": "claim 11",
+          "features": [
+            {
+              "feature": "wherein the first blade moves in the second moving dimension within a first range, the second blade moves in the third moving dimension within a second range",
+              "where": "claim 11",
+              "kind": "text"
+            }
+          ],
+          "quote": "wherein the first blade moves in the second moving dimension within a first range, the second blade moves in the third moving dimension within a second range"
+        },
+        {
+          "claim": 12,
+          "element": "the first range and the second range are different",
+          "reference": "Wang",
+          "where": "claim 11",
+          "features": [
+            {
+              "feature": "the first range and the second range are different",
+              "where": "claim 11",
+              "kind": "text"
+            }
+          ],
+          "quote": "the first range and the second range are different"
+        },
+        {
+          "claim": 13,
+          "element": "The aperture unit as claimed in claim 12",
+          "reference": "Wang",
+          "where": "claim 12",
+          "features": [
+            {
+              "feature": "12. The aperture unit as claimed in claim 11",
+              "where": "claim 12",
+              "kind": "text"
+            }
+          ],
+          "quote": "13. The aperture unit as claimed in claim 12"
+        },
+        {
+          "claim": 13,
+          "element": "wherein the first blade comprises a first window edge positioned at one side of the first blade, the second blade comprises a second window edge positioned at one side of the second blade",
+          "reference": "Wang",
+          "where": "claim 12",
+          "features": [
+            {
+              "feature": "wherein the first blade comprises a first window edge positioned at one side of the first blade, the second blade comprises a second window edge positioned at one side of the second blade",
+              "where": "claim 12",
+              "kind": "text"
+            }
+          ],
+          "quote": "wherein the first blade comprises a first window edge positioned at one side of the first blade, the second blade comprises a second window edge positioned at one side of the second blade"
+        },
+        {
+          "claim": 13,
+          "element": "the first window edge and the second window edge are connected to each other to form a window",
+          "reference": "Wang",
+          "where": "claim 12",
+          "features": [
+            {
+              "feature": "the first window edge and the second window edge are connected to each other to form a window",
+              "where": "claim 12",
+              "kind": "text"
+            }
+          ],
+          "quote": "the first window edge and the second window edge are connected to each other to form a window"
+        },
+        {
+          "claim": 14,
+          "element": "The aperture unit as claimed in claim 1",
+          "reference": "Wang",
+          "where": "claim 13",
+          "features": [
+            {
+              "feature": "13. The aperture unit as claimed in claim 10",
+              "where": "claim 13",
+              "kind": "text"
+            }
+          ],
+          "quote": "14. The aperture unit as claimed in claim 1"
+        },
+        {
+          "claim": 14,
+          "element": "further comprising a sensor disposed on the fixed portion",
+          "reference": "Wang",
+          "where": "claim 13",
+          "features": [
+            {
+              "feature": "further comprising a sensor disposed on the fixed portion",
+              "where": "claim 13",
+              "kind": "text"
+            }
+          ],
+          "quote": "further comprising a sensor disposed on the fixed portion"
+        },
+        {
+          "claim": 14,
+          "element": "wherein the driving assembly further comprises a driving substrate disposed in the fixed portion",
+          "reference": "Wang",
+          "where": "claim 13",
+          "features": [
+            {
+              "feature": "wherein the driving assembly further comprises a driving substrate disposed in the fixed portion",
+              "where": "claim 13",
+              "kind": "text"
+            }
+          ],
+          "quote": "wherein the driving assembly further comprises a driving substrate disposed in the fixed portion"
+        },
+        {
+          "claim": 14,
+          "element": "a minimum distance between the driving substrate and the guiding element is less than a minimum distance between the sensor and the guiding element",
+          "reference": "Wang",
+          "where": "claim 13",
+          "features": [
+            {
+              "feature": "a minimum distance between the driving substrate and the guiding element is less than a minimum distance between the sensor and the guiding element",
+              "where": "claim 13",
+              "kind": "text"
+            }
+          ],
+          "quote": "a minimum distance between the driving substrate and the guiding element is less than a minimum distance between the sensor and the guiding element"
+        },
+        {
+          "claim": 15,
+          "element": "The aperture unit as claimed in claim 1",
+          "reference": "Wang",
+          "where": "claim 14",
+          "features": [
+            {
+              "feature": "14. The aperture unit as claimed in claim 10",
+              "where": "claim 14",
+              "kind": "text"
+            }
+          ],
+          "quote": "15. The aperture unit as claimed in claim 1"
+        },
+        {
+          "claim": 15,
+          "element": "wherein the bottom comprises a bottom opening and a protective structure",
+          "reference": "Wang",
+          "where": "claim 14",
+          "features": [
+            {
+              "feature": "wherein the fixed portion comprises a bottom, the bottom comprises a bottom opening and a protective structure",
+              "where": "claim 14",
+              "kind": "text"
+            }
+          ],
+          "quote": "wherein the bottom comprises a bottom opening and a protective structure"
+        },
+        {
+          "claim": 15,
+          "element": "the optical axis passes through the bottom opening",
+          "reference": "Wang",
+          "where": "claim 14",
+          "features": [
+            {
+              "feature": "the optical axis passes through the bottom opening",
+              "where": "claim 14",
+              "kind": "text"
+            }
+          ],
+          "quote": "the optical axis passes through the bottom opening"
+        },
+        {
+          "claim": 15,
+          "element": "the protective structure surrounds the bottom opening and extends along the optical axis",
+          "reference": "Wang",
+          "where": "claim 14",
+          "features": [
+            {
+              "feature": "the protective structure surrounds the bottom opening and extends along the optical axis",
+              "where": "claim 14",
+              "kind": "text"
+            }
+          ],
+          "quote": "the protective structure surrounds the bottom opening and extends along the optical axis"
+        },
+        {
+          "claim": 16,
+          "element": "The aperture unit as claimed in claim 15",
+          "reference": "Wang",
+          "where": "claim 15",
+          "features": [
+            {
+              "feature": "15. The aperture unit as claimed in claim 14",
+              "where": "claim 15",
+              "kind": "text"
+            }
+          ],
+          "quote": "16. The aperture unit as claimed in claim 15"
+        },
+        {
+          "claim": 16,
+          "element": "wherein at least a portion of the protective structure overlaps the driving assembly when viewed in a direction that is perpendicular to the optical axis",
+          "reference": "Wang",
+          "where": "claim 15",
+          "features": [
+            {
+              "feature": "wherein at least a portion of the protective structure overlaps the driving assembly when viewed in a direction that is perpendicular to the optical axis",
+              "where": "claim 15",
+              "kind": "text"
+            }
+          ],
+          "quote": "wherein at least a portion of the protective structure overlaps the driving assembly when viewed in a direction that is perpendicular to the optical axis"
+        },
+        {
+          "claim": 17,
+          "element": "The aperture unit as claimed in claim 1",
+          "reference": "Wang",
+          "where": "claim 16",
+          "features": [
+            {
+              "feature": "16. The aperture unit as claimed in claim 10",
+              "where": "claim 16",
+              "kind": "text"
+            }
+          ],
+          "quote": "17. The aperture unit as claimed in claim 1"
+        },
+        {
+          "claim": 17,
+          "element": "further comprising a sliding element disposed between the guiding element and the fixed portion",
+          "reference": "Wang",
+          "where": "claim 16",
+          "features": [
+            {
+              "feature": "further comprising a sliding element disposed between the guiding element and the fixed portion",
+              "where": "claim 16",
+              "kind": "text"
+            }
+          ],
+          "quote": "further comprising a sliding element disposed between the guiding element and the fixed portion"
+        },
+        {
+          "claim": 18,
+          "element": "The aperture unit as claimed in claim 17",
+          "reference": "Wang",
+          "where": "claim 17",
+          "features": [
+            {
+              "feature": "17. The aperture unit as claimed in claim 16",
+              "where": "claim 17",
+              "kind": "text"
+            }
+          ],
+          "quote": "18. The aperture unit as claimed in claim 17"
+        },
+        {
+          "claim": 18,
+          "element": "wherein the relative position between the sliding element and the guiding element is fixed",
+          "reference": "Wang",
+          "where": "claim 17",
+          "features": [
+            {
+              "feature": "wherein the relative position between the sliding element and the guiding element is fixed",
+              "where": "claim 17",
+              "kind": "text"
+            }
+          ],
+          "quote": "wherein the relative position between the sliding element and the guiding element is fixed"
+        },
+        {
+          "claim": 18,
+          "element": "the sliding element directly and movably contacts the fixed portion",
+          "reference": "Wang",
+          "where": "claim 17",
+          "features": [
+            {
+              "feature": "the sliding element directly and movably contacts the fixed portion",
+              "where": "claim 17",
+              "kind": "text"
+            }
+          ],
+          "quote": "the sliding element directly and movably contacts the fixed portion"
+        },
+        {
+          "claim": 19,
+          "element": "The aperture unit as claimed in claim 1",
+          "reference": "Wang",
+          "where": "claim 18",
+          "features": [
+            {
+              "feature": "18. An aperture unit having an optical axis, comprising:",
+              "where": "claim 18",
+              "kind": "text"
+            }
+          ],
+          "quote": "19. The aperture unit as claimed in claim 1"
+        },
+        {
+          "claim": 19,
+          "element": "when the driving assembly drives the guiding element to move relative to the fixed portion in a first moving dimension",
+          "reference": "Wang",
+          "where": "claim 18",
+          "features": [
+            {
+              "feature": "a driving assembly, disposed on the guiding element for driving the guiding element to move relative to the fixed portion in a first moving dimension",
+              "where": "claim 18",
+              "kind": "text"
+            }
+          ],
+          "quote": "when the driving assembly drives the guiding element to move relative to the fixed portion in a first moving dimension"
+        },
+        {
+          "claim": 19,
+          "element": "the first blade is driven by the guiding element to move relative to the fixed portion in a second moving dimension that is different from the first moving dimension",
+          "reference": "Wang",
+          "where": "claim 18",
+          "features": [
+            {
+              "feature": "the first blade is driven by the guiding element to move relative to the fixed portion in a second moving dimension, and the first moving dimension and the second moving dimension are different",
+              "where": "claim 18",
+              "kind": "text"
+            }
+          ],
+          "quote": "the first blade is driven by the guiding element to move relative to the fixed portion in a second moving dimension that is different from the first moving dimension"
+        }
+      ]
+    },
+    {
+      "id": "X1",
+      "ground": "objection",
+      "statute": null,
+      "claims": [
+        10
+      ],
+      "references": [],
+      "quote": "Claim 10 is objected to because of the following informalities: typographic and grammatical errors. Specifically, lines 2 and 3 disclose “wherein , and when”. Appropriate correction is required.",
+      "builds_on": null,
+      "by_reference": [],
+      "rationale": null,
+      "acknowledged_missing": [],
+      "items": [
+        {
+          "id": "obj-1",
+          "claims": [
+            10
+          ],
+          "text": "Claim 10 is objected to for typographic and grammatical errors in lines 2 and 3, which read \"wherein , and when\".",
+          "quote": "Claim 10 is objected to because of the following informalities: typographic and grammatical errors. Specifically, lines 2 and 3 disclose “wherein , and when”. Appropriate correction is required."
+        }
+      ],
+      "mappings": []
+    },
+    {
+      "id": "X2",
+      "ground": "objection",
+      "statute": null,
+      "claims": [
+        20
+      ],
+      "references": [],
+      "quote": "Claim 20 is objected to as being dependent upon a rejected base claim, but would be allowable if rewritten in independent form including all of the limitations of the base claim and any intervening claims.",
+      "builds_on": null,
+      "by_reference": [],
+      "rationale": null,
+      "acknowledged_missing": [],
+      "items": [
+        {
+          "id": "obj-2",
+          "claims": [
+            20
+          ],
+          "text": "Claim 20 is objected to as depending from a rejected base claim, and would be allowable if rewritten in independent form with all limitations of the base claim and any intervening claims.",
+          "quote": "Claim 20 is objected to as being dependent upon a rejected base claim, but would be allowable if rewritten in independent form including all of the limitations of the base claim and any intervening claims."
+        }
+      ],
+      "mappings": []
+    }
+  ],
+  "row_notes": {},
+  "claim_status": [
+    {
+      "claims": [
+        20
+      ],
+      "status": "objected-allowable",
+      "note": "Claim 20 is objected to as depending from a rejected base claim but would be allowable if rewritten in independent form including all limitations of the base claim and any intervening claims.",
+      "quote": "Claim 20 is objected to as being dependent upon a rejected base claim, but would be allowable if rewritten in independent form including all of the limitations of the base claim and any intervening claims."
+    }
+  ],
+  "interpretations": [],
+  "prior_rounds": [],
+  "not_expressible": [
+    {
+      "what": "The only stated reason for the double patenting rejection is that the claims are not patentably distinct, shown by the side-by-side claim table; the action does not say, for any claim, whether the instant claim is anticipated by or obvious over the '559 claim, and gives no reasoning for the instant limitations that have no counterpart in the table's '559 claim.",
+      "quote": "Although the claims at issue are not identical, they are not patentably distinct from each other because the table below presents a comparison between the claim limitations of the instant application with corresponding claim limitations of the reference U. S. patent."
+    },
+    {
+      "what": "The table marks the language common to both claim sets in bold, but the captured text and the OCR do not keep the bold, so which words the examiner marked as common is not recorded; the mappings here pair limitations by row and wording only.",
+      "quote": "The bold-faced type identifies claim limitation language which is common to both the instant application and the reference U. S. patent."
+    },
+    {
+      "what": "The table pairs instant claim 2 with two '559 rows (claim 1 and claim 2), pairs instant claims 10 and 11 both with '559 claim 10, and shifts by one from there (instant 12-19 against '559 11-18); '559 claim 19 is not in the table, and the statement names '559 claims 1 - 18.",
+      "quote": "Claims 1 – 19 are rejected on the ground of nonstatutory double patenting as being unpatentable over claims 1 - 18 of U.S. Patent No. 10,928,559."
+    },
+    {
+      "what": "Where the instant dependent claim depends from instant claim 1 (claims 10, 14, 15, 17, 19), the table's '559 claim is an independent claim or depends from '559 claim 10 or 14, so the instant claim's base-claim limitations (claim 1's bottom, recess, protruding structure and guiding groove) are not set out again in those rows.",
+      "quote": null
+    },
+    {
+      "what": "The table reproduces instant claim 10 as \"wherein, and when\" while the claim on file reads \"wherein , and when\" (the wording the claim 10 objection quotes).",
+      "quote": "10. The aperture unit as claimed in claim 1, further comprising a second blade movably connected to the guiding element and the fixed portion, wherein, and when"
+    },
+    {
+      "what": "The action gives a reason for the indication of allowable subject matter in claim 20: the prior art of record neither shows nor suggests the second blade, plate-shaped blades on different planes; these are the words of claim 20 (and also of claim 7, which is rejected only on double patenting).",
+      "quote": "Regarding claim 20, the prior art made of record neither shows nor suggests the aperture unit, further comprising a second blade movably connected to the guiding element and the fixed portion, wherein the first blade and the second blade have a shape like a plate, and the first blade and the second blade are positioned on different planes."
+    },
+    {
+      "what": "The action states that a terminal disclaimer may overcome the double patenting rejection if the '559 patent is commonly owned (or under a joint research agreement), and that a terminal disclaimer alone is not a complete reply.",
+      "quote": "A timely filed terminal disclaimer in compliance with 37 CFR 1.321(c) or 1.321(d) may be used to overcome an actual or provisional rejection based on nonstatutory double patenting provided the reference application or patent either is shown to be commonly owned with the examined application, or claims an invention made as a result of activities undertaken within the scope of a joint research agreement."
+    },
+    {
+      "what": "The action also states that a terminal disclaimer must be accompanied by a reply requesting reconsideration.",
+      "quote": "The filing of a terminal disclaimer by itself is not a complete reply to a nonstatutory double patenting (NSDP) rejection. A complete reply requires that the terminal disclaimer be accompanied by a reply requesting reconsideration of the prior Office action."
+    },
+    {
+      "what": "The action asks the applicant to correct any minor errors in the specification, which the examiner says was not checked fully; no specific specification objection is stated in the body.",
+      "quote": "The lengthy specification has not been checked to the extent necessary to determine the presence of all possible minor errors. Applicant’s cooperation is requested in correcting any errors of which applicant may become aware in the specification."
+    },
+    {
+      "what": "The body text does not say whether the action is final; the CTNF code and the cover form (\"This action is non-final\", OCR, outside the ACTION TEXT) indicate a non-final action.",
+      "quote": "CTNF 18/411,942 CTNF 83517"
+    }
+  ]
+}

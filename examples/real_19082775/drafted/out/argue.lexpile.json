@@ -1,0 +1,1329 @@
+{
+ "lexpile": "0.3",
+ "id": "19-082-775-argue",
+ "title": "Response to Office Action",
+ "pack": "us-patent-prosecution@0.3",
+ "metadata": {
+  "application": "19/082,775",
+  "strategy": "argue",
+  "generator": "patents 0.3.0",
+  "compiled_with_errors": false,
+  "confidence": {
+   "note": "Two figures, never multiplied together. INTEGRITY estimates P(no bad item | every integrity check accepted): citations, quotations, absences, figure readings and amendment support good, the prose saying what the program says, and no sentence characterizing our own specification or claims. PERSUASION is the judge-only estimate that the persuasion points hold; whether the examiner agrees is decided by the examiner's next action, which judge rates alone do not give. Neither covers whether the office action was read into the record correctly.",
+   "gate": {
+    "compared": "integrity P(no bad item | all accepted)",
+    "threshold": 0.99,
+    "all_correct": 0.9978,
+    "floor": 0.9978,
+    "expected_undetected_defects": 0.0022,
+    "status": "integrity NOT MEASURED: figure computed from assumed rates",
+    "require_measured": false
+   },
+   "scores": {
+    "gate": "passed",
+    "persuasiveness": {
+     "score": 0.98,
+     "status": "estimate",
+     "label": "judge only, per rejection; unmeasured (assumed rates); not combined with any base rate"
+    },
+    "robustness": {
+     "score": null,
+     "status": "not estimated (deferred)",
+     "label": null
+    },
+    "assertiveness": {
+     "score": null,
+     "status": "not estimated (deferred)",
+     "label": null
+    }
+   },
+   "integrity": {
+    "judgments": 2,
+    "measured": 0,
+    "assumed": 2,
+    "all_correct": 0.9978,
+    "floor": 0.9978,
+    "expected_undetected_defects": 0.0022,
+    "prior_bad": 0.05,
+    "prior_bad_status": "assumed",
+    "measured_status": "integrity NOT MEASURED: figure computed from assumed rates",
+    "allowance_classes": {},
+    "catch_all_if_all_bad": 0.9604,
+    "exact_checks": {
+     "exact": 7,
+     "allowance_classes": {},
+     "what": "exact (q = 0): verbatim quotation at a resolved pinpoint after normalization only, claim wording, authority words in a pinned copy; every other match is counted in its allowance class"
+    },
+    "extraction": {
+     "recall": 1.0,
+     "status": "program-built: every citation is in the program (recall 1 by construction)"
+    },
+    "errors": 0
+   },
+   "composition": {
+    "facts_quoted_only": 6,
+    "facts_paraphrased": 0,
+    "own_document_paraphrases": 0,
+    "absences": 0,
+    "claim_recitations": 1,
+    "figure_readings": 0,
+    "authorities": 0,
+    "filed": 0,
+    "examiner_statements": 3,
+    "unsourced_assertions": 0,
+    "arguments": 4,
+    "arguments_by_scheme": {
+     "combination-defeats-reference": 1,
+     "no-anticipation-mischaracterized": 2,
+     "no-rationale-to-combine": 1
+    },
+    "inferences": 2,
+    "inferences_backed": 0,
+    "inferences_unbacked": 2,
+    "inferences_implicit": 1
+   },
+   "persuasion_by_rejection": {
+    "label": "judge only, per rejection; unmeasured (assumed rates); not combined with any base rate",
+    "counts": {
+     "answered-and-carrying": [
+      "R1",
+      "R2",
+      "R3"
+     ],
+     "answered-doubtful": [],
+     "unanswered": [],
+     "held in abeyance": [],
+     "no live claims": []
+    },
+    "weakest": {
+     "rejection": "R1",
+     "status": "answered-and-carrying",
+     "estimate": 0.98
+    }
+   },
+   "persuasion": {
+    "judgments": 12,
+    "measured": 0,
+    "assumed": 12,
+    "all_correct": 0.0001,
+    "floor": 0.0,
+    "label": "judge only; no base rate set",
+    "prior": null,
+    "combined": null,
+    "truth_label": "the examiner's next action",
+    "errors": 0
+   }
+  },
+  "pack_file": {
+   "id": "us-patent-prosecution",
+   "version": "0.3.5",
+   "sha256": "ef0fe9b23a9bcab5ac5775e8aa341543f6ad3012b44414d1663aa068d1004b45"
+  }
+ },
+ "sections": [
+  {
+   "id": "R1",
+   "heading": "Rejection of Claims 1–10 and 20 under 35 U.S.C. § 102(a)(1)"
+  },
+  {
+   "id": "R2",
+   "heading": "Rejection of Claims 11–18 under 35 U.S.C. § 103"
+  },
+  {
+   "id": "R3",
+   "heading": "Rejection of Claim 19 under 35 U.S.C. § 103"
+  },
+  {
+   "id": "closing",
+   "heading": "Conclusion"
+  }
+ ],
+ "sources": [
+  {
+   "id": "oa",
+   "kind": "office_action",
+   "citation": "Office Action",
+   "short": "Office Action"
+  },
+  {
+   "id": "verdegaal",
+   "kind": "case",
+   "citation": "Verdegaal Bros. v. Union Oil Co. of Cal., 814 F.2d 628, {pin} (Fed. Cir. 1987)",
+   "short": "Verdegaal, 814 F.2d at {pin}"
+  },
+  {
+   "id": "mpep",
+   "kind": "mpep",
+   "citation": "MPEP",
+   "version": "Rev. 01.2024 (the latest on uspto.gov on 8 December 2026); each rule's section revision mark is in its verification record"
+  },
+  {
+   "id": "claims",
+   "kind": "claims",
+   "citation": "claim {pin}"
+  },
+  {
+   "id": "strempke",
+   "kind": "prior_art",
+   "citation": "Strempke US 2020/0056873 A1",
+   "short": "Strempke"
+  },
+  {
+   "id": "friedebach",
+   "kind": "prior_art",
+   "citation": "Friedebach US 2020/0215713 A1",
+   "short": "Friedebach"
+  },
+  {
+   "id": "ksr",
+   "kind": "case",
+   "citation": "KSR Int'l Co. v. Teleflex Inc., 550 U.S. 398, {pin} (2007) (quoting In re Kahn, 441 F.3d 977, 988 (Fed. Cir. 2006))",
+   "short": "KSR, 550 U.S. at {pin}"
+  }
+ ],
+ "sentences": [
+  {
+   "id": "s1",
+   "type": "examiner_position",
+   "section": "R1",
+   "text": "The Office Action rejects claims 1–10 and 20 under 35 U.S.C. § 102(a)(1) as anticipated by Strempke",
+   "support": [
+    {
+     "source": "oa",
+     "locator": {
+      "scheme": "page",
+      "page": "2"
+     },
+     "verification": {
+      "status": "unchecked"
+     }
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "type": "examiner_position",
+   "section": "R1",
+   "text": "The Office Action asserts that Strempke's top and bottom direction in Figure 5 corresponds to the claimed “having a second direction extending along a length direction of the connector and being perpendicular to the first direction of the body”",
+   "support": [
+    {
+     "source": "oa",
+     "locator": {
+      "scheme": "page",
+      "page": "3"
+     },
+     "verification": {
+      "status": "unchecked"
+     }
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "type": "rule",
+   "section": "R1",
+   "text": "A claim is anticipated only if each and every element as set forth in the claim is found, either expressly or inherently described, in a single prior art reference",
+   "support": [
+    {
+     "source": "verdegaal",
+     "locator": {
+      "scheme": "page",
+      "page": "631"
+     },
+     "verification": {
+      "status": "verified",
+      "note": "checked against Verdegaal Bros. v. Union Oil Co. of Cal., 814 F.2d 628, 631 (Fed. Cir. 1987); MPEP 2131 by a model, not a person (2026-12-08); text sha256 085fa0964377"
+     },
+     "quote": "A claim is anticipated only if each and every element as set forth in the claim is found, either expressly or inherently described, in a single prior art reference"
+    },
+    {
+     "source": "mpep",
+     "locator": {
+      "scheme": "section",
+      "section": "2131"
+     },
+     "verification": {
+      "status": "verified",
+      "note": "checked against Verdegaal Bros. v. Union Oil Co. of Cal., 814 F.2d 628, 631 (Fed. Cir. 1987); MPEP 2131 by a model, not a person (2026-12-08); text sha256 085fa0964377"
+     },
+     "quote": "A claim is anticipated only if each and every element as set forth in the claim is found, either expressly or inherently described, in a single prior art reference"
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "type": "claim_language",
+   "section": "R1",
+   "text": "Claim 1 recites “having a second direction extending along a length direction of the connector and being perpendicular to the first direction of the body”",
+   "support": [
+    {
+     "source": "claims",
+     "locator": {
+      "scheme": "pinpoint",
+      "text": "1"
+     },
+     "quote": "having a second direction extending along a length direction of the connector and being perpendicular to the first direction of the body",
+     "verification": {
+      "status": "verified"
+     }
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "type": "examiner_position",
+   "section": "R1",
+   "text": "The Office Action states: “a connector (18) detachably connected to the body (see Figure 1)”",
+   "support": [
+    {
+     "source": "oa",
+     "locator": {
+      "scheme": "page",
+      "page": "3"
+     },
+     "verification": {
+      "status": "unchecked"
+     },
+     "quote": "a connector (18) detachably connected to the body (see Figure 1)"
+    }
+   ]
+  },
+  {
+   "id": "s6",
+   "type": "examiner_position",
+   "section": "R1",
+   "text": "The Office Action states: “having a second direction (top and bottom direction in Figure 5) extending along a length direction of the connector and being perpendicular to the first direction of the body (see Figure 5)”",
+   "support": [
+    {
+     "source": "oa",
+     "locator": {
+      "scheme": "page",
+      "page": "3"
+     },
+     "verification": {
+      "status": "unchecked"
+     },
+     "quote": "having a second direction (top and bottom direction in Figure 5) extending along a length direction of the connector and being perpendicular to the first direction of the body (see Figure 5)"
+    }
+   ]
+  },
+  {
+   "id": "s7",
+   "type": "fact",
+   "section": "R1",
+   "text": "Strempke states: “when viewed from the side, measuring bodies 18 extend in a generally elongated fashion from their forward end to their rearward end, with their bottom side 56 extending in generally parallel spaced relation to their top side 54”",
+   "support": [
+    {
+     "source": "strempke",
+     "locator": {
+      "scheme": "paragraph",
+      "para": "[0102]"
+     },
+     "quote": "when viewed from the side, measuring bodies 18 extend in a generally elongated fashion from their forward end to their rearward end, with their bottom side 56 extending in generally parallel spaced relation to their top side 54",
+     "verification": {
+      "status": "verified",
+      "note": "the fact is the quotation itself, found by code; no judge was asked; quote checked against the passage at [0102]"
+     }
+    }
+   ]
+  },
+  {
+   "id": "s8",
+   "type": "fact",
+   "section": "R1",
+   "text": "Strempke states: “FIG. 5 is a left side elevation view”",
+   "support": [
+    {
+     "source": "strempke",
+     "locator": {
+      "scheme": "paragraph",
+      "para": "[0059]"
+     },
+     "quote": "FIG. 5 is a left side elevation view",
+     "verification": {
+      "status": "verified",
+      "note": "the fact is the quotation itself, found by code; no judge was asked; quote checked against the passage at [0059]"
+     }
+    }
+   ]
+  },
+  {
+   "id": "s9",
+   "type": "argument",
+   "section": "R1",
+   "text": "The Office Action does not establish the §102(a)(1) rejection as to “having a second direction extending along a length direction of the connector and being perpendicular to the first direction of the body” in claim 1",
+   "challenges": [
+    "s2"
+   ]
+  },
+  {
+   "id": "s10",
+   "type": "examiner_position",
+   "section": "R1",
+   "text": "The Office Action asserts that Strempke's 180 corresponds to the claimed “a side abutting plate connected to a side face of the top abutting plate along the first direction such that an inner side of the side abutting plate is perpendicular to a bottom side of the top abutting plate”",
+   "support": [
+    {
+     "source": "oa",
+     "locator": {
+      "scheme": "page",
+      "page": "2"
+     },
+     "verification": {
+      "status": "unchecked"
+     }
+    }
+   ],
+   "attrs": {
+    "mapping": "mischaracterized"
+   }
+  },
+  {
+   "id": "s11",
+   "type": "claim_language",
+   "section": "R1",
+   "text": "Claim 1 recites “a side abutting plate connected to a side face of the top abutting plate along the first direction such that an inner side of the side abutting plate is perpendicular to a bottom side of the top abutting plate”",
+   "support": [
+    {
+     "source": "claims",
+     "locator": {
+      "scheme": "pinpoint",
+      "text": "1"
+     },
+     "quote": "a side abutting plate connected to a side face of the top abutting plate along the first direction such that an inner side of the side abutting plate is perpendicular to a bottom side of the top abutting plate",
+     "verification": {
+      "status": "verified"
+     }
+    }
+   ]
+  },
+  {
+   "id": "s12",
+   "type": "fact",
+   "section": "R1",
+   "text": "Strempke states: “support member 180 includes an elongated body or main body 183 , that has a generally cylindrical shape”",
+   "support": [
+    {
+     "source": "strempke",
+     "locator": {
+      "scheme": "paragraph",
+      "para": "[0147]"
+     },
+     "quote": "support member 180 includes an elongated body or main body 183 , that has a generally cylindrical shape",
+     "verification": {
+      "status": "verified",
+      "note": "the fact is the quotation itself, found by code; no judge was asked; quote checked against the passage at [0147]"
+     }
+    }
+   ]
+  },
+  {
+   "id": "s13",
+   "type": "argument",
+   "section": "R1",
+   "text": "The cited passage of Strempke does not disclose “a side abutting plate connected to a side face of the top abutting plate along the first direction such that an inner side of the side abutting plate is perpendicular to a bottom side of the top abutting plate” as recited in claim 1",
+   "challenges": [
+    "s10"
+   ]
+  },
+  {
+   "id": "s14",
+   "type": "conclusion",
+   "section": "R1",
+   "text": "Strempke therefore does not anticipate claim 1"
+  },
+  {
+   "id": "s15",
+   "type": "claim_language",
+   "section": "R1",
+   "text": "Claim 2 recites “The vertical clamping device for circular saw machines as claimed in claim 1”",
+   "support": [
+    {
+     "source": "claims",
+     "locator": {
+      "scheme": "pinpoint",
+      "text": "2"
+     },
+     "quote": "The vertical clamping device for circular saw machines as claimed in claim 1",
+     "verification": {
+      "status": "verified"
+     }
+    }
+   ]
+  },
+  {
+   "id": "s16",
+   "type": "claim_language",
+   "section": "R1",
+   "text": "Claim 3 recites “The vertical clamping device for circular saw machines as claimed in claim 2”",
+   "support": [
+    {
+     "source": "claims",
+     "locator": {
+      "scheme": "pinpoint",
+      "text": "3"
+     },
+     "quote": "The vertical clamping device for circular saw machines as claimed in claim 2",
+     "verification": {
+      "status": "verified"
+     }
+    }
+   ]
+  },
+  {
+   "id": "s17",
+   "type": "claim_language",
+   "section": "R1",
+   "text": "Claim 4 recites “The vertical clamping device for circular saw machines as claimed in claim 2”",
+   "support": [
+    {
+     "source": "claims",
+     "locator": {
+      "scheme": "pinpoint",
+      "text": "4"
+     },
+     "quote": "The vertical clamping device for circular saw machines as claimed in claim 2",
+     "verification": {
+      "status": "verified"
+     }
+    }
+   ]
+  },
+  {
+   "id": "s18",
+   "type": "claim_language",
+   "section": "R1",
+   "text": "Claim 5 recites “The vertical clamping device for circular saw machines as claimed in claim 2”",
+   "support": [
+    {
+     "source": "claims",
+     "locator": {
+      "scheme": "pinpoint",
+      "text": "5"
+     },
+     "quote": "The vertical clamping device for circular saw machines as claimed in claim 2",
+     "verification": {
+      "status": "verified"
+     }
+    }
+   ]
+  },
+  {
+   "id": "s19",
+   "type": "claim_language",
+   "section": "R1",
+   "text": "Claim 6 recites “The vertical clamping device for circular saw machines as claimed in claim 1”",
+   "support": [
+    {
+     "source": "claims",
+     "locator": {
+      "scheme": "pinpoint",
+      "text": "6"
+     },
+     "quote": "The vertical clamping device for circular saw machines as claimed in claim 1",
+     "verification": {
+      "status": "verified"
+     }
+    }
+   ]
+  },
+  {
+   "id": "s20",
+   "type": "claim_language",
+   "section": "R1",
+   "text": "Claim 7 recites “The vertical clamping device for circular saw machines as claimed in claim 2”",
+   "support": [
+    {
+     "source": "claims",
+     "locator": {
+      "scheme": "pinpoint",
+      "text": "7"
+     },
+     "quote": "The vertical clamping device for circular saw machines as claimed in claim 2",
+     "verification": {
+      "status": "verified"
+     }
+    }
+   ]
+  },
+  {
+   "id": "s21",
+   "type": "claim_language",
+   "section": "R1",
+   "text": "Claim 8 recites “The vertical clamping device for circular saw machines as claimed in claim 3”",
+   "support": [
+    {
+     "source": "claims",
+     "locator": {
+      "scheme": "pinpoint",
+      "text": "8"
+     },
+     "quote": "The vertical clamping device for circular saw machines as claimed in claim 3",
+     "verification": {
+      "status": "verified"
+     }
+    }
+   ]
+  },
+  {
+   "id": "s22",
+   "type": "claim_language",
+   "section": "R1",
+   "text": "Claim 9 recites “The vertical clamping device for circular saw machines as claimed in claim 4”",
+   "support": [
+    {
+     "source": "claims",
+     "locator": {
+      "scheme": "pinpoint",
+      "text": "9"
+     },
+     "quote": "The vertical clamping device for circular saw machines as claimed in claim 4",
+     "verification": {
+      "status": "verified"
+     }
+    }
+   ]
+  },
+  {
+   "id": "s23",
+   "type": "claim_language",
+   "section": "R1",
+   "text": "Claim 10 recites “The vertical clamping device for circular saw machines as claimed in claim 5”",
+   "support": [
+    {
+     "source": "claims",
+     "locator": {
+      "scheme": "pinpoint",
+      "text": "10"
+     },
+     "quote": "The vertical clamping device for circular saw machines as claimed in claim 5",
+     "verification": {
+      "status": "verified"
+     }
+    }
+   ]
+  },
+  {
+   "id": "s24",
+   "type": "claim_language",
+   "section": "R1",
+   "text": "Claim 20 recites “The vertical clamping device for circular saw machines as claimed in claim 1”",
+   "support": [
+    {
+     "source": "claims",
+     "locator": {
+      "scheme": "pinpoint",
+      "text": "20"
+     },
+     "quote": "The vertical clamping device for circular saw machines as claimed in claim 1",
+     "verification": {
+      "status": "verified"
+     }
+    }
+   ]
+  },
+  {
+   "id": "s25",
+   "type": "conclusion",
+   "section": "R1",
+   "text": "Claims 2–10 and 20 depend from claim 1 and are patentable over Strempke for at least the same reasons",
+   "resolves": [
+    "R1"
+   ]
+  },
+  {
+   "id": "s26",
+   "type": "examiner_position",
+   "section": "R2",
+   "text": "The Office Action rejects claims 11–18 under 35 U.S.C. § 103 as unpatentable over Strempke in view of Friedebach",
+   "support": [
+    {
+     "source": "oa",
+     "locator": {
+      "scheme": "page",
+      "page": "6"
+     },
+     "verification": {
+      "status": "unchecked"
+     }
+    }
+   ]
+  },
+  {
+   "id": "s27",
+   "type": "rule",
+   "section": "R2",
+   "text": "If a proposed modification would render the prior art invention being modified unsatisfactory for its intended purpose, there may be no suggestion or motivation to make the proposed modification",
+   "support": [
+    {
+     "source": "mpep",
+     "locator": {
+      "scheme": "section",
+      "section": "2143.01, subsection V (citing In re Gordon, 733 F.2d 900 (Fed. Cir. 1984))"
+     },
+     "verification": {
+      "status": "verified",
+      "note": "checked against MPEP 2143.01, subsection V (citing In re Gordon, 733 F.2d 900 (Fed. Cir. 1984)) by a model, not a person (2026-12-08); text sha256 fa28cd979373"
+     },
+     "quote": "If a proposed modification would render the prior art invention being modified unsatisfactory for its intended purpose, there may be no suggestion or motivation to make the proposed modification"
+    }
+   ]
+  },
+  {
+   "id": "s28",
+   "type": "examiner_position",
+   "section": "R2",
+   "text": "The Office Action asserts that it would have been obvious to one of ordinary skill in the art to modify the device of Strempke to add the fastener and hole arrangement, as taught by Friedebach, in order to better secure the plate (citing the abstract of Friedebach)",
+   "support": [
+    {
+     "source": "oa",
+     "locator": {
+      "scheme": "page",
+      "page": "7"
+     },
+     "verification": {
+      "status": "unchecked"
+     }
+    }
+   ]
+  },
+  {
+   "id": "s29",
+   "type": "fact",
+   "section": "R2",
+   "text": "Strempke states: “The measuring bar slides within the measuring body to accommodate the desired workpiece thickness”",
+   "support": [
+    {
+     "source": "strempke",
+     "locator": {
+      "scheme": "pinpoint",
+      "text": "abstract"
+     },
+     "quote": "The measuring bar slides within the measuring body to accommodate the desired workpiece thickness",
+     "verification": {
+      "status": "verified",
+      "note": "the fact is the quotation itself, found by code; no judge was asked; quote checked against the passage at abstract"
+     }
+    }
+   ]
+  },
+  {
+   "id": "s30",
+   "type": "examiner_position",
+   "section": "R2",
+   "text": "The Office Action states: “a top abutting plate (20)”",
+   "support": [
+    {
+     "source": "oa",
+     "locator": {
+      "scheme": "page",
+      "page": "2"
+     },
+     "verification": {
+      "status": "unchecked"
+     },
+     "quote": "a top abutting plate (20)"
+    }
+   ]
+  },
+  {
+   "id": "s31",
+   "type": "examiner_position",
+   "section": "R2",
+   "text": "The Office Action states: “a connector (18) detachably connected to the body (see Figure 1)”",
+   "support": [
+    {
+     "source": "oa",
+     "locator": {
+      "scheme": "page",
+      "page": "3"
+     },
+     "verification": {
+      "status": "unchecked"
+     },
+     "quote": "a connector (18) detachably connected to the body (see Figure 1)"
+    }
+   ]
+  },
+  {
+   "id": "s32",
+   "type": "fact",
+   "section": "R2",
+   "text": "Strempke states: “the further measuring bar 20 is slid forward under housing 62 , the narrower the cut on workpiece 22”",
+   "support": [
+    {
+     "source": "strempke",
+     "locator": {
+      "scheme": "paragraph",
+      "para": "[0119]"
+     },
+     "quote": "the further measuring bar 20 is slid forward under housing 62 , the narrower the cut on workpiece 22",
+     "verification": {
+      "status": "verified",
+      "note": "the fact is the quotation itself, found by code; no judge was asked; quote checked against the passage at [0119]"
+     }
+    }
+   ]
+  },
+  {
+   "id": "s33",
+   "type": "fact",
+   "section": "R2",
+   "text": "Friedebach states: “knobs 12 having threaded posts 13 that extend through apertures 14 in the track 8 and engage threaded apertures 15 in the square alignment portion 2”",
+   "support": [
+    {
+     "source": "friedebach",
+     "locator": {
+      "scheme": "paragraph",
+      "para": "[0025]"
+     },
+     "quote": "knobs 12 having threaded posts 13 that extend through apertures 14 in the track 8 and engage threaded apertures 15 in the square alignment portion 2",
+     "verification": {
+      "status": "verified",
+      "note": "the fact is the quotation itself, found by code; no judge was asked; quote checked against the passage at [0025]"
+     }
+    }
+   ]
+  },
+  {
+   "id": "s34",
+   "type": "argument",
+   "section": "R2",
+   "text": "Under the proposed modification, threaded posts passing through holes in Strempke's measuring bar 20 and engaging threaded holes in its measuring body 18 would join the bar to the body at those holes.",
+   "declaration": "needs_support"
+  },
+  {
+   "id": "s35",
+   "type": "argument",
+   "section": "R2",
+   "text": "The proposed modification would render Strempke unsatisfactory for its intended purpose",
+   "challenges": [
+    "s28"
+   ]
+  },
+  {
+   "id": "s36",
+   "type": "conclusion",
+   "section": "R2",
+   "text": "Claims 11–15 therefore would not have been obvious over Strempke in view of Friedebach"
+  },
+  {
+   "id": "s37",
+   "type": "claim_language",
+   "section": "R2",
+   "text": "Claim 16 recites “The vertical clamping device for circular saw machines as claimed in claim 11”",
+   "support": [
+    {
+     "source": "claims",
+     "locator": {
+      "scheme": "pinpoint",
+      "text": "16"
+     },
+     "quote": "The vertical clamping device for circular saw machines as claimed in claim 11",
+     "verification": {
+      "status": "verified"
+     }
+    }
+   ]
+  },
+  {
+   "id": "s38",
+   "type": "claim_language",
+   "section": "R2",
+   "text": "Claim 17 recites “The vertical clamping device for circular saw machines as claimed in claim 12”",
+   "support": [
+    {
+     "source": "claims",
+     "locator": {
+      "scheme": "pinpoint",
+      "text": "17"
+     },
+     "quote": "The vertical clamping device for circular saw machines as claimed in claim 12",
+     "verification": {
+      "status": "verified"
+     }
+    }
+   ]
+  },
+  {
+   "id": "s39",
+   "type": "claim_language",
+   "section": "R2",
+   "text": "Claim 18 recites “The vertical clamping device for circular saw machines as claimed in claim 16”",
+   "support": [
+    {
+     "source": "claims",
+     "locator": {
+      "scheme": "pinpoint",
+      "text": "18"
+     },
+     "quote": "The vertical clamping device for circular saw machines as claimed in claim 16",
+     "verification": {
+      "status": "verified"
+     }
+    }
+   ]
+  },
+  {
+   "id": "s40",
+   "type": "conclusion",
+   "section": "R2",
+   "text": "Claims 16–18 depend from the claims addressed above and are patentable over Strempke in view of Friedebach for at least the same reasons",
+   "resolves": [
+    "R2"
+   ]
+  },
+  {
+   "id": "s41",
+   "type": "examiner_position",
+   "section": "R3",
+   "text": "The Office Action rejects claim 19 under 35 U.S.C. § 103 as unpatentable over Strempke",
+   "support": [
+    {
+     "source": "oa",
+     "locator": {
+      "scheme": "page",
+      "page": "8"
+     },
+     "verification": {
+      "status": "unchecked"
+     }
+    }
+   ]
+  },
+  {
+   "id": "s42",
+   "type": "rule",
+   "section": "R3",
+   "text": "[R]ejections on obviousness grounds cannot be sustained by mere conclusory statements; instead, there must be some articulated reasoning with some rational underpinning to support the legal conclusion of obviousness",
+   "support": [
+    {
+     "source": "ksr",
+     "locator": {
+      "scheme": "page",
+      "page": "418"
+     },
+     "verification": {
+      "status": "verified",
+      "note": "checked against KSR Int'l Co. v. Teleflex Inc., 550 U.S. 398, 418 (2007) (quoting In re Kahn, 441 F.3d 977, 988 (Fed. Cir. 2006)) by a model, not a person (2026-12-08); text sha256 722ad3243f39"
+     },
+     "quote": "[R]ejections on obviousness grounds cannot be sustained by mere conclusory statements; instead, there must be some articulated reasoning with some rational underpinning to support the legal conclusion of obviousness"
+    }
+   ]
+  },
+  {
+   "id": "s43",
+   "type": "examiner_position",
+   "section": "R3",
+   "text": "The Office Action asserts that it would have been obvious to one of ordinary skill in the art to modify the device of Strempke to make other parts of the device also out of aluminum, as taught by Strempke, in order to make the tool (citing the abstract and MPEP 2144.04 VII)",
+   "support": [
+    {
+     "source": "oa",
+     "locator": {
+      "scheme": "pinpoint",
+      "text": "7-8"
+     },
+     "verification": {
+      "status": "unchecked"
+     }
+    }
+   ]
+  },
+  {
+   "id": "s44",
+   "type": "argument",
+   "section": "R3",
+   "text": "The Office Action does not articulate a reasoned basis for the proposed combination: a reason to make Strempke's measuring body by aluminum extrusion",
+   "challenges": [
+    "s43"
+   ]
+  },
+  {
+   "id": "s45",
+   "type": "conclusion",
+   "section": "R3",
+   "text": "Claim 19 therefore would not have been obvious over Strempke",
+   "resolves": [
+    "R3"
+   ]
+  },
+  {
+   "id": "s46",
+   "type": "request",
+   "section": "closing",
+   "text": "Applicant requests withdrawal of the rejection of claims 1–10 and 20 under 35 U.S.C. § 102(a)(1)"
+  },
+  {
+   "id": "s47",
+   "type": "request",
+   "section": "closing",
+   "text": "Applicant requests withdrawal of the rejection of claims 11–18 under 35 U.S.C. § 103"
+  },
+  {
+   "id": "s48",
+   "type": "request",
+   "section": "closing",
+   "text": "Applicant requests withdrawal of the rejection of claim 19 under 35 U.S.C. § 103"
+  }
+ ],
+ "inferences": [
+  {
+   "id": "i1",
+   "conclusion": "s9",
+   "premises": [
+    "s3",
+    "s4",
+    "s2",
+    "s5",
+    "s6",
+    "s7",
+    "s8"
+   ],
+   "scheme": "no-anticipation-mischaracterized"
+  },
+  {
+   "id": "i2",
+   "conclusion": "s13",
+   "premises": [
+    "s3",
+    "s11",
+    "s10",
+    "s12"
+   ],
+   "scheme": "no-anticipation-mischaracterized"
+  },
+  {
+   "id": "i3",
+   "conclusion": "s14",
+   "premises": [
+    "s9",
+    "s13"
+   ]
+  },
+  {
+   "id": "i4",
+   "conclusion": "s25",
+   "premises": [
+    "s14",
+    "s9",
+    "s13",
+    "s15",
+    "s16",
+    "s17",
+    "s18",
+    "s19",
+    "s20",
+    "s21",
+    "s22",
+    "s23",
+    "s24"
+   ],
+   "scheme": "allowable-by-dependency"
+  },
+  {
+   "id": "i5",
+   "conclusion": "s34",
+   "premises": [
+    "s30",
+    "s31",
+    "s33",
+    "s32",
+    "s29"
+   ]
+  },
+  {
+   "id": "i6",
+   "conclusion": "s35",
+   "premises": [
+    "s27",
+    "s28",
+    "s29",
+    "s30",
+    "s31",
+    "s32",
+    "s33",
+    "s34"
+   ],
+   "scheme": "combination-defeats-reference"
+  },
+  {
+   "id": "i7",
+   "conclusion": "s36",
+   "premises": [
+    "s35"
+   ]
+  },
+  {
+   "id": "i8",
+   "conclusion": "s40",
+   "premises": [
+    "s36",
+    "s35",
+    "s37",
+    "s38",
+    "s39"
+   ],
+   "scheme": "allowable-by-dependency"
+  },
+  {
+   "id": "i9",
+   "conclusion": "s44",
+   "premises": [
+    "s42",
+    "s43"
+   ],
+   "scheme": "no-rationale-to-combine"
+  },
+  {
+   "id": "i10",
+   "conclusion": "s45",
+   "premises": [
+    "s44"
+   ]
+  },
+  {
+   "id": "i11",
+   "conclusion": "s46",
+   "premises": [
+    "s25"
+   ]
+  },
+  {
+   "id": "i12",
+   "conclusion": "s47",
+   "premises": [
+    "s40"
+   ]
+  },
+  {
+   "id": "i13",
+   "conclusion": "s48",
+   "premises": [
+    "s45"
+   ]
+  }
+ ],
+ "issues": [
+  {
+   "id": "R1",
+   "raised_by": [
+    "s1"
+   ],
+   "title": "Claims 1–10 and 20, §102(a)(1) over Strempke",
+   "ground": "102"
+  },
+  {
+   "id": "R2",
+   "raised_by": [
+    "s26"
+   ],
+   "title": "Claims 11–18, §103 over Strempke in view of Friedebach",
+   "ground": "103"
+  },
+  {
+   "id": "R3",
+   "raised_by": [
+    "s41"
+   ],
+   "title": "Claim 19, §103 over Strempke",
+   "ground": "103"
+  }
+ ],
+ "judgments": [
+  {
+   "target": {
+    "kind": "inference",
+    "id": "i1"
+   },
+   "by": {
+    "kind": "model",
+    "name": "claude-sonnet-5-5 adapt-judge/0.5"
+   },
+   "answer": "supported: The argument asserts only that the recited limitation was not shown, and its supporting facts (connector 18's elongation versus the mapped top-and-bottom direction) go to the recited \"length direction of the connector\" without adding any unrecited feature.",
+   "shown": "LIMITATION (claim 1, element f): having a second direction extending along a length direction of the connector and being perpendicular to the first direction of the body\nTHE EXAMINER'S MAPPING (Office Action p. 3): Strempke, top and bottom direction in Figure 5 (Figure 5); the examiner's words: having a second direction (top and bottom direction in Figure 5) extending along a length direction of the connector and being perpendicular to the first direction of the body (see Figure 5)\nTHE EXAMINER'S MAPPING OF ANOTHER ELEMENT (claim 1, element b, “a body having a first direction extending along a length direction of the body”): Strempke, left and right direction in Figure 4 (Figure 4); the examiner's words: a body having a first direction extending along a length direction of the body (left and right direction in Figure 4)\nTHE EXAMINER'S MAPPING OF ANOTHER ELEMENT (claim 1, element d, “a side abutting plate connected to a side face of the top abutting plate along the first direction such that an inner si”): Strempke, 180; connection via 18; the examiner's words: a side abutting plate (180) connected to a side face of the top abutting plate along the first direction such that an inner side of the side abutting plate is perpendicular to a bottom side of the top abutting plate (connection via 18)\nTHE EXAMINER'S MAPPING OF ANOTHER ELEMENT (claim 1, element e, “a connector detachably connected to the body”): Strempke, 18 (Figure 1); the examiner's words: a connector (18) detachably connected to the body (see Figure 1)\nTHE EXAMINER'S MAPPING OF ANOTHER ELEMENT (claim 1, element g, “a connecting recess formed through a bottom of the connector along a direction being parallel to the first direction of ”): Strempke, 106 (Figure 10); the examiner's words: a connecting recess (106) formed through a bottom of the connector along a direction being parallel to the first direction of the body (see Figure 10)\nTHE EXAMINER'S MAPPING OF ANOTHER ELEMENT (claim 1, element h, “mounted on an end of the body, and having an extending direction being perpendicular to the second direction of the conn”): Strempke, Figure 10; the examiner's words: mounted on an end of the body, and having an extending direction being perpendicular to the second direction of the connector (see Figure 10)\nTHE EXAMINER'S MAPPING OF ANOTHER ELEMENT (claim 1, element i, “a connecting block disposed on a side of the connector at a side of the connecting recess away from the body”): Strempke, 72; the examiner's words: a connecting block (72) disposed on a side of the connector at a side of the connecting recess away from the body\nTHE EXAMINER'S MAPPING OF ANOTHER ELEMENT (claim 1, element j, “having a connecting rail formed on and protruded from a bottom of the connecting block and extending along the second di”): Strempke, 78; the examiner's words: having a connecting rail (78) formed on and protruded from a bottom of the connecting block and extending along the second direction of the connector\nTHE EXAMINER'S MAPPING OF ANOTHER ELEMENT (claim 1, element k, “an operating button rotatably connected to the connector”): Strempke, 82; the examiner's words: an operating button (82) rotatably connected to the connector\nARGUMENT: The Office Action does not establish the §102(a)(1) rejection as to “having a second direction extending along a length direction of the connector and being perpendicular to the first direction of the body” in claim 1\nFACTS:\n- Claim 1 recites “having a second direction extending along a length direction of the connector and being perpendicular to the first direction of the body”\n- a connector (18) detachably connected to the body (see Figure 1)\n- having a second direction (top and bottom direction in Figure 5) extending along a length direction of the connector and being perpendicular to the first direction of the body (see Figure 5)\n- Strempke states: “when viewed from the side, measuring bodies 18 extend in a generally elongated fashion from their forward end to their rearward end, with their bottom side 56 extending in generally parallel spaced relation to their top side 54”\n- Strempke states: “FIG. 5 is a left side elevation view”",
+   "flag": false,
+   "prompt_version": "patents-judge/0.2"
+  },
+  {
+   "target": {
+    "kind": "inference",
+    "id": "i2"
+   },
+   "by": {
+    "kind": "model",
+    "name": "claude-sonnet-5-5 adapt-judge/0.5"
+   },
+   "answer": "supported: The argument only asserts that the cited passage of Strempke fails to disclose the element d language, quoted verbatim from claim 1, and adds no unrecited feature (this does not assess whether the assertion is correct or adequately supported).",
+   "shown": "LIMITATION (claim 1, element d): a side abutting plate connected to a side face of the top abutting plate along the first direction such that an inner side of the side abutting plate is perpendicular to a bottom side of the top abutting plate\nTHE EXAMINER'S MAPPING (Office Action p. 2): Strempke, 180; connection via 18; the examiner's words: a side abutting plate (180) connected to a side face of the top abutting plate along the first direction such that an inner side of the side abutting plate is perpendicular to a bottom side of the top abutting plate (connection via 18)\nTHE EXAMINER'S MAPPING OF ANOTHER ELEMENT (claim 1, element b, “a body having a first direction extending along a length direction of the body”): Strempke, left and right direction in Figure 4 (Figure 4); the examiner's words: a body having a first direction extending along a length direction of the body (left and right direction in Figure 4)\nTHE EXAMINER'S MAPPING OF ANOTHER ELEMENT (claim 1, element c, “a top abutting plate”): Strempke, 20; the examiner's words: a top abutting plate (20)\nTHE EXAMINER'S MAPPING OF ANOTHER ELEMENT (claim 1, element f, “having a second direction extending along a length direction of the connector and being perpendicular to the first direc”): Strempke, top and bottom direction in Figure 5 (Figure 5); the examiner's words: having a second direction (top and bottom direction in Figure 5) extending along a length direction of the connector and being perpendicular to the first direction of the body (see Figure 5)\nTHE EXAMINER'S MAPPING OF ANOTHER ELEMENT (claim 1, element g, “a connecting recess formed through a bottom of the connector along a direction being parallel to the first direction of ”): Strempke, 106 (Figure 10); the examiner's words: a connecting recess (106) formed through a bottom of the connector along a direction being parallel to the first direction of the body (see Figure 10)\nTHE EXAMINER'S MAPPING OF ANOTHER ELEMENT (claim 1, element h, “mounted on an end of the body, and having an extending direction being perpendicular to the second direction of the conn”): Strempke, Figure 10; the examiner's words: mounted on an end of the body, and having an extending direction being perpendicular to the second direction of the connector (see Figure 10)\nTHE EXAMINER'S MAPPING OF ANOTHER ELEMENT (claim 1, element j, “having a connecting rail formed on and protruded from a bottom of the connecting block and extending along the second di”): Strempke, 78; the examiner's words: having a connecting rail (78) formed on and protruded from a bottom of the connecting block and extending along the second direction of the connector\nARGUMENT: The cited passage of Strempke does not disclose “a side abutting plate connected to a side face of the top abutting plate along the first direction such that an inner side of the side abutting plate is perpendicular to a bottom side of the top abutting plate” as recited in claim 1\nFACTS:\n- Strempke states: “support member 180 includes an elongated body or main body 183 , that has a generally cylindrical shape”",
+   "flag": false,
+   "prompt_version": "patents-judge/0.2"
+  },
+  {
+   "target": {
+    "kind": "inference",
+    "id": "i2"
+   },
+   "by": {
+    "kind": "model",
+    "name": "claude-sonnet-5-5 adapt-judge/0.5"
+   },
+   "answer": "supported: The examiner maps Strempke's element 180 to the claimed side abutting plate, so its generally cylindrical shape bears on whether it is a \"plate\" with an inner side perpendicular to the bottom side of the top abutting plate.",
+   "shown": "CLAIM LIMITATION (claim 1, element d): a side abutting plate connected to a side face of the top abutting plate along the first direction such that an inner side of the side abutting plate is perpendicular to a bottom side of the top abutting plate\nTHE EXAMINER'S MAPPING (Office Action p. 2): Strempke, 180; connection via 18; the examiner's words: a side abutting plate (180) connected to a side face of the top abutting plate along the first direction such that an inner side of the side abutting plate is perpendicular to a bottom side of the top abutting plate (connection via 18)\nTHE ARGUMENT: The cited passage of Strempke does not disclose “a side abutting plate connected to a side face of the top abutting plate along the first direction such that an inner side of the side abutting plate is perpendicular to a bottom side of the top abutting plate” as recited in claim 1\nTHE FACT IS FROM: [Strempke, [0147]]",
+   "flag": false,
+   "prompt_version": "patents-judge/0.2"
+  },
+  {
+   "target": {
+    "kind": "inference",
+    "id": "i2"
+   },
+   "by": {
+    "kind": "model",
+    "name": "panel(all): claude-sonnet-5-5 adapt-judge/0.5 + claude-opus-5-5 adapt-judge/0.5"
+   },
+   "answer": "supported: unanimous pass. [claude-sonnet-5-5 adapt-judge/0.5] pass: The cited passage describes member 180 as a generally cylindrical elongated body extending through an opening in rear section 70, not a plate connected to a side face of top plate 20 with a perpendicular inner side, which is more than a wording difference, and nothing shown indicates another part of Strempke discloses the element (the full reference, including what \"18\" is, was not provided). | [claude-opus-5-5 adapt-judge/0.5] pass: Strempke [0147] describes support member 180 as a cylindrical body that passes through an opening in rear section 70 beside measuring bar 20, which is not a plate connected to a side face of 20 with an inner side perpendicular to its bottom; the passage never mentions the cited connection 18, nothing shown points to another part of Strempke disclosing the element, and the gap is substantive rather than a matter of wording.",
+   "shown": "RULE:\n- A claim is anticipated only if each and every element as set forth in the claim is found, either expressly or inherently described, in a single prior art reference (Verdegaal Bros. v. Union Oil Co. of Cal., 814 F.2d 628, 631 (Fed. Cir. 1987); MPEP 2131)\nPREMISES:\n- Claim 1 recites “a side abutting plate connected to a side face of the top abutting plate along the first direction such that an inner side of the side abutting plate is perpendicular to a bottom side of the top abutting plate”\n- THE EXAMINER'S MAPPING (Office Action p. 2): Strempke, 180; connection via 18; the examiner's words: a side abutting plate (180) connected to a side face of the top abutting plate along the first direction such that an inner side of the side abutting plate is perpendicular to a bottom side of the top abutting plate (connection via 18)\n- Strempke states: “support member 180 includes an elongated body or main body 183 , that has a generally cylindrical shape”\n-   PASSAGE [Strempke, [0147]] In the arrangement shown, as one example, support member 180 includes an elongated body or main body 183 , that has a generally cylindrical shape, that extends a length from a head 182 positioned at its upper end before terminating in a flat end at lower end 184 . In the arrangement shown, as one example, support member 180 extends through an opening 186 of corresponding size in the rear section 70 . In the arrangement shown, as one example, support 180 is positioned in rear section 70 on one side of measuring bar 20 whereas wedge 156 and fastener 162 of locking member 150 are positioned in rear section 70 on the other side of measuring bar 20 .\n- THE EXAMINER'S MAPPING OF ANOTHER ELEMENT (claim 1, element b, “a body having a first direction extending along a length direction of the body”): Strempke, left and right direction in Figure 4 (Figure 4); the examiner's words: a body having a first direction extending along a length direction of the body (left and right direction in Figure 4)\n- THE EXAMINER'S MAPPING OF ANOTHER ELEMENT (claim 1, element c, “a top abutting plate”): Strempke, 20; the examiner's words: a top abutting plate (20)\n- THE EXAMINER'S MAPPING OF ANOTHER ELEMENT (claim 1, element f, “having a second direction extending along a length direction of the connector and being perpendicular to the first direc”): Strempke, top and bottom direction in Figure 5 (Figure 5); the examiner's words: having a second direction (top and bottom direction in Figure 5) extending along a length direction of the connector and being perpendicular to the first direction of the body (see Figure 5)\n- THE EXAMINER'S MAPPING OF ANOTHER ELEMENT (claim 1, element g, “a connecting recess formed through a bottom of the connector along a direction being parallel to the first direction of ”): Strempke, 106 (Figure 10); the examiner's words: a connecting recess (106) formed through a bottom of the connector along a direction being parallel to the first direction of the body (see Figure 10)\n- THE EXAMINER'S MAPPING OF ANOTHER ELEMENT (claim 1, element h, “mounted on an end of the body, and having an extending direction being perpendicular to the second direction of the conn”): Strempke, Figure 10; the examiner's words: mounted on an end of the body, and having an extending direction being perpendicular to the second direction of the connector (see Figure 10)\n- THE EXAMINER'S MAPPING OF ANOTHER ELEMENT (claim 1, element j, “having a connecting rail formed on and protruded from a bottom of the connecting block and extending along the second di”): Strempke, 78; the examiner's words: having a connecting rail (78) formed on and protruded from a bottom of the connecting block and extending along the second direction of the connector",
+   "flag": false,
+   "prompt_version": "patents-judge/0.2"
+  },
+  {
+   "target": {
+    "kind": "inference",
+    "id": "i6"
+   },
+   "by": {
+    "kind": "model",
+    "name": "claude-sonnet-5-5 adapt-judge/0.5"
+   },
+   "answer": "supported: The sliding of the measuring bar within the measuring body to fit workpiece thickness describes Strempke's intended operation, which is relevant to the argument that adding Friedebach's fastener and hole arrangement would make Strempke unsatisfactory for that purpose, although the statement alone does not show that the modification would impede the sliding.",
+   "shown": "THE EXAMINER'S REASON (Office Action p. 7, reason to combine): it would have been obvious to one of ordinary skill in the art to modify the device of Strempke to add the fastener and hole arrangement, as taught by Friedebach, in order to better secure the plate (citing the abstract of Friedebach)\nTHE EXAMINER'S MAPPING (Office Action p. 2): Strempke, left and right direction in Figure 4 (Figure 4); the examiner's words: a body having a first direction extending along a length direction of the body (left and right direction in Figure 4)\nTHE EXAMINER'S MAPPING (Office Action p. 2): Strempke, 20; the examiner's words: a top abutting plate (20)\nTHE EXAMINER'S MAPPING (Office Action p. 2): Strempke, 180; connection via 18; the examiner's words: a side abutting plate (180) connected to a side face of the top abutting plate along the first direction such that an inner side of the side abutting plate is perpendicular to a bottom side of the top abutting plate (connection via 18)\nTHE EXAMINER'S MAPPING (Office Action p. 3): Strempke, 18 (Figure 1); the examiner's words: a connector (18) detachably connected to the body (see Figure 1)\nTHE EXAMINER'S MAPPING (Office Action p. 3): Strempke, top and bottom direction in Figure 5 (Figure 5); the examiner's words: having a second direction (top and bottom direction in Figure 5) extending along a length direction of the connector and being perpendicular to the first direction of the body (see Figure 5)\nTHE EXAMINER'S MAPPING (Office Action p. 3): Strempke, 106 (Figure 10); the examiner's words: a connecting recess (106) formed through a bottom of the connector along a direction being parallel to the first direction of the body (see Figure 10)\nTHE EXAMINER'S MAPPING (Office Action p. 3): Strempke, Figure 10; the examiner's words: mounted on an end of the body, and having an extending direction being perpendicular to the second direction of the connector (see Figure 10)\nTHE EXAMINER'S MAPPING (Office Action p. 3): Strempke, 72; the examiner's words: a connecting block (72) disposed on a side of the connector at a side of the connecting recess away from the body\nTHE EXAMINER'S MAPPING (Office Action p. 3): Strempke, 78; the examiner's words: having a connecting rail (78) formed on and protruded from a bottom of the connecting block and extending along the second direction of the connector\nTHE EXAMINER'S MAPPING (Office Action p. 3): Strempke, 82; the examiner's words: an operating button (82) rotatably connected to the connector\nTHE EXAMINER'S MAPPING (Office Action p. 3): Strempke, 90 (Figure 5); the examiner's words: having an engaging element (90) extending below the connecting block (see Figure 5)\nTHE ARGUMENT: The proposed modification would render Strempke unsatisfactory for its intended purpose\nTHE FACT IS FROM: [Strempke, abstract]",
+   "flag": false,
+   "prompt_version": "patents-judge/0.2"
+  },
+  {
+   "target": {
+    "kind": "inference",
+    "id": "i6"
+   },
+   "by": {
+    "kind": "model",
+    "name": "claude-sonnet-5-5 adapt-judge/0.5"
+   },
+   "answer": "supported: The fact shows that measuring bar 20, which the examiner maps as the top abutting plate, slides relative to housing 62 to set the cut width, which bears on whether adding fasteners and holes to better secure the plate would defeat Strempke's intended adjustability (though the fact alone does not show that the modification would prevent sliding).",
+   "shown": "THE EXAMINER'S REASON (Office Action p. 7, reason to combine): it would have been obvious to one of ordinary skill in the art to modify the device of Strempke to add the fastener and hole arrangement, as taught by Friedebach, in order to better secure the plate (citing the abstract of Friedebach)\nTHE EXAMINER'S MAPPING (Office Action p. 2): Strempke, left and right direction in Figure 4 (Figure 4); the examiner's words: a body having a first direction extending along a length direction of the body (left and right direction in Figure 4)\nTHE EXAMINER'S MAPPING (Office Action p. 2): Strempke, 20; the examiner's words: a top abutting plate (20)\nTHE EXAMINER'S MAPPING (Office Action p. 2): Strempke, 180; connection via 18; the examiner's words: a side abutting plate (180) connected to a side face of the top abutting plate along the first direction such that an inner side of the side abutting plate is perpendicular to a bottom side of the top abutting plate (connection via 18)\nTHE EXAMINER'S MAPPING (Office Action p. 3): Strempke, 18 (Figure 1); the examiner's words: a connector (18) detachably connected to the body (see Figure 1)\nTHE EXAMINER'S MAPPING (Office Action p. 3): Strempke, top and bottom direction in Figure 5 (Figure 5); the examiner's words: having a second direction (top and bottom direction in Figure 5) extending along a length direction of the connector and being perpendicular to the first direction of the body (see Figure 5)\nTHE EXAMINER'S MAPPING (Office Action p. 3): Strempke, 106 (Figure 10); the examiner's words: a connecting recess (106) formed through a bottom of the connector along a direction being parallel to the first direction of the body (see Figure 10)\nTHE EXAMINER'S MAPPING (Office Action p. 3): Strempke, Figure 10; the examiner's words: mounted on an end of the body, and having an extending direction being perpendicular to the second direction of the connector (see Figure 10)\nTHE EXAMINER'S MAPPING (Office Action p. 3): Strempke, 72; the examiner's words: a connecting block (72) disposed on a side of the connector at a side of the connecting recess away from the body\nTHE EXAMINER'S MAPPING (Office Action p. 3): Strempke, 78; the examiner's words: having a connecting rail (78) formed on and protruded from a bottom of the connecting block and extending along the second direction of the connector\nTHE EXAMINER'S MAPPING (Office Action p. 3): Strempke, 82; the examiner's words: an operating button (82) rotatably connected to the connector\nTHE EXAMINER'S MAPPING (Office Action p. 3): Strempke, 90 (Figure 5); the examiner's words: having an engaging element (90) extending below the connecting block (see Figure 5)\nTHE ARGUMENT: The proposed modification would render Strempke unsatisfactory for its intended purpose\nTHE FACT IS FROM: [Strempke, [0119]]",
+   "flag": false,
+   "prompt_version": "patents-judge/0.2"
+  },
+  {
+   "target": {
+    "kind": "inference",
+    "id": "i6"
+   },
+   "by": {
+    "kind": "model",
+    "name": "claude-sonnet-5-5 adapt-judge/0.5"
+   },
+   "answer": "supported: The quoted knobs, threaded posts and apertures describe Friedebach's fastener-and-hole arrangement, which is what the examiner proposes adding to Strempke to better secure the plate, so the fact bears on that combination reasoning and the challenge to it (though it does not by itself show that Strempke would be rendered unsatisfactory).",
+   "shown": "THE EXAMINER'S REASON (Office Action p. 7, reason to combine): it would have been obvious to one of ordinary skill in the art to modify the device of Strempke to add the fastener and hole arrangement, as taught by Friedebach, in order to better secure the plate (citing the abstract of Friedebach)\nTHE EXAMINER'S MAPPING (Office Action p. 2): Strempke, left and right direction in Figure 4 (Figure 4); the examiner's words: a body having a first direction extending along a length direction of the body (left and right direction in Figure 4)\nTHE EXAMINER'S MAPPING (Office Action p. 2): Strempke, 20; the examiner's words: a top abutting plate (20)\nTHE EXAMINER'S MAPPING (Office Action p. 2): Strempke, 180; connection via 18; the examiner's words: a side abutting plate (180) connected to a side face of the top abutting plate along the first direction such that an inner side of the side abutting plate is perpendicular to a bottom side of the top abutting plate (connection via 18)\nTHE EXAMINER'S MAPPING (Office Action p. 3): Strempke, 18 (Figure 1); the examiner's words: a connector (18) detachably connected to the body (see Figure 1)\nTHE EXAMINER'S MAPPING (Office Action p. 3): Strempke, top and bottom direction in Figure 5 (Figure 5); the examiner's words: having a second direction (top and bottom direction in Figure 5) extending along a length direction of the connector and being perpendicular to the first direction of the body (see Figure 5)\nTHE EXAMINER'S MAPPING (Office Action p. 3): Strempke, 106 (Figure 10); the examiner's words: a connecting recess (106) formed through a bottom of the connector along a direction being parallel to the first direction of the body (see Figure 10)\nTHE EXAMINER'S MAPPING (Office Action p. 3): Strempke, Figure 10; the examiner's words: mounted on an end of the body, and having an extending direction being perpendicular to the second direction of the connector (see Figure 10)\nTHE EXAMINER'S MAPPING (Office Action p. 3): Strempke, 72; the examiner's words: a connecting block (72) disposed on a side of the connector at a side of the connecting recess away from the body\nTHE EXAMINER'S MAPPING (Office Action p. 3): Strempke, 78; the examiner's words: having a connecting rail (78) formed on and protruded from a bottom of the connecting block and extending along the second direction of the connector\nTHE EXAMINER'S MAPPING (Office Action p. 3): Strempke, 82; the examiner's words: an operating button (82) rotatably connected to the connector\nTHE EXAMINER'S MAPPING (Office Action p. 3): Strempke, 90 (Figure 5); the examiner's words: having an engaging element (90) extending below the connecting block (see Figure 5)\nTHE ARGUMENT: The proposed modification would render Strempke unsatisfactory for its intended purpose\nTHE FACT IS FROM: [Friedebach, [0025]]",
+   "flag": false,
+   "prompt_version": "patents-judge/0.2"
+  },
+  {
+   "target": {
+    "kind": "inference",
+    "id": "i6"
+   },
+   "by": {
+    "kind": "model",
+    "name": "claude-sonnet-5-5 adapt-judge/0.5"
+   },
+   "answer": "supported: The sentence only describes how the proposed modification would join Strempke's measuring bar to its measuring body, without characterizing claim scope, requesting an interview, calling anything conventional, or paraphrasing the applicant's own specification, drawings or claims.",
+   "shown": "Under the proposed modification, threaded posts passing through holes in Strempke's measuring bar 20 and engaging threaded holes in its measuring body 18 would join the bar to the body at those holes.\n\nTHE DOCUMENTS IT RESTS ON:\n- the Office Action (restating it is allowed)\n- the Office Action (restating it is allowed)\n- Friedebach [0025]: a prior-art reference (restating it is allowed)\n- Strempke [0119]: a prior-art reference (restating it is allowed)\n- Strempke abstract: a prior-art reference (restating it is allowed)",
+   "flag": false,
+   "prompt_version": "patents-judge/0.2"
+  },
+  {
+   "target": {
+    "kind": "inference",
+    "id": "i6"
+   },
+   "by": {
+    "kind": "model",
+    "name": "claude-sonnet-5-5 adapt-judge/0.5"
+   },
+   "answer": "not supported: No premise states the proposed modification or says Friedebach's posts and apertures would be applied between Strempke's bar 20 and body 18 (the Office Action quotes only label 20 as a top abutting plate and 18 as a connector detachably connected to \"the body\"), while Strempke says the bar slides within the measuring body.",
+   "shown": "PREMISES:\n- The Office Action states: a top abutting plate (20) [Office Action p. 2]\n- The Office Action states: a connector (18) detachably connected to the body (see Figure 1) [Office Action p. 2]\n- Friedebach states: “knobs 12 having threaded posts 13 that extend through apertures 14 in the track 8 and engage threaded apertures 15 in the square alignment portion 2” [Friedebach, [0025]]\n- Strempke states: “the further measuring bar 20 is slid forward under housing 62 , the narrower the cut on workpiece 22” [Strempke, [0119]]\n- Strempke states: “The measuring bar slides within the measuring body to accommodate the desired workpiece thickness” [Strempke, abstract]",
+   "flag": true,
+   "prompt_version": "patents-judge/0.2"
+  },
+  {
+   "target": {
+    "kind": "inference",
+    "id": "i6"
+   },
+   "by": {
+    "kind": "model",
+    "name": "panel(all): claude-sonnet-5-5 adapt-judge/0.5 + claude-opus-5-5 adapt-judge/0.5"
+   },
+   "answer": "not supported: SPLIT 1/2 pass, rule all -> fail. [claude-sonnet-5-5 adapt-judge/0.5] fail: Although Strempke's sliding-adjustment purpose is stated and the concern is technical, the premises show only that the bar would be joined to the body at the holes while releasable knobs are engaged, and they do not show that the knobs could not be removed to slide the bar and lock it with Strempke's existing locking member, or that the modification requires fixed hole positions in place of that adjustment. | [claude-opus-5-5 adapt-judge/0.5] pass: Strempke's stated purpose is a measuring bar (20) that slides within the measuring body (18) to set workpiece thickness. The examiner proposes physically adding Friedebach's holes and threaded fasteners to join that bar to that body. Per Friedebach [0025], those fasteners would clamp the bar to the body at fixed hole positions, a technical (not cost or fit) conflict with the sliding adjustment Strempke relies on (abstract, [0119]).",
+   "shown": "RULE:\n- If a proposed modification would render the prior art invention being modified unsatisfactory for its intended purpose, there may be no suggestion or motivation to make the proposed modification (MPEP 2143.01, subsection V (citing In re Gordon, 733 F.2d 900 (Fed. Cir. 1984)))\nPREMISES:\n- The Office Action asserts that it would have been obvious to one of ordinary skill in the art to modify the device of Strempke to add the fastener and hole arrangement, as taught by Friedebach, in order to better secure the plate (citing the abstract of Friedebach)\n- The Office Action maps “the top abutting plate has at least one first through hole formed through a top side and the bottom side of the top abutting plate adjacent to one of two ends of the top abutting plate” to Friedebach 9, 14\n- The Office Action maps “the top abutting plate has at least one first through hole formed through a top side and the bottom side of the top abutting plate adjacent to one of two ends of the top abutting plate” to Strempke  and concedes it is missing\n- The Office Action maps “the connecting recess has at least one fixing hole formed in the inner side of the connecting recess and aligning with the at least one first through hole” to Friedebach \n- The Office Action maps “the connecting recess has at least one fixing hole formed in the inner side of the connecting recess and aligning with the at least one first through hole” to Strempke  and concedes it is missing\n- The Office Action maps “at least one fastener connected to the at least one fixing hole via the at least one first through hole to connect the connector securely on the body” to Friedebach 11\n- The Office Action maps “at least one fastener connected to the at least one fixing hole via the at least one first through hole to connect the connector securely on the body” to Strempke  and concedes it is missing\n- The Office Action maps “the top abutting plate has at least one first through hole formed through a top side and the bottom side of the top abutting plate adjacent to one of two ends of the top abutting plate” to Friedebach 9, 14\n- The Office Action maps “the top abutting plate has at least one first through hole formed through a top side and the bottom side of the top abutting plate adjacent to one of two ends of the top abutting plate” to Strempke  and concedes it is missing\n- The Office Action maps “the connecting recess has at least one fixing hole formed in the inner side of the connecting recess and aligning with the at least one first through hole” to Friedebach \n- The Office Action maps “the connecting recess has at least one fixing hole formed in the inner side of the connecting recess and aligning with the at least one first through hole” to Strempke  and concedes it is missing\n- The Office Action maps “at least one fastener connected to the at least one fixing hole via the at least one first through hole to connect the connector securely on the body” to Friedebach 11\n- The Office Action maps “at least one fastener connected to the at least one fixing hole via the at least one first through hole to connect the connector securely on the body” to Strempke  and concedes it is missing\n- The Office Action maps “the top abutting plate has at least one first through hole formed through a top side and the bottom side of the top abutting plate adjacent to one of two ends of the top abutting plate” to Friedebach 9, 14\n- The Office Action maps “the top abutting plate has at least one first through hole formed through a top side and the bottom side of the top abutting plate adjacent to one of two ends of the top abutting plate” to Strempke  and concedes it is missing\n- The Office Action maps “the connecting recess has at least one fixing hole formed in the inner side of the connecting recess and aligning with the at least one first through hole” to Friedebach \n- The Office Action maps “the connecting recess has at least one fixing hole formed in the inner side of the connecting recess and aligning with the at least one first through hole” to Strempke  and concedes it is missing\n- The Office Action maps “at least one fastener connected to the at least one fixing hole via the at least one first through hole to connect the connector securely on the body” to Friedebach 11\n- The Office Action maps “at least one fastener connected to the at least one fixing hole via the at least one first through hole to connect the connector securely on the body” to Strempke  and concedes it is missing\n- The Office Action maps “the top abutting plate has at least one first through hole formed through a top side and the bottom side of the top abutting plate adjacent to one of two ends of the top abutting plate” to Friedebach 9, 14\n- The Office Action maps “the top abutting plate has at least one first through hole formed through a top side and the bottom side of the top abutting plate adjacent to one of two ends of the top abutting plate” to Strempke  and concedes it is missing\n- The Office Action maps “the connecting recess has at least one fixing hole formed in the inner side of the connecting recess and aligning with the at least one first through hole” to Friedebach \n- The Office Action maps “the connecting recess has at least one fixing hole formed in the inner side of the connecting recess and aligning with the at least one first through hole” to Strempke  and concedes it is missing\n- The Office Action maps “at least one fastener connected to the at least one fixing hole via the at least one first through hole to connect the connector securely on the body” to Friedebach 11\n- The Office Action maps “at least one fastener connected to the at least one fixing hole via the at least one first through hole to connect the connector securely on the body” to Strempke  and concedes it is missing\n- The Office Action maps “the top abutting plate has at least one first through hole formed through a top side and the bottom side of the top abutting plate adjacent to one of two ends of the top abutting plate” to Friedebach 9, 14\n- The Office Action maps “the top abutting plate has at least one first through hole formed through a top side and the bottom side of the top abutting plate adjacent to one of two ends of the top abutting plate” to Strempke  and concedes it is missing\n- The Office Action maps “the connecting recess has at least one fixing hole formed in the inner side of the connecting recess and aligning with the at least one first through hole” to Friedebach \n- The Office Action maps “the connecting recess has at least one fixing hole formed in the inner side of the connecting recess and aligning with the at least one first through hole” to Strempke  and concedes it is missing\n- The Office Action maps “at least one fastener connected to the at least one fixing hole via the at least one first through hole to connect the connector securely on the body” to Friedebach 11\n- The Office Action maps “at least one fastener connected to the at least one fixing hole via the at least one first through hole to connect the connector securely on the body” to Strempke  and concedes it is missing\n- The Office Action maps “the top abutting plate has at least one second through hole formed through the top side and the bottom side of the top abutting plate adjacent to the other one of the two ends of the top abutting plate” to Friedebach \n- The Office Action maps “the at least one fixing hole of the connecting recess selectively aligns with the at least one first through hole and the at least one second through hole” to Friedebach \n- The Office Action maps “the at least one fastener of the connecting recess is connected to the at least one fixing hole via the at least one first through hole or the at least one second through hole to connect the connector securely on the body” to Friedebach as modified by Friedebach, added connections\n- The Office Action maps “the top abutting plate has at least one second through hole formed through the top side and the bottom side of the top abutting plate adjacent to the other one of the two ends of the top abutting plate” to Friedebach \n- The Office Action maps “the at least one fixing hole of the connecting recess selectively aligns with the at least one first through hole and the at least one second through hole” to Friedebach \n- The Office Action maps “the at least one fastener of the connecting recess is connected to the at least one fixing hole via the at least one first through hole or the at least one second through hole to connect the connector securely on the body” to Friedebach as modified by Friedebach, added connections\n- The Office Action maps “the top abutting plate has multiple said first through holes formed through the first abutting plate at spaced intervals at one of the two ends of the first abutting plate” to Friedebach \n- The Office Action maps “multiple said second through holes formed through the first abutting plate at spaced intervals at the other one of the two ends of the first abutting plate” to Friedebach \n- The Office Action maps “the connector is provided with fixing holes and fasteners in the same number as the first through holes and the second through holes” to Friedebach as modified by Friedebach, added connections\n- (the intended purpose of Strempke) Strempke states: “The measuring bar slides within the measuring body to accommodate the desired workpiece thickness”\n-   PASSAGE [Strempke, abstract] A system for cutting narrow workpieces having a track that extends a width between a cutting edge and a non-cutting edge. One or more measuring bodies are connected to a slot adjacent the non-cutting edge that include a measuring bar that extends forward from the front side of the measuring body and under the track as well as extends rearward from the rear side of the measuring body. The measuring bar slides within the measuring body to accommodate the desired workpiece thickness. The measuring bar includes measuring indicia and a measuring member that facilitates measurement of workpiece thickness. Measuring body includes a locking member that locks the measuring bar at a desired thickness. Measuring member may be adjusted to calibrate the measuring member to the track and saw using a locking member. Measuring body also includes a support leg and associated locking mechanism that levels the measuring body.\n- a top abutting plate (20)\n- a connector (18) detachably connected to the body (see Figure 1)\n- Strempke states: “the further measuring bar 20 is slid forward under housing 62 , the narrower the cut on workpiece 22”\n-   PASSAGE [Strempke, [0119]] In one arrangement, measuring indicia 108 accommodate the length or distance between the cutting edge 28 (or the outward edge of chip strip 40 ) of track 12 and the rear side 52 of measuring body 18 . That is, the measuring indicia 108 at or around the rearward end 98 of measuring bar 20 begin at zero and increase as they move toward the forward end 96 of measuring bar 20 . In this way, the further measuring bar 20 is slid forward under housing 62 , the narrower the cut on workpiece 22 . As such, in this way, measuring indicia 108 provides a numerical indication of the width of cut of workpiece 22 .\n- Friedebach states: “knobs 12 having threaded posts 13 that extend through apertures 14 in the track 8 and engage threaded apertures 15 in the square alignment portion 2”\n-   PASSAGE [Friedebach, [0025], an excerpt] The parallel alignment portion 3 is removably connected to the square alignment portion 2 . As best seen in FIGS. 3 and 4 , the parallel alignment portion 3 includes a track 8 having a T- slot 9 , and a movable arm assembly 10 . The track 8 is connected to the square alignment portion 2 by use of fasteners 11 , in the form of knobs 12 having threaded posts 13 that extend through apertures 14 in the track 8 and engage threaded apertures 15 in the square alignment portion 2 , to permit turning of the knobs 12 to selectively clamp the parallel alignment portion 3 to the work component 4 . In this example, the arm assembly 10 preferably also embodies a flipstop that abuts the second edge SE of the work piece 5 . The arm assembly 10 may be located and locked in a selected position along the track 8 to establish the distance from the second edge SE of the work piece 5 for the desired cutting or ...\n- (the applicant's own inference, attorney argument, unbacked; it rests on the 5 line(s) that follow) Under the proposed modification, threaded posts passing through holes in Strempke's measuring bar 20 and engaging threaded holes in its measuring body 18 would join the bar to the body at those holes.\n- a top abutting plate (20)\n- a connector (18) detachably connected to the body (see Figure 1)\n- Friedebach states: “knobs 12 having threaded posts 13 that extend through apertures 14 in the track 8 and engage threaded apertures 15 in the square alignment portion 2”\n-   PASSAGE [Friedebach, [0025], an excerpt] The parallel alignment portion 3 is removably connected to the square alignment portion 2 . As best seen in FIGS. 3 and 4 , the parallel alignment portion 3 includes a track 8 having a T- slot 9 , and a movable arm assembly 10 . The track 8 is connected to the square alignment portion 2 by use of fasteners 11 , in the form of knobs 12 having threaded posts 13 that extend through apertures 14 in the track 8 and engage threaded apertures 15 in the square alignment portion 2 , to permit turning of the knobs 12 to selectively clamp the parallel alignment portion 3 to the work component 4 . In this example, the arm assembly 10 preferably also embodies a flipstop that abuts the second edge SE of the work piece 5 . The arm assembly 10 may be located and locked in a selected position along the track 8 to establish the distance from the second edge SE of the work piece 5 for the desired cutting or ...\n- Strempke states: “the further measuring bar 20 is slid forward under housing 62 , the narrower the cut on workpiece 22”\n-   PASSAGE [Strempke, [0119]] In one arrangement, measuring indicia 108 accommodate the length or distance between the cutting edge 28 (or the outward edge of chip strip 40 ) of track 12 and the rear side 52 of measuring body 18 . That is, the measuring indicia 108 at or around the rearward end 98 of measuring bar 20 begin at zero and increase as they move toward the forward end 96 of measuring bar 20 . In this way, the further measuring bar 20 is slid forward under housing 62 , the narrower the cut on workpiece 22 . As such, in this way, measuring indicia 108 provides a numerical indication of the width of cut of workpiece 22 .\n- (the intended purpose of Strempke) Strempke states: “The measuring bar slides within the measuring body to accommodate the desired workpiece thickness”\n-   PASSAGE [Strempke, abstract] A system for cutting narrow workpieces having a track that extends a width between a cutting edge and a non-cutting edge. One or more measuring bodies are connected to a slot adjacent the non-cutting edge that include a measuring bar that extends forward from the front side of the measuring body and under the track as well as extends rearward from the rear side of the measuring body. The measuring bar slides within the measuring body to accommodate the desired workpiece thickness. The measuring bar includes measuring indicia and a measuring member that facilitates measurement of workpiece thickness. Measuring body includes a locking member that locks the measuring bar at a desired thickness. Measuring member may be adjusted to calibrate the measuring member to the track and saw using a locking member. Measuring body also includes a support leg and associated locking mechanism that levels the measuring body.",
+   "flag": true,
+   "prompt_version": "patents-judge/0.2"
+  },
+  {
+   "target": {
+    "kind": "inference",
+    "id": "i9"
+   },
+   "by": {
+    "kind": "model",
+    "name": "claude-sonnet-5-5 adapt-judge/0.5"
+   },
+   "answer": "not supported: The examiner relies on MPEP 2144.04 (legal precedent) and a bare \"in order to make the tool\", and although Strempke's abstract is cited as teaching aluminum, the TEXT identifies no teaching or motivation to make the other parts of aluminum, or any other MPEP 2143 rationale.",
+   "shown": "THE EXAMINER'S REASON (Office Action p. 7-8): it would have been obvious to one of ordinary skill in the art to modify the device of Strempke to make other parts of the device also out of aluminum, as taught by Strempke, in order to make the tool (citing the abstract and MPEP 2144.04 VII)\nTHE MPEP 2143 RATIONALES:\nA. Combining Prior Art Elements According to Known Methods To Yield Predictable Results\nB. Simple Substitution of One Known Element for Another To Obtain Predictable Results\nC. Use of Known Technique To Improve Similar Devices (Methods, or Products) in the Same Way\nD. Applying a Known Technique to a Known Device (Method, or Product) Ready for Improvement To Yield Predictable Results\nE. \"Obvious To Try\" - Choosing From a Finite Number of Identified, Predictable Solutions, With a Reasonable Expectation of Success\nF. Known Work in One Field of Endeavor May Prompt Variations of It for Use in Either the Same Field or a Different One Based on Design Incentives or Other Market Forces if the Variations Are Predictable to One of Ordinary Skill in the Art\nG. Some Teaching, Suggestion, or Motivation in the Prior Art That Would Have Led One of Ordinary Skill To Modify the Prior Art Reference or To Combine Prior Art Reference Teachings To Arrive at the Claimed Invention",
+   "flag": true,
+   "prompt_version": "patents-judge/0.2"
+  },
+  {
+   "target": {
+    "kind": "inference",
+    "id": "i9"
+   },
+   "by": {
+    "kind": "model",
+    "name": "claude-sonnet-5-5 adapt-judge/0.5"
+   },
+   "answer": "supported: The examiner's reason speaks only of making \"other parts\" of Strempke's device out of aluminum \"in order to make the tool\" and never mentions extrusion or gives any reason to form the measuring body that way (the cited abstract and MPEP section are not reproduced, so this rests on the reason as quoted).",
+   "shown": "THE EXAMINER'S REASON (Office Action p. 7-8, reason to combine): it would have been obvious to one of ordinary skill in the art to modify the device of Strempke to make other parts of the device also out of aluminum, as taught by Strempke, in order to make the tool (citing the abstract and MPEP 2144.04 VII)\nTHE ARGUMENT: The Office Action does not articulate a reasoned basis for the proposed combination: a reason to make Strempke's measuring body by aluminum extrusion",
+   "flag": false,
+   "prompt_version": "patents-judge/0.2"
+  },
+  {
+   "target": {
+    "kind": "inference",
+    "id": "i9"
+   },
+   "by": {
+    "kind": "model",
+    "name": "claude-sonnet-5-5 adapt-judge/0.5"
+   },
+   "answer": "supported: The fragment concerns only a reason to modify the Strempke reference, and it does not characterize claim scope, seek an interview, call anything conventional, or paraphrase the applicant's own specification, drawings or claims.",
+   "shown": "a reason to make Strempke's measuring body by aluminum extrusion\n\nTHE DOCUMENTS IT RESTS ON:\n- the Office Action (restating it is allowed)",
+   "flag": false,
+   "prompt_version": "patents-judge/0.2"
+  },
+  {
+   "target": {
+    "kind": "inference",
+    "id": "i9"
+   },
+   "by": {
+    "kind": "model",
+    "name": "claude-sonnet-5-5 adapt-judge/0.5"
+   },
+   "answer": "supported: The examiner relies on Strempke's aluminum rail and MPEP 2144.04 VII (legal precedent, which in that subsection concerns purifying an old product) but gives only the circular reason \"in order to make the tool,\" with no finding that the precedent's facts match this material change or why a skilled person would make other parts, such as the connector, from aluminum, so the defect does not rest merely on lack of express suggestion or on hindsight.",
+   "shown": "RULE:\n- [R]ejections on obviousness grounds cannot be sustained by mere conclusory statements; instead, there must be some articulated reasoning with some rational underpinning to support the legal conclusion of obviousness (KSR Int'l Co. v. Teleflex Inc., 550 U.S. 398, 418 (2007) (quoting In re Kahn, 441 F.3d 977, 988 (Fed. Cir. 2006)))\nPREMISES:\n- The Office Action asserts that it would have been obvious to one of ordinary skill in the art to modify the device of Strempke to make other parts of the device also out of aluminum, as taught by Strempke, in order to make the tool (citing the abstract and MPEP 2144.04 VII)\n- The Office Action maps “the body is a strip-shaped body made by aluminum extrusion” to Strempke rail 12 is made of aluminum material and concedes it is missing\n- The Office Action maps “the connector is a block made by aluminum extrusion” to Strempke make other parts of the device also out of aluminum, as taught by Strempke, in order to make the tool and concedes it is missing",
+   "flag": false,
+   "prompt_version": "patents-judge/0.2"
+  }
+ ]
+}

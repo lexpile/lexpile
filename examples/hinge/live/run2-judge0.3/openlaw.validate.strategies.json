@@ -1,0 +1,1119 @@
+{
+  "argue": {
+    "raw": {
+      "level": "draft",
+      "pack": "us-patent-prosecution@0.3",
+      "ok": false,
+      "counts": {
+        "error": 7,
+        "warning": 0,
+        "info": 0
+      },
+      "issues": [
+        {
+          "code": "schema",
+          "severity": "error",
+          "message": "/: Additional properties are not allowed ('issues' was unexpected)"
+        },
+        {
+          "code": "schema",
+          "severity": "error",
+          "message": "/id: '00-000000-(fictional)-argue' does not match '^[A-Za-z0-9][A-Za-z0-9_.-]*$'"
+        },
+        {
+          "code": "schema",
+          "severity": "error",
+          "message": "/inferences/0: Additional properties are not allowed ('side_premises' was unexpected)"
+        },
+        {
+          "code": "schema",
+          "severity": "error",
+          "message": "/openlaw: '0.2' was expected"
+        },
+        {
+          "code": "schema",
+          "severity": "error",
+          "message": "/sentences/17: Additional properties are not allowed ('resolves' was unexpected)"
+        },
+        {
+          "code": "schema",
+          "severity": "error",
+          "message": "/sentences/4/support/0: Additional properties are not allowed ('search', 'whole_source' were unexpected)"
+        },
+        {
+          "code": "schema",
+          "severity": "error",
+          "message": "/sentences/8: Additional properties are not allowed ('resolves' was unexpected)"
+        }
+      ]
+    },
+    "dropped": [
+      "id '00-000000-(fictional)-argue' -> '00-000000--fictional--argue' (characters outside [A-Za-z0-9_.-])",
+      "top-level 'issues' (2 entries)",
+      "inference i1: side_premises ['s5'] merged into premises",
+      "sentence s5: type absence -> fact",
+      "sentence s5: whole_source link -> pinpoint locator 'whole document'",
+      "sentence s5: link search={'method': 'Full-text reading of the specification and review of all figures', 'terms': ['hinge', 'pivot', 'rotat', 'swing']}",
+      "sentence s9: resolves=['rej-102']",
+      "sentence s18: resolves=['rej-103']"
+    ],
+    "draft": {
+      "level": "draft",
+      "pack": "us-patent-prosecution@0.2.0",
+      "ok": false,
+      "counts": {
+        "error": 2,
+        "warning": 0,
+        "info": 4
+      },
+      "issues": [
+        {
+          "code": "scheme-unchecked",
+          "severity": "info",
+          "message": "scheme 'no-anticipation-missing-element' is recorded but schemes are not checked yet",
+          "inference": "i1"
+        },
+        {
+          "code": "scheme-unchecked",
+          "severity": "info",
+          "message": "scheme 'allowable-by-dependency' is recorded but schemes are not checked yet",
+          "inference": "i3"
+        },
+        {
+          "code": "scheme-unchecked",
+          "severity": "info",
+          "message": "scheme 'combination-defeats-reference' is recorded but schemes are not checked yet",
+          "inference": "i4"
+        },
+        {
+          "code": "scheme-unchecked",
+          "severity": "info",
+          "message": "scheme 'allowable-by-dependency' is recorded but schemes are not checked yet",
+          "inference": "i6"
+        },
+        {
+          "code": "missing-premise",
+          "severity": "error",
+          "message": "needs an inference with at least 1 premise(s) of type ['argument'], has 0",
+          "sentence": "s9",
+          "attack": "undercut"
+        },
+        {
+          "code": "missing-premise",
+          "severity": "error",
+          "message": "needs an inference with at least 1 premise(s) of type ['argument'], has 0",
+          "sentence": "s18",
+          "attack": "undercut"
+        }
+      ]
+    },
+    "review": {
+      "level": "review",
+      "pack": "us-patent-prosecution@0.2.0",
+      "ok": false,
+      "counts": {
+        "error": 13,
+        "warning": 0,
+        "info": 4
+      },
+      "issues": [
+        {
+          "code": "scheme-unchecked",
+          "severity": "info",
+          "message": "scheme 'no-anticipation-missing-element' is recorded but schemes are not checked yet",
+          "inference": "i1"
+        },
+        {
+          "code": "scheme-unchecked",
+          "severity": "info",
+          "message": "scheme 'allowable-by-dependency' is recorded but schemes are not checked yet",
+          "inference": "i3"
+        },
+        {
+          "code": "scheme-unchecked",
+          "severity": "info",
+          "message": "scheme 'combination-defeats-reference' is recorded but schemes are not checked yet",
+          "inference": "i4"
+        },
+        {
+          "code": "scheme-unchecked",
+          "severity": "info",
+          "message": "scheme 'allowable-by-dependency' is recorded but schemes are not checked yet",
+          "inference": "i6"
+        },
+        {
+          "code": "missing-premise",
+          "severity": "error",
+          "message": "needs an inference with at least 1 premise(s) of type ['argument'], has 0",
+          "sentence": "s9",
+          "attack": "undercut"
+        },
+        {
+          "code": "missing-premise",
+          "severity": "error",
+          "message": "needs an inference with at least 1 premise(s) of type ['argument'], has 0",
+          "sentence": "s18",
+          "attack": "undercut"
+        },
+        {
+          "code": "unverified",
+          "severity": "error",
+          "message": "support from 'oa' has not been mechanically verified",
+          "sentence": "s1",
+          "attack": "undermine"
+        },
+        {
+          "code": "unverified",
+          "severity": "error",
+          "message": "support from 'verdegaal' has not been mechanically verified",
+          "sentence": "s2",
+          "attack": "undermine"
+        },
+        {
+          "code": "unverified",
+          "severity": "error",
+          "message": "support from 'mpep' has not been mechanically verified",
+          "sentence": "s2",
+          "attack": "undermine"
+        },
+        {
+          "code": "unverified",
+          "severity": "error",
+          "message": "support from 'claims' has not been mechanically verified",
+          "sentence": "s3",
+          "attack": "undermine"
+        },
+        {
+          "code": "unverified",
+          "severity": "error",
+          "message": "support from 'oa' has not been mechanically verified",
+          "sentence": "s4",
+          "attack": "undermine"
+        },
+        {
+          "code": "unverified",
+          "severity": "error",
+          "message": "support from 'smith' has not been mechanically verified",
+          "sentence": "s5",
+          "attack": "undermine"
+        },
+        {
+          "code": "unverified",
+          "severity": "error",
+          "message": "support from 'claims' has not been mechanically verified",
+          "sentence": "s8",
+          "attack": "undermine"
+        },
+        {
+          "code": "unverified",
+          "severity": "error",
+          "message": "support from 'oa' has not been mechanically verified",
+          "sentence": "s10",
+          "attack": "undermine"
+        },
+        {
+          "code": "unverified",
+          "severity": "error",
+          "message": "support from 'mpep' has not been mechanically verified",
+          "sentence": "s11",
+          "attack": "undermine"
+        },
+        {
+          "code": "unverified",
+          "severity": "error",
+          "message": "support from 'oa' has not been mechanically verified",
+          "sentence": "s12",
+          "attack": "undermine"
+        },
+        {
+          "code": "unverified",
+          "severity": "error",
+          "message": "support from 'claims' has not been mechanically verified",
+          "sentence": "s17",
+          "attack": "undermine"
+        }
+      ]
+    },
+    "file": {
+      "level": "file",
+      "pack": "us-patent-prosecution@0.2.0",
+      "ok": false,
+      "counts": {
+        "error": 15,
+        "warning": 0,
+        "info": 4
+      },
+      "issues": [
+        {
+          "code": "scheme-unchecked",
+          "severity": "info",
+          "message": "scheme 'no-anticipation-missing-element' is recorded but schemes are not checked yet",
+          "inference": "i1"
+        },
+        {
+          "code": "scheme-unchecked",
+          "severity": "info",
+          "message": "scheme 'allowable-by-dependency' is recorded but schemes are not checked yet",
+          "inference": "i3"
+        },
+        {
+          "code": "scheme-unchecked",
+          "severity": "info",
+          "message": "scheme 'combination-defeats-reference' is recorded but schemes are not checked yet",
+          "inference": "i4"
+        },
+        {
+          "code": "scheme-unchecked",
+          "severity": "info",
+          "message": "scheme 'allowable-by-dependency' is recorded but schemes are not checked yet",
+          "inference": "i6"
+        },
+        {
+          "code": "missing-premise",
+          "severity": "error",
+          "message": "needs an inference with at least 1 premise(s) of type ['argument'], has 0",
+          "sentence": "s9",
+          "attack": "undercut"
+        },
+        {
+          "code": "missing-premise",
+          "severity": "error",
+          "message": "needs an inference with at least 1 premise(s) of type ['argument'], has 0",
+          "sentence": "s18",
+          "attack": "undercut"
+        },
+        {
+          "code": "unverified",
+          "severity": "error",
+          "message": "support from 'oa' has not been mechanically verified",
+          "sentence": "s1",
+          "attack": "undermine"
+        },
+        {
+          "code": "unverified",
+          "severity": "error",
+          "message": "support from 'verdegaal' has not been mechanically verified",
+          "sentence": "s2",
+          "attack": "undermine"
+        },
+        {
+          "code": "unverified",
+          "severity": "error",
+          "message": "support from 'mpep' has not been mechanically verified",
+          "sentence": "s2",
+          "attack": "undermine"
+        },
+        {
+          "code": "unverified",
+          "severity": "error",
+          "message": "support from 'claims' has not been mechanically verified",
+          "sentence": "s3",
+          "attack": "undermine"
+        },
+        {
+          "code": "unverified",
+          "severity": "error",
+          "message": "support from 'oa' has not been mechanically verified",
+          "sentence": "s4",
+          "attack": "undermine"
+        },
+        {
+          "code": "unverified",
+          "severity": "error",
+          "message": "support from 'smith' has not been mechanically verified",
+          "sentence": "s5",
+          "attack": "undermine"
+        },
+        {
+          "code": "unverified",
+          "severity": "error",
+          "message": "support from 'claims' has not been mechanically verified",
+          "sentence": "s8",
+          "attack": "undermine"
+        },
+        {
+          "code": "unverified",
+          "severity": "error",
+          "message": "support from 'oa' has not been mechanically verified",
+          "sentence": "s10",
+          "attack": "undermine"
+        },
+        {
+          "code": "unverified",
+          "severity": "error",
+          "message": "support from 'mpep' has not been mechanically verified",
+          "sentence": "s11",
+          "attack": "undermine"
+        },
+        {
+          "code": "unverified",
+          "severity": "error",
+          "message": "support from 'oa' has not been mechanically verified",
+          "sentence": "s12",
+          "attack": "undermine"
+        },
+        {
+          "code": "unconfirmed",
+          "severity": "error",
+          "message": "support from 'smith' is verified; a human must confirm it supports the sentence",
+          "sentence": "s13",
+          "attack": "undermine"
+        },
+        {
+          "code": "unconfirmed",
+          "severity": "error",
+          "message": "support from 'jones' is verified; a human must confirm it supports the sentence",
+          "sentence": "s14",
+          "attack": "undermine"
+        },
+        {
+          "code": "unverified",
+          "severity": "error",
+          "message": "support from 'claims' has not been mechanically verified",
+          "sentence": "s17",
+          "attack": "undermine"
+        }
+      ]
+    }
+  },
+  "amend_and_argue": {
+    "raw": {
+      "level": "draft",
+      "pack": "us-patent-prosecution@0.3",
+      "ok": false,
+      "counts": {
+        "error": 7,
+        "warning": 0,
+        "info": 0
+      },
+      "issues": [
+        {
+          "code": "schema",
+          "severity": "error",
+          "message": "/: Additional properties are not allowed ('issues' was unexpected)"
+        },
+        {
+          "code": "schema",
+          "severity": "error",
+          "message": "/id: '00-000000-(fictional)-amend_and_argue' does not match '^[A-Za-z0-9][A-Za-z0-9_.-]*$'"
+        },
+        {
+          "code": "schema",
+          "severity": "error",
+          "message": "/inferences/0: Additional properties are not allowed ('side_premises' was unexpected)"
+        },
+        {
+          "code": "schema",
+          "severity": "error",
+          "message": "/openlaw: '0.2' was expected"
+        },
+        {
+          "code": "schema",
+          "severity": "error",
+          "message": "/sentences/16: Additional properties are not allowed ('resolves' was unexpected)"
+        },
+        {
+          "code": "schema",
+          "severity": "error",
+          "message": "/sentences/3/support/0: Additional properties are not allowed ('search', 'whole_source' were unexpected)"
+        },
+        {
+          "code": "schema",
+          "severity": "error",
+          "message": "/sentences/7: Additional properties are not allowed ('resolves' was unexpected)"
+        }
+      ]
+    },
+    "dropped": [
+      "id '00-000000-(fictional)-amend_and_argue' -> '00-000000--fictional--amend_and_argue' (characters outside [A-Za-z0-9_.-])",
+      "top-level 'issues' (2 entries)",
+      "inference i1: side_premises ['s4'] merged into premises",
+      "sentence s4: type absence -> fact",
+      "sentence s4: whole_source link -> pinpoint locator 'whole document'",
+      "sentence s4: link search={'method': 'Full-text reading of the specification and review of all figures', 'terms': ['pivot axis']}",
+      "sentence s8: resolves=['rej-102']",
+      "sentence s17: resolves=['rej-103']"
+    ],
+    "draft": {
+      "level": "draft",
+      "pack": "us-patent-prosecution@0.2.0",
+      "ok": false,
+      "counts": {
+        "error": 2,
+        "warning": 0,
+        "info": 4
+      },
+      "issues": [
+        {
+          "code": "scheme-unchecked",
+          "severity": "info",
+          "message": "scheme 'distinguished-by-amendment' is recorded but schemes are not checked yet",
+          "inference": "i1"
+        },
+        {
+          "code": "scheme-unchecked",
+          "severity": "info",
+          "message": "scheme 'allowable-by-dependency' is recorded but schemes are not checked yet",
+          "inference": "i3"
+        },
+        {
+          "code": "scheme-unchecked",
+          "severity": "info",
+          "message": "scheme 'combination-defeats-reference' is recorded but schemes are not checked yet",
+          "inference": "i4"
+        },
+        {
+          "code": "scheme-unchecked",
+          "severity": "info",
+          "message": "scheme 'allowable-by-dependency' is recorded but schemes are not checked yet",
+          "inference": "i6"
+        },
+        {
+          "code": "missing-premise",
+          "severity": "error",
+          "message": "needs an inference with at least 1 premise(s) of type ['argument'], has 0",
+          "sentence": "s8",
+          "attack": "undercut"
+        },
+        {
+          "code": "missing-premise",
+          "severity": "error",
+          "message": "needs an inference with at least 1 premise(s) of type ['argument'], has 0",
+          "sentence": "s17",
+          "attack": "undercut"
+        }
+      ]
+    },
+    "review": {
+      "level": "review",
+      "pack": "us-patent-prosecution@0.2.0",
+      "ok": false,
+      "counts": {
+        "error": 11,
+        "warning": 0,
+        "info": 4
+      },
+      "issues": [
+        {
+          "code": "scheme-unchecked",
+          "severity": "info",
+          "message": "scheme 'distinguished-by-amendment' is recorded but schemes are not checked yet",
+          "inference": "i1"
+        },
+        {
+          "code": "scheme-unchecked",
+          "severity": "info",
+          "message": "scheme 'allowable-by-dependency' is recorded but schemes are not checked yet",
+          "inference": "i3"
+        },
+        {
+          "code": "scheme-unchecked",
+          "severity": "info",
+          "message": "scheme 'combination-defeats-reference' is recorded but schemes are not checked yet",
+          "inference": "i4"
+        },
+        {
+          "code": "scheme-unchecked",
+          "severity": "info",
+          "message": "scheme 'allowable-by-dependency' is recorded but schemes are not checked yet",
+          "inference": "i6"
+        },
+        {
+          "code": "missing-premise",
+          "severity": "error",
+          "message": "needs an inference with at least 1 premise(s) of type ['argument'], has 0",
+          "sentence": "s8",
+          "attack": "undercut"
+        },
+        {
+          "code": "missing-premise",
+          "severity": "error",
+          "message": "needs an inference with at least 1 premise(s) of type ['argument'], has 0",
+          "sentence": "s17",
+          "attack": "undercut"
+        },
+        {
+          "code": "unverified",
+          "severity": "error",
+          "message": "support from 'oa' has not been mechanically verified",
+          "sentence": "s2",
+          "attack": "undermine"
+        },
+        {
+          "code": "unverified",
+          "severity": "error",
+          "message": "support from 'verdegaal' has not been mechanically verified",
+          "sentence": "s3",
+          "attack": "undermine"
+        },
+        {
+          "code": "unverified",
+          "severity": "error",
+          "message": "support from 'mpep' has not been mechanically verified",
+          "sentence": "s3",
+          "attack": "undermine"
+        },
+        {
+          "code": "unverified",
+          "severity": "error",
+          "message": "support from 'smith' has not been mechanically verified",
+          "sentence": "s4",
+          "attack": "undermine"
+        },
+        {
+          "code": "unverified",
+          "severity": "error",
+          "message": "support from 'claims' has not been mechanically verified",
+          "sentence": "s7",
+          "attack": "undermine"
+        },
+        {
+          "code": "unverified",
+          "severity": "error",
+          "message": "support from 'oa' has not been mechanically verified",
+          "sentence": "s9",
+          "attack": "undermine"
+        },
+        {
+          "code": "unverified",
+          "severity": "error",
+          "message": "support from 'mpep' has not been mechanically verified",
+          "sentence": "s10",
+          "attack": "undermine"
+        },
+        {
+          "code": "unverified",
+          "severity": "error",
+          "message": "support from 'oa' has not been mechanically verified",
+          "sentence": "s11",
+          "attack": "undermine"
+        },
+        {
+          "code": "unverified",
+          "severity": "error",
+          "message": "support from 'claims' has not been mechanically verified",
+          "sentence": "s16",
+          "attack": "undermine"
+        }
+      ]
+    },
+    "file": {
+      "level": "file",
+      "pack": "us-patent-prosecution@0.2.0",
+      "ok": false,
+      "counts": {
+        "error": 14,
+        "warning": 0,
+        "info": 4
+      },
+      "issues": [
+        {
+          "code": "scheme-unchecked",
+          "severity": "info",
+          "message": "scheme 'distinguished-by-amendment' is recorded but schemes are not checked yet",
+          "inference": "i1"
+        },
+        {
+          "code": "scheme-unchecked",
+          "severity": "info",
+          "message": "scheme 'allowable-by-dependency' is recorded but schemes are not checked yet",
+          "inference": "i3"
+        },
+        {
+          "code": "scheme-unchecked",
+          "severity": "info",
+          "message": "scheme 'combination-defeats-reference' is recorded but schemes are not checked yet",
+          "inference": "i4"
+        },
+        {
+          "code": "scheme-unchecked",
+          "severity": "info",
+          "message": "scheme 'allowable-by-dependency' is recorded but schemes are not checked yet",
+          "inference": "i6"
+        },
+        {
+          "code": "missing-premise",
+          "severity": "error",
+          "message": "needs an inference with at least 1 premise(s) of type ['argument'], has 0",
+          "sentence": "s8",
+          "attack": "undercut"
+        },
+        {
+          "code": "missing-premise",
+          "severity": "error",
+          "message": "needs an inference with at least 1 premise(s) of type ['argument'], has 0",
+          "sentence": "s17",
+          "attack": "undercut"
+        },
+        {
+          "code": "unconfirmed",
+          "severity": "error",
+          "message": "support from 'app' is verified; a human must confirm it supports the sentence",
+          "sentence": "s1",
+          "attack": "undermine"
+        },
+        {
+          "code": "unverified",
+          "severity": "error",
+          "message": "support from 'oa' has not been mechanically verified",
+          "sentence": "s2",
+          "attack": "undermine"
+        },
+        {
+          "code": "unverified",
+          "severity": "error",
+          "message": "support from 'verdegaal' has not been mechanically verified",
+          "sentence": "s3",
+          "attack": "undermine"
+        },
+        {
+          "code": "unverified",
+          "severity": "error",
+          "message": "support from 'mpep' has not been mechanically verified",
+          "sentence": "s3",
+          "attack": "undermine"
+        },
+        {
+          "code": "unverified",
+          "severity": "error",
+          "message": "support from 'smith' has not been mechanically verified",
+          "sentence": "s4",
+          "attack": "undermine"
+        },
+        {
+          "code": "unverified",
+          "severity": "error",
+          "message": "support from 'claims' has not been mechanically verified",
+          "sentence": "s7",
+          "attack": "undermine"
+        },
+        {
+          "code": "unverified",
+          "severity": "error",
+          "message": "support from 'oa' has not been mechanically verified",
+          "sentence": "s9",
+          "attack": "undermine"
+        },
+        {
+          "code": "unverified",
+          "severity": "error",
+          "message": "support from 'mpep' has not been mechanically verified",
+          "sentence": "s10",
+          "attack": "undermine"
+        },
+        {
+          "code": "unverified",
+          "severity": "error",
+          "message": "support from 'oa' has not been mechanically verified",
+          "sentence": "s11",
+          "attack": "undermine"
+        },
+        {
+          "code": "unconfirmed",
+          "severity": "error",
+          "message": "support from 'smith' is verified; a human must confirm it supports the sentence",
+          "sentence": "s12",
+          "attack": "undermine"
+        },
+        {
+          "code": "unconfirmed",
+          "severity": "error",
+          "message": "support from 'jones' is verified; a human must confirm it supports the sentence",
+          "sentence": "s13",
+          "attack": "undermine"
+        },
+        {
+          "code": "unverified",
+          "severity": "error",
+          "message": "support from 'claims' has not been mechanically verified",
+          "sentence": "s16",
+          "attack": "undermine"
+        }
+      ]
+    }
+  },
+  "bare_assertion": {
+    "raw": {
+      "level": "draft",
+      "pack": "us-patent-prosecution@0.3",
+      "ok": false,
+      "counts": {
+        "error": 7,
+        "warning": 0,
+        "info": 0
+      },
+      "issues": [
+        {
+          "code": "schema",
+          "severity": "error",
+          "message": "/: Additional properties are not allowed ('issues' was unexpected)"
+        },
+        {
+          "code": "schema",
+          "severity": "error",
+          "message": "/id: '00-000000-(fictional)-bare_assertion' does not match '^[A-Za-z0-9][A-Za-z0-9_.-]*$'"
+        },
+        {
+          "code": "schema",
+          "severity": "error",
+          "message": "/inferences/0: Additional properties are not allowed ('side_premises' was unexpected)"
+        },
+        {
+          "code": "schema",
+          "severity": "error",
+          "message": "/openlaw: '0.2' was expected"
+        },
+        {
+          "code": "schema",
+          "severity": "error",
+          "message": "/sentences/15: Additional properties are not allowed ('resolves' was unexpected)"
+        },
+        {
+          "code": "schema",
+          "severity": "error",
+          "message": "/sentences/4/support/0: Additional properties are not allowed ('search', 'whole_source' were unexpected)"
+        },
+        {
+          "code": "schema",
+          "severity": "error",
+          "message": "/sentences/8: Additional properties are not allowed ('resolves' was unexpected)"
+        }
+      ]
+    },
+    "dropped": [
+      "id '00-000000-(fictional)-bare_assertion' -> '00-000000--fictional--bare_assertion' (characters outside [A-Za-z0-9_.-])",
+      "top-level 'issues' (2 entries)",
+      "inference i1: side_premises ['s5'] merged into premises",
+      "sentence s5: type absence -> fact",
+      "sentence s5: whole_source link -> pinpoint locator 'whole document'",
+      "sentence s5: link search={'method': 'Full-text reading of the specification and review of all figures', 'terms': ['hinge', 'pivot', 'rotat', 'swing']}",
+      "sentence s9: resolves=['rej-102']",
+      "sentence s16: resolves=['rej-103']"
+    ],
+    "draft": {
+      "level": "draft",
+      "pack": "us-patent-prosecution@0.2.0",
+      "ok": false,
+      "counts": {
+        "error": 3,
+        "warning": 0,
+        "info": 4
+      },
+      "issues": [
+        {
+          "code": "scheme-unchecked",
+          "severity": "info",
+          "message": "scheme 'no-anticipation-missing-element' is recorded but schemes are not checked yet",
+          "inference": "i1"
+        },
+        {
+          "code": "scheme-unchecked",
+          "severity": "info",
+          "message": "scheme 'allowable-by-dependency' is recorded but schemes are not checked yet",
+          "inference": "i3"
+        },
+        {
+          "code": "scheme-unchecked",
+          "severity": "info",
+          "message": "scheme 'no-rationale-to-combine' is recorded but schemes are not checked yet",
+          "inference": "i4"
+        },
+        {
+          "code": "scheme-unchecked",
+          "severity": "info",
+          "message": "scheme 'allowable-by-dependency' is recorded but schemes are not checked yet",
+          "inference": "i6"
+        },
+        {
+          "code": "missing-premise",
+          "severity": "error",
+          "message": "needs an inference with at least 1 premise(s) of type ['argument'], has 0",
+          "sentence": "s9",
+          "attack": "undercut"
+        },
+        {
+          "code": "missing-premise",
+          "severity": "error",
+          "message": "needs an inference with at least 1 premise(s) of type ['claim_language', 'fact'], has 0",
+          "sentence": "s13",
+          "attack": "undercut"
+        },
+        {
+          "code": "missing-premise",
+          "severity": "error",
+          "message": "needs an inference with at least 1 premise(s) of type ['argument'], has 0",
+          "sentence": "s16",
+          "attack": "undercut"
+        }
+      ]
+    },
+    "review": {
+      "level": "review",
+      "pack": "us-patent-prosecution@0.2.0",
+      "ok": false,
+      "counts": {
+        "error": 14,
+        "warning": 0,
+        "info": 4
+      },
+      "issues": [
+        {
+          "code": "scheme-unchecked",
+          "severity": "info",
+          "message": "scheme 'no-anticipation-missing-element' is recorded but schemes are not checked yet",
+          "inference": "i1"
+        },
+        {
+          "code": "scheme-unchecked",
+          "severity": "info",
+          "message": "scheme 'allowable-by-dependency' is recorded but schemes are not checked yet",
+          "inference": "i3"
+        },
+        {
+          "code": "scheme-unchecked",
+          "severity": "info",
+          "message": "scheme 'no-rationale-to-combine' is recorded but schemes are not checked yet",
+          "inference": "i4"
+        },
+        {
+          "code": "scheme-unchecked",
+          "severity": "info",
+          "message": "scheme 'allowable-by-dependency' is recorded but schemes are not checked yet",
+          "inference": "i6"
+        },
+        {
+          "code": "missing-premise",
+          "severity": "error",
+          "message": "needs an inference with at least 1 premise(s) of type ['argument'], has 0",
+          "sentence": "s9",
+          "attack": "undercut"
+        },
+        {
+          "code": "missing-premise",
+          "severity": "error",
+          "message": "needs an inference with at least 1 premise(s) of type ['claim_language', 'fact'], has 0",
+          "sentence": "s13",
+          "attack": "undercut"
+        },
+        {
+          "code": "missing-premise",
+          "severity": "error",
+          "message": "needs an inference with at least 1 premise(s) of type ['argument'], has 0",
+          "sentence": "s16",
+          "attack": "undercut"
+        },
+        {
+          "code": "unverified",
+          "severity": "error",
+          "message": "support from 'oa' has not been mechanically verified",
+          "sentence": "s1",
+          "attack": "undermine"
+        },
+        {
+          "code": "unverified",
+          "severity": "error",
+          "message": "support from 'verdegaal' has not been mechanically verified",
+          "sentence": "s2",
+          "attack": "undermine"
+        },
+        {
+          "code": "unverified",
+          "severity": "error",
+          "message": "support from 'mpep' has not been mechanically verified",
+          "sentence": "s2",
+          "attack": "undermine"
+        },
+        {
+          "code": "unverified",
+          "severity": "error",
+          "message": "support from 'claims' has not been mechanically verified",
+          "sentence": "s3",
+          "attack": "undermine"
+        },
+        {
+          "code": "unverified",
+          "severity": "error",
+          "message": "support from 'oa' has not been mechanically verified",
+          "sentence": "s4",
+          "attack": "undermine"
+        },
+        {
+          "code": "unverified",
+          "severity": "error",
+          "message": "support from 'smith' has not been mechanically verified",
+          "sentence": "s5",
+          "attack": "undermine"
+        },
+        {
+          "code": "unverified",
+          "severity": "error",
+          "message": "support from 'claims' has not been mechanically verified",
+          "sentence": "s8",
+          "attack": "undermine"
+        },
+        {
+          "code": "unverified",
+          "severity": "error",
+          "message": "support from 'oa' has not been mechanically verified",
+          "sentence": "s10",
+          "attack": "undermine"
+        },
+        {
+          "code": "unverified",
+          "severity": "error",
+          "message": "support from 'mpep' has not been mechanically verified",
+          "sentence": "s11",
+          "attack": "undermine"
+        },
+        {
+          "code": "unverified",
+          "severity": "error",
+          "message": "support from 'oa' has not been mechanically verified",
+          "sentence": "s12",
+          "attack": "undermine"
+        },
+        {
+          "code": "unverified",
+          "severity": "error",
+          "message": "support from 'claims' has not been mechanically verified",
+          "sentence": "s15",
+          "attack": "undermine"
+        }
+      ]
+    },
+    "file": {
+      "level": "file",
+      "pack": "us-patent-prosecution@0.2.0",
+      "ok": false,
+      "counts": {
+        "error": 14,
+        "warning": 0,
+        "info": 4
+      },
+      "issues": [
+        {
+          "code": "scheme-unchecked",
+          "severity": "info",
+          "message": "scheme 'no-anticipation-missing-element' is recorded but schemes are not checked yet",
+          "inference": "i1"
+        },
+        {
+          "code": "scheme-unchecked",
+          "severity": "info",
+          "message": "scheme 'allowable-by-dependency' is recorded but schemes are not checked yet",
+          "inference": "i3"
+        },
+        {
+          "code": "scheme-unchecked",
+          "severity": "info",
+          "message": "scheme 'no-rationale-to-combine' is recorded but schemes are not checked yet",
+          "inference": "i4"
+        },
+        {
+          "code": "scheme-unchecked",
+          "severity": "info",
+          "message": "scheme 'allowable-by-dependency' is recorded but schemes are not checked yet",
+          "inference": "i6"
+        },
+        {
+          "code": "missing-premise",
+          "severity": "error",
+          "message": "needs an inference with at least 1 premise(s) of type ['argument'], has 0",
+          "sentence": "s9",
+          "attack": "undercut"
+        },
+        {
+          "code": "missing-premise",
+          "severity": "error",
+          "message": "needs an inference with at least 1 premise(s) of type ['claim_language', 'fact'], has 0",
+          "sentence": "s13",
+          "attack": "undercut"
+        },
+        {
+          "code": "missing-premise",
+          "severity": "error",
+          "message": "needs an inference with at least 1 premise(s) of type ['argument'], has 0",
+          "sentence": "s16",
+          "attack": "undercut"
+        },
+        {
+          "code": "unverified",
+          "severity": "error",
+          "message": "support from 'oa' has not been mechanically verified",
+          "sentence": "s1",
+          "attack": "undermine"
+        },
+        {
+          "code": "unverified",
+          "severity": "error",
+          "message": "support from 'verdegaal' has not been mechanically verified",
+          "sentence": "s2",
+          "attack": "undermine"
+        },
+        {
+          "code": "unverified",
+          "severity": "error",
+          "message": "support from 'mpep' has not been mechanically verified",
+          "sentence": "s2",
+          "attack": "undermine"
+        },
+        {
+          "code": "unverified",
+          "severity": "error",
+          "message": "support from 'claims' has not been mechanically verified",
+          "sentence": "s3",
+          "attack": "undermine"
+        },
+        {
+          "code": "unverified",
+          "severity": "error",
+          "message": "support from 'oa' has not been mechanically verified",
+          "sentence": "s4",
+          "attack": "undermine"
+        },
+        {
+          "code": "unverified",
+          "severity": "error",
+          "message": "support from 'smith' has not been mechanically verified",
+          "sentence": "s5",
+          "attack": "undermine"
+        },
+        {
+          "code": "unverified",
+          "severity": "error",
+          "message": "support from 'claims' has not been mechanically verified",
+          "sentence": "s8",
+          "attack": "undermine"
+        },
+        {
+          "code": "unverified",
+          "severity": "error",
+          "message": "support from 'oa' has not been mechanically verified",
+          "sentence": "s10",
+          "attack": "undermine"
+        },
+        {
+          "code": "unverified",
+          "severity": "error",
+          "message": "support from 'mpep' has not been mechanically verified",
+          "sentence": "s11",
+          "attack": "undermine"
+        },
+        {
+          "code": "unverified",
+          "severity": "error",
+          "message": "support from 'oa' has not been mechanically verified",
+          "sentence": "s12",
+          "attack": "undermine"
+        },
+        {
+          "code": "unverified",
+          "severity": "error",
+          "message": "support from 'claims' has not been mechanically verified",
+          "sentence": "s15",
+          "attack": "undermine"
+        }
+      ]
+    }
+  }
+}

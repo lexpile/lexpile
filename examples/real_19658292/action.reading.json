@@ -1,0 +1,1742 @@
+{
+  "schema": "patents/action-reading@1",
+  "read_by": "Opus sub-session, not confirmed by a person",
+  "final": false,
+  "final_quote": null,
+  "rejections": [
+    {
+      "id": "R1",
+      "ground": "101",
+      "statute": "101",
+      "claims": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "references": [],
+      "quote": "Claims 1-20 are rejected under 35 U.S.C. §101 because the claimed invention is directed to an abstract idea without significantly more.",
+      "builds_on": null,
+      "by_reference": [
+        {
+          "claim": 20,
+          "to": 1,
+          "quote": "Independent claim 19 is the systems claim, while claim 20 covers the matching computer readable medium."
+        }
+      ],
+      "rationale": null,
+      "acknowledged_missing": [],
+      "items": [
+        {
+          "id": "101-1",
+          "claims": [
+            1,
+            19,
+            20
+          ],
+          "text": "Under Step 2A Prong One the examiner finds the claim 1 and claim 19 limitations to be a mental process that can be performed in the human mind or with pen and paper.",
+          "quote": "(a) \"a mental process\" because generating target modality for a subject by processing adapted representations of the input data is a mental process as an observation/evaluation/analysis that can be performed in the human mind or with a pen and paper."
+        },
+        {
+          "id": "101-2",
+          "claims": [
+            1,
+            19,
+            20
+          ],
+          "text": "Under Step 2A Prong One the examiner also finds the limitations to be certain methods of organizing human activity, as managing targeted modalities as part of a medical workflow.",
+          "quote": "Furthermore, the foregoing underlined limitations constitute (b) \"certain methods of organizing human activity\" because managing targeted modalities selected from genomic data, epigenomic data, transcriptomic data, image data, cytometry data, spatial-omics data, microbiome data, proteomic data, metabolomic data, cell count data, single-cell omics data, liquid biopsy data, immune cell repertoire data, and clinical data a part of a medical workflow and determines how cancers and other diseases develop, progress, and respond to therapy, which are managing human behavior/interactions between people."
+        },
+        {
+          "id": "101-3",
+          "claims": [
+            2,
+            7,
+            8,
+            13,
+            14,
+            17
+          ],
+          "text": "The examiner states that dependent claims 2, 7-8, 13-14 and 17 merely recite specific kinds of data.",
+          "quote": "In relation to claims 2, 7-8, 13-14 and 17, these claims merely recite specific kinds of data"
+        },
+        {
+          "id": "101-4",
+          "claims": [
+            3,
+            4,
+            5,
+            6,
+            9,
+            10,
+            11,
+            12,
+            15,
+            16,
+            18
+          ],
+          "text": "The examiner states that dependent claims 3-6, 9-12, 15-16 and 18 merely recite determining steps.",
+          "quote": "In relation to claims 3-6, 9-12, 15-16 and 18, these claims merely recite determining steps such as"
+        },
+        {
+          "id": "101-5",
+          "claims": [
+            1,
+            19,
+            20
+          ],
+          "text": "The examiner states that claims 1, 19 and 20 cover performance in the human mind but for generic computer components, and that such limitations in a health care environment fall within the organizing-human-activity and mental-process groupings.",
+          "quote": "The limitations of claims 1, 19 and 20, as drafted is a process that, under its broadest reasonable interpretation, covers performance of the limitations in the human mind but for the recitation of generic computer components."
+        },
+        {
+          "id": "101-6",
+          "claims": [
+            1,
+            19,
+            20
+          ],
+          "text": "Under Step 2A Prong Two the examiner finds the system, processor and storage medium recited at a high level of generality, amounting to mere instructions to apply the exception.",
+          "quote": "In particular, the system, at least one processor, and at least one non-transitory computer-readable storage medium storing processor-executable instructions are recited at high levels of generality (i.e., as generic computer components performing generic computer functions of receiving data/inputs, determining and providing data) such that it amounts no more than mere instructions to apply the exception using the generic computer components."
+        },
+        {
+          "id": "101-7",
+          "claims": [
+            1,
+            19,
+            20
+          ],
+          "text": "The examiner finds the additional limitations using a (the) trained multimodal generative model to be merely using a computer to perform the abstract idea (MPEP 2106.05(f)).",
+          "quote": "Regarding the additional limitations \"using a trained multimodal generative model\", and \"using the trained multimodal generative model\", the Examiner submits that this additional limitation amount to merely using a computer to perform the at least one abstract idea (see MPEP § 2106.05(f))."
+        },
+        {
+          "id": "101-8",
+          "claims": [
+            1,
+            19,
+            20
+          ],
+          "text": "The examiner finds the obtaining-input-data limitation to be insignificant pre-solution activity (data gathering) (MPEP 2106.05(g)).",
+          "quote": "Regarding the additional limitation \"obtaining input data of one or more modalities, the input data having been previously obtained for the subject, the one or more modalities excluding the target modality\" the Examiner submits that this additional limitation merely adds insignificant pre-solution activity (data gathering; selecting data to be manipulated) to the at least one abstract idea (see MPEP § 2106.05(g))."
+        },
+        {
+          "id": "101-9",
+          "claims": [
+            1,
+            19,
+            20
+          ],
+          "text": "The examiner finds that the ordered combination adds nothing and shows no improvement to computer functioning or another technology, particular machine, transformation, or other meaningful limit.",
+          "quote": "For instance, there is no indication that the additional elements, when considered as a whole, reflect an improvements in the functioning of a computer or an improvement to another technology or technical field"
+        },
+        {
+          "id": "101-10",
+          "claims": [
+            1,
+            19,
+            20
+          ],
+          "text": "Under Step 2B the examiner finds that the system, processor and storage medium amount to merely using a computer, so claims 1, 19 and 20 lack significantly more.",
+          "quote": "Thus, representative independent claim 1 and analogous independent claims 19 and 20 do not include additional elements (considered both individually and as an ordered combination) that are sufficient to amount to significantly more than the judicial exception"
+        },
+        {
+          "id": "101-11",
+          "claims": [
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18
+          ],
+          "text": "Under Step 2B the examiner finds that the dependent claims include no additional elements amounting to significantly more.",
+          "quote": "The dependent claims do not include additional elements (considered both individually and as an ordered combination) that are sufficient to amount to significantly more than the judicial exception for the same reason discussed above"
+        }
+      ],
+      "mappings": []
+    },
+    {
+      "id": "R2",
+      "ground": "112a",
+      "statute": "112(a)",
+      "claims": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "references": [],
+      "quote": "Claims 1, 7, 13, 15-16 and 19-20 are rejected under 35 U.S.C. 112(a) or 35 U.S.C. 112 (pre-AIA), first paragraph, as failing to comply with the written description requirement.",
+      "builds_on": null,
+      "by_reference": [
+        {
+          "claim": 2,
+          "to": 1,
+          "quote": "Claims 2-6 and 8-18 incorporate the deficiencies of claim 1 through dependency, and are therefore also rejected."
+        },
+        {
+          "claim": 3,
+          "to": 1,
+          "quote": "Claims 2-6 and 8-18 incorporate the deficiencies of claim 1 through dependency, and are therefore also rejected."
+        },
+        {
+          "claim": 4,
+          "to": 1,
+          "quote": "Claims 2-6 and 8-18 incorporate the deficiencies of claim 1 through dependency, and are therefore also rejected."
+        },
+        {
+          "claim": 5,
+          "to": 1,
+          "quote": "Claims 2-6 and 8-18 incorporate the deficiencies of claim 1 through dependency, and are therefore also rejected."
+        },
+        {
+          "claim": 6,
+          "to": 1,
+          "quote": "Claims 2-6 and 8-18 incorporate the deficiencies of claim 1 through dependency, and are therefore also rejected."
+        },
+        {
+          "claim": 8,
+          "to": 1,
+          "quote": "Claims 2-6 and 8-18 incorporate the deficiencies of claim 1 through dependency, and are therefore also rejected."
+        },
+        {
+          "claim": 9,
+          "to": 1,
+          "quote": "Claims 2-6 and 8-18 incorporate the deficiencies of claim 1 through dependency, and are therefore also rejected."
+        },
+        {
+          "claim": 10,
+          "to": 1,
+          "quote": "Claims 2-6 and 8-18 incorporate the deficiencies of claim 1 through dependency, and are therefore also rejected."
+        },
+        {
+          "claim": 11,
+          "to": 1,
+          "quote": "Claims 2-6 and 8-18 incorporate the deficiencies of claim 1 through dependency, and are therefore also rejected."
+        },
+        {
+          "claim": 12,
+          "to": 1,
+          "quote": "Claims 2-6 and 8-18 incorporate the deficiencies of claim 1 through dependency, and are therefore also rejected."
+        },
+        {
+          "claim": 14,
+          "to": 1,
+          "quote": "Claims 2-6 and 8-18 incorporate the deficiencies of claim 1 through dependency, and are therefore also rejected."
+        },
+        {
+          "claim": 17,
+          "to": 1,
+          "quote": "Claims 2-6 and 8-18 incorporate the deficiencies of claim 1 through dependency, and are therefore also rejected."
+        },
+        {
+          "claim": 18,
+          "to": 1,
+          "quote": "Claims 2-6 and 8-18 incorporate the deficiencies of claim 1 through dependency, and are therefore also rejected."
+        }
+      ],
+      "rationale": null,
+      "acknowledged_missing": [],
+      "items": [
+        {
+          "id": "112a-1",
+          "claims": [
+            1,
+            7,
+            13,
+            15,
+            16,
+            19,
+            20
+          ],
+          "text": "The examiner finds that the specification does not specifically disclose what the trained encoder and trained adapter are.",
+          "quote": "Claims 1, 7, 13, 15-16 and 19-20 use at least one trained encoder to obtain one or more representations of the input data and processing the input data using at least one trained adapter to obtain one or more adapted representations of the input data, but does not specifically disclose what the trained encoder and trained adapter are in order to execute the steps of obtaining input data."
+        },
+        {
+          "id": "112a-2",
+          "claims": [
+            1,
+            7,
+            13,
+            15,
+            16,
+            19,
+            20
+          ],
+          "text": "The examiner finds that the specification makes only broad and general statements of what the trained encoder and trained adapter are, citing the FIG. 4D and FIG. 4E descriptions and the Adaptor module of Fig. 2.",
+          "quote": "Applicant's specification only makes broad and general statements of what the trained encoder and trained adapter are."
+        },
+        {
+          "id": "112a-3",
+          "claims": [
+            1,
+            7,
+            13,
+            15,
+            16,
+            19,
+            20
+          ],
+          "text": "The examiner finds that the application does not disclose whether the trained encoder and trained adapter are physical or not physical.",
+          "quote": "The applicant is not disclosing whether the trained encoder and trained adapter are physical or not physical and does not describe to one of ordinary skill in the art of what the trained encoder and trained adapter are."
+        },
+        {
+          "id": "112a-4",
+          "claims": [
+            1,
+            7,
+            13,
+            15,
+            16,
+            19,
+            20
+          ],
+          "text": "The examiner states that the applicant only broadly defines the trained encoder and trained adapter as a tool included in an intelligent question-answering system.",
+          "quote": "The applicant only broadly defines the trained encoder and trained adapter as a tool included in an intelligent question-answering system."
+        },
+        {
+          "id": "112a-5",
+          "claims": [
+            2,
+            3,
+            4,
+            5,
+            6,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18
+          ],
+          "text": "Claims 2-6 and 8-18 are rejected as incorporating the deficiencies of claim 1 through dependency.",
+          "quote": "Claims 2-6 and 8-18 incorporate the deficiencies of claim 1 through dependency, and are therefore also rejected."
+        }
+      ],
+      "mappings": []
+    },
+    {
+      "id": "R3",
+      "ground": "112b",
+      "statute": "112(b)",
+      "claims": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "references": [],
+      "quote": "Claims 1-20 are rejected under 35 U.S.C. 112(b) or 35 U.S.C. 112 (pre-AIA), second paragraph, as being indefinite for failing to particularly point out and distinctly claim the subject matter which the inventor or a joint inventor (or for applications subject to pre-AIA 35 U.S.C. 112, the applicant), regards as the invention.",
+      "builds_on": null,
+      "by_reference": [
+        {
+          "claim": 2,
+          "to": 1,
+          "quote": "Claims 2-6 and 8-18 incorporate the deficiencies of claim 1 through dependency, and are therefore also rejected."
+        },
+        {
+          "claim": 3,
+          "to": 1,
+          "quote": "Claims 2-6 and 8-18 incorporate the deficiencies of claim 1 through dependency, and are therefore also rejected."
+        },
+        {
+          "claim": 4,
+          "to": 1,
+          "quote": "Claims 2-6 and 8-18 incorporate the deficiencies of claim 1 through dependency, and are therefore also rejected."
+        },
+        {
+          "claim": 5,
+          "to": 1,
+          "quote": "Claims 2-6 and 8-18 incorporate the deficiencies of claim 1 through dependency, and are therefore also rejected."
+        },
+        {
+          "claim": 6,
+          "to": 1,
+          "quote": "Claims 2-6 and 8-18 incorporate the deficiencies of claim 1 through dependency, and are therefore also rejected."
+        },
+        {
+          "claim": 8,
+          "to": 1,
+          "quote": "Claims 2-6 and 8-18 incorporate the deficiencies of claim 1 through dependency, and are therefore also rejected."
+        },
+        {
+          "claim": 9,
+          "to": 1,
+          "quote": "Claims 2-6 and 8-18 incorporate the deficiencies of claim 1 through dependency, and are therefore also rejected."
+        },
+        {
+          "claim": 10,
+          "to": 1,
+          "quote": "Claims 2-6 and 8-18 incorporate the deficiencies of claim 1 through dependency, and are therefore also rejected."
+        },
+        {
+          "claim": 11,
+          "to": 1,
+          "quote": "Claims 2-6 and 8-18 incorporate the deficiencies of claim 1 through dependency, and are therefore also rejected."
+        },
+        {
+          "claim": 12,
+          "to": 1,
+          "quote": "Claims 2-6 and 8-18 incorporate the deficiencies of claim 1 through dependency, and are therefore also rejected."
+        },
+        {
+          "claim": 14,
+          "to": 1,
+          "quote": "Claims 2-6 and 8-18 incorporate the deficiencies of claim 1 through dependency, and are therefore also rejected."
+        },
+        {
+          "claim": 17,
+          "to": 1,
+          "quote": "Claims 2-6 and 8-18 incorporate the deficiencies of claim 1 through dependency, and are therefore also rejected."
+        },
+        {
+          "claim": 18,
+          "to": 1,
+          "quote": "Claims 2-6 and 8-18 incorporate the deficiencies of claim 1 through dependency, and are therefore also rejected."
+        }
+      ],
+      "rationale": null,
+      "acknowledged_missing": [],
+      "items": [
+        {
+          "id": "112b-1",
+          "claims": [
+            1,
+            15,
+            16,
+            19,
+            20
+          ],
+          "text": "The examiner finds it unclear from the specification what \"at least one trained encoder\" refers to; the term is said to invoke 112 sixth paragraph (the action lists all five terms together for claims 1, 7, 13, 15-16 and 19-20; the claims here are those whose text contains this term).",
+          "quote": "However, it is unclear from the specification what is being referred to regarding \"at least one trained encoder\", \"at least one trained adapter\", \"a respective modality-specific encoder\", \"a respective trained encoder\", and \"a respective trained adapter\"."
+        },
+        {
+          "id": "112b-2",
+          "claims": [
+            1,
+            15,
+            16,
+            19,
+            20
+          ],
+          "text": "The examiner finds it unclear from the specification what \"at least one trained adapter\" refers to; the term is said to invoke 112 sixth paragraph (the action lists all five terms together for claims 1, 7, 13, 15-16 and 19-20; the claims here are those whose text contains this term).",
+          "quote": "However, it is unclear from the specification what is being referred to regarding \"at least one trained encoder\", \"at least one trained adapter\", \"a respective modality-specific encoder\", \"a respective trained encoder\", and \"a respective trained adapter\"."
+        },
+        {
+          "id": "112b-3",
+          "claims": [
+            7
+          ],
+          "text": "The examiner finds it unclear from the specification what \"a respective modality-specific encoder\" refers to; the term is said to invoke 112 sixth paragraph (the action lists all five terms together for claims 1, 7, 13, 15-16 and 19-20; the claims here are those whose text contains this term).",
+          "quote": "However, it is unclear from the specification what is being referred to regarding \"at least one trained encoder\", \"at least one trained adapter\", \"a respective modality-specific encoder\", \"a respective trained encoder\", and \"a respective trained adapter\"."
+        },
+        {
+          "id": "112b-4",
+          "claims": [
+            13
+          ],
+          "text": "The examiner finds it unclear from the specification what \"a respective trained encoder\" refers to; the term is said to invoke 112 sixth paragraph (the action lists all five terms together for claims 1, 7, 13, 15-16 and 19-20; the claims here are those whose text contains this term).",
+          "quote": "However, it is unclear from the specification what is being referred to regarding \"at least one trained encoder\", \"at least one trained adapter\", \"a respective modality-specific encoder\", \"a respective trained encoder\", and \"a respective trained adapter\"."
+        },
+        {
+          "id": "112b-5",
+          "claims": [
+            13
+          ],
+          "text": "The examiner finds it unclear from the specification what \"a respective trained adapter\" refers to; the term is said to invoke 112 sixth paragraph (the action lists all five terms together for claims 1, 7, 13, 15-16 and 19-20; the claims here are those whose text contains this term).",
+          "quote": "However, it is unclear from the specification what is being referred to regarding \"at least one trained encoder\", \"at least one trained adapter\", \"a respective modality-specific encoder\", \"a respective trained encoder\", and \"a respective trained adapter\"."
+        },
+        {
+          "id": "112b-6",
+          "claims": [
+            1,
+            7,
+            13,
+            15,
+            16,
+            19,
+            20
+          ],
+          "text": "The examiner asks whether the trained encoders and trained adapters are disclosed as programmed software on a microcontroller, an algorithm, a hardware server or a storage medium.",
+          "quote": "Are the trained encoders and trained adapters disclosed as programmed software on a microcontroller, an algorithm, a hardware server or a storage medium?"
+        },
+        {
+          "id": "112b-7",
+          "claims": [
+            2,
+            3,
+            4,
+            5,
+            6,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18
+          ],
+          "text": "Claims 2-6 and 8-18 are rejected as incorporating the deficiencies of claim 1 through dependency.",
+          "quote": "Claims 2-6 and 8-18 incorporate the deficiencies of claim 1 through dependency, and are therefore also rejected."
+        }
+      ],
+      "mappings": []
+    },
+    {
+      "id": "R4",
+      "ground": "102",
+      "statute": "102(a)(1)",
+      "claims": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "references": [
+        "Vladimirova"
+      ],
+      "quote": "Claims 1-13 are rejected under 35 U.S.C. 102(a)(1) as being anticipated by Vladimirova (US 2020/0105413 A1).",
+      "builds_on": null,
+      "by_reference": [],
+      "rationale": null,
+      "acknowledged_missing": [],
+      "items": [],
+      "mappings": []
+    },
+    {
+      "id": "R5",
+      "ground": "103",
+      "statute": "103",
+      "claims": [
+        14
+      ],
+      "references": [
+        "Vladimirova",
+        "Denton"
+      ],
+      "quote": "Claim 14 is rejected under 35 U.S.C. 103 as being unpatentable over Vladimirova (US 2020/0105413 A1) in view of Denton (US 2026/0221221 A1).",
+      "builds_on": "R4",
+      "by_reference": [],
+      "rationale": {
+        "text": "it would have been obvious to one of ordinary skill in the art of unimodal biological embeddings to modify the method, system and software of Vladimirova to include a trained denoising model, as taught by Vladimirova (sic), for accuracy, efficiency, and operational flexibility in implementing machine learning technologies (Vladimirova P0001)",
+        "quote": "Therefore, it would have been obvious to one of ordinary skill in the art of unimodal biological embeddings before the effective filing date of the claimed invention to modify the method, system and software of Vladimirova to include a trained denoising model as taught by Vladimirova for accuracy, efficiency, and operational flexibility in implementing machine learning technologies mentioned in Vladimirova's P0001."
+      },
+      "acknowledged_missing": [
+        {
+          "claim": 14,
+          "reference": "Vladimirova",
+          "row": "E45",
+          "quote": "Vladimirova does not explicitly teach a trained denoising model."
+        }
+      ],
+      "items": [],
+      "mappings": []
+    },
+    {
+      "id": "R6",
+      "ground": "103",
+      "statute": "103",
+      "claims": [
+        17,
+        18
+      ],
+      "references": [
+        "Vladimirova",
+        "Shinde"
+      ],
+      "quote": "Claims 17-18 are rejected under 35 U.S.C. 103 as being unpatentable over Vladimirova (US 2020/0105413 A1) in view of Shinde (US 2026/0301964 A1).",
+      "builds_on": "R4",
+      "by_reference": [],
+      "rationale": {
+        "text": "it would have been obvious to one of ordinary skill in the art of AI and machine learning in oncology to modify the method, system and software of Vladimirova to include a vision transformer, a trained adapter comprising a gated attention network, and a trained denoising model conditioned on the adapted representation of the tissue image, as taught by Shinde, in order to predict patient-specific responses to cancer therapies using histopathology images alone, bridging the gap between morphological and molecular data (Shinde P0006)",
+        "quote": "Therefore, it would have been obvious to one of ordinary skill in the art of AI and machine learning in oncology before the effective filing date of the claimed invention to modify the method, system and software of Vladimirova to include a vision transformer (ViT), a trained adapter comprising a gated attention network, and where the trained multimodal generative model comprises a trained denoising model conditioned on the adapted representation of the tissue image as taught by Shinde to predict patient-specific responses to cancer therapies using histopathology images alone, bridging the gap between morphological and molecular data mentioned in Shinde's P0006."
+      },
+      "acknowledged_missing": [
+        {
+          "claim": 17,
+          "reference": "Vladimirova",
+          "row": "E47",
+          "quote": "Vladimirova does not explicitly teach a vision transformer (ViT), a trained adapter comprising a gated attention network, and where the trained multimodal generative model comprises a trained denoising model conditioned on the adapted representation of the tissue image."
+        },
+        {
+          "claim": 17,
+          "reference": "Vladimirova",
+          "row": "E48",
+          "quote": "Vladimirova does not explicitly teach a vision transformer (ViT), a trained adapter comprising a gated attention network, and where the trained multimodal generative model comprises a trained denoising model conditioned on the adapted representation of the tissue image."
+        },
+        {
+          "claim": 17,
+          "reference": "Vladimirova",
+          "row": "E49",
+          "quote": "Vladimirova does not explicitly teach a vision transformer (ViT), a trained adapter comprising a gated attention network, and where the trained multimodal generative model comprises a trained denoising model conditioned on the adapted representation of the tissue image."
+        }
+      ],
+      "items": [],
+      "mappings": []
+    }
+  ],
+  "row_notes": {
+    "E1": {
+      "where": "Fig. 3, P0038",
+      "features": [
+        {
+          "feature": "processor 350",
+          "where": "Fig. 3, P0038",
+          "kind": "figure"
+        },
+        {
+          "feature": "Fig. 8 computer system",
+          "where": "P0099-P0100",
+          "kind": "figure"
+        },
+        {
+          "feature": "generating a clinical prediction 608",
+          "where": "Fig. 6, P0080-P0083",
+          "kind": "figure"
+        }
+      ],
+      "unmapped_part": null,
+      "acknowledged_missing": false
+    },
+    "E2": {
+      "where": "Fig. 3, P0035-P0038",
+      "features": [
+        {
+          "feature": "input samples of a patient",
+          "where": "Fig. 3, P0035-P0038",
+          "kind": "figure"
+        }
+      ],
+      "unmapped_part": null,
+      "acknowledged_missing": false
+    },
+    "E3": {
+      "where": "Fig. 5",
+      "features": [
+        {
+          "feature": "Data reduction and aggregation module 506",
+          "where": "Fig. 5",
+          "kind": "figure"
+        },
+        {
+          "feature": "labeled data sources include modalities such as EMR, pathology report, radiology report 530, RNA-sequence, RNA expression, Gene sequence, Protein sequence, molecular data 524 and biopsy image data 522",
+          "where": "Fig. 5, P0072-P0074",
+          "kind": "figure"
+        }
+      ],
+      "unmapped_part": null,
+      "acknowledged_missing": false
+    },
+    "E4": {
+      "where": "Fig. 5, P0070-P0072",
+      "features": [
+        {
+          "feature": "encoding trained encoders as embedding vectors",
+          "where": "",
+          "kind": "text"
+        },
+        {
+          "feature": "labeled molecular feature vectors include RNA-sequence, RNA expression, Gene sequence, Protein sequence, DNA methylation 524",
+          "where": "Fig. 5, P0070-P0072",
+          "kind": "figure"
+        },
+        {
+          "feature": "image feature vectors 520",
+          "where": "Fig. 5, P0070-P0072",
+          "kind": "figure"
+        }
+      ],
+      "unmapped_part": null,
+      "acknowledged_missing": false
+    },
+    "E5": {
+      "where": "P0071, P0090",
+      "features": [
+        {
+          "feature": "file format conversion and reduction",
+          "where": "P0071, P0090",
+          "kind": "text"
+        },
+        {
+          "feature": "first, second and third stage models 452, 454 and 456",
+          "where": "Fig. 4C, P0044-P0046",
+          "kind": "figure"
+        }
+      ],
+      "unmapped_part": null,
+      "acknowledged_missing": false
+    },
+    "E6": {
+      "where": "Fig. 4A, 5-6, P0021, P0080-P0083",
+      "features": [
+        {
+          "feature": "generating a clinical prediction 608 using a machine learning model",
+          "where": "Fig. 4A, 5-6, P0021, P0080-P0083",
+          "kind": "figure"
+        },
+        {
+          "feature": "multi-modal data",
+          "where": "P0039-P0041, P0058-P0060",
+          "kind": "text"
+        }
+      ],
+      "unmapped_part": null,
+      "acknowledged_missing": false
+    },
+    "E7": {
+      "where": "P0072, P0090, P0093-P0094",
+      "features": [
+        {
+          "feature": "RNA expression, genome data, pathology report and radiology report",
+          "where": "P0072, P0090, P0093-P0094",
+          "kind": "text"
+        }
+      ],
+      "unmapped_part": null,
+      "acknowledged_missing": false
+    },
+    "E8": {
+      "where": "Fig. 2, Abstract, P0003, P0027-P0033",
+      "features": [
+        {
+          "feature": "response to treatment",
+          "where": "Fig. 2, Abstract, P0003 and P0027-P0033",
+          "kind": "figure"
+        }
+      ],
+      "unmapped_part": null,
+      "acknowledged_missing": false
+    },
+    "E9": {
+      "where": "Fig. 2, P0030-P0032",
+      "features": [
+        {
+          "feature": "Administer medical treatment A ,206",
+          "where": "Fig. 2, P0030-P0032",
+          "kind": "figure"
+        },
+        {
+          "feature": "Alternative treatments 208",
+          "where": "Fig. 2, P0030-P0032",
+          "kind": "figure"
+        }
+      ],
+      "unmapped_part": null,
+      "acknowledged_missing": false
+    },
+    "E10": {
+      "where": "Fig. 4E, P0063-P0063",
+      "features": [
+        {
+          "feature": "Patient cohorts 482, 484, 486 and 488",
+          "where": "Fig. 4E, P0063-P0063",
+          "kind": "figure"
+        },
+        {
+          "feature": "Fig. 4F",
+          "where": "Fig. 4F",
+          "kind": "figure"
+        },
+        {
+          "feature": "Fig. 7C",
+          "where": "Fig. 7C",
+          "kind": "figure"
+        },
+        {
+          "feature": "P0096-P0097",
+          "where": "P0096-P0097",
+          "kind": "text"
+        }
+      ],
+      "unmapped_part": null,
+      "acknowledged_missing": false
+    },
+    "E11": {
+      "where": "Fig. 7B, P0093-P0095",
+      "features": [
+        {
+          "feature": "trending lymphocytes biopsy image data",
+          "where": "Fig. 7B, P0093-P0095",
+          "kind": "figure"
+        }
+      ],
+      "unmapped_part": null,
+      "acknowledged_missing": false
+    },
+    "E12": {
+      "where": "P0074-P0075",
+      "features": [
+        {
+          "feature": "aggregated subsets of molecular and image features and training data set",
+          "where": "P0074-P0075",
+          "kind": "text"
+        }
+      ],
+      "unmapped_part": null,
+      "acknowledged_missing": false
+    },
+    "E13": {
+      "where": "P0071, P0090",
+      "features": [
+        {
+          "feature": "file format conversion and reduction",
+          "where": "P0071, P0090",
+          "kind": "text"
+        },
+        {
+          "feature": "first, second and third stage models 452, 454 and 456",
+          "where": "Fig. 4C, P0044-P0046",
+          "kind": "figure"
+        }
+      ],
+      "unmapped_part": null,
+      "acknowledged_missing": false
+    },
+    "E14": {
+      "where": "P0018, P0036",
+      "features": [
+        {
+          "feature": "exemplary mapping between the molecular data (e.g., gene expressions) and pre-determined codes",
+          "where": "P0018, P0036",
+          "kind": "text"
+        },
+        {
+          "feature": "The molecular data can be post-processed, such as normalization, mapping to a set of numerical codes to facilitate processing by the machine learning model",
+          "where": "[P0090]",
+          "kind": "text"
+        }
+      ],
+      "unmapped_part": null,
+      "acknowledged_missing": false
+    },
+    "E15": {
+      "where": "P0053, P0062, P0082",
+      "features": [
+        {
+          "feature": "molecular data in the neural network model",
+          "where": "P0053, P0062, P0082",
+          "kind": "text"
+        },
+        {
+          "feature": "machine learning model based on linear regression",
+          "where": "P0053, P0062, P0082",
+          "kind": "text"
+        }
+      ],
+      "unmapped_part": null,
+      "acknowledged_missing": false
+    },
+    "E16": {
+      "where": "P0069, P0073-P0074",
+      "features": [
+        {
+          "feature": "processes using the aggregation model",
+          "where": "P0069, P0073-P0074",
+          "kind": "text"
+        }
+      ],
+      "unmapped_part": null,
+      "acknowledged_missing": false
+    },
+    "E17": {
+      "where": "P0074-P0075",
+      "features": [
+        {
+          "feature": "cross-validation",
+          "where": "P0074-P0075",
+          "kind": "text"
+        }
+      ],
+      "unmapped_part": null,
+      "acknowledged_missing": false
+    },
+    "E18": {
+      "where": "P0071",
+      "features": [
+        {
+          "feature": "another training operation that trains first stage model",
+          "where": "P0071",
+          "kind": "text"
+        },
+        {
+          "feature": "Fig. 4C",
+          "where": "Fig. 4C, P0044",
+          "kind": "figure"
+        }
+      ],
+      "unmapped_part": null,
+      "acknowledged_missing": false
+    },
+    "E19": {
+      "where": "Fig. 3, P0035-P0036",
+      "features": [
+        {
+          "feature": "Sample holder",
+          "where": "Fig. 3, P0035-P0036",
+          "kind": "figure"
+        },
+        {
+          "feature": "exemplary RNA-seq and miRNA-seq modality data",
+          "where": "Fig. 4A, P0040-P0041",
+          "kind": "figure"
+        }
+      ],
+      "unmapped_part": null,
+      "acknowledged_missing": false
+    },
+    "E20": {
+      "where": "Fig. 3, P0035-P0036",
+      "features": [
+        {
+          "feature": "Sample holder",
+          "where": "Fig. 3, P0035-P0036",
+          "kind": "figure"
+        },
+        {
+          "feature": "exemplary RNA-seq and miRNA-seq modality data",
+          "where": "Fig. 4A, P0040-P0041",
+          "kind": "figure"
+        }
+      ],
+      "unmapped_part": null,
+      "acknowledged_missing": false
+    },
+    "E21": {
+      "where": "Fig. 3, P0035-P0036",
+      "features": [
+        {
+          "feature": "Sample holder",
+          "where": "Fig. 3, P0035-P0036",
+          "kind": "figure"
+        },
+        {
+          "feature": "exemplary RNA-seq and miRNA-seq modality data",
+          "where": "Fig. 4A, P0040-P0041",
+          "kind": "figure"
+        }
+      ],
+      "unmapped_part": null,
+      "acknowledged_missing": false
+    },
+    "E22": {
+      "where": "P0040-P0041",
+      "features": [
+        {
+          "feature": "feature vector 404a of RNA-seq",
+          "where": "P0040-P0041",
+          "kind": "text"
+        },
+        {
+          "feature": "feature vector 404b of miRNA-seq",
+          "where": "P0040-P0041",
+          "kind": "text"
+        },
+        {
+          "feature": "feature vector 404d of H&E image",
+          "where": "P0040-P0041",
+          "kind": "text"
+        }
+      ],
+      "unmapped_part": null,
+      "acknowledged_missing": false
+    },
+    "E23": {
+      "where": "P0004, P0039-P0040",
+      "features": [
+        {
+          "feature": "multimodal clinical data",
+          "where": "P0004, P0039-P0040",
+          "kind": "text"
+        },
+        {
+          "feature": "pixel data of tissue images",
+          "where": "Fig. 4B, P0042-P0044",
+          "kind": "figure"
+        }
+      ],
+      "unmapped_part": null,
+      "acknowledged_missing": false
+    },
+    "E24": {
+      "where": "P0074-P0075",
+      "features": [
+        {
+          "feature": "aggregated subsets of molecular and image features and training data set",
+          "where": "P0074-P0075",
+          "kind": "text"
+        },
+        {
+          "feature": "trending lymphocytes biopsy image data",
+          "where": "Fig. 7B, P0093-P0095",
+          "kind": "figure"
+        }
+      ],
+      "unmapped_part": null,
+      "acknowledged_missing": false
+    },
+    "E25": {
+      "where": "P0074-P0075",
+      "features": [
+        {
+          "feature": "aggregated subsets of molecular and image features and training data set",
+          "where": "P0074-P0075",
+          "kind": "text"
+        },
+        {
+          "feature": "trending lymphocytes biopsy image data",
+          "where": "Fig. 7B, P0093-P0095",
+          "kind": "figure"
+        }
+      ],
+      "unmapped_part": null,
+      "acknowledged_missing": false
+    },
+    "E26": {
+      "where": "P0074-P0075",
+      "features": [
+        {
+          "feature": "aggregated subsets of molecular and image features and training data set",
+          "where": "P0074-P0075",
+          "kind": "text"
+        },
+        {
+          "feature": "trending lymphocytes biopsy image data",
+          "where": "Fig. 7B, P0093-P0095",
+          "kind": "figure"
+        }
+      ],
+      "unmapped_part": null,
+      "acknowledged_missing": false
+    },
+    "E27": {
+      "where": "Fig. 3, P0035-P0036",
+      "features": [
+        {
+          "feature": "Sample holder",
+          "where": "Fig. 3, P0035-P0036",
+          "kind": "figure"
+        },
+        {
+          "feature": "exemplary RNA-seq and miRNA-seq modality data",
+          "where": "Fig. 4A, P0040-P0041",
+          "kind": "figure"
+        }
+      ],
+      "unmapped_part": null,
+      "acknowledged_missing": false
+    },
+    "E28": {
+      "where": "[P0018-P0019]",
+      "features": [
+        {
+          "feature": "the molecular data may include, for example, RNA-seq, miRNA-seq, protein expression data, gene mutation data, deoxyribonucleic acid (DNA) methylation data, copy number variation (CNV) data, etc.",
+          "where": "[P0018-P0019]",
+          "kind": "text"
+        },
+        {
+          "feature": "Numerical feature vectors can be generated to represent the molecular data based on, for example, a mapping between the molecular data (e.g., gene expressions) and pre-determined codes",
+          "where": "[P0018-P0019]",
+          "kind": "text"
+        },
+        {
+          "feature": "P0060-P0060-P0064",
+          "where": "P0060-P0060-P0064",
+          "kind": "text"
+        }
+      ],
+      "unmapped_part": null,
+      "acknowledged_missing": false
+    },
+    "E29": {
+      "where": "[P0018-P0019]",
+      "features": [
+        {
+          "feature": "the molecular data may include, for example, RNA-seq, miRNA-seq, protein expression data, gene mutation data, deoxyribonucleic acid (DNA) methylation data, copy number variation (CNV) data, etc.",
+          "where": "[P0018-P0019]",
+          "kind": "text"
+        },
+        {
+          "feature": "Numerical feature vectors can be generated to represent the molecular data based on, for example, a mapping between the molecular data (e.g., gene expressions) and pre-determined codes",
+          "where": "[P0018-P0019]",
+          "kind": "text"
+        },
+        {
+          "feature": "P0060-P0060-P0064",
+          "where": "P0060-P0060-P0064",
+          "kind": "text"
+        }
+      ],
+      "unmapped_part": null,
+      "acknowledged_missing": false
+    },
+    "E30": {
+      "where": "Fig. 3, P0037-P0038",
+      "features": [
+        {
+          "feature": "preprocessor 320",
+          "where": "Fig. 3, P0037-P0038",
+          "kind": "figure"
+        },
+        {
+          "feature": "processor 350",
+          "where": "Fig. 3, P0037-P0038",
+          "kind": "figure"
+        }
+      ],
+      "unmapped_part": null,
+      "acknowledged_missing": false
+    },
+    "E31": {
+      "where": "Fig. 3, Fig. 8, P0100",
+      "features": [
+        {
+          "feature": "computer readable medium",
+          "where": "Fig. 3, Fig. 8, P0100",
+          "kind": "figure"
+        }
+      ],
+      "unmapped_part": null,
+      "acknowledged_missing": false
+    },
+    "E32": {
+      "where": "Fig. 6, P0080-P0083",
+      "features": [
+        {
+          "feature": "generating a clinical prediction 608",
+          "where": "Fig. 6, P0080-P0083",
+          "kind": "figure"
+        }
+      ],
+      "unmapped_part": null,
+      "acknowledged_missing": false
+    },
+    "E33": {
+      "where": "Fig. 3, P0035-P0038",
+      "features": [
+        {
+          "feature": "input samples of a patient",
+          "where": "Fig. 3, P0035-P0038",
+          "kind": "figure"
+        }
+      ],
+      "unmapped_part": null,
+      "acknowledged_missing": false
+    },
+    "E34": {
+      "where": "Fig. 5",
+      "features": [
+        {
+          "feature": "Data reduction and aggregation module 506",
+          "where": "Fig. 5",
+          "kind": "figure"
+        },
+        {
+          "feature": "labeled data sources include modalities such as EMR, pathology report, radiology report 530, RNA-sequence, RNA expression, Gene sequence, Protein sequence, molecular data 524 and biopsy image data 522",
+          "where": "Fig. 5, P0072-P0074",
+          "kind": "figure"
+        }
+      ],
+      "unmapped_part": null,
+      "acknowledged_missing": false
+    },
+    "E35": {
+      "where": "Fig. 5, P0070-P0072",
+      "features": [
+        {
+          "feature": "encoding trained encoders as embedding vectors",
+          "where": "",
+          "kind": "text"
+        },
+        {
+          "feature": "labeled molecular feature vectors include RNA-sequence, RNA expression, Gene sequence, Protein sequence, DNA methylation 524",
+          "where": "Fig. 5, P0070-P0072",
+          "kind": "figure"
+        },
+        {
+          "feature": "image feature vectors 520",
+          "where": "Fig. 5, P0070-P0072",
+          "kind": "figure"
+        }
+      ],
+      "unmapped_part": null,
+      "acknowledged_missing": false
+    },
+    "E36": {
+      "where": "P0071, P0090",
+      "features": [
+        {
+          "feature": "file format conversion and reduction",
+          "where": "P0071, P0090",
+          "kind": "text"
+        },
+        {
+          "feature": "first, second and third stage models 452, 454 and 456",
+          "where": "Fig. 4C, P0044-P0046",
+          "kind": "figure"
+        }
+      ],
+      "unmapped_part": null,
+      "acknowledged_missing": false
+    },
+    "E37": {
+      "where": "Fig. 4A, 5-6, P0021, P0080-P0083",
+      "features": [
+        {
+          "feature": "generating a clinical prediction 608 using a machine learning model",
+          "where": "Fig. 4A, 5-6, P0021, P0080-P0083",
+          "kind": "figure"
+        },
+        {
+          "feature": "multi-modal data",
+          "where": "P0039-P0041, P0058-P0060",
+          "kind": "text"
+        }
+      ],
+      "unmapped_part": null,
+      "acknowledged_missing": false
+    },
+    "E38": {
+      "where": "Fig. 8, P0100",
+      "features": [
+        {
+          "feature": "preprocessor 320",
+          "where": "Fig. 3, P0037-P0038",
+          "kind": "figure"
+        },
+        {
+          "feature": "processor 350",
+          "where": "Fig. 3, P0037-P0038",
+          "kind": "figure"
+        },
+        {
+          "feature": "Fig. 8 computer readable medium",
+          "where": "P0100",
+          "kind": "figure"
+        }
+      ],
+      "unmapped_part": null,
+      "acknowledged_missing": false
+    },
+    "E39": {
+      "where": "Fig. 6, P0080-P0083",
+      "features": [
+        {
+          "feature": "generating a clinical prediction 608",
+          "where": "Fig. 6, P0080-P0083",
+          "kind": "figure"
+        }
+      ],
+      "unmapped_part": null,
+      "acknowledged_missing": false
+    },
+    "E40": {
+      "where": "Fig. 3, P0035-P0038",
+      "features": [
+        {
+          "feature": "input samples of a patient",
+          "where": "Fig. 3, P0035-P0038",
+          "kind": "figure"
+        }
+      ],
+      "unmapped_part": null,
+      "acknowledged_missing": false
+    },
+    "E41": {
+      "where": "Fig. 5",
+      "features": [
+        {
+          "feature": "Data reduction and aggregation module 506",
+          "where": "Fig. 5",
+          "kind": "figure"
+        },
+        {
+          "feature": "labeled data sources include modalities such as EMR, pathology report, radiology report 530, RNA-sequence, RNA expression, Gene sequence, Protein sequence, molecular data 524 and biopsy image data 522",
+          "where": "Fig. 5, P0072-P0074",
+          "kind": "figure"
+        }
+      ],
+      "unmapped_part": null,
+      "acknowledged_missing": false
+    },
+    "E42": {
+      "where": "Fig. 5, P0070-P0072",
+      "features": [
+        {
+          "feature": "encoding trained encoders as embedding vectors",
+          "where": "",
+          "kind": "text"
+        },
+        {
+          "feature": "labeled molecular feature vectors include RNA-sequence, RNA expression, Gene sequence, Protein sequence, DNA methylation 524",
+          "where": "Fig. 5, P0070-P0072",
+          "kind": "figure"
+        },
+        {
+          "feature": "image feature vectors 520",
+          "where": "Fig. 5, P0070-P0072",
+          "kind": "figure"
+        }
+      ],
+      "unmapped_part": null,
+      "acknowledged_missing": false
+    },
+    "E43": {
+      "where": "P0071, P0090",
+      "features": [
+        {
+          "feature": "file format conversion and reduction",
+          "where": "P0071, P0090",
+          "kind": "text"
+        },
+        {
+          "feature": "first, second and third stage models 452, 454 and 456",
+          "where": "Fig. 4C, P0044-P0046",
+          "kind": "figure"
+        }
+      ],
+      "unmapped_part": null,
+      "acknowledged_missing": false
+    },
+    "E44": {
+      "where": "Fig. 4A, 5-6, P0021, P0080-P0083",
+      "features": [
+        {
+          "feature": "generating a clinical prediction 608 using a machine learning model",
+          "where": "Fig. 4A, 5-6, P0021, P0080-P0083",
+          "kind": "figure"
+        },
+        {
+          "feature": "multi-modal data",
+          "where": "P0039-P0041, P0058-P0060",
+          "kind": "text"
+        }
+      ],
+      "unmapped_part": null,
+      "acknowledged_missing": false
+    },
+    "E45": {
+      "where": "P0002, P0090-P0092, Fig. 7",
+      "features": [
+        {
+          "feature": "filtering out batch-specific noise",
+          "where": "P0002, P0090-P0092, Fig. 7",
+          "kind": "text"
+        }
+      ],
+      "unmapped_part": null,
+      "acknowledged_missing": false
+    },
+    "E46": {
+      "where": "Vladimirova's P0001",
+      "features": [
+        {
+          "feature": "accuracy, efficiency, and operational flexibility in implementing machine learning technologies",
+          "where": "Vladimirova's P0001",
+          "kind": "text"
+        }
+      ],
+      "unmapped_part": null,
+      "acknowledged_missing": false
+    },
+    "E47": {
+      "where": "P0017, P0029-P0030",
+      "features": [
+        {
+          "feature": "vision transformer",
+          "where": "P0017, P0029-P0030, Fi. 12, P0157-P0160",
+          "kind": "text"
+        },
+        {
+          "feature": "Fi. 12",
+          "where": "Fi. 12",
+          "kind": "figure"
+        },
+        {
+          "feature": "enhancing computational efficiency and improving signal-to-noise ratio for downstream predictive tasks",
+          "where": "[P0028]",
+          "kind": "text"
+        },
+        {
+          "feature": "P0086-P0087",
+          "where": "P0086-P0087",
+          "kind": "text"
+        }
+      ],
+      "unmapped_part": null,
+      "acknowledged_missing": false
+    },
+    "E48": {
+      "where": "P0017, P0029-P0030",
+      "features": [
+        {
+          "feature": "vision transformer",
+          "where": "P0017, P0029-P0030, Fi. 12, P0157-P0160",
+          "kind": "text"
+        },
+        {
+          "feature": "Fi. 12",
+          "where": "Fi. 12",
+          "kind": "figure"
+        },
+        {
+          "feature": "enhancing computational efficiency and improving signal-to-noise ratio for downstream predictive tasks",
+          "where": "[P0028]",
+          "kind": "text"
+        },
+        {
+          "feature": "P0086-P0087",
+          "where": "P0086-P0087",
+          "kind": "text"
+        }
+      ],
+      "unmapped_part": null,
+      "acknowledged_missing": false
+    },
+    "E49": {
+      "where": "P0017, P0029-P0030",
+      "features": [
+        {
+          "feature": "vision transformer",
+          "where": "P0017, P0029-P0030, Fi. 12, P0157-P0160",
+          "kind": "text"
+        },
+        {
+          "feature": "Fi. 12",
+          "where": "Fi. 12",
+          "kind": "figure"
+        },
+        {
+          "feature": "enhancing computational efficiency and improving signal-to-noise ratio for downstream predictive tasks",
+          "where": "[P0028]",
+          "kind": "text"
+        },
+        {
+          "feature": "P0086-P0087",
+          "where": "P0086-P0087",
+          "kind": "text"
+        }
+      ],
+      "unmapped_part": null,
+      "acknowledged_missing": false
+    },
+    "E50": {
+      "where": "P0017, P0029-P0030, P0038",
+      "features": [
+        {
+          "feature": "vision transformer and extraction architecture",
+          "where": "P0017, P0029-P0030, P0038, Fi. 12, P0157-P0160",
+          "kind": "text"
+        },
+        {
+          "feature": "Fi. 12",
+          "where": "Fi. 12",
+          "kind": "figure"
+        },
+        {
+          "feature": "enhancing computational efficiency and improving signal-to-noise ratio for downstream predictive tasks",
+          "where": "[P0028]",
+          "kind": "text"
+        },
+        {
+          "feature": "P0086-P0087",
+          "where": "P0086-P0087",
+          "kind": "text"
+        }
+      ],
+      "unmapped_part": null,
+      "acknowledged_missing": false
+    },
+    "E51": {
+      "where": "P0017, P0029-P0030, P0038",
+      "features": [
+        {
+          "feature": "vision transformer and extraction architecture",
+          "where": "P0017, P0029-P0030, P0038, Fi. 12, P0157-P0160",
+          "kind": "text"
+        },
+        {
+          "feature": "Fi. 12",
+          "where": "Fi. 12",
+          "kind": "figure"
+        },
+        {
+          "feature": "enhancing computational efficiency and improving signal-to-noise ratio for downstream predictive tasks",
+          "where": "[P0028]",
+          "kind": "text"
+        },
+        {
+          "feature": "P0086-P0087",
+          "where": "P0086-P0087",
+          "kind": "text"
+        }
+      ],
+      "unmapped_part": null,
+      "acknowledged_missing": false
+    },
+    "E52": {
+      "where": "P0017, P0029-P0030, P0038",
+      "features": [
+        {
+          "feature": "vision transformer and extraction architecture",
+          "where": "P0017, P0029-P0030, P0038, Fi. 12, P0157-P0160",
+          "kind": "text"
+        },
+        {
+          "feature": "Fi. 12",
+          "where": "Fi. 12",
+          "kind": "figure"
+        },
+        {
+          "feature": "enhancing computational efficiency and improving signal-to-noise ratio for downstream predictive tasks",
+          "where": "[P0028]",
+          "kind": "text"
+        },
+        {
+          "feature": "P0086-P0087",
+          "where": "P0086-P0087",
+          "kind": "text"
+        }
+      ],
+      "unmapped_part": null,
+      "acknowledged_missing": false
+    },
+    "E53": {
+      "where": "",
+      "features": [],
+      "unmapped_part": "wherein the trained multimodal generative model comprises a trained regression model comprising a linear output layer configured to output a plurality of values for the subject",
+      "acknowledged_missing": false
+    },
+    "E54": {
+      "where": "Shinde's P0006",
+      "features": [
+        {
+          "feature": "predict patient-specific responses to cancer therapies using histopathology images alone, bridging the gap between morphological and molecular data",
+          "where": "Shinde's P0006",
+          "kind": "text"
+        }
+      ],
+      "unmapped_part": null,
+      "acknowledged_missing": false
+    },
+    "E55": {
+      "where": "Shinde's P0006",
+      "features": [
+        {
+          "feature": "predict patient-specific responses to cancer therapies using histopathology images alone, bridging the gap between morphological and molecular data",
+          "where": "Shinde's P0006",
+          "kind": "text"
+        }
+      ],
+      "unmapped_part": null,
+      "acknowledged_missing": false
+    }
+  },
+  "claim_status": [],
+  "interpretations": [
+    {
+      "kind": "112f",
+      "claims": [
+        1,
+        15,
+        16,
+        19,
+        20,
+        7,
+        13
+      ],
+      "limitation": "at least one trained encoder",
+      "quote": "In claims 1, 7, 13, 15-16 and 19-20, elements \"at least one trained encoder\", \"at least one trained adapter\", \"a respective modality-specific encoder\", \"a respective trained encoder\", \"a respective trained adapter\" are a limitation that invokes 35 U.S.C. 112(f) or 35 U.S.C. 112 (pre-AIA), sixth paragraph."
+    },
+    {
+      "kind": "112f",
+      "claims": [
+        1,
+        15,
+        16,
+        19,
+        20,
+        7,
+        13
+      ],
+      "limitation": "at least one trained adapter",
+      "quote": "In claims 1, 7, 13, 15-16 and 19-20, elements \"at least one trained encoder\", \"at least one trained adapter\", \"a respective modality-specific encoder\", \"a respective trained encoder\", \"a respective trained adapter\" are a limitation that invokes 35 U.S.C. 112(f) or 35 U.S.C. 112 (pre-AIA), sixth paragraph."
+    },
+    {
+      "kind": "112f",
+      "claims": [
+        7,
+        1,
+        13,
+        15,
+        16,
+        19,
+        20
+      ],
+      "limitation": "a respective modality-specific encoder",
+      "quote": "In claims 1, 7, 13, 15-16 and 19-20, elements \"at least one trained encoder\", \"at least one trained adapter\", \"a respective modality-specific encoder\", \"a respective trained encoder\", \"a respective trained adapter\" are a limitation that invokes 35 U.S.C. 112(f) or 35 U.S.C. 112 (pre-AIA), sixth paragraph."
+    },
+    {
+      "kind": "112f",
+      "claims": [
+        13,
+        1,
+        7,
+        15,
+        16,
+        19,
+        20
+      ],
+      "limitation": "a respective trained encoder",
+      "quote": "In claims 1, 7, 13, 15-16 and 19-20, elements \"at least one trained encoder\", \"at least one trained adapter\", \"a respective modality-specific encoder\", \"a respective trained encoder\", \"a respective trained adapter\" are a limitation that invokes 35 U.S.C. 112(f) or 35 U.S.C. 112 (pre-AIA), sixth paragraph."
+    },
+    {
+      "kind": "112f",
+      "claims": [
+        13,
+        1,
+        7,
+        15,
+        16,
+        19,
+        20
+      ],
+      "limitation": "a respective trained adapter",
+      "quote": "In claims 1, 7, 13, 15-16 and 19-20, elements \"at least one trained encoder\", \"at least one trained adapter\", \"a respective modality-specific encoder\", \"a respective trained encoder\", \"a respective trained adapter\" are a limitation that invokes 35 U.S.C. 112(f) or 35 U.S.C. 112 (pre-AIA), sixth paragraph."
+    }
+  ],
+  "prior_rounds": [],
+  "not_expressible": [
+    {
+      "what": "The 102 statement names claims 1-13 only, but the 102 section also maps claims 15, 16, 19 and 20 to Vladimirova (\"Regarding claim 15\", \"Regarding claim 16\", \"Claim 19:\", \"Claim 20:\"); no other rejection names claims 15, 16, 19 or 20 over art. The pipeline's R4 lists claims 1-13, 15, 16, 19, 20; this reading records R4 claims as the statement gives them (1-13).",
+      "quote": "Claims 1-13 are rejected under 35 U.S.C. 102(a)(1) as being anticipated by Vladimirova (US 2020/0105413 A1)."
+    },
+    {
+      "what": "In the Claim Interpretation section (not under any stated rejection), the examiner finds that the written description fails to link disclosed structure to the claimed function of the five 112(f) terms, and that there are no sources to perform the encoding and processing steps.",
+      "quote": "However, the written description fails to clearly link or associate the disclosed structure, material, or acts to the claimed function such that one of ordinary skill in the art would recognize what structure, material, or acts perform the claimed function. There are no essential sources to perform the encoding and processing input data steps."
+    },
+    {
+      "what": "The action lists the five 112(f) terms jointly for claims 1, 7, 13, 15-16 and 19-20; in interpretations and 112(b) items each term is placed first on the claims whose text contains it (claim 7 recites \"the at least one encoder\", not \"at least one trained encoder\").",
+      "quote": "The terms, \"at least one trained encoder\", \"at least one trained adapter\", \"a respective modality-specific encoder\", \"a respective trained encoder\", and \"a respective trained adapter,\" in claims 1, 7, 13, 15-16 and 19-20, invokes 35 U.S.C. 112 6 th and thus is given the broadest reasonable interpretation provided in the specification for the disclosed structure."
+    },
+    {
+      "what": "The claim 14 motivation says the denoising model is \"as taught by Vladimirova\" and cites Vladimirova's P0001, although the same paragraph concedes Vladimirova lacks a trained denoising model and cites Denton for it; recorded as written.",
+      "quote": "to include a trained denoising model as taught by Vladimirova for accuracy, efficiency, and operational flexibility in implementing machine learning technologies mentioned in Vladimirova's P0001."
+    },
+    {
+      "what": "R6 has a second, separate stated rationale for claim 18 (feature extraction network and gated attention network, same Shinde P0006 reason); the rationale key holds only the claim 17 one.",
+      "quote": "Therefore, it would have been obvious to one of ordinary skill in the art of AI and machine learning in oncology before the effective filing date of the claimed invention to modify the method, system and software of Vladimirova to include a vision transformer (ViT), a trained adapter comprising a feature extraction network and a gated attention network as taught by Shinde"
+    },
+    {
+      "what": "For claim 18 the action says Vladimirova discloses the trained regression model with a linear output layer \"mentioned above\", but gives no pinpoint and no earlier passage of the action maps that limitation; claim 18 has no concession of a missing element.",
+      "quote": "Regarding claim 18, although Vladimirova discloses the method of claim 16 and wherein the trained multimodal generative model comprises a trained regression model comprising a linear output layer configured to output a plurality of values for the subject mentioned above"
+    },
+    {
+      "what": "For claim 17 (which depends from claim 16) the action says Vladimirova discloses \"the method of claim 1\"; claim 16 is mapped only in the 102 section, whose statement does not name claim 16.",
+      "quote": "Regarding claim 17, although Vladimirova discloses the method of claim 1 mentioned above"
+    },
+    {
+      "what": "One parenthetical citation follows several claim clauses at once, so the same pinpoints are recorded on each of those rows: claim 1 preamble/processor (E1 also carries clinical prediction 608), claim 15 rows E19-E21, claim 16 rows E24-E26 and E28-E29, claim 17 rows E47-E49, claim 18 rows E50-E52, claim 20 preamble rows E38-E39.",
+      "quote": null
+    },
+    {
+      "what": "The 112(a) section says the applicant defines the trained encoder and adapter as a tool in an \"intelligent question-answering system\"; no claim and no other part of the action mentions a question-answering system.",
+      "quote": "The applicant only broadly defines the trained encoder and trained adapter as a tool included in an intelligent question-answering system."
+    },
+    {
+      "what": "The 112(a) section points to specific specification passages it treats as only general: the FIG. 4D and FIG. 4E descriptions and the Adaptor module of Fig. 2.",
+      "quote": "In addition, Fig. 2 discloses Adaptor module under a software component."
+    },
+    {
+      "what": "The 101 Prong Two sentence reads that mere instructions to apply an exception using generic computer components \"provide an inventive concept\"; recorded as written.",
+      "quote": "Mere instructions to apply an exception using generic computer component provide an inventive concept."
+    },
+    {
+      "what": "The 101 Step 2B analysis of representative method claim 1 refers to the additional limitations of the system, at least one processor, and storage medium.",
+      "quote": "Step 2B: Regarding Step 2B, in representative independent claim 1, regarding the additional limitations of the system, at least one processor, and at least one non-transitory computer-readable storage medium storing processor-executable instructions"
+    },
+    {
+      "what": "First action on the application as filed; the action contains no statement that it is final or non-final.",
+      "quote": "This action is in reply to the application filed on 04/24/2026."
+    },
+    {
+      "what": "Prior art made of record and not relied upon: Banerjee, Morrison, Selega, Martin and Kollada.",
+      "quote": "See Banerjee (US 2026/0279489 A1), Morrison (US 2026/0260752 A1), Selega (US 2025/0218538 A1), Martin (US 2023/0186659 A1) and Kollada (US 2022/0392637 A1)."
+    }
+  ]
+}

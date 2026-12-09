@@ -1,0 +1,9 @@
+key: arranged-as-claimed
+source: MPEP 2131 [R-08.2017]
+revision: R-08.2017
+taken from: local cache oa-6/mpep_cache/mpep_units.jsonl (MPEP R-01.2024)
+read: 2026-12-08 (lane APPLY)
+sha256: 7e96349c257c6773f8cf6f14703b0f2862b7b739584ed85daa238bff85d57e5b
+---
+[MPEP 2131 [R-08.2017]]
+two-digit, three-digit, or four-digit” representations, was held anticipated by a system that offsets year dates in only two-digit formats). See also MPEP § 2131.02 . “The identical invention must be shown in as complete detail as is contained in the ... claim.” Richardson v. Suzuki Motor Co., 868 F.2d 1226, 1236, 9 USPQ2d 1913, 1920 (Fed. Cir. 1989). The elements must be arranged as required by the claim, but this is not an ipsissimis verbis test, i.e., identity of terminology is not required. In re Bond, 910 F.2d 831, 15 USPQ2d 1566 (Fed. Cir. 1990). Note that, in some circumstances, it is permissible to use multiple references in a 35 U.S.C. 102 rejection. See MPEP § 2131.01 .

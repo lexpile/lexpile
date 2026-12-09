@@ -1,0 +1,9 @@
+key: functional-language
+source: MPEP 2173.05(g) [R-07.2022]
+revision: R-07.2022
+taken from: local cache oa-6/mpep_cache/mpep_units.jsonl (MPEP R-01.2024)
+read: 2026-12-08 (lane APPLY)
+sha256: 313ec502c03873aea80e4f869e58c61c54794029852a8cd620405698e787d51e
+---
+[MPEP 2173.05(g) [R-07.2022]]
+conical spout (the structure) that “allow[ed] several kernels of popped popcorn to pass through at the same time” (the function). In re Schreiber, 128 F.3d 1473, 1478, 44 USPQ2d 1429, 1431 (Fed. Cir. 1997). As noted by the court in Schreiber, “[a] patent applicant is free to recite features of an apparatus either structurally or functionally.” Id. A functional limitation must be evaluated and considered, just like any other limitation of the claim, for what it fairly conveys to a person of ordinary skill in the pertinent art in the context in which it is used. A functional limitation is often used in association with an element, ingredient, or step of a process to define a particular capability or purpose that is served by the recited element, ingredient or step. In Innova/Pure Water Inc. v. Safari Water Filtration Sys. Inc., 381 F.3d 1111, 1117-20, 72 USPQ2d 1001, 1006-08 (Fed. Cir. 2004), the court noted

@@ -1,0 +1,9 @@
+key: pertinence-explained
+source: 37 C.F.R. 1.104 (eCFR as of 2026-12-07)
+revision: eCFR as of 2026-12-07
+taken from: live eCFR, www.ecfr.gov title 37 (fetched 2026-12-08, plain GET)
+read: 2026-12-08 (lane FIG2)
+sha256: 363026d83b5ae56a05f23decb85c9ebd51bfa47ca3428c2957b42990530b8211
+---
+[37 C.F.R. 1.104(c)(2) (eCFR as of 2026-12-07)]
+(2) In rejecting claims for want of novelty or for obviousness, the examiner must cite the best references at his or her command. When a reference is complex or shows or describes inventions other than that claimed by the applicant, the particular part relied on must be designated as nearly as practicable. The pertinence of each reference, if not apparent, must be clearly explained and each rejected claim specified.

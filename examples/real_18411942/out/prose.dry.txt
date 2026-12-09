@@ -1,0 +1,74 @@
+Response to Office Action
+Application No. 18/411,942
+
+AMENDMENTS TO THE CLAIMS
+
+This listing of claims replaces all prior versions and listings of claims in the application. Added text is marked <u>underlined</u>; deleted text <s>struck through</s> or in [[double brackets]].
+
+1. (Original) An aperture unit having an optical axis, comprising: a fixed portion; a guiding element, movably connected to the fixed portion, wherein the guiding element has a guiding element opening, and the optical axis extends through the guiding element opening; a first blade, movably connected to the guiding element and the fixed portion; and a driving assembly, driving the guiding element to move relative to the fixed portion, wherein the fixed portion comprises a bottom that forms a recess for receiving the guiding element, and the guiding element forms a protruding structure that extends toward the bottom in a direction that is perpendicular to the optical axis, wherein a guiding groove is formed in the recess and located corresponding to the protruding structure.
+
+2. (Original) The aperture unit as claimed in claim 1, wherein the first blade contacts to and is slidably connected to the fixed portion and the guiding element by different portions, and when the driving assembly drives the guiding element to move relative to the fixed portion in a first moving dimension, the first blade is driven by the guiding element to move relative to the fixed portion in a second moving dimension that is different from the first moving dimension.
+
+3. (Original) The aperture unit as claimed in claim 2, wherein the fixed portion comprises a protrusion extending toward the first blade, and the guiding element comprises a column that extends toward the first blade.
+
+4. (Original) The aperture unit as claimed in claim 3, wherein the first blade comprises a first trench that extends in a direction that is parallel to the second moving dimension.
+
+5. (Original) The aperture unit as claimed in claim 4, wherein the fixed portion further comprises another protrusion that extends toward the first blade, and the protrusions are arranged in a direction that is parallel to the second moving dimension.
+
+6. (Original) The aperture unit as claimed in claim 4, wherein the first blade further comprises a second trench that extends in a different direction than the first trench.
+
+7. (Original) The aperture unit as claimed in claim 1, further comprising a second blade movably connected to the guiding element and the fixed portion, wherein the first blade and the second blade have a shape like a plate, and the first blade and the second blade are positioned on different planes.
+
+8. (Original) The aperture unit as claimed in claim 7, wherein at least a portion of the first blade overlaps the second blade when viewed along the optical axis.
+
+9. (Original) The aperture unit as claimed in claim 8, wherein the first blade comprises an outer edge, and at least a portion of the outer edge overlaps the second blade when viewed along the optical axis.
+
+10. (Currently Amended) The aperture unit as claimed in claim 1, further comprising a second blade movably connected to the guiding element and the fixed portion, wherein [[, and]] when the driving assembly drives the guiding element to move relative to the fixed portion in a first moving dimension, the first blade is driven by the guiding element to move relative to the fixed portion in a second moving dimension that is different from the first moving dimension, and the second blade moves relative to the fixed portion in a third moving dimension.
+
+11. (Original) The aperture unit as claimed in claim 10, wherein the first moving dimension, the second moving dimension and the third moving dimension are different.
+
+12. (Original) The aperture unit as claimed in claim 11, wherein the first blade moves in the second moving dimension within a first range, the second blade moves in the third moving dimension within a second range, and the first range and the second range are different.
+
+13. (Original) The aperture unit as claimed in claim 12, wherein the first blade comprises a first window edge positioned at one side of the first blade, the second blade comprises a second window edge positioned at one side of the second blade, and the first window edge and the second window edge are connected to each other to form a window.
+
+14. (Original) The aperture unit as claimed in claim 1, further comprising a sensor disposed on the fixed portion, wherein the driving assembly further comprises a driving substrate disposed in the fixed portion, and a minimum distance between the driving substrate and the guiding element is less than a minimum distance between the sensor and the guiding element.
+
+15. (Original) The aperture unit as claimed in claim 1, wherein the bottom comprises a bottom opening and a protective structure, the optical axis passes through the bottom opening, and the protective structure surrounds the bottom opening and extends along the optical axis.
+
+16. (Original) The aperture unit as claimed in claim 15, wherein at least a portion of the protective structure overlaps the driving assembly when viewed in a direction that is perpendicular to the optical axis.
+
+17. (Original) The aperture unit as claimed in claim 1, further comprising a sliding element disposed between the guiding element and the fixed portion.
+
+18. (Currently Amended) The aperture unit as claimed in claim 17, wherein <s>the relative position</s> <u>a relative position</u> between the sliding element and the guiding element is fixed, and the sliding element directly and movably contacts the fixed portion.
+
+19. (Original) The aperture unit as claimed in claim 1, wherein when the driving assembly drives the guiding element to move relative to the fixed portion in a first moving dimension, the first blade is driven by the guiding element to move relative to the fixed portion in a second moving dimension that is different from the first moving dimension.
+
+20. (Original) The aperture unit as claimed in claim 19, further comprising a second blade movably connected to the guiding element and the fixed portion, wherein the first blade and the second blade have a shape like a plate, and the first blade and the second blade are positioned on different planes.
+
+REMARKS
+
+AMENDMENTS TO THE CLAIMS
+
+Claim 10 is amended to delete “, and”. Claim 18 is amended to replace “the relative position” with “a relative position”.
+
+REJECTION OF CLAIMS 1–19 FOR DOUBLE PATENTING
+
+The Office Action rejects claims 1–19 on the ground of double patenting over Wang. Office Action at 4.
+
+“A nonstatutory double patenting rejection is appropriate where the conflicting claims are not identical, but at least one examined application claim is not patentably distinct from the reference claim(s) because the examined application claim is either anticipated by, or would have been obvious over, the reference claim(s).” MPEP § 804, subsection II.B. Claim 1 recites “wherein the fixed portion comprises a bottom that forms a recess for receiving the guiding element”. Claim 1 recites “the guiding element forms a protruding structure that extends toward the bottom in a direction that is perpendicular to the optical axis”. Claim 1 recites “wherein a guiding groove is formed in the recess and located corresponding to the protruding structure”. Claim 1 of the '559 patent recites an aperture unit with a fixed portion and a guiding element movably connected to it, having an opening the optical axis passes through. Wang US 10,928,559 B2 (the double-patenting reference patent), claim 1. Wang does not disclose in any claim, a bottom of the fixed portion that forms a recess for receiving the guiding element. See generally Wang. Wang does not disclose in any claim, a protruding structure of the guiding element that extends toward the bottom in a direction perpendicular to the optical axis. See generally Wang. Wang does not disclose in any claim, a guiding groove formed in a recess. See generally Wang.
+
+A nonstatutory double patenting rejection under the obviousness analysis is to state the differences between the conflicting claims and the reasons a skilled person would find the application claim an obvious variation of the patent claim. MPEP 804, subsection II.B § 804. Applicant traverses the double patenting rejection.
+
+The double patenting rejection of claim 1 is therefore answered. Claim 2 recites “The aperture unit as claimed in claim 1”. Claim 3 recites “The aperture unit as claimed in claim 2”. Claim 4 recites “The aperture unit as claimed in claim 3”. Claim 5 recites “The aperture unit as claimed in claim 4”. Claim 6 recites “The aperture unit as claimed in claim 4”. Claim 7 recites “The aperture unit as claimed in claim 1”. Claim 8 recites “The aperture unit as claimed in claim 7”. Claim 9 recites “The aperture unit as claimed in claim 8”. Claim 10 recites “The aperture unit as claimed in claim 1”. Claim 11 recites “The aperture unit as claimed in claim 10”. Claim 12 recites “The aperture unit as claimed in claim 11”. Claim 13 recites “The aperture unit as claimed in claim 12”. Claim 14 recites “The aperture unit as claimed in claim 1”. Claim 15 recites “The aperture unit as claimed in claim 1”. Claim 16 recites “The aperture unit as claimed in claim 15”. Claim 17 recites “The aperture unit as claimed in claim 1”. Claim 18 recites “The aperture unit as claimed in claim 17”. Claim 19 recites “The aperture unit as claimed in claim 1”. Claims 2–19 depend from claim 1 and are patentable over Wang for at least the same reasons.
+
+OBJECTION TO CLAIM 10
+
+The Office Action objects to claim 10. Office Action at 2. The Office Action, at page 2, takes the position that claim 10 is objected to for typographic and grammatical errors in lines 2 and 3, which read "wherein , and when". The position the Office Action takes at page 2 is answered by the amendment of claim 10. The objection objection of claim 10 is therefore answered.
+
+OBJECTION TO CLAIM 20
+
+The Office Action objects to claim 20. Office Action at 12. Applicant acknowledges the indication that claim 20 would be allowable if rewritten in independent form including all of the limitations of the base claim and any intervening claims, and keeps claim 20 in dependent form while the rejection of the base claim is answered. The objection to claim 20 falls away once the claims it depends from are allowed. The objection objection of claim 20 is therefore answered.
+
+CONCLUSION
+
+Applicant requests withdrawal of the double patenting rejection of claims 1–19. Applicant requests withdrawal of the objection objection to claim 10. Applicant requests withdrawal of the objection objection to claim 20.

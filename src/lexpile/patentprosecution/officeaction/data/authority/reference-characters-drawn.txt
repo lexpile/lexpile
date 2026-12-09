@@ -1,0 +1,9 @@
+key: reference-characters-drawn
+source: 37 C.F.R. 1.84 (eCFR as of 2026-09-24)
+revision: eCFR as of 2026-09-24
+taken from: local cache oa-6/mpep_cache/cfr_units.jsonl (eCFR)
+read: 2026-12-08 (lane OBJ)
+sha256: 7f23490f90327d9dbceee71fe377ca0891d0f928e290eb2be45363035dca8066
+---
+[37 C.F.R. 1.84 (eCFR as of 2026-09-24)]
+left in the hatching or shading where the character occurs so that it appears distinct. (4) The same part of an invention appearing in more than one view of the drawing must always be designated by the same reference character, and the same reference character must never be used to designate different parts. (5) Reference characters not mentioned in the description shall not appear in the drawings. Reference characters mentioned in the description must appear in the drawings. (q) Lead lines. Lead lines are those lines between the reference characters and the details referred to. Such lines may be straight or curved and should be as short as possible. They must originate in the immediate proximity of the reference character and extend to the feature indicated. Lead lines must not cross each other. Lead lines are required for each reference character except for those which indicate the surface or cross section on which they are placed. Such a reference character must

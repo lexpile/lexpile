@@ -1,0 +1,9 @@
+key: practical-application
+source: MPEP 2106.04 [R-07.2022]
+revision: R-07.2022
+taken from: local cache oa-6/mpep_cache/mpep_units.jsonl (MPEP R-01.2024)
+read: 2026-12-08 (lane APPLY)
+sha256: cad6dcbae2adc399a0ab309854db063fc120f32cb88bd23dfce0c806ae67045b
+---
+[MPEP 2106.04 [R-07.2022]]
+to determine if a claim recites a product of nature, see MPEP § 2106.04(c) . 2. Prong Two Prong Two asks does the claim recite additional elements that integrate the judicial exception into a practical application? In Prong Two, examiners evaluate whether the claim as a whole integrates the exception into a practical application of that exception. If the additional elements in the claim integrate the recited exception into a practical application of the exception, then the claim is not directed to the judicial exception (Step 2A: NO) and thus is eligible at Pathway B. This concludes the eligibility analysis. If, however, the additional elements do not integrate the exception into a practical application, then the claim is directed to the recited judicial exception (Step 2A: YES), and requires further analysis under Step 2B (where it may still be eligible if it amounts to an ‘‘inventive concept’’). For more information

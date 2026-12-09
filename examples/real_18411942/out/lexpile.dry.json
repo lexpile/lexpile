@@ -1,0 +1,996 @@
+{
+  "lexpile": "0.3",
+  "id": "18-411-942-argue-distinct",
+  "title": "Response to Office Action",
+  "pack": "us-patent-prosecution@0.3",
+  "metadata": {
+    "application": "18/411,942",
+    "strategy": "argue-distinct",
+    "generator": "patents 0.3.0",
+    "compiled_with_errors": false,
+    "confidence": {
+      "note": "Two figures, never multiplied together. INTEGRITY estimates P(no bad item | every integrity check accepted): citations, quotations, absences, figure readings and amendment support good, the prose saying what the program says, and no sentence characterizing our own specification or claims. PERSUASION is the judge-only estimate that the persuasion points hold; whether the examiner agrees is decided by the examiner's next action, which judge rates alone do not give. Neither covers whether the office action was read into the record correctly.",
+      "gate": {
+        "compared": "integrity P(no bad item | all accepted)",
+        "threshold": 0.99,
+        "all_correct": 1.0,
+        "floor": 1.0,
+        "expected_undetected_defects": 0.0,
+        "status": "integrity NOT MEASURED: figure computed from assumed rates",
+        "require_measured": false
+      },
+      "scores": {
+        "gate": "passed",
+        "persuasiveness": {
+          "score": 1.0,
+          "status": "estimate",
+          "label": "judge only, per rejection; unmeasured (assumed rates); not combined with any base rate"
+        },
+        "robustness": {
+          "score": null,
+          "status": "not estimated (deferred)",
+          "label": null
+        },
+        "assertiveness": {
+          "score": null,
+          "status": "not estimated (deferred)",
+          "label": null
+        }
+      },
+      "integrity": {
+        "judgments": 0,
+        "measured": 0,
+        "assumed": 0,
+        "all_correct": 1.0,
+        "floor": 1.0,
+        "expected_undetected_defects": 0.0,
+        "prior_bad": 0.05,
+        "prior_bad_status": "assumed",
+        "measured_status": "integrity NOT MEASURED: figure computed from assumed rates",
+        "allowance_classes": {},
+        "catch_all_if_all_bad": 1.0,
+        "exact_checks": {
+          "exact": 5,
+          "allowance_classes": {},
+          "what": "exact (q = 0): verbatim quotation at a resolved pinpoint after normalization only, claim wording, authority words in a pinned copy; every other match is counted in its allowance class"
+        },
+        "extraction": {
+          "recall": 1.0,
+          "status": "program-built: every citation is in the program (recall 1 by construction)"
+        },
+        "errors": 0
+      },
+      "composition": {
+        "facts_quoted_only": 0,
+        "facts_paraphrased": 1,
+        "own_document_paraphrases": 0,
+        "absences": 3,
+        "claim_recitations": 3,
+        "figure_readings": 0,
+        "authorities": 1,
+        "filed": 0,
+        "examiner_statements": 0,
+        "unsourced_assertions": 0,
+        "arguments": 3,
+        "arguments_by_scheme": {
+          "acknowledged-allowable": 1,
+          "claims-patentably-distinct": 1,
+          "objection-cured-by-amendment": 1
+        },
+        "inferences": 0,
+        "inferences_backed": 0,
+        "inferences_unbacked": 0,
+        "inferences_implicit": 0
+      },
+      "persuasion_by_rejection": {
+        "label": "judge only, per rejection; unmeasured (assumed rates); not combined with any base rate",
+        "counts": {
+          "answered-and-carrying": [
+            "R1",
+            "X1",
+            "X2"
+          ],
+          "answered-doubtful": [],
+          "unanswered": [],
+          "held in abeyance": [],
+          "no live claims": []
+        },
+        "weakest": {
+          "rejection": "R1",
+          "status": "answered-and-carrying",
+          "estimate": 1.0
+        }
+      },
+      "persuasion": {
+        "judgments": 0,
+        "measured": 0,
+        "assumed": 0,
+        "all_correct": 1.0,
+        "floor": 1.0,
+        "label": "judge only; no base rate set",
+        "prior": null,
+        "combined": null,
+        "truth_label": "the examiner's next action",
+        "errors": 0
+      }
+    },
+    "pack_file": {
+      "id": "us-patent-prosecution",
+      "version": "0.3.5",
+      "sha256": "ef0fe9b23a9bcab5ac5775e8aa341543f6ad3012b44414d1663aa068d1004b45"
+    }
+  },
+  "sections": [
+    {
+      "id": "amendments",
+      "heading": "Amendments to the Claims"
+    },
+    {
+      "id": "R1",
+      "heading": "Rejection of Claims 1–19 for Double Patenting"
+    },
+    {
+      "id": "X1",
+      "heading": "Objection to Claim 10"
+    },
+    {
+      "id": "X2",
+      "heading": "Objection to Claim 20"
+    },
+    {
+      "id": "closing",
+      "heading": "Conclusion"
+    }
+  ],
+  "sources": [
+    {
+      "id": "oa",
+      "kind": "office_action",
+      "citation": "Office Action",
+      "short": "Office Action"
+    },
+    {
+      "id": "mpep",
+      "kind": "mpep",
+      "citation": "MPEP",
+      "version": "Rev. 01.2024 (the latest on uspto.gov on 8 December 2026); each rule's section revision mark is in its verification record"
+    },
+    {
+      "id": "claims",
+      "kind": "claims",
+      "citation": "claim {pin}"
+    },
+    {
+      "id": "wang",
+      "kind": "prior_art",
+      "citation": "Wang US 10,928,559 B2 (the double-patenting reference patent)",
+      "short": "Wang"
+    },
+    {
+      "id": "auth-mpep-804-subsection-ii-b",
+      "kind": "mpep",
+      "citation": "MPEP 804, subsection II.B"
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s1",
+      "type": "amendment",
+      "section": "amendments",
+      "text": "Claim 10 is amended to delete “, and”",
+      "declaration": "needs_support"
+    },
+    {
+      "id": "s2",
+      "type": "amendment",
+      "section": "amendments",
+      "text": "Claim 18 is amended to replace “the relative position” with “a relative position”",
+      "declaration": "needs_support"
+    },
+    {
+      "id": "s3",
+      "type": "examiner_position",
+      "section": "R1",
+      "text": "The Office Action rejects claims 1–19 on the ground of double patenting over Wang",
+      "support": [
+        {
+          "source": "oa",
+          "locator": {
+            "scheme": "page",
+            "page": "4"
+          },
+          "verification": {
+            "status": "unchecked"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "type": "rule",
+      "section": "R1",
+      "text": "A nonstatutory double patenting rejection is appropriate where the conflicting claims are not identical, but at least one examined application claim is not patentably distinct from the reference claim(s) because the examined application claim is either anticipated by, or would have been obvious over, the reference claim(s)",
+      "support": [
+        {
+          "source": "mpep",
+          "locator": {
+            "scheme": "section",
+            "section": "804, subsection II.B"
+          },
+          "verification": {
+            "status": "verified",
+            "note": "checked against MPEP 804, subsection II.B by a model, not a person (2026-12-08); text sha256 84852466b567"
+          },
+          "quote": "A nonstatutory double patenting rejection is appropriate where the conflicting claims are not identical, but at least one examined application claim is not patentably distinct from the reference claim(s) because the examined application claim is either anticipated by, or would have been obvious over, the reference claim(s)"
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "type": "claim_language",
+      "section": "R1",
+      "text": "Claim 1 recites “wherein the fixed portion comprises a bottom that forms a recess for receiving the guiding element”",
+      "support": [
+        {
+          "source": "claims",
+          "locator": {
+            "scheme": "pinpoint",
+            "text": "1"
+          },
+          "quote": "wherein the fixed portion comprises a bottom that forms a recess for receiving the guiding element",
+          "verification": {
+            "status": "verified"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "type": "claim_language",
+      "section": "R1",
+      "text": "Claim 1 recites “the guiding element forms a protruding structure that extends toward the bottom in a direction that is perpendicular to the optical axis”",
+      "support": [
+        {
+          "source": "claims",
+          "locator": {
+            "scheme": "pinpoint",
+            "text": "1"
+          },
+          "quote": "the guiding element forms a protruding structure that extends toward the bottom in a direction that is perpendicular to the optical axis",
+          "verification": {
+            "status": "verified"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s7",
+      "type": "claim_language",
+      "section": "R1",
+      "text": "Claim 1 recites “wherein a guiding groove is formed in the recess and located corresponding to the protruding structure”",
+      "support": [
+        {
+          "source": "claims",
+          "locator": {
+            "scheme": "pinpoint",
+            "text": "1"
+          },
+          "quote": "wherein a guiding groove is formed in the recess and located corresponding to the protruding structure",
+          "verification": {
+            "status": "verified"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s8",
+      "type": "fact",
+      "section": "R1",
+      "text": "Claim 1 of the '559 patent recites an aperture unit with a fixed portion and a guiding element movably connected to it, having an opening the optical axis passes through",
+      "support": [
+        {
+          "source": "wang",
+          "locator": {
+            "scheme": "pinpoint",
+            "text": "claim 1"
+          },
+          "quote": "An aperture unit having an optical axis, comprising: a fixed portion; a guiding element, movably connected to the fixed portion, having an opening which is passed through by the optical axis",
+          "verification": {
+            "status": "verified",
+            "note": "quote found at the pinpoint; quote checked against the passage at claim 1"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s9",
+      "type": "absence",
+      "section": "R1",
+      "text": "Wang does not disclose in any claim, a bottom of the fixed portion that forms a recess for receiving the guiding element",
+      "support": [
+        {
+          "source": "wang",
+          "whole_source": true,
+          "search": {
+            "method": "Full-text reading of the specification and review of all figures",
+            "terms": [
+              "recess"
+            ]
+          },
+          "verification": {
+            "status": "verified"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s10",
+      "type": "absence",
+      "section": "R1",
+      "text": "Wang does not disclose in any claim, a protruding structure of the guiding element that extends toward the bottom in a direction perpendicular to the optical axis",
+      "support": [
+        {
+          "source": "wang",
+          "whole_source": true,
+          "search": {
+            "method": "Full-text reading of the specification and review of all figures",
+            "terms": [
+              "protruding structure"
+            ]
+          },
+          "verification": {
+            "status": "verified"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s11",
+      "type": "absence",
+      "section": "R1",
+      "text": "Wang does not disclose in any claim, a guiding groove formed in a recess",
+      "support": [
+        {
+          "source": "wang",
+          "whole_source": true,
+          "search": {
+            "method": "Full-text reading of the specification and review of all figures",
+            "terms": [
+              "groove"
+            ]
+          },
+          "verification": {
+            "status": "verified"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s12",
+      "type": "rule",
+      "section": "R1",
+      "text": "A nonstatutory double patenting rejection under the obviousness analysis is to state the differences between the conflicting claims and the reasons a skilled person would find the application claim an obvious variation of the patent claim",
+      "support": [
+        {
+          "source": "auth-mpep-804-subsection-ii-b",
+          "locator": {
+            "scheme": "section",
+            "section": "804"
+          },
+          "verification": {
+            "status": "verified",
+            "note": "found in pinned extract auth-mpep-804-obviousness-dp.txt (MPEP 804 [R-07.2022])"
+          },
+          "quote": "Any nonstatutory double patenting rejection made under the obviousness analysis should make clear: (A) The differences between the inventions defined by the conflicting claims — a claim in the patent compared to a claim in the application; and (B) The reasons why a person of ordinary skill in the art would conclude that the invention defined in the claim at issue would have been an obvious variation of the invention defined in a claim in the patent"
+        }
+      ]
+    },
+    {
+      "id": "s13",
+      "type": "argument",
+      "section": "R1",
+      "text": "Applicant traverses the double patenting rejection",
+      "challenges": [
+        "s3"
+      ]
+    },
+    {
+      "id": "s14",
+      "type": "conclusion",
+      "section": "R1",
+      "text": "The double patenting rejection of claim 1 is therefore answered"
+    },
+    {
+      "id": "s15",
+      "type": "claim_language",
+      "section": "R1",
+      "text": "Claim 2 recites “The aperture unit as claimed in claim 1”",
+      "support": [
+        {
+          "source": "claims",
+          "locator": {
+            "scheme": "pinpoint",
+            "text": "2"
+          },
+          "quote": "The aperture unit as claimed in claim 1",
+          "verification": {
+            "status": "verified"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s16",
+      "type": "claim_language",
+      "section": "R1",
+      "text": "Claim 3 recites “The aperture unit as claimed in claim 2”",
+      "support": [
+        {
+          "source": "claims",
+          "locator": {
+            "scheme": "pinpoint",
+            "text": "3"
+          },
+          "quote": "The aperture unit as claimed in claim 2",
+          "verification": {
+            "status": "verified"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s17",
+      "type": "claim_language",
+      "section": "R1",
+      "text": "Claim 4 recites “The aperture unit as claimed in claim 3”",
+      "support": [
+        {
+          "source": "claims",
+          "locator": {
+            "scheme": "pinpoint",
+            "text": "4"
+          },
+          "quote": "The aperture unit as claimed in claim 3",
+          "verification": {
+            "status": "verified"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s18",
+      "type": "claim_language",
+      "section": "R1",
+      "text": "Claim 5 recites “The aperture unit as claimed in claim 4”",
+      "support": [
+        {
+          "source": "claims",
+          "locator": {
+            "scheme": "pinpoint",
+            "text": "5"
+          },
+          "quote": "The aperture unit as claimed in claim 4",
+          "verification": {
+            "status": "verified"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s19",
+      "type": "claim_language",
+      "section": "R1",
+      "text": "Claim 6 recites “The aperture unit as claimed in claim 4”",
+      "support": [
+        {
+          "source": "claims",
+          "locator": {
+            "scheme": "pinpoint",
+            "text": "6"
+          },
+          "quote": "The aperture unit as claimed in claim 4",
+          "verification": {
+            "status": "verified"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s20",
+      "type": "claim_language",
+      "section": "R1",
+      "text": "Claim 7 recites “The aperture unit as claimed in claim 1”",
+      "support": [
+        {
+          "source": "claims",
+          "locator": {
+            "scheme": "pinpoint",
+            "text": "7"
+          },
+          "quote": "The aperture unit as claimed in claim 1",
+          "verification": {
+            "status": "verified"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s21",
+      "type": "claim_language",
+      "section": "R1",
+      "text": "Claim 8 recites “The aperture unit as claimed in claim 7”",
+      "support": [
+        {
+          "source": "claims",
+          "locator": {
+            "scheme": "pinpoint",
+            "text": "8"
+          },
+          "quote": "The aperture unit as claimed in claim 7",
+          "verification": {
+            "status": "verified"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s22",
+      "type": "claim_language",
+      "section": "R1",
+      "text": "Claim 9 recites “The aperture unit as claimed in claim 8”",
+      "support": [
+        {
+          "source": "claims",
+          "locator": {
+            "scheme": "pinpoint",
+            "text": "9"
+          },
+          "quote": "The aperture unit as claimed in claim 8",
+          "verification": {
+            "status": "verified"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s23",
+      "type": "claim_language",
+      "section": "R1",
+      "text": "Claim 10 recites “The aperture unit as claimed in claim 1”",
+      "support": [
+        {
+          "source": "claims",
+          "locator": {
+            "scheme": "pinpoint",
+            "text": "10"
+          },
+          "quote": "The aperture unit as claimed in claim 1",
+          "verification": {
+            "status": "verified"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s24",
+      "type": "claim_language",
+      "section": "R1",
+      "text": "Claim 11 recites “The aperture unit as claimed in claim 10”",
+      "support": [
+        {
+          "source": "claims",
+          "locator": {
+            "scheme": "pinpoint",
+            "text": "11"
+          },
+          "quote": "The aperture unit as claimed in claim 10",
+          "verification": {
+            "status": "verified"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s25",
+      "type": "claim_language",
+      "section": "R1",
+      "text": "Claim 12 recites “The aperture unit as claimed in claim 11”",
+      "support": [
+        {
+          "source": "claims",
+          "locator": {
+            "scheme": "pinpoint",
+            "text": "12"
+          },
+          "quote": "The aperture unit as claimed in claim 11",
+          "verification": {
+            "status": "verified"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s26",
+      "type": "claim_language",
+      "section": "R1",
+      "text": "Claim 13 recites “The aperture unit as claimed in claim 12”",
+      "support": [
+        {
+          "source": "claims",
+          "locator": {
+            "scheme": "pinpoint",
+            "text": "13"
+          },
+          "quote": "The aperture unit as claimed in claim 12",
+          "verification": {
+            "status": "verified"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s27",
+      "type": "claim_language",
+      "section": "R1",
+      "text": "Claim 14 recites “The aperture unit as claimed in claim 1”",
+      "support": [
+        {
+          "source": "claims",
+          "locator": {
+            "scheme": "pinpoint",
+            "text": "14"
+          },
+          "quote": "The aperture unit as claimed in claim 1",
+          "verification": {
+            "status": "verified"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s28",
+      "type": "claim_language",
+      "section": "R1",
+      "text": "Claim 15 recites “The aperture unit as claimed in claim 1”",
+      "support": [
+        {
+          "source": "claims",
+          "locator": {
+            "scheme": "pinpoint",
+            "text": "15"
+          },
+          "quote": "The aperture unit as claimed in claim 1",
+          "verification": {
+            "status": "verified"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s29",
+      "type": "claim_language",
+      "section": "R1",
+      "text": "Claim 16 recites “The aperture unit as claimed in claim 15”",
+      "support": [
+        {
+          "source": "claims",
+          "locator": {
+            "scheme": "pinpoint",
+            "text": "16"
+          },
+          "quote": "The aperture unit as claimed in claim 15",
+          "verification": {
+            "status": "verified"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s30",
+      "type": "claim_language",
+      "section": "R1",
+      "text": "Claim 17 recites “The aperture unit as claimed in claim 1”",
+      "support": [
+        {
+          "source": "claims",
+          "locator": {
+            "scheme": "pinpoint",
+            "text": "17"
+          },
+          "quote": "The aperture unit as claimed in claim 1",
+          "verification": {
+            "status": "verified"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s31",
+      "type": "claim_language",
+      "section": "R1",
+      "text": "Claim 18 recites “The aperture unit as claimed in claim 17”",
+      "support": [
+        {
+          "source": "claims",
+          "locator": {
+            "scheme": "pinpoint",
+            "text": "18"
+          },
+          "quote": "The aperture unit as claimed in claim 17",
+          "verification": {
+            "status": "verified"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s32",
+      "type": "claim_language",
+      "section": "R1",
+      "text": "Claim 19 recites “The aperture unit as claimed in claim 1”",
+      "support": [
+        {
+          "source": "claims",
+          "locator": {
+            "scheme": "pinpoint",
+            "text": "19"
+          },
+          "quote": "The aperture unit as claimed in claim 1",
+          "verification": {
+            "status": "verified"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s33",
+      "type": "conclusion",
+      "section": "R1",
+      "text": "Claims 2–19 depend from claim 1 and are patentable over Wang for at least the same reasons",
+      "resolves": [
+        "R1"
+      ]
+    },
+    {
+      "id": "s34",
+      "type": "examiner_position",
+      "section": "X1",
+      "text": "The Office Action objects to claim 10",
+      "support": [
+        {
+          "source": "oa",
+          "locator": {
+            "scheme": "page",
+            "page": "2"
+          },
+          "verification": {
+            "status": "unchecked"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s35",
+      "type": "examiner_position",
+      "section": "X1",
+      "text": "The Office Action, at page 2, takes the position that claim 10 is objected to for typographic and grammatical errors in lines 2 and 3, which read \"wherein , and when\"",
+      "support": [
+        {
+          "source": "oa",
+          "locator": {
+            "scheme": "page",
+            "page": "2"
+          },
+          "verification": {
+            "status": "unchecked"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s36",
+      "type": "conclusion",
+      "section": "X1",
+      "text": "The position the Office Action takes at page 2 is answered by the amendment of claim 10",
+      "challenges": [
+        "s35"
+      ]
+    },
+    {
+      "id": "s37",
+      "type": "conclusion",
+      "section": "X1",
+      "text": "The objection objection of claim 10 is therefore answered",
+      "resolves": [
+        "X1"
+      ]
+    },
+    {
+      "id": "s38",
+      "type": "examiner_position",
+      "section": "X2",
+      "text": "The Office Action objects to claim 20",
+      "support": [
+        {
+          "source": "oa",
+          "locator": {
+            "scheme": "page",
+            "page": "12"
+          },
+          "verification": {
+            "status": "unchecked"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s39",
+      "type": "procedural",
+      "section": "X2",
+      "text": "Applicant acknowledges the indication that claim 20 would be allowable if rewritten in independent form including all of the limitations of the base claim and any intervening claims, and keeps claim 20 in dependent form while the rejection of the base claim is answered"
+    },
+    {
+      "id": "s40",
+      "type": "conclusion",
+      "section": "X2",
+      "text": "The objection to claim 20 falls away once the claims it depends from are allowed"
+    },
+    {
+      "id": "s41",
+      "type": "conclusion",
+      "section": "X2",
+      "text": "The objection objection of claim 20 is therefore answered",
+      "resolves": [
+        "X2"
+      ]
+    },
+    {
+      "id": "s42",
+      "type": "request",
+      "section": "closing",
+      "text": "Applicant requests withdrawal of the double patenting rejection of claims 1–19"
+    },
+    {
+      "id": "s43",
+      "type": "request",
+      "section": "closing",
+      "text": "Applicant requests withdrawal of the objection objection to claim 10"
+    },
+    {
+      "id": "s44",
+      "type": "request",
+      "section": "closing",
+      "text": "Applicant requests withdrawal of the objection objection to claim 20"
+    }
+  ],
+  "inferences": [
+    {
+      "id": "i1",
+      "conclusion": "s13",
+      "premises": [
+        "s4",
+        "s3",
+        "s5",
+        "s6",
+        "s7",
+        "s8",
+        "s9",
+        "s10",
+        "s11",
+        "s12"
+      ],
+      "scheme": "claims-patentably-distinct"
+    },
+    {
+      "id": "i2",
+      "conclusion": "s14",
+      "premises": [
+        "s13"
+      ]
+    },
+    {
+      "id": "i3",
+      "conclusion": "s33",
+      "premises": [
+        "s14",
+        "s13",
+        "s15",
+        "s16",
+        "s17",
+        "s18",
+        "s19",
+        "s20",
+        "s21",
+        "s22",
+        "s23",
+        "s24",
+        "s25",
+        "s26",
+        "s27",
+        "s28",
+        "s29",
+        "s30",
+        "s31",
+        "s32"
+      ],
+      "scheme": "allowable-by-dependency"
+    },
+    {
+      "id": "i4",
+      "conclusion": "s36",
+      "premises": [
+        "s35",
+        "s1"
+      ],
+      "scheme": "objection-cured-by-amendment"
+    },
+    {
+      "id": "i5",
+      "conclusion": "s37",
+      "premises": [
+        "s36"
+      ]
+    },
+    {
+      "id": "i6",
+      "conclusion": "s40",
+      "premises": [
+        "s39"
+      ]
+    },
+    {
+      "id": "i7",
+      "conclusion": "s41",
+      "premises": [
+        "s40"
+      ]
+    },
+    {
+      "id": "i8",
+      "conclusion": "s42",
+      "premises": [
+        "s33"
+      ]
+    },
+    {
+      "id": "i9",
+      "conclusion": "s43",
+      "premises": [
+        "s37"
+      ]
+    },
+    {
+      "id": "i10",
+      "conclusion": "s44",
+      "premises": [
+        "s41"
+      ]
+    }
+  ],
+  "issues": [
+    {
+      "id": "R1",
+      "raised_by": [
+        "s3"
+      ],
+      "title": "Claims 1–19, double patenting over Wang",
+      "ground": "double-patenting"
+    },
+    {
+      "id": "X1",
+      "raised_by": [
+        "s34"
+      ],
+      "title": "Claim 10, objection",
+      "ground": "objection"
+    },
+    {
+      "id": "X2",
+      "raised_by": [
+        "s38"
+      ],
+      "title": "Claim 20, objection",
+      "ground": "objection"
+    }
+  ]
+}

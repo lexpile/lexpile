@@ -1,0 +1,47 @@
+
+== judge: collecting the questions hinge_response asks  [11:37:24, 0 calls so far]
+  5 questions: absent, sufficient, supports
+
+== judge: building and checking the response  [11:37:24, 0 calls so far]
+  wrote live/argue.check.txt
+argue [draft]: DOES NOT COMPILE (2 errors, 0 warnings)
+  rej-102 (§102, Smith): claims 1–2 overcome
+  rej-103 (§103, Smith in view of Jones): claims 3–4 STAND
+  error   insufficient-argument: rej-103: DefeatsReference: unanimous fail. [claude-sonnet-5-5 adapt-judge/0.3] fail: Although the incompatibility appears functional rather than one of cost or fit, and the Office Action proposes actually mounting Smith's lid on Jones's rod and spring (so inseparability would plausibly carry over), the text never says that removing the lid for cleaning is Smith's intended purpose or necessary to it, so losing that feature is not shown to render Smith unsatisfactory for its purpose. | [claude-opus-5-5 adapt-judge/0.3] fail: The incompatibility is functional rather than cost or fit, and the examiner does propose physically mounting Smith's lid on Jones's rod and spring, but the text never says lid removal for cleaning is Smith's intended purpose (it only describes how the lid is used) or that the Jones mounting would in fact stop Smith's lid from being lifted off, so it does not establish that Smith would be rendered unsatisfactory for its intended purpose.
+  error   claim-still-rejected: rej-103: claims 3–4: no valid argument reaches it
+  the response does not compile; the document, prose, writer and round trip below are FORCED (compiled_with_errors: true)
+  wrote live/argue.openlaw.json
+  wrote live/argue.certificate.json
+  wrote live/argue.template.txt
+
+== writer: prose(r, writer=claude_writer())  [11:37:24, 0 calls so far]
+  wrote live/argue.written.txt
+  wrote live/writer.log.json
+  6 paragraphs, 0 refused by the citation/quotation guard
+
+== reader: exegize(hinge/draft.txt, claude_reader())  [11:37:38, 6 calls so far]
+  wrote live/draft.reading.json
+draft [draft]: DOES NOT COMPILE (2 errors, 4 warnings)
+  rej-102 (§102, Smith): claims 1–2 overcome
+  rej-103 (§103, Smith in view of Jones): claims 3–4 STAND
+  warning source-not-in-draft: an item claims to read words the draft does not contain: "Claim 1 recites “a hinge pivotally coupling the lid to the base”. Smith therefor"
+  warning misread: the item does not say what the draft says: unanimous fail. [claude-sonnet-5-5 adapt-judge/0.3] fail: The text quotes claim 1's hinge limitation and concludes that Smith does not anticipate claim 1, but it never actually states that Smith discloses no hinge or other pivotal coupling between the lid and the base. | [claude-opus-5-5 adapt-judge/0.3] fail: The text only says claim 1 recites a hinge and that Smith therefore does not anticipate it; it never states that Smith lacks any hinge or other pivotal coupling, so the statement overstates it.
+  warning misread: the item does not say what the draft says: unanimous fail. [claude-sonnet-5-5 adapt-judge/0.3] fail: The text limits its assertion to claims 3 and 4, while the statement drops that limitation and so speaks more broadly than the text, although "defeat the purpose" otherwise matches "unsatisfactory for its intended purpose" in substance. | [claude-opus-5-5 adapt-judge/0.3] fail: The text limits the argument to claims 3 and 4, but the statement presents it without that limit, so it overstates the scope even though 'defeat the purpose' roughly matches 'unsatisfactory for its intended purpose'.
+  warning absence-contradicted: "Smith does not disclose any hinge or other pivotal coupling between the lid and the base", yet the response quotes Smith 5:3-8: "the lid 14 is hinged for easy removal"
+  error   quote-not-found: rej-103: Smith 5:3-8: the quoted words do not appear in Smith
+  error   claim-still-rejected: rej-103: claims 3–4: no valid argument reaches it
+
+== round trip: prose(writer) -> exegize(reader) -> compare  [11:37:56, 9 calls so far]
+  wrote live/roundtrip.json
+  same: False; 2 differences, 1 wording notes, 0 paragraphs refused
+    attack lost or changed: {'rejection': 'rej-103', 'argument': 'DefeatsReference', 'scheme': 'combination-defeats-reference', 'element': None, 'facts': [('Teaches', 'jones', '[0034]', 'the cover 12 cannot be separated from the tray 8'), ('Teaches', 'smith', '5:3-8', 'the lid 14 is lifted off the base 10 for cleaning')]}; read back as [{'rejection': 'rej-103', 'argument': 'DefeatsReference', 'scheme': 'combination-defeats-reference', 'element': None, 'facts': [('Teaches', 'jones', '[0034]', ''), ('Teaches', 'smith', '5:3-8', '')]}]
+    attack added in the reading: {'rejection': 'rej-103', 'argument': 'DefeatsReference', 'scheme': 'combination-defeats-reference', 'element': None, 'facts': [('Teaches', 'jones', '[0034]', ''), ('Teaches', 'smith', '5:3-8', '')]}
+
+== OpenLaw validator  [11:38:52, 28 calls so far]
+  draft: {'error': 1, 'warning': 1, 'info': 3}
+  review: {'error': 10, 'warning': 1, 'info': 3}
+  file: {'error': 13, 'warning': 1, 'info': 3}
+  wrote live/openlaw.validate.json
+  wrote live/calls.json
+
+{'total': 28, 'errors': 0, 'by': {'writer claude-sonnet-5-5': 12, 'reader claude-opus-5-5': 2, 'judge claude-sonnet-5-5': 7, 'judge claude-opus-5-5': 7}, 'secs': 107.6}

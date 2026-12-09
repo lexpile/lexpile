@@ -1,0 +1,9 @@
+key: inherency-basis
+source: MPEP 2112 [R-01.2024]
+revision: R-01.2024
+taken from: local cache oa-6/mpep_cache/mpep_units.jsonl (MPEP R-01.2024)
+read: 2026-12-08 (lane APPLY)
+sha256: 8171b2874a6dd709548eec6b0f872dd68861d389133015031b576db21ef22b5e
+---
+[MPEP 2112 [R-01.2024]]
+USPQ2d 1081, 1091 (Fed. Cir. 2004) (explaining that “[a] prior art reference that discloses a genus still does not inherently disclose all species within that broad category” but must be examined to see if a disclosure of the claimed species has been made or whether the prior art reference merely invites further experimentation to find the species). “In relying upon the theory of inherency, the examiner must provide a basis in fact and/or technical reasoning to reasonably support the determination that the allegedly inherent characteristic necessarily flows from the teachings of the applied prior art.” Ex parte Levy , 17 USPQ2d 1461, 1464 (Bd. Pat. App. & Inter. 1990) (emphasis in original). In PAR Pharmaceutical, Inc. v. TWI Pharmaceuticals, Inc., 773 F.3d 1186, 112 USPQ2d 1945 (Fed. Cir. 2014), the Federal Circuit remanded a decision to the district court because the record did not present sufficient evidence to prove inherency in the context

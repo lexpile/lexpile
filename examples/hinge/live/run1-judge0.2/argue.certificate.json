@@ -1,0 +1,239 @@
+{
+  "package": "patents 0.1.0",
+  "built": "2026-12-08T16:34:47+00:00",
+  "strategy": "argue",
+  "level": "file",
+  "compiles": false,
+  "record_sha256": "61d36fde656e8e80843d418e66b924b2754c56f26448708b87941365221c2376",
+  "structural_checks": [
+    {
+      "check": "rejection-unanswered",
+      "what": "every rejection has an answer",
+      "result": "pass"
+    },
+    {
+      "check": "claim-still-rejected",
+      "what": "every rejected claim is reached by a valid argument or amendment",
+      "result": "fail"
+    },
+    {
+      "check": "scheme-does-not-fit-ground",
+      "what": "each argument is of a kind that answers its ground of rejection",
+      "result": "pass"
+    },
+    {
+      "check": "unclaimed-feature",
+      "what": "each argument relies only on limitations that are in the claims as they now read",
+      "result": "pass"
+    },
+    {
+      "check": "attacks-references-individually",
+      "what": "a combination is answered as a combination, not one reference alone",
+      "result": "pass"
+    },
+    {
+      "check": "wrong-reference",
+      "what": "each fact is about a reference the rejection applies",
+      "result": "pass"
+    },
+    {
+      "check": "no-mapping-to-attack",
+      "what": "a disputed mapping is one the examiner actually made",
+      "result": "pass"
+    },
+    {
+      "check": "reference-not-of-record",
+      "what": "nothing is cited from outside the record",
+      "result": "pass"
+    },
+    {
+      "check": "quote-not-found",
+      "what": "every quotation appears where it is cited",
+      "result": "pass"
+    },
+    {
+      "check": "not-supported",
+      "what": "no fact was rejected by the judge",
+      "result": "fail"
+    },
+    {
+      "check": "insufficient-argument",
+      "what": "no argument was found insufficient by the judge",
+      "result": "pass"
+    },
+    {
+      "check": "amendment-unsupported",
+      "what": "every amendment cites support in the application as filed",
+      "result": "pass"
+    },
+    {
+      "check": "bad-incorporation",
+      "what": "a claim pulled up depends from the claim it is pulled into",
+      "result": "pass"
+    },
+    {
+      "check": "depends-on-cancelled",
+      "what": "no claim depends from a cancelled claim",
+      "result": "pass"
+    },
+    {
+      "check": "does-not-compile",
+      "what": "the strategy ran without a fact or argument failing",
+      "result": "pass"
+    }
+  ],
+  "facts": [
+    {
+      "reference": "Smith",
+      "where": "whole reference",
+      "statement": "Smith does not disclose any hinge or other pivotal coupling between the lid and the base",
+      "terms_searched": [
+        "hinge",
+        "pivot",
+        "rotat",
+        "swing"
+      ],
+      "terms_found": [],
+      "status": "hunch",
+      "note": "unanimous pass. [claude-sonnet-5-5 adapt-judge/0.2] pass: The text describes no hinge or pivotal coupling: the lid 14 rests on the rim and is lifted off the base, and the only retaining element is a sliding catch latch, which is not a pivotal coupling. | [claude-opus-5-5 adapt-judge/0.2] pass: The text describes the lid as resting on the base, held by a sliding latch, and lifted off for cleaning, with no hinge or pivotal coupling described in any wording."
+    },
+    {
+      "reference": "Smith",
+      "where": "5:3-8",
+      "quote": "the lid 14 is lifted off the base 10 for cleaning",
+      "statement": "Smith's lid is lifted off the base for cleaning",
+      "quote_check": "verified",
+      "status": "rejected",
+      "note": "SPLIT 1/2 pass, rule all -> fail. [claude-sonnet-5-5 adapt-judge/0.2] fail: The passage says lid 14 is lifted off base 10 for cleaning, but it never mentions Smith, so it does not establish that this lid is Smith's. | [claude-opus-5-5 adapt-judge/0.2] pass: The passage says the lid 14 is lifted off the base 10 for cleaning, which matches the statement, though the passage itself never names Smith as the source."
+    },
+    {
+      "reference": "Jones",
+      "where": "[0034]",
+      "quote": "the cover 12 cannot be separated from the tray 8",
+      "statement": "In Jones, the cover cannot be separated from the tray once it is mounted on the rod",
+      "quote_check": "verified",
+      "status": "rejected",
+      "note": "unanimous fail. [claude-sonnet-5-5 adapt-judge/0.2] fail: The passage supports that cover 12, being permanently retained on rod 40, cannot be separated from tray 8, but it never mentions Jones, so it does not show that this is Jones's disclosure. | [claude-opus-5-5 adapt-judge/0.2] fail: The passage says cover 12, permanently retained on rod 40, cannot be separated from tray 8, but it never names Jones as the source, so it does not support attributing this to Jones."
+    }
+  ],
+  "judgments": [
+    {
+      "key": "4a9f490ba0946dae",
+      "label": "Smith (whole)",
+      "kind": "absent",
+      "statement": "Smith does not disclose any hinge or other pivotal coupling between the lid and the base",
+      "shown": "The container includes a base 10 having four side walls.\nA lid 14 rests on the upper rim of the base 10.\nThe lid 14 is molded from clear acrylic so that the contents remain visible.\nA latch 22 is mounted on the front wall. The latch 22 is a sliding catch that engages a slot in the lid 14 to hold the lid closed.\nTo clean the container, the lid 14 is lifted off the base 10 for cleaning and washed separately.\n",
+      "ok": true,
+      "reason": "unanimous pass. [claude-sonnet-5-5 adapt-judge/0.2] pass: The text describes no hinge or pivotal coupling: the lid 14 rests on the rim and is lifted off the base, and the only retaining element is a sliding catch latch, which is not a pivotal coupling. | [claude-opus-5-5 adapt-judge/0.2] pass: The text describes the lid as resting on the base, held by a sliding latch, and lifted off for cleaning, with no hinge or pivotal coupling described in any wording.",
+      "by": "panel(all): claude-sonnet-5-5 adapt-judge/0.2 + claude-opus-5-5 adapt-judge/0.2"
+    },
+    {
+      "key": "ae77cb858f4fe50d",
+      "label": "Smith 5:3-8",
+      "kind": "supports",
+      "statement": "Smith's lid is lifted off the base for cleaning",
+      "shown": "To clean the container, the lid 14 is lifted off the base 10 for cleaning and washed separately.",
+      "ok": false,
+      "reason": "SPLIT 1/2 pass, rule all -> fail. [claude-sonnet-5-5 adapt-judge/0.2] fail: The passage says lid 14 is lifted off base 10 for cleaning, but it never mentions Smith, so it does not establish that this lid is Smith's. | [claude-opus-5-5 adapt-judge/0.2] pass: The passage says the lid 14 is lifted off the base 10 for cleaning, which matches the statement, though the passage itself never names Smith as the source.",
+      "by": "panel(all): claude-sonnet-5-5 adapt-judge/0.2 + claude-opus-5-5 adapt-judge/0.2"
+    },
+    {
+      "key": "0309aebe800556b0",
+      "label": "Jones [0034]",
+      "kind": "supports",
+      "statement": "In Jones, the cover cannot be separated from the tray once it is mounted on the rod",
+      "shown": "Because the cover 12 is permanently retained on the rod 40, the cover 12 cannot be separated from the tray 8.",
+      "ok": false,
+      "reason": "unanimous fail. [claude-sonnet-5-5 adapt-judge/0.2] fail: The passage supports that cover 12, being permanently retained on rod 40, cannot be separated from tray 8, but it never mentions Jones, so it does not show that this is Jones's disclosure. | [claude-opus-5-5 adapt-judge/0.2] fail: The passage says cover 12, permanently retained on rod 40, cannot be separated from tray 8, but it never names Jones as the source, so it does not support attributing this to Jones.",
+      "by": "panel(all): claude-sonnet-5-5 adapt-judge/0.2 + claude-opus-5-5 adapt-judge/0.2"
+    },
+    {
+      "key": "c658ed2bace1e371",
+      "label": "rej-102 no-anticipation-missing-element",
+      "kind": "sufficient",
+      "statement": "Because Smith does not disclose any hinge or other pivotal coupling between the lid and the base, Smith does not describe every element of claim 1",
+      "shown": "- A claim is anticipated only if each and every element as set forth in the claim is found, either expressly or inherently described, in a single prior art reference\n- Claim 1 recites “a hinge pivotally coupling the lid to the base”\n- Smith does not disclose any hinge or other pivotal coupling between the lid and the base",
+      "ok": true,
+      "reason": "unanimous pass. [claude-sonnet-5-5 adapt-judge/0.2] pass: The conclusion follows because claim 1 expressly recites the hinge and the text states Smith discloses no hinge or other pivotal coupling (taken as covering the whole reference and inherent disclosure, though the text shows no separate search or inherency analysis, nor any construction dispute), while a possible obviousness rejection does not affect whether Smith describes every element. | [claude-opus-5-5 adapt-judge/0.2] pass: Claim 1 recites a hinge pivotally coupling the lid to the base, and Smith is said to disclose no hinge or any other pivotal coupling, so Smith does not describe every element; the statement claims nothing about obviousness, and the premise as given leaves no room for inherency or a broader reading of 'hinge.'",
+      "by": "panel(all): claude-sonnet-5-5 adapt-judge/0.2 + claude-opus-5-5 adapt-judge/0.2"
+    }
+  ],
+  "judge_installed": true,
+  "judge": {
+    "name": "panel(all): claude-sonnet-5-5 + claude-opus-5-5 adapt-judge/0.2",
+    "required_false_accept_bound": null,
+    "track_record": {
+      "supports": "unmeasured",
+      "absent": "unmeasured",
+      "sufficient": "unmeasured",
+      "matches": "unmeasured"
+    }
+  },
+  "rules": [
+    {
+      "rule": "anticipation",
+      "verified": "8 Dec 2026, model check against uspto.gov: wording and the Verdegaal pinpoint (814 F.2d 628, 631) match MPEP 2131 as excerpted in search results; the opinion itself was not read"
+    },
+    {
+      "rule": "intended-purpose",
+      "verified": "8 Dec 2026, model check against uspto.gov: MPEP 2143.01, subsection V [R-01.2024]; wording corrected from 'there is no' to 'there may be no' suggestion or motivation"
+    }
+  ],
+  "office_action_parse_confirmed_by": null,
+  "standing": [
+    {
+      "rejection": "rej-102",
+      "claim": 1,
+      "overcome": true,
+      "by": "no-anticipation-missing-element"
+    },
+    {
+      "rejection": "rej-102",
+      "claim": 2,
+      "overcome": true,
+      "by": "no-anticipation-missing-element (through claim 1)"
+    },
+    {
+      "rejection": "rej-103",
+      "claim": 3,
+      "overcome": false,
+      "by": "no valid argument reaches it"
+    },
+    {
+      "rejection": "rej-103",
+      "claim": 4,
+      "overcome": false,
+      "by": "no valid argument reaches it"
+    }
+  ],
+  "issues": [
+    {
+      "code": "not-supported",
+      "severity": "error",
+      "rejection": "rej-103",
+      "message": "\"Smith's lid is lifted off the base for cleaning\": SPLIT 1/2 pass, rule all -> fail. [claude-sonnet-5-5 adapt-judge/0.2] fail: The passage says lid 14 is lifted off base 10 for cleaning, but it never mentions Smith, so it does not establish that this lid is Smith's. | [claude-opus-5-5 adapt-judge/0.2] pass: The passage says the lid 14 is lifted off the base 10 for cleaning, which matches the statement, though the passage itself never names Smith as the source."
+    },
+    {
+      "code": "not-supported",
+      "severity": "error",
+      "rejection": "rej-103",
+      "message": "\"In Jones, the cover cannot be separated from the tray once it is mounted on the rod\": unanimous fail. [claude-sonnet-5-5 adapt-judge/0.2] fail: The passage supports that cover 12, being permanently retained on rod 40, cannot be separated from tray 8, but it never mentions Jones, so it does not show that this is Jones's disclosure. | [claude-opus-5-5 adapt-judge/0.2] fail: The passage says cover 12, permanently retained on rod 40, cannot be separated from tray 8, but it never names Jones as the source, so it does not support attributing this to Jones."
+    },
+    {
+      "code": "claim-still-rejected",
+      "severity": "error",
+      "rejection": "rej-103",
+      "message": "claims 3–4: no valid argument reaches it"
+    },
+    {
+      "code": "action-parse-unconfirmed",
+      "severity": "error",
+      "rejection": null,
+      "message": "nobody has confirmed that the office action was read into rejections and mappings correctly"
+    }
+  ],
+  "program": {
+    "file": "hinge_response.py",
+    "sha256": "ca3b3b2c7d72b4a2f2d95f87e16e1df7ce9f9b64add3460cddf4311526ee99e6"
+  }
+}
