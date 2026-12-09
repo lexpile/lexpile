@@ -1,11 +1,25 @@
 Response to Office Action
 Application No. 00/000,000 (fictional)
 
+LISTING OF CLAIMS
+
+No claim is amended by this reply. This listing of claims replaces all prior versions and listings of claims in the application (37 CFR 1.121(c)).
+
+1. (Original) A container comprising: a base; a lid; and a hinge pivotally coupling the lid to the base.
+
+2. (Original) The container of claim 1, wherein the lid is transparent.
+
+3. (Original) The container of claim 1, wherein the hinge defines a pivot axis parallel to a rear edge of the base.
+
+4. (Original) The container of claim 3, further comprising a spring biasing the lid toward an open position.
+
+REMARKS
+
 REJECTION OF CLAIMS 1–2 UNDER 35 U.S.C. § 102(A)(1)
 
 The Office Action rejects claims 1–2 under 35 U.S.C. § 102(a)(1) as anticipated by Smith. Office Action at 2. The Office Action asserts that Smith's latch 22 corresponds to the claimed “a hinge pivotally coupling the lid to the base”. Office Action at 3.
 
-A claim is anticipated only if each and every element as set forth in the claim is found, either expressly or inherently described, in a single prior art reference. Verdegaal Bros. v. Union Oil Co. of Cal., 814 F.2d 628, 631 (Fed. Cir. 1987); MPEP § 2131. Claim 1 recites “a hinge pivotally coupling the lid to the base”. Smith does not disclose any hinge or other pivotal coupling between the lid and the base. See generally Smith, U.S. Pat. No. X,XXX,XXX (fictional). Because Smith does not disclose any hinge or other pivotal coupling between the lid and the base, Smith does not describe every element of claim 1.
+“A claim is anticipated only if each and every element as set forth in the claim is found, either expressly or inherently described, in a single prior art reference.” Verdegaal Bros. v. Union Oil Co. of Cal., 814 F.2d 628, 631 (Fed. Cir. 1987); MPEP § 2131. Claim 1 recites “a hinge pivotally coupling the lid to the base”. Smith does not disclose any hinge or other pivotal coupling between the lid and the base. See generally Smith, U.S. Pat. No. X,XXX,XXX (fictional). Because Smith does not disclose any hinge or other pivotal coupling between the lid and the base, Smith does not describe every element of claim 1.
 
 Smith therefore does not anticipate claim 1. Claim 2 recites “The container of claim 1”. Claim 2 depends from claim 1 and is patentable over Smith for at least the same reasons.
 
@@ -13,7 +27,7 @@ REJECTION OF CLAIMS 3–4 UNDER 35 U.S.C. § 103
 
 The Office Action rejects claims 3–4 under 35 U.S.C. § 103 as unpatentable over Smith in view of Jones. Office Action at 4.
 
-If a proposed modification would render the prior art invention being modified unsatisfactory for its intended purpose, there may be no suggestion or motivation to make the proposed modification. MPEP § 2143.01. The Office Action asserts that it would have been obvious to mount Smith's lid on Jones's rod and spring so that the lid opens automatically. Office Action at 5. Smith states that its object is a container whose lid can be removed entirely, so that the lid and the base can be washed separately. Smith, col. 1, ll. 5–9. Smith's lid is lifted off the base for cleaning. Smith, col. 5, ll. 3–8. In Jones, the cover cannot be separated from the tray once it is mounted on the rod. Jones, U.S. Pub. No. XXXX/XXXXXXX (fictional) ¶ [0034]. The proposed modification would render Smith unsatisfactory for its intended purpose.
+“If a proposed modification would render the prior art invention being modified unsatisfactory for its intended purpose, there may be no suggestion or motivation to make the proposed modification.” MPEP § 2143.01, subsection V (citing In re Gordon, 733 F.2d 900 (Fed. Cir. 1984)). The Office Action asserts that it would have been obvious to mount Smith's lid on Jones's rod and spring so that the lid opens automatically. Office Action at 5. Smith states that its object is a container whose lid can be removed entirely, so that the lid and the base can be washed separately. Smith, col. 1, ll. 5–9. Smith's lid is lifted off the base for cleaning. Smith, col. 5, ll. 3–8. In Jones, the cover cannot be separated from the tray once it is mounted on the rod. Jones, U.S. Pub. No. XXXX/XXXXXXX (fictional) ¶ [0034]. The proposed modification would render Smith unsatisfactory for its intended purpose.
 
 Claim 3 therefore would not have been obvious over Smith in view of Jones. Claim 4 recites “The container of claim 3”. Claim 4 depends from claim 3 and is patentable over Smith in view of Jones for at least the same reasons.
 

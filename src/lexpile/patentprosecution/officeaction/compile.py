@@ -617,7 +617,7 @@ def compile_response(resp: Response, report: Report | None = None) -> dict:
         "id": re.sub(r"[^A-Za-z0-9_.-]+", "-", f"{m.application}-{resp.name}").strip("-"),
         "title": "Response to Office Action",
         "pack": "us-patent-prosecution@0.3",
-        "metadata": {"application": m.application, "strategy": resp.name, "generator": f"patents {_version()}",
+        "metadata": {"application": m.application, "strategy": resp.name, "generator": f"lexpile {_version()}",
                      "compiled_with_errors": not report.ok,
                      "confidence": _confidence_note(report),
                      "pack_file": {k: _loaded_pack()[k] for k in ("id", "version", "sha256")},

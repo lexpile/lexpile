@@ -321,3 +321,21 @@ def test_load_event_without_reader_has_no_rejections_and_says_so(event, tmp_path
     assert d["rejections"] == [] and any("NO STATEMENTS READ" in c for c in d["caveats"])
     assert b.stats["mechanically_cut_claims"] == [1, 2, 3, 4]
     Matter.from_json(out / "matter.json").audit()
+
+
+def test_paragraph_marker_forms_and_carry_over():
+    """Examiners' paragraph forms from the real set: "par. 35, 41", "para [0014]", "paras [0005] and [0059]",
+    "¶43-45, 50 and 55". The marker carries over the list it opens; a figure or other marker ends it; a bare number
+    with no marker stays unresolved."""
+    from lexpile.patentprosecution.officeaction.model import Reference, cited_parts
+    assert cited_parts("par. 35, 41") == [("para", 35, 35), ("para", 41, 41)]
+    assert cited_parts("para [0014]") == [("para", 14, 14)]
+    assert cited_parts("paras [0005] and [0059]") == [("para", 5, 5), ("para", 59, 59)]
+    assert cited_parts("¶43-45, 50 and 55; Fig. 3") == [("para", 43, 45), ("para", 50, 50), ("para", 55, 55), ("fig", "3")]
+    assert cited_parts("fig. 2, par. 12, 13") == [("fig", "2"), ("para", 12, 12), ("para", 13, 13)]
+    assert cited_parts("Fig. 4, 5") == [("fig", "4"), ("other", "5")]
+    assert cited_parts("5-6") == [("other", "5-6")]
+    ref = Reference("r", "R", passages={"[0005]": "a", "[0035]": "b", "[0041]": "c", "[0059]": "d"})
+    assert ref.resolve("par. 35, 41") == (["[0035]", "[0041]"], [])
+    assert ref.resolve("paras [0005] and [0059]") == (["[0005]", "[0059]"], [])
+    assert ref.resolve("par. 35, 77") == (["[0035]"], ["77"])

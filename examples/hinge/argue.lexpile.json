@@ -1,17 +1,121 @@
 {
-  "openlaw": "0.3",
+  "lexpile": "0.3",
   "id": "00-000-000-fictional--argue",
   "title": "Response to Office Action",
   "pack": "us-patent-prosecution@0.3",
   "metadata": {
     "application": "00/000,000 (fictional)",
     "strategy": "argue",
-    "generator": "patents 0.3.0",
+    "generator": "lexpile 0.3.0",
     "compiled_with_errors": false,
+    "confidence": {
+      "note": "Two figures, never multiplied together. INTEGRITY estimates P(no bad item | every integrity check accepted): citations, quotations, absences, figure readings and amendment support good, the prose saying what the program says, and no sentence characterizing our own specification or claims. PERSUASION is the judge-only estimate that the persuasion points hold; whether the examiner agrees is decided by the examiner's next action, which judge rates alone do not give. Neither covers whether the office action was read into the record correctly.",
+      "gate": {
+        "compared": "integrity P(no bad item | all accepted)",
+        "threshold": 0.99,
+        "all_correct": 1.0,
+        "floor": 1.0,
+        "expected_undetected_defects": 0.0,
+        "status": "integrity NOT MEASURED: figure computed from assumed rates",
+        "require_measured": false
+      },
+      "scores": {
+        "gate": "passed",
+        "persuasiveness": {
+          "score": 1.0,
+          "status": "estimate",
+          "label": "judge only, per rejection; unmeasured (assumed rates); not combined with any base rate"
+        },
+        "robustness": {
+          "score": null,
+          "status": "not estimated (deferred)",
+          "label": null
+        },
+        "assertiveness": {
+          "score": null,
+          "status": "not estimated (deferred)",
+          "label": null
+        }
+      },
+      "integrity": {
+        "judgments": 0,
+        "measured": 0,
+        "assumed": 0,
+        "all_correct": 1.0,
+        "floor": 1.0,
+        "expected_undetected_defects": 0.0,
+        "prior_bad": 0.05,
+        "prior_bad_status": "assumed",
+        "measured_status": "integrity NOT MEASURED: figure computed from assumed rates",
+        "allowance_classes": {},
+        "catch_all_if_all_bad": 1.0,
+        "exact_checks": {
+          "exact": 3,
+          "allowance_classes": {},
+          "what": "exact (q = 0): verbatim quotation at a resolved pinpoint after normalization only, claim wording, authority words in a pinned copy; every other match is counted in its allowance class"
+        },
+        "extraction": {
+          "recall": 1.0,
+          "status": "program-built: every citation is in the program (recall 1 by construction)"
+        },
+        "errors": 0
+      },
+      "composition": {
+        "facts_quoted_only": 0,
+        "facts_paraphrased": 3,
+        "own_document_paraphrases": 0,
+        "absences": 1,
+        "claim_recitations": 0,
+        "figure_readings": 0,
+        "authorities": 0,
+        "filed": 0,
+        "examiner_statements": 0,
+        "unsourced_assertions": 0,
+        "arguments": 2,
+        "arguments_by_scheme": {
+          "combination-defeats-reference": 1,
+          "no-anticipation-missing-element": 1
+        },
+        "inferences": 0,
+        "inferences_backed": 0,
+        "inferences_unbacked": 0,
+        "inferences_implicit": 0
+      },
+      "persuasion_by_rejection": {
+        "label": "judge only, per rejection; unmeasured (assumed rates); not combined with any base rate",
+        "counts": {
+          "answered-and-carrying": [
+            "rej-102",
+            "rej-103"
+          ],
+          "answered-doubtful": [],
+          "unanswered": [],
+          "held in abeyance": [],
+          "no live claims": []
+        },
+        "weakest": {
+          "rejection": "rej-102",
+          "status": "answered-and-carrying",
+          "estimate": 1.0
+        }
+      },
+      "persuasion": {
+        "judgments": 0,
+        "measured": 0,
+        "assumed": 0,
+        "all_correct": 1.0,
+        "floor": 1.0,
+        "label": "judge only; no base rate set",
+        "prior": null,
+        "combined": null,
+        "truth_label": "the examiner's next action",
+        "errors": 0
+      }
+    },
     "pack_file": {
       "id": "us-patent-prosecution",
-      "version": "0.3.3",
-      "sha256": "fa0b0f45b4698fc605d6f8afaa2596952ee2988dcd45e3097cc3de472c8c39b8"
+      "version": "0.3.5",
+      "sha256": "ef0fe9b23a9bcab5ac5775e8aa341543f6ad3012b44414d1663aa068d1004b45"
     }
   },
   "sections": [
@@ -45,7 +149,7 @@
       "id": "mpep",
       "kind": "mpep",
       "citation": "MPEP",
-      "version": "as published on uspto.gov, read 8 December 2026 (sections 2143.01 and 2143.03 are marked R-01.2024)"
+      "version": "Rev. 01.2024 (the latest on uspto.gov on 8 December 2026); each rule's section revision mark is in its verification record"
     },
     {
       "id": "claims",
@@ -115,8 +219,10 @@
             "page": "631"
           },
           "verification": {
-            "status": "unchecked"
-          }
+            "status": "verified",
+            "note": "checked against Verdegaal Bros. v. Union Oil Co. of Cal., 814 F.2d 628, 631 (Fed. Cir. 1987); MPEP 2131 by a model, not a person (2026-12-08); text sha256 085fa0964377"
+          },
+          "quote": "A claim is anticipated only if each and every element as set forth in the claim is found, either expressly or inherently described, in a single prior art reference"
         },
         {
           "source": "mpep",
@@ -125,8 +231,10 @@
             "section": "2131"
           },
           "verification": {
-            "status": "unchecked"
-          }
+            "status": "verified",
+            "note": "checked against Verdegaal Bros. v. Union Oil Co. of Cal., 814 F.2d 628, 631 (Fed. Cir. 1987); MPEP 2131 by a model, not a person (2026-12-08); text sha256 085fa0964377"
+          },
+          "quote": "A claim is anticipated only if each and every element as set forth in the claim is found, either expressly or inherently described, in a single prior art reference"
         }
       ]
     },
@@ -244,11 +352,13 @@
           "source": "mpep",
           "locator": {
             "scheme": "section",
-            "section": "2143.01"
+            "section": "2143.01, subsection V (citing In re Gordon, 733 F.2d 900 (Fed. Cir. 1984))"
           },
           "verification": {
-            "status": "unchecked"
-          }
+            "status": "verified",
+            "note": "checked against MPEP 2143.01, subsection V (citing In re Gordon, 733 F.2d 900 (Fed. Cir. 1984)) by a model, not a person (2026-12-08); text sha256 fa28cd979373"
+          },
+          "quote": "If a proposed modification would render the prior art invention being modified unsatisfactory for its intended purpose, there may be no suggestion or motivation to make the proposed modification"
         }
       ]
     },

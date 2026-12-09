@@ -398,16 +398,22 @@ def locator(where: str) -> dict:
 def cited_parts(where: str) -> list[tuple]:
     """Split an examiner's citation into parts: ("para", first, last), ("fig", "4C") or ("other", text)."""
     out: list[tuple] = []
+    in_paras = False  # a paragraph marker carries over the list it opens: "par. 35, 41", "¶43-45, 50 and 55"
     for raw in re.split(r"[,;]\s*|\s+and\s+", where.strip()):
         p = raw.strip().strip("()")
         if not p:
             continue
         nums = re.findall(r"\d{3,5}", p)
-        mk = re.fullmatch(r"(?:¶+|paras?\.|paragraphs?)\s*(\d{1,5})(?:\s*[-–]\s*(\d{1,5}))?", p, re.I)
-        if mk:  # a marked short paragraph number: "para. 71", "¶71" (a bare "5-6" stays unresolved)
+        num = r"\[?\s*(\d{1,5})\s*\]?"
+        mk = re.fullmatch(rf"(?:¶+|pars?\.?|paras?\.?|paragraphs?)\s*{num}(?:\s*[-–]\s*{num})?", p, re.I)
+        if mk is None and in_paras:  # a bare number after a marked one, in the same list
+            mk = re.fullmatch(rf"{num}(?:\s*[-–]\s*{num})?", p)
+        if mk:  # a marked paragraph number: "para. 71", "¶71", "par. 35", "para [0014]" (a bare "5-6" stays unresolved)
             a, b = int(mk[1]), int(mk[2] or mk[1])
             out.append(("para", min(a, b), max(a, b)))
+            in_paras = True
             continue
+        in_paras = False
         if nums and re.fullmatch(r"(?:\[?\s*(?:P|¶|para(?:graph)?\.?|paragraphs?)?\s*\d{3,5}\s*\]?\s*[-–]?\s*)+", p, re.I):
             a, b = int(nums[0]), int(nums[-1])
             out.append(("para", min(a, b), max(a, b)))

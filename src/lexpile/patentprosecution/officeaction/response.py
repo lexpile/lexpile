@@ -4336,7 +4336,7 @@ class Response:
                              "status": x["status"], "note": x["decided_by"]})
         used_kinds = sorted({j["kind"] for j in _judge.config.log})
         cert = {
-            "package": f"patents {__version__}",
+            "package": f"lexpile {__version__}",
             "built": datetime.now(timezone.utc).isoformat(timespec="seconds"),
             "strategy": self.name,
             "level": level,

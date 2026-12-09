@@ -8,6 +8,7 @@ If a quotation is not where it is cited, or the response leaves a rejection
 standing, the run stops with an error and nothing is produced.
 """
 import json
+import os
 from pathlib import Path
 
 from lexpile.patentprosecution.officeaction import Absent, DefeatsReference, Matter, MissingElement, Teaches, prose
@@ -45,11 +46,11 @@ if __name__ == "__main__":
     (HERE / "hinge" / "argue.txt").write_text(prose(r), encoding="utf-8")
     print("wrote argue.txt")
 
-    # The certificate records what was checked and what was not. At the "file"
-    # level this example does not pass yet: no judge is installed and nobody
-    # has confirmed the office action parse.
+    # The certificate records what was checked and what was not. It is written at the "draft" level, where
+    # this example compiles. At the "file" level it does not pass, by design: no judge is installed here and
+    # nobody has confirmed that the office action was read correctly. That report is printed last.
     cert = HERE / "hinge" / "argue.certificate.json"
-    cert.write_text(json.dumps(r.certificate("file", program=__file__), indent=2, ensure_ascii=False),
+    cert.write_text(json.dumps(r.certificate("draft", program=os.path.relpath(__file__)), indent=2, ensure_ascii=False),
                     encoding="utf-8")
     print(f"wrote {cert.name}\n")
     print(r.check("file"))
