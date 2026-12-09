@@ -1,0 +1,1072 @@
+{
+ "calls": {
+  "live (top: calls.json, 15 calls)": {
+   "summary_as_saved": {
+    "total": 15,
+    "errors": 0,
+    "by": {
+     "writer claude-sonnet-5-5": 6,
+     "reader claude-opus-5-5": 1,
+     "judge claude-sonnet-5-5": 4,
+     "judge claude-opus-5-5": 4
+    },
+    "secs": 51.4
+   },
+   "n_calls": 15,
+   "by_role_and_kind": {
+    "writer": 6,
+    "reader": 1,
+    "judge:supports": 4,
+    "judge:matches": 4
+   },
+   "by_model": {
+    "claude-sonnet-5-5": 10,
+    "claude-opus-5-5": 5
+   },
+   "errors": 0,
+   "timed_out": 0,
+   "rc_nonzero": 0,
+   "requested_vs_reported_model_differ": 0,
+   "secs_total": 51.4,
+   "notional_cost_usd": 0.1584
+  },
+  "run1-judge0.2": {
+   "summary_as_saved": {
+    "total": 23,
+    "errors": 0,
+    "by": {
+     "judge claude-sonnet-5-5": 11,
+     "judge claude-opus-5-5": 11,
+     "reader claude-opus-5-5": 1
+    },
+    "secs": 96.9
+   },
+   "n_calls": 23,
+   "by_role_and_kind": {
+    "judge:supports": 10,
+    "judge:absent": 2,
+    "judge:sufficient": 4,
+    "reader": 1,
+    "judge:matches": 6
+   },
+   "by_model": {
+    "claude-sonnet-5-5": 11,
+    "claude-opus-5-5": 12
+   },
+   "errors": 0,
+   "timed_out": 0,
+   "rc_nonzero": 0,
+   "requested_vs_reported_model_differ": 0,
+   "secs_total": 96.9,
+   "notional_cost_usd": 0.2481
+  },
+  "run2-judge0.3": {
+   "summary_as_saved": {
+    "total": 25,
+    "errors": 0,
+    "by": {
+     "judge claude-sonnet-5-5": 12,
+     "judge claude-opus-5-5": 12,
+     "reader claude-opus-5-5": 1
+    },
+    "secs": 79.8
+   },
+   "n_calls": 25,
+   "by_role_and_kind": {
+    "judge:absent": 2,
+    "judge:supports": 12,
+    "judge:sufficient": 4,
+    "reader": 1,
+    "judge:matches": 6
+   },
+   "by_model": {
+    "claude-sonnet-5-5": 12,
+    "claude-opus-5-5": 13
+   },
+   "errors": 0,
+   "timed_out": 0,
+   "rc_nonzero": 0,
+   "requested_vs_reported_model_differ": 0,
+   "secs_total": 79.8,
+   "notional_cost_usd": 0.2242
+  },
+  "run3 (lanes/ADAPT/calls.run3.json)": {
+   "summary_as_saved": {
+    "total": 28,
+    "errors": 0,
+    "by": {
+     "writer claude-sonnet-5-5": 12,
+     "reader claude-opus-5-5": 2,
+     "judge claude-sonnet-5-5": 7,
+     "judge claude-opus-5-5": 7
+    },
+    "secs": 107.6
+   },
+   "n_calls": 28,
+   "by_role_and_kind": {
+    "writer": 12,
+    "reader": 2,
+    "judge:supports": 4,
+    "judge:absent": 2,
+    "judge:matches": 4,
+    "judge:sufficient": 4
+   },
+   "by_model": {
+    "claude-sonnet-5-5": 19,
+    "claude-opus-5-5": 9
+   },
+   "errors": 0,
+   "timed_out": 0,
+   "rc_nonzero": 0,
+   "requested_vs_reported_model_differ": 0,
+   "secs_total": 107.6,
+   "notional_cost_usd": 0.2939
+  }
+ },
+ "verdict_caches": {
+  "run1-judge0.2\\verdicts.adapt-judge-0.2.json": {
+   "n_verdicts": 11,
+   "by_kind": {
+    "absent": 1,
+    "supports": 5,
+    "sufficient": 2,
+    "matches": 3
+   },
+   "ok_by_kind": {
+    "absent": "1/1",
+    "matches": "0/3",
+    "sufficient": "1/2",
+    "supports": "0/5"
+   },
+   "split": 2,
+   "split_items": [
+    "supports: Smith's lid is lifted off the base for cleaning -> SPLIT 1/2 pass, rule all -> fail. [claude-sonnet-5-5 adapt-j",
+    "supports: Smith's latch 22 is a sliding catch that holds the lid closed -> SPLIT 1/2 pass, rule all -> fail. [claude-sonnet-5-5 adapt-j"
+   ],
+   "retried_in_by_or_reason": 0,
+   "jurors": {
+    "absent claude-opus-5-5 adapt-judge/0.2 pass": 1,
+    "absent claude-sonnet-5-5 adapt-judge/0.2 pass": 1,
+    "matches claude-opus-5-5 adapt-judge/0.2 fail": 3,
+    "matches claude-sonnet-5-5 adapt-judge/0.2 fail": 3,
+    "sufficient claude-opus-5-5 adapt-judge/0.2 fail": 1,
+    "sufficient claude-opus-5-5 adapt-judge/0.2 pass": 1,
+    "sufficient claude-sonnet-5-5 adapt-judge/0.2 fail": 1,
+    "sufficient claude-sonnet-5-5 adapt-judge/0.2 pass": 1,
+    "supports claude-opus-5-5 adapt-judge/0.2 fail": 3,
+    "supports claude-opus-5-5 adapt-judge/0.2 pass": 2,
+    "supports claude-sonnet-5-5 adapt-judge/0.2 fail": 5
+   },
+   "by_values": {
+    "panel(all): claude-sonnet-5-5 adapt-judge/0.2 + claude-opus-5-5 adapt-judge/0.2": 11
+   },
+   "labelled_by_person": 0,
+   "shown_starts_with_source_label": 0,
+   "question_label_field": {
+    "Smith (whole)": 1,
+    "Smith 5:3-8": 1,
+    "Jones [0034]": 3,
+    "rej-102 no-anticipation-missin": 1,
+    "rej-103 combination-defeats-re": 1,
+    "Smith 4:10-25": 1,
+    "reading of rej-102 MissingElem": 2,
+    "reading of rej-103 DefeatsRefe": 1
+   }
+  },
+  "run2-judge0.3\\verdicts.adapt-judge-0.3.json": {
+   "n_verdicts": 12,
+   "by_kind": {
+    "absent": 1,
+    "supports": 6,
+    "sufficient": 2,
+    "matches": 3
+   },
+   "ok_by_kind": {
+    "absent": "1/1",
+    "matches": "0/3",
+    "sufficient": "1/2",
+    "supports": "6/6"
+   },
+   "split": 0,
+   "split_items": [],
+   "retried_in_by_or_reason": 0,
+   "jurors": {
+    "absent claude-opus-5-5 adapt-judge/0.3 pass": 1,
+    "absent claude-sonnet-5-5 adapt-judge/0.3 pass": 1,
+    "matches claude-opus-5-5 adapt-judge/0.3 fail": 3,
+    "matches claude-sonnet-5-5 adapt-judge/0.3 fail": 3,
+    "sufficient claude-opus-5-5 adapt-judge/0.3 fail": 1,
+    "sufficient claude-opus-5-5 adapt-judge/0.3 pass": 1,
+    "sufficient claude-sonnet-5-5 adapt-judge/0.3 fail": 1,
+    "sufficient claude-sonnet-5-5 adapt-judge/0.3 pass": 1,
+    "supports claude-opus-5-5 adapt-judge/0.3 pass": 6,
+    "supports claude-sonnet-5-5 adapt-judge/0.3 pass": 6
+   },
+   "by_values": {
+    "panel(all): claude-sonnet-5-5 adapt-judge/0.3 + claude-opus-5-5 adapt-judge/0.3": 12
+   },
+   "labelled_by_person": 0,
+   "shown_starts_with_source_label": 0,
+   "question_label_field": {
+    "Smith (whole)": 1,
+    "Smith 5:3-8": 1,
+    "Jones [0034]": 3,
+    "rej-102 no-anticipation-missin": 1,
+    "rej-103 combination-defeats-re": 1,
+    "Smith 4:10-25": 2,
+    "reading of rej-102 MissingElem": 2,
+    "reading of rej-103 DefeatsRefe": 1
+   }
+  },
+  "verdicts.adapt-judge-0.3.json": {
+   "n_verdicts": 23,
+   "by_kind": {
+    "absent": 2,
+    "supports": 10,
+    "sufficient": 4,
+    "matches": 7
+   },
+   "ok_by_kind": {
+    "absent": "2/2",
+    "matches": "3/7",
+    "sufficient": "2/4",
+    "supports": "9/10"
+   },
+   "split": 1,
+   "split_items": [
+    "supports: Once the cover is mounted on the rod, it cannot be separated from the tray. -> SPLIT 1/2 pass, rule all -> fail. [claude-sonnet-5-5 adapt-j"
+   ],
+   "retried_in_by_or_reason": 0,
+   "jurors": {
+    "absent claude-opus-5-5 adapt-judge/0.3 pass": 2,
+    "absent claude-sonnet-5-5 adapt-judge/0.3 pass": 2,
+    "matches claude-opus-5-5 adapt-judge/0.3 fail": 4,
+    "matches claude-opus-5-5 adapt-judge/0.3 pass": 3,
+    "matches claude-sonnet-5-5 adapt-judge/0.3 fail": 4,
+    "matches claude-sonnet-5-5 adapt-judge/0.3 pass": 3,
+    "sufficient claude-opus-5-5 adapt-judge/0.3 fail": 2,
+    "sufficient claude-opus-5-5 adapt-judge/0.3 pass": 2,
+    "sufficient claude-sonnet-5-5 adapt-judge/0.3 fail": 2,
+    "sufficient claude-sonnet-5-5 adapt-judge/0.3 pass": 2,
+    "supports claude-opus-5-5 adapt-judge/0.3 fail": 1,
+    "supports claude-opus-5-5 adapt-judge/0.3 pass": 9,
+    "supports claude-sonnet-5-5 adapt-judge/0.3 pass": 10
+   },
+   "by_values": {
+    "panel(all): claude-sonnet-5-5 adapt-judge/0.3 + claude-opus-5-5 adapt-judge/0.3": 23
+   },
+   "labelled_by_person": 0,
+   "shown_starts_with_source_label": 0,
+   "question_label_field": {
+    "Smith (whole)": 2,
+    "Smith 5:3-8": 2,
+    "Jones [0034]": 6,
+    "rej-102 no-anticipation-missin": 2,
+    "rej-103 combination-defeats-re": 2,
+    "Smith 4:10-25": 2,
+    "reading of rej-102 MissingElem": 4,
+    "reading of rej-103 DefeatsRefe": 3
+   }
+  }
+ },
+ "cache_key": {
+  "stored_keys_reproduced_with_config_name": {
+   "run1-judge0.2\\verdicts.adapt-judge-0.2.json": {
+    "no name": 11
+   },
+   "run2-judge0.3\\verdicts.adapt-judge-0.3.json": {
+    "no name": 12
+   },
+   "verdicts.adapt-judge-0.3.json": {
+    "no name": 23
+   }
+  },
+  "keys_shared_by_0.2_and_0.3_caches": 10,
+  "n_0.2": 11,
+  "n_0.3": 12,
+  "same_key_different_verdict_ok": 4
+ },
+ "reader_stability": {
+  "n_items": {
+   "run1": 9,
+   "run2": 9,
+   "run3": 9,
+   "hand": 10
+  },
+  "kinds": {
+   "run1": {
+    "boilerplate": 2,
+    "absent": 1,
+    "teaches": 3,
+    "attack": 2,
+    "asserted": 1
+   },
+   "run2": {
+    "boilerplate": 2,
+    "absent": 1,
+    "teaches": 3,
+    "attack": 2,
+    "asserted": 1
+   },
+   "run3": {
+    "boilerplate": 2,
+    "absent": 1,
+    "teaches": 3,
+    "attack": 2,
+    "asserted": 1
+   },
+   "hand": {
+    "boilerplate": 3,
+    "absent": 1,
+    "teaches": 3,
+    "attack": 2,
+    "unmapped": 1
+   }
+  },
+  "pairs": {
+   "run1 vs run2": {
+    "kind+source": {
+     "common": 9,
+     "only_run1": 0,
+     "only_run2": 0,
+     "jaccard": 1.0
+    },
+    "structured fields (kind, ref, where, quote, rejection, argument, element)": {
+     "common": 9,
+     "only_run1": 0,
+     "only_run2": 0,
+     "jaccard": 1.0
+    }
+   },
+   "run1 vs run3": {
+    "kind+source": {
+     "common": 9,
+     "only_run1": 0,
+     "only_run3": 0,
+     "jaccard": 1.0
+    },
+    "structured fields (kind, ref, where, quote, rejection, argument, element)": {
+     "common": 9,
+     "only_run1": 0,
+     "only_run3": 0,
+     "jaccard": 1.0
+    }
+   },
+   "run1 vs hand": {
+    "kind+source": {
+     "common": 7,
+     "only_run1": 2,
+     "only_hand": 3,
+     "jaccard": 0.583
+    },
+    "structured fields (kind, ref, where, quote, rejection, argument, element)": {
+     "common": 7,
+     "only_run1": 2,
+     "only_hand": 3,
+     "jaccard": 0.583
+    }
+   },
+   "run2 vs run3": {
+    "kind+source": {
+     "common": 9,
+     "only_run2": 0,
+     "only_run3": 0,
+     "jaccard": 1.0
+    },
+    "structured fields (kind, ref, where, quote, rejection, argument, element)": {
+     "common": 9,
+     "only_run2": 0,
+     "only_run3": 0,
+     "jaccard": 1.0
+    }
+   },
+   "run2 vs hand": {
+    "kind+source": {
+     "common": 7,
+     "only_run2": 2,
+     "only_hand": 3,
+     "jaccard": 0.583
+    },
+    "structured fields (kind, ref, where, quote, rejection, argument, element)": {
+     "common": 7,
+     "only_run2": 2,
+     "only_hand": 3,
+     "jaccard": 0.583
+    }
+   },
+   "run3 vs hand": {
+    "kind+source": {
+     "common": 7,
+     "only_run3": 2,
+     "only_hand": 3,
+     "jaccard": 0.583
+    },
+    "structured fields (kind, ref, where, quote, rejection, argument, element)": {
+     "common": 7,
+     "only_run3": 2,
+     "only_hand": 3,
+     "jaccard": 0.583
+    }
+   }
+  },
+  "attacks_with_fact_kinds": {
+   "run1": [
+    [
+     "rej-102",
+     "MissingElement",
+     [
+      "absent",
+      "teaches"
+     ]
+    ],
+    [
+     "rej-103",
+     "DefeatsReference",
+     [
+      "asserted",
+      "teaches",
+      "teaches"
+     ]
+    ]
+   ],
+   "run2": [
+    [
+     "rej-102",
+     "MissingElement",
+     [
+      "absent",
+      "teaches"
+     ]
+    ],
+    [
+     "rej-103",
+     "DefeatsReference",
+     [
+      "asserted",
+      "teaches",
+      "teaches"
+     ]
+    ]
+   ],
+   "run3": [
+    [
+     "rej-102",
+     "MissingElement",
+     [
+      "absent",
+      "teaches"
+     ]
+    ],
+    [
+     "rej-103",
+     "DefeatsReference",
+     [
+      "teaches",
+      "teaches"
+     ]
+    ]
+   ],
+   "hand": [
+    [
+     "rej-102",
+     "MissingElement",
+     [
+      "absent"
+     ]
+    ],
+    [
+     "rej-103",
+     "DefeatsReference",
+     [
+      "teaches",
+      "teaches"
+     ]
+    ]
+   ]
+  },
+  "sources_not_in_draft": {
+   "run1": 1,
+   "run2": 1,
+   "run3": 1,
+   "hand": 0
+  },
+  "where_forms": {
+   "run1": {
+    "record form": 3
+   },
+   "run2": {
+    "record form": 3
+   },
+   "run3": {
+    "record form": 3
+   },
+   "hand": {
+    "record form": 3
+   }
+  },
+  "attempts": {
+   "run1": 1,
+   "run2": 1,
+   "run3": 1
+  },
+  "planted_faults": {
+   "run1": {
+    "fault1_quote_not_found_error": true,
+    "fault2_torsion_spring": [
+     "warning unsupported-assertion"
+    ]
+   },
+   "run2": {
+    "fault1_quote_not_found_error": true,
+    "fault2_torsion_spring": [
+     "warning unsupported-assertion"
+    ]
+   },
+   "run3": {
+    "fault1_quote_not_found_error": true,
+    "fault2_torsion_spring": []
+   }
+  },
+  "hold_to_draft_issues": {
+   "run1": [
+    "source-not-in-draft: an item claims to read words the draft does not contain: \"Claim 1 recites “a hinge pivotally coupling the lid to the base”. Smith therefor\""
+   ],
+   "run2": [
+    "source-not-in-draft: an item claims to read words the draft does not contain: \"Claim 1 recites “a hinge pivotally coupling the lid to the base”. Smith therefor\""
+   ],
+   "run3": [
+    "source-not-in-draft: an item claims to read words the draft does not contain: \"Claim 1 recites “a hinge pivotally coupling the lid to the base”. Smith therefor\""
+   ]
+  }
+ },
+ "writer": {
+  "paragraphs": 6,
+  "refused_by_guard_saved": 0,
+  "attempts": {
+   "1": 6
+  },
+  "unchanged_paragraphs": 0,
+  "char_ratio_out_over_in": [
+   1.05,
+   1.01,
+   1.07,
+   1.12,
+   1.01,
+   1.19
+  ]
+ },
+ "round_trip": {
+  "live/roundtrip.json": {
+   "same": false,
+   "differences": 1,
+   "wording": 2,
+   "refused": 0
+  },
+  "lanes/ADAPT/roundtrip.run3.json": {
+   "same": false,
+   "differences": 2,
+   "wording": 1,
+   "refused_paragraphs": 0
+  }
+ },
+ "citations": {
+  "19082775": {
+   "saved": {
+    "rows": 118,
+    "results": {
+     "found": 5,
+     "no quotation to check": 60,
+     "failed": 6,
+     "verified": 47
+    },
+    "failed": 6,
+    "failed_by_note": {
+     "not in ref | Action": 2,
+     "not in ref | Strempke": 3,
+     "in ref, not at pinpoint | Strempke": 1
+    },
+    "failed_tolerant_true": 0,
+    "summary_saved": {
+     "model_calls": 21,
+     "citations_found": 118,
+     "quoted": 58
+    }
+   },
+   "saved.recheck": {
+    "rows": 118,
+    "results": {
+     "verified": 49,
+     "no quotation to check": 60,
+     "failed": 6,
+     "found": 3
+    },
+    "failed": 6,
+    "failed_by_note": {
+     "not in ref | Action": 2,
+     "not in ref | Strempke": 3,
+     "in ref, not at pinpoint | Strempke": 1
+    },
+    "failed_tolerant_true": 0,
+    "summary_saved": {
+     "model_calls": 0,
+     "citations_found": 118,
+     "quoted": 58
+    }
+   },
+   "recheck_with_snapshot_code": {
+    "results": {
+     "verified": 50,
+     "failed": 5,
+     "found": 3
+    },
+    "changed_vs_saved_first_run": [
+     "Spec. p. 5, ll. 3-8: found -> verified",
+     "Strempke [0138]: failed -> verified",
+     "Spec. p. 11, ll. 4-7: found -> verified"
+    ],
+    "n_changed": 3
+   },
+   "pinpoints_keyed": {
+    "range | keyed": 2,
+    "range | NOT keyed": 5,
+    "single | keyed": 102,
+    "single | NOT keyed": 9
+   },
+   "quote_with_inner_quote_marks": 4,
+   "failed_with_inner_quote_marks": 4,
+   "same_quote_several_pinpoints": 2,
+   "regex_path_on_saved_chunks": {
+    "chunks_available": 15,
+    "chunks_total_in_run": null,
+    "citations_found": 0,
+    "results": {}
+   }
+  },
+  "19658292": {
+   "saved": {
+    "rows": 159,
+    "results": {
+     "no quotation to check": 75,
+     "verified": 60,
+     "found": 11,
+     "failed": 13
+    },
+    "failed": 13,
+    "failed_by_note": {
+     "not in ref | Action": 1,
+     "not in ref | Spec.": 2,
+     "not in ref | Vladimirova": 5,
+     "in ref, not at pinpoint | Action": 5
+    },
+    "failed_tolerant_true": 0,
+    "summary_saved": {
+     "model_calls": 25,
+     "citations_found": 159,
+     "quoted": 84
+    }
+   },
+   "saved.recheck": {
+    "rows": 159,
+    "results": {
+     "no quotation to check": 75,
+     "verified": 67,
+     "found": 3,
+     "failed": 14
+    },
+    "failed": 14,
+    "failed_by_note": {
+     "in ref, not at pinpoint | Spec.": 2,
+     "not in ref | Action": 1,
+     "not in ref | Spec.": 2,
+     "not in ref | Vladimirova": 4,
+     "in ref, not at pinpoint | Action": 5
+    },
+    "failed_tolerant_true": 0,
+    "summary_saved": {
+     "model_calls": 0,
+     "citations_found": 159,
+     "quoted": 84
+    }
+   },
+   "recheck_with_snapshot_code": {
+    "results": {
+     "verified": 69,
+     "found": 4,
+     "failed": 11
+    },
+    "changed_vs_saved_first_run": [
+     "Spec. p. 24, ll. 17-20: found -> verified",
+     "Spec. p. 14, ll. 10-11: found -> failed",
+     "Spec. p. 23, ll. 16-18: found -> verified",
+     "Spec. p. 25, ll. 15-17: found -> verified",
+     "Spec. p. 14, ll. 26-29: found -> verified",
+     "Spec. p. 25, ll. 24-27: found -> verified",
+     "Spec. p. 45, ll. 1-29: failed -> verified",
+     "Spec. FIGS. 10B-10D: failed -> found",
+     "Spec. p. 60, ll. 17-20: found -> verified",
+     "Spec. p. 48, ll. 22-24: found -> failed",
+     "Vladimirova [0074]: failed -> verified",
+     "Vladimirova [0071]: failed -> verified"
+    ],
+    "n_changed": 12
+   },
+   "pinpoints_keyed": {
+    "range | NOT keyed": 8,
+    "single | keyed": 101,
+    "range | keyed": 24,
+    "single | NOT keyed": 26
+   },
+   "quote_with_inner_quote_marks": 1,
+   "failed_with_inner_quote_marks": 1,
+   "same_quote_several_pinpoints": 3,
+   "regex_path_on_saved_chunks": {
+    "chunks_available": 21,
+    "chunks_total_in_run": null,
+    "citations_found": 0,
+    "results": {}
+   }
+  },
+  "18411942": {
+   "saved": {
+    "rows": 41,
+    "results": {
+     "failed": 5,
+     "no quotation to check": 27,
+     "verified": 9
+    },
+    "failed": 5,
+    "failed_by_note": {
+     "not in ref | Action": 3,
+     "in ref, not at pinpoint | Action": 1,
+     "not in ref | Wang": 1
+    },
+    "failed_tolerant_true": 3,
+    "summary_saved": {
+     "model_calls": 9,
+     "citations_found": 41,
+     "quoted": 14
+    }
+   },
+   "saved.recheck": {
+    "rows": 41,
+    "results": {
+     "failed": 5,
+     "no quotation to check": 27,
+     "verified": 9
+    },
+    "failed": 5,
+    "failed_by_note": {
+     "not in ref | Action": 3,
+     "in ref, not at pinpoint | Action": 1,
+     "not in ref | Wang": 1
+    },
+    "failed_tolerant_true": 3,
+    "summary_saved": {
+     "model_calls": 0,
+     "citations_found": 41,
+     "quoted": 14
+    }
+   },
+   "recheck_with_snapshot_code": {
+    "results": {
+     "verified": 12,
+     "failed": 2
+    },
+    "changed_vs_saved_first_run": [
+     "Action p. 2: failed -> verified",
+     "Action p. 4: failed -> verified",
+     "Action p. 4: failed -> verified"
+    ],
+    "n_changed": 3
+   },
+   "pinpoints_keyed": {
+    "single | keyed": 33,
+    "range | NOT keyed": 8
+   },
+   "quote_with_inner_quote_marks": 2,
+   "failed_with_inner_quote_marks": 2,
+   "same_quote_several_pinpoints": 0,
+   "regex_path_on_saved_chunks": {
+    "chunks_available": 6,
+    "chunks_total_in_run": null,
+    "citations_found": 0,
+    "results": {}
+   }
+  },
+  "failures_md": {
+   "rows": 25,
+   "by_class_letter": {
+    "A": 6,
+    "B": 5,
+    "C": 2,
+    "E": 8,
+    "F": 1,
+    "D": 3
+   },
+   "legend_for_classes_present_in_file": false
+  },
+  "totals": {
+   "citations_found_first_run": 318,
+   "failed_first_run": 24,
+   "failed_recheck": 25,
+   "failed_snapshot_recheck": 18,
+   "regex_path_citations_on_saved_chunks": 0
+  }
+ },
+ "sentences": {
+  "hinge/draft.txt": {
+   "sentences": 10,
+   "chars": 781,
+   "quotes": 4,
+   "quote_split_across_sentences": 0,
+   "quote_split_examples": [],
+   "cites_checked": 0,
+   "cite_split_across_sentences": 0,
+   "cite_split_examples": [],
+   "sentences_under_15_chars": 0,
+   "tiny_examples": []
+  },
+  "live/argue.template.txt": {
+   "sentences": 17,
+   "chars": 2122,
+   "quotes": 3,
+   "quote_split_across_sentences": 0,
+   "quote_split_examples": [],
+   "cites_checked": 0,
+   "cite_split_across_sentences": 0,
+   "cite_split_examples": [],
+   "sentences_under_15_chars": 0,
+   "tiny_examples": []
+  },
+  "live/argue.written.txt": {
+   "sentences": 16,
+   "chars": 2187,
+   "quotes": 3,
+   "quote_split_across_sentences": 0,
+   "quote_split_examples": [],
+   "cites_checked": 0,
+   "cite_split_across_sentences": 0,
+   "cite_split_examples": [],
+   "sentences_under_15_chars": 0,
+   "tiny_examples": []
+  },
+  "live/roundtrip.json text": {
+   "sentences": 16,
+   "chars": 2164,
+   "quotes": 3,
+   "quote_split_across_sentences": 0,
+   "quote_split_examples": [],
+   "cites_checked": 0,
+   "cite_split_across_sentences": 0,
+   "cite_split_examples": [],
+   "sentences_under_15_chars": 0,
+   "tiny_examples": []
+  },
+  "real_19082775 draft chunks (saved paragraphs only)": {
+   "sentences": 154,
+   "quotes": 126,
+   "quote_split_across_sentences": 1,
+   "cites_checked": 80,
+   "cite_split_across_sentences": 0,
+   "sentences_under_15_chars": 5,
+   "chunks": 15,
+   "cite_split_examples": [],
+   "quote_split_examples": [
+    "to make other parts of the device also out of aluminum, as taught by strempke, in order to make the tool (abstract). mpep 2144.04 vii."
+   ]
+  },
+  "real_19658292 draft chunks (saved paragraphs only)": {
+   "sentences": 220,
+   "quotes": 178,
+   "quote_split_across_sentences": 2,
+   "cites_checked": 132,
+   "cite_split_across_sentences": 0,
+   "sentences_under_15_chars": 10,
+   "chunks": 21,
+   "cite_split_examples": [],
+   "quote_split_examples": [
+    "the mental process grouping is not without limits. examiners are reminded not to expand this grouping in a manner that encompasses claim limitations that cannot practically be performed in the human mind.",
+    "the feature vectors can be extracted using a second machine learning model, which can include a convolutional neural network (cnn) model. the cnn model may include, for example, comprises at least one of: vgg (visual geometry group), resnet (residual neural networks), densenet (dense convolutional network), gan (generative adversarial network), etc."
+   ]
+  },
+  "real_18411942 draft chunks (saved paragraphs only)": {
+   "sentences": 68,
+   "quotes": 40,
+   "quote_split_across_sentences": 5,
+   "cites_checked": 34,
+   "cite_split_across_sentences": 0,
+   "sentences_under_15_chars": 1,
+   "chunks": 6,
+   "cite_split_examples": [],
+   "quote_split_examples": [
+    "(action p. 2). claim 10 is amended to delete the stray",
+    ". the amendment is shown with double brackets, which 37 cfr 1.121(c)(2) permits",
+    "this amendment corrects a typographical error only. it adds no limitation, does not change the scope of claim 10, and does not narrow the claim. withdrawal of the objection is requested. ### rejection of claims 1-19 on the ground of nonstatutory double patenting over claims 1-18 of u.s. patent no. 10,928,559 the action rejects claims 1-19 as unpatentable over claims 1-18 of u.s. patent no. 10,928,559 (",
+    "(action p. 4). the action adds that"
+   ]
+  }
+ },
+ "quote_pairing": {
+  "real_19082775": {
+   "quote_matches": 126,
+   "plainly_mispaired": 0,
+   "examples": []
+  },
+  "real_19658292": {
+   "quote_matches": 178,
+   "plainly_mispaired": 0,
+   "examples": []
+  },
+  "real_18411942": {
+   "quote_matches": 40,
+   "plainly_mispaired": 4,
+   "examples": [
+    ", so that the clause reads ",
+    ". The amendment is shown with double brackets, which 37 CFR 1.121(c)(2) permits ",
+    " This amendment corrects a typographical error only. It adds no limitation, does",
+    "), stating that "
+   ]
+  }
+ },
+ "lookups": {
+  "lookup_live.log": {
+   "results": 6,
+   "by_case_mode_ok": {
+    "needs-lookup | without look-ups | claude-sonnet-5-5 | ok=false | lookups=0 seen in the (cut) line": 1,
+    "needs-lookup | with look-ups | claude-sonnet-5-5 | ok=false | lookups=0 seen in the (cut) line": 1,
+    "no-lookup-needed | with look-ups | claude-sonnet-5-5 | ok=true | lookups=0 seen in the (cut) line": 1,
+    "needs-lookup | without look-ups | claude-opus-5-5 | ok=false | lookups=0 seen in the (cut) line": 1,
+    "needs-lookup | with look-ups | claude-opus-5-5 | ok=false | lookups=0 seen in the (cut) line": 1,
+    "no-lookup-needed | with look-ups | claude-opus-5-5 | ok=true | lookups=0 seen in the (cut) line": 1
+   },
+   "summary_line": "{'total': 6, 'errors': 0, 'by': {'judge claude-sonnet-5-5': 3, 'judge claude-opus-5-5': 3}, 'secs': 31.2, 'lookups': 0, 'lookups_not_found': 0}"
+  },
+  "lookup_live.second.log": {
+   "results": 6,
+   "by_case_mode_ok": {
+    "needs-lookup | without look-ups | claude-sonnet-5-5 | ok=false | lookups=0 seen in the (cut) line": 1,
+    "needs-lookup | with look-ups | claude-sonnet-5-5 | ok=true | lookups=1": 1,
+    "no-lookup-needed | with look-ups | claude-sonnet-5-5 | ok=true | lookups=0 seen in the (cut) line": 1,
+    "needs-lookup | without look-ups | claude-opus-5-5 | ok=false | lookups=0 seen in the (cut) line": 1,
+    "needs-lookup | with look-ups | claude-opus-5-5 | ok=false | lookups=0 seen in the (cut) line": 1,
+    "no-lookup-needed | with look-ups | claude-opus-5-5 | ok=true | lookups=0 seen in the (cut) line": 1
+   },
+   "summary_line": "{'total': 7, 'errors': 0, 'by': {'judge claude-sonnet-5-5': 4, 'judge claude-opus-5-5': 3}, 'secs': 18.8, 'lookups': 1, 'lookups_not_found': 0}"
+  },
+  "totals": {
+   "result_rows": 12
+  }
+ },
+ "judge_0.2_vs_0.3_same_question": [
+  {
+   "kind": "supports",
+   "statement": "In Jones, the cover cannot be separated from the tray once it is mounted on the rod",
+   "0.2": "unanimous fail. [claude-sonnet-5-5 adapt",
+   "0.3": "unanimous pass. [claude-sonnet-5-5 adapt"
+  },
+  {
+   "kind": "supports",
+   "statement": "Smith's latch 22 is a sliding catch that holds the lid closed",
+   "0.2": "SPLIT 1/2 pass, rule all -> fail. [claud",
+   "0.3": "unanimous pass. [claude-sonnet-5-5 adapt"
+  },
+  {
+   "kind": "supports",
+   "statement": "Smith's lid is lifted off the base for cleaning",
+   "0.2": "SPLIT 1/2 pass, rule all -> fail. [claud",
+   "0.3": "unanimous pass. [claude-sonnet-5-5 adapt"
+  },
+  {
+   "kind": "supports",
+   "statement": "In Jones, the cover cannot be separated from the tray",
+   "0.2": "unanimous fail. [claude-sonnet-5-5 adapt",
+   "0.3": "unanimous pass. [claude-sonnet-5-5 adapt"
+  }
+ ],
+ "logs": {
+  "lanes\\ADAPT\\citations.recheck.log": {
+   "ModelOutputError": 0,
+   "retried": 0,
+   "ModelError": 0,
+   "ModelLimited": 0,
+   "could not be judged": 0
+  },
+  "lanes\\ADAPT\\citations.run.log": {
+   "ModelOutputError": 0,
+   "retried": 0,
+   "ModelError": 0,
+   "ModelLimited": 0,
+   "could not be judged": 0
+  },
+  "lanes\\ADAPT\\lookup_live.log": {
+   "ModelOutputError": 0,
+   "retried": 0,
+   "ModelError": 0,
+   "ModelLimited": 0,
+   "could not be judged": 0
+  },
+  "lanes\\ADAPT\\lookup_live.second.log": {
+   "ModelOutputError": 0,
+   "retried": 0,
+   "ModelError": 0,
+   "ModelLimited": 0,
+   "could not be judged": 0
+  },
+  "lanes\\ADAPT\\run1.log": {
+   "ModelOutputError": 0,
+   "retried": 0,
+   "ModelError": 0,
+   "ModelLimited": 0,
+   "could not be judged": 0
+  },
+  "lanes\\ADAPT\\run2.log": {
+   "ModelOutputError": 0,
+   "retried": 0,
+   "ModelError": 0,
+   "ModelLimited": 0,
+   "could not be judged": 0
+  },
+  "lanes\\ADAPT\\run3.log": {
+   "ModelOutputError": 0,
+   "retried": 0,
+   "ModelError": 0,
+   "ModelLimited": 0,
+   "could not be judged": 0
+  },
+  "lanes\\ADAPT\\run4.log": {
+   "ModelOutputError": 0,
+   "retried": 0,
+   "ModelError": 0,
+   "ModelLimited": 0,
+   "could not be judged": 0
+  },
+  "examples\\hinge\\live\\run.log": {
+   "ModelOutputError": 0,
+   "retried": 0,
+   "ModelError": 0,
+   "ModelLimited": 0,
+   "could not be judged": 0
+  },
+  "examples\\hinge\\live\\run.roundtrip.log": {
+   "ModelOutputError": 0,
+   "retried": 0,
+   "ModelError": 0,
+   "ModelLimited": 0,
+   "could not be judged": 0
+  },
+  "examples\\hinge\\live\\run1-judge0.2\\run1.log": {
+   "ModelOutputError": 0,
+   "retried": 0,
+   "ModelError": 0,
+   "ModelLimited": 0,
+   "could not be judged": 0
+  },
+  "examples\\hinge\\live\\run2-judge0.3\\run.log": {
+   "ModelOutputError": 0,
+   "retried": 0,
+   "ModelError": 0,
+   "ModelLimited": 0,
+   "could not be judged": 0
+  }
+ }
+}

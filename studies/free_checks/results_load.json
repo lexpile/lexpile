@@ -1,0 +1,1647 @@
+{
+ "cases": {
+  "real_19082775": {
+   "case": "real_19082775",
+   "counts": {
+    "claims": 20,
+    "claim_numbers_contiguous_1_to_N": true,
+    "elements": 68,
+    "rejections": 3,
+    "rejections_by_ground": {
+     "102": 1,
+     "103": 2
+    },
+    "mappings": 77,
+    "mappings_by_rejection": {
+     "R1": 36,
+     "R2": 39,
+     "R3": 2
+    },
+    "mappings_with_et_row": 77,
+    "mappings_conceded_extra (no et_row features, acknowledged_missing)": 15,
+    "items": 0,
+    "items_by_rejection": {},
+    "by_reference_pairs": 0,
+    "acknowledged_unattached": 0,
+    "rationales": 2,
+    "builds_on": {
+     "R2": "R1",
+     "R3": "R1"
+    },
+    "interpretations": 0,
+    "prior_rounds": 0,
+    "not_expressible": 9,
+    "claim_status": {
+     "rejected": 20
+    },
+    "references_with_text": [
+     "strempke",
+     "friedebach",
+     "action"
+    ]
+   },
+   "read_by": {
+    "claims.text": "code: record/app/claims.md as captured",
+    "claims.depends_on": "code: patents.parse.depends_on",
+    "claims.elements": "code: verbatim slices cut where model reading: pipeline element table (claude-opus-5-5, element-reader-v3), 02-et/ELEMENT-TABLE.json cut them; leftover claim words cut by code",
+    "claims.status": "pipeline inventory (oa_parse.py, code over the action and PTOL-326 OCR), 03-b/matter/OUT/inventory.json + Opus sub-session, not confirmed by a person (action.reading.json)",
+    "rejections.ground/statute/claims/references": "pipeline inventory (oa_parse.py, code over the action and PTOL-326 OCR), 03-b/matter/OUT/inventory.json + Opus sub-session, not confirmed by a person (action.reading.json)",
+    "rejections.statement": "Opus sub-session, not confirmed by a person (action.reading.json)",
+    "rejections.mappings.element/reference/examiner_words": "model reading: pipeline element table (claude-opus-5-5, element-reader-v3), 02-et/ELEMENT-TABLE.json",
+    "rejections.mappings.where/feature/features/unmapped_part/acknowledged_missing": "Opus sub-session, not confirmed by a person (action.reading.json)",
+    "rejections.mappings (no element table)": null,
+    "rejections.rationale/builds_on/by_reference/items/acknowledged": "Opus sub-session, not confirmed by a person (action.reading.json)",
+    "final/interpretations/prior_rounds/not_expressible": "Opus sub-session, not confirmed by a person (action.reading.json)",
+    "oa_page": "code (patents.load) over the pipeline's text captures (OCR of the action's PDF, oa-pages.txt)",
+    "references.passages/spec.passages": "code (patents.load) over the pipeline's text captures (reference text as cached; OCR for some captures)",
+    "record": "code (patents.load) over the pipeline's text captures: wrapper document list, dates and codes from file names or the capture's index; text only from a PDF's own text layer (nothing OCR'd)"
+   },
+   "source": {
+    "files_hashed": [
+     "action",
+     "action_pages",
+     "biblio",
+     "claims",
+     "element_table",
+     "inventory",
+     "pack_info",
+     "record:892-mvtq65cp5x",
+     "record:abst-m8evax99wf",
+     "record:ads-m8evax9gwf",
+     "record:app.file.rec-m8nlnzoiwf",
+     "record:app.text-18162c25-d",
+     "record:bib-mvtq65ct5x",
+     "record:claims-examined",
+     "record:clm-m8evax97wf",
+     "record:ctnf-mvtq65cm5x",
+     "record:drw-m8evax9dwf",
+     "record:drw.supp-30ce5dac-2",
+     "record:n417-m8evax8nwf",
+     "record:n417.pymt-m8evax8kwf",
+     "record:ntc.pub-muffl4d9x2",
+     "record:oath-m8evax8iwf",
+     "record:oath-m8evax9bwf",
+     "record:oath-m8evax9ewf",
+     "record:oath-m8evax9iwf",
+     "record:pa-m8evax8hwf",
+     "record:pa-m8evax8mwf",
+     "record:score-m8evc3qhwf",
+     "record:spec-m8evax8pwf",
+     "record:srfw-mvtq65cr5x",
+     "record:srnt-mvtq65cs5x",
+     "record:welcome.let-m8nlnzolwf",
+     "record:wfee-m8nlnzofwf",
+     "ref:Friedebach:cache",
+     "ref:Friedebach:text",
+     "ref:Strempke:cache",
+     "ref:Strempke:text",
+     "spec",
+     "spec_pageline"
+    ],
+    "dropped_by_code": [],
+    "dropped_count": 0,
+    "reading_read_by": "Opus sub-session, not confirmed by a person"
+   },
+   "left_out_or_changed": [],
+   "null_or_unconfirmed": {
+    "parse_confirmed_by": null,
+    "effective_filing_date": null,
+    "final": false,
+    "final_quote_in_reading": null,
+    "references_language_null": [],
+    "references_translation_null": [
+     "strempke",
+     "friedebach"
+    ],
+    "read_by_values_saying_not_confirmed": 6,
+    "read_by_values_null": [
+     "rejections.mappings (no element table)"
+    ]
+   },
+   "code_checks": {
+    "element_in_claim (element-not-in-claim)": {
+     "n": 68,
+     "fail": []
+    },
+    "examiner_words_in_action": {
+     "n": 77,
+     "fail": []
+    },
+    "unmapped_part_slice_of_element": {
+     "n": 23,
+     "fail": []
+    },
+    "unmapped_part_equals_whole_element": 22,
+    "quotes_verbatim_in_action": {
+     "rationale.examiner_words": {
+      "n": 2,
+      "fail": 0
+     },
+     "statement": {
+      "n": 3,
+      "fail": 0
+     }
+    },
+    "hold_rerun_on_example_files": {
+     "dropped": 1,
+     "entries": [
+      "row_notes: E61 is not an element-table row"
+     ],
+     "note": "rows reconstructed from matter mappings' et_row; a row_notes id with no mapping shows up as 'not an element-table row'"
+    }
+   },
+   "row_notes_without_mapping": [
+    "E61"
+   ],
+   "row3_features": {
+    "n_feature_strings": 38,
+    "kind": {
+     "figure": 32,
+     "text": 6
+    },
+    "chars": {
+     "n": 38,
+     "min": 1,
+     "p10": 1,
+     "p25": 2,
+     "median": 2,
+     "p75": 11,
+     "p90": 36,
+     "max": 74,
+     "mean": 11.3
+    },
+    "tokens": {
+     "n": 38,
+     "min": 1,
+     "p10": 1,
+     "p25": 1,
+     "median": 1,
+     "p75": 3,
+     "p90": 6,
+     "max": 14,
+     "mean": 2.5
+    },
+    "bare_numerals": 27,
+    "bare_numerals_pct": 71.1,
+    "bare_numeral_examples": [
+     "106",
+     "11",
+     "14",
+     "18",
+     "180",
+     "20",
+     "72",
+     "78",
+     "82",
+     "88",
+     "9",
+     "90"
+    ],
+    "le_3_chars": 27,
+    "le_3_chars_pct": 71.1,
+    "one_token": 27,
+    "one_token_pct": 71.1,
+    "occurrences_in_action_wholeword": {
+     "n": 38,
+     "min": 1,
+     "p10": 1,
+     "p25": 1,
+     "median": 2,
+     "p75": 3,
+     "p90": 3,
+     "max": 5,
+     "mean": 2.2
+    },
+    "found_more_than_once_wholeword": 23,
+    "found_more_than_once_pct": 60.5,
+    "found_5plus_times": 1,
+    "substring_occurrences_ge_wholeword": 15,
+    "feature_not_in_own_row_examiner_words": 0,
+    "feature_not_in_own_row_examples": [],
+    "feature_strings_shaped_like_a_pinpoint": [],
+    "mappings_no_feature_and_whole_element_unmapped": 22,
+    "adjacent_rows_same_claim_identical_features": 0,
+    "mappings_with_no_feature": 47,
+    "mappings_with_empty_where": 49
+   },
+   "claims_check": {
+    "n_claims": 20,
+    "n_dependent": 19,
+    "depends_on_vs_first_claim_N_disagree": [],
+    "depends_on_not_lower_number": [],
+    "claims_in_no_rejection": [],
+    "claims_in_art_rejection": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20
+    ],
+    "pending_sentences_in_action": []
+   },
+   "leftover_elements": {
+    "elements_in_art_rejected_claims": 68,
+    "unmapped_elements": 6,
+    "unmapped_ids": [
+     "1.a",
+     "6.d",
+     "7.d",
+     "8.d",
+     "9.d",
+     "10.d"
+    ],
+    "of_which_preamble_of_independent_claim": 1,
+    "preamble_ids": [
+     "1.a"
+    ],
+    "unmapped_token_lengths": {
+     "n": 6,
+     "min": 9,
+     "p10": 18,
+     "p25": 18,
+     "median": 18,
+     "p75": 18,
+     "p90": 18,
+     "max": 18,
+     "mean": 16.5
+    },
+    "elements_not_found_by_plain_find (coverage blind spot)": [],
+    "element_pairs_one_inside_other": [],
+    "element_pairs_one_inside_other_n": 0
+   },
+   "two_sources": {
+    "rejection_claims_reading_vs_matter(union)": [],
+    "rejection_claims_vs_claims_it_maps": [
+     {
+      "id": "R1",
+      "claims_mapped_not_in_rejection": [],
+      "rejection_claims_with_no_mapping": [],
+      "of_those_reached_by_reference_or_builds_on": []
+     },
+     {
+      "id": "R2",
+      "claims_mapped_not_in_rejection": [],
+      "rejection_claims_with_no_mapping": [],
+      "of_those_reached_by_reference_or_builds_on": []
+     },
+     {
+      "id": "R3",
+      "claims_mapped_not_in_rejection": [],
+      "rejection_claims_with_no_mapping": [],
+      "of_those_reached_by_reference_or_builds_on": []
+     }
+    ],
+    "claim_status_vs_rejection_membership": [],
+    "by_reference_claims_outside_rejection": [],
+    "item_claims_outside_rejection": [],
+    "reading_reference_names_vs_matter_ids": []
+   },
+   "row5_six_word_tie": {
+    "concessions": 17,
+    "with_row_id": 17,
+    "tied_by_six_words": 0,
+    "tied_to_2plus_rows": 0,
+    "untied": 0,
+    "untied_quotes": [],
+    "multi_tied": [],
+    "matter_mappings_acknowledged_missing_true": 17,
+    "matter_acknowledged_unattached": 0
+   },
+   "mapping_pinpoints": {
+    "distinct_where_per_mapping_total": 28,
+    "by_form": {
+     "single figure": 26,
+     "paragraph NNNN (words)": 1,
+     "abstract": 1
+    },
+    "resolve_to_a_passage": {
+     "single figure | NOT keyed": 26,
+     "paragraph NNNN (words) | NOT keyed": 1,
+     "abstract | keyed": 1
+    },
+    "keyed_total": 1,
+    "not_keyed_examples": [
+     "strempke 'Figure 4'",
+     "strempke 'Figure 1'",
+     "strempke 'Figure 5'",
+     "strempke 'Figure 10'",
+     "strempke 'Figure 10'",
+     "strempke 'Figure 5'",
+     "strempke 'Figure 5'",
+     "strempke 'Figure 5'",
+     "strempke 'Figure 5'",
+     "strempke 'Figure 5'",
+     "strempke 'Figure 12'",
+     "strempke 'Figure 12'"
+    ],
+    "note": "a not-keyed examiner pinpoint means the same-passage question shows '(text not loaded)' for the examiner side and same_place() can never match a response's [NNNN] form"
+   },
+   "oa_page": {
+    "n": 82,
+    "value_forms": {
+     "N": 63,
+     "N-M": 19
+    },
+    "empty_by_field": {},
+    "non_plain_values": [],
+    "action_page_keys": [
+     "p. 2",
+     "p. 3",
+     "p. 4",
+     "p. 5",
+     "p. 6",
+     "p. 7",
+     "p. 8",
+     "p. 9"
+    ]
+   },
+   "passage_index": {
+    "strempke": {
+     "keys": {
+      "abstract": 1,
+      "[NNNN]": 176,
+      "claim N": 42
+     },
+     "paragraphs": 176,
+     "first_last": [
+      1,
+      176
+     ],
+     "numbering_gaps": 0,
+     "paragraph_numbers_missing": 0,
+     "gap_examples": [],
+     "paragraphs_not_ending_in_sentence_punctuation": 0,
+     "no_end_examples": [],
+     "paragraphs_under_40_chars": 0,
+     "short_examples": [],
+     "paragraphs_containing_another_marker": 0,
+     "spec_page_line_gaps": null,
+     "spec_pages": null
+    },
+    "friedebach": {
+     "keys": {
+      "abstract": 1,
+      "[NNNN]": 32,
+      "claim N": 17
+     },
+     "paragraphs": 32,
+     "first_last": [
+      1,
+      32
+     ],
+     "numbering_gaps": 0,
+     "paragraph_numbers_missing": 0,
+     "gap_examples": [],
+     "paragraphs_not_ending_in_sentence_punctuation": 1,
+     "no_end_examples": [
+      "[0017]"
+     ],
+     "paragraphs_under_40_chars": 0,
+     "short_examples": [],
+     "paragraphs_containing_another_marker": 0,
+     "spec_page_line_gaps": null,
+     "spec_pages": null
+    },
+    "action": {
+     "keys": {
+      "p. N": 8
+     },
+     "paragraphs": 0,
+     "first_last": null,
+     "numbering_gaps": 0,
+     "paragraph_numbers_missing": 0,
+     "gap_examples": [],
+     "paragraphs_not_ending_in_sentence_punctuation": 0,
+     "no_end_examples": [],
+     "paragraphs_under_40_chars": 0,
+     "short_examples": [],
+     "paragraphs_containing_another_marker": 0,
+     "spec_page_line_gaps": null,
+     "spec_pages": null
+    },
+    "spec": {
+     "keys": {
+      "p. N, l. M": 257,
+      "p. N": 11
+     },
+     "paragraphs": 0,
+     "first_last": null,
+     "numbering_gaps": 0,
+     "paragraph_numbers_missing": 0,
+     "gap_examples": [],
+     "paragraphs_not_ending_in_sentence_punctuation": 0,
+     "no_end_examples": [],
+     "paragraphs_under_40_chars": 0,
+     "short_examples": [],
+     "paragraphs_containing_another_marker": 0,
+     "spec_page_line_gaps": 0,
+     "spec_pages": 11
+    }
+   },
+   "record": {
+    "entries": 29,
+    "text_status": {
+     "None": 4,
+     "page images only, no text layer; not OCR'd here": 24,
+     "the PDF's own text layer (not OCR); pages keyed 'p. N' by PDF page": 1
+    },
+    "with_passages": 2,
+    "kinds": {
+     "specification": 4,
+     "reference": 2,
+     "claims_version": 2,
+     "other": 13,
+     "drawings": 2,
+     "notice": 4,
+     "ids": 1,
+     "office_action": 1
+    },
+    "codes_without_kind": [
+     "ADS",
+     "BIB",
+     "N417.PYMT",
+     "OATH",
+     "PA..",
+     "SCORE",
+     "SRFW",
+     "SRNT",
+     "WFEE"
+    ],
+    "dated_after_mailed": [],
+    "dated_same_day_as_mailed": [
+     "892 2026-10-30",
+     "BIB 2026-10-30",
+     "CTNF 2026-10-30",
+     "SRFW 2026-10-30",
+     "SRNT 2026-10-30"
+    ],
+    "no_date": [
+     "ref-strempke",
+     "ref-friedebach"
+    ],
+    "record_notes": [
+     "The file history holds only the current round: no earlier office action, response or amendment is dated on or before the action, so this is the first action on the merits.",
+     "23 documents have no text here (image-only PDFs, or listed but not captured): 892, ABST, ADS, APP.FILE.REC, BIB, CLM, DRW, DRW.SUPP, N417, N417.PYMT, NTC.PUB, OATH, PA.., SCORE, SPEC, SRFW, SRNT, WELCOME.LET, WFEE. A fuller capture would fetch: the XML archive where the wrapper offers one (CLM, SPEC, ABST, IDS, CTNF), otherwise OCR of the PDF pages (892, 1449, FWCLM, BIB, SRNT, ADS, notices)."
+    ]
+   },
+   "figures": {
+    "strempke": {
+     "figure_entries": 24,
+     "figure_names": 0,
+     "figure_keys_in_passages": 0
+    },
+    "friedebach": {
+     "figure_entries": 5,
+     "figure_names": 0,
+     "figure_keys_in_passages": 0
+    }
+   }
+  },
+  "real_19658292": {
+   "case": "real_19658292",
+   "counts": {
+    "claims": 20,
+    "claim_numbers_contiguous_1_to_N": true,
+    "elements": 60,
+    "rejections": 6,
+    "rejections_by_ground": {
+     "101": 1,
+     "112a": 1,
+     "112b": 1,
+     "102": 1,
+     "103": 2
+    },
+    "mappings": 56,
+    "mappings_by_rejection": {
+     "R1": 0,
+     "R2": 0,
+     "R3": 0,
+     "R4": 44,
+     "R5": 2,
+     "R6": 10
+    },
+    "mappings_with_et_row": 56,
+    "mappings_conceded_extra (no et_row features, acknowledged_missing)": 4,
+    "items": 23,
+    "items_by_rejection": {
+     "R1": 11,
+     "R2": 5,
+     "R3": 7
+    },
+    "by_reference_pairs": 27,
+    "acknowledged_unattached": 0,
+    "rationales": 2,
+    "builds_on": {
+     "R5": "R4",
+     "R6": "R4"
+    },
+    "interpretations": 5,
+    "prior_rounds": 0,
+    "not_expressible": 14,
+    "claim_status": {
+     "rejected": 20
+    },
+    "references_with_text": [
+     "vladimirova",
+     "denton",
+     "shinde",
+     "action"
+    ]
+   },
+   "read_by": {
+    "claims.text": "code: record/app/claims.md as captured",
+    "claims.depends_on": "code: patents.parse.depends_on",
+    "claims.elements": "code: verbatim slices cut where model reading: pipeline element table (claude-opus-5-5, element-reader-v3), 02-et/ELEMENT-TABLE.json cut them; leftover claim words cut by code",
+    "claims.status": "pipeline inventory (oa_parse.py, code over the action and PTOL-326 OCR), 03-b/matter/OUT/inventory.json + Opus sub-session, not confirmed by a person (action.reading.json)",
+    "rejections.ground/statute/claims/references": "pipeline inventory (oa_parse.py, code over the action and PTOL-326 OCR), 03-b/matter/OUT/inventory.json + Opus sub-session, not confirmed by a person (action.reading.json)",
+    "rejections.statement": "Opus sub-session, not confirmed by a person (action.reading.json)",
+    "rejections.mappings.element/reference/examiner_words": "model reading: pipeline element table (claude-opus-5-5, element-reader-v3), 02-et/ELEMENT-TABLE.json",
+    "rejections.mappings.where/feature/features/unmapped_part/acknowledged_missing": "Opus sub-session, not confirmed by a person (action.reading.json)",
+    "rejections.mappings (no element table)": null,
+    "rejections.rationale/builds_on/by_reference/items/acknowledged": "Opus sub-session, not confirmed by a person (action.reading.json)",
+    "final/interpretations/prior_rounds/not_expressible": "Opus sub-session, not confirmed by a person (action.reading.json)",
+    "oa_page": "code (patents.load) over the pipeline's text captures (OCR of the action's PDF, oa-pages.txt)",
+    "references.passages/spec.passages": "code (patents.load) over the pipeline's text captures (reference text as cached; OCR for some captures)",
+    "record": "code (patents.load) over the pipeline's text captures: wrapper document list, dates and codes from file names or the capture's index; text only from a PDF's own text layer (nothing OCR'd)"
+   },
+   "source": {
+    "files_hashed": [
+     "action",
+     "action_pages",
+     "biblio",
+     "claims",
+     "element_table",
+     "inventory",
+     "pack_info",
+     "record:892-mvs6ym6z13",
+     "record:abst-modikj2fx1",
+     "record:ads-modikj2ax1",
+     "record:app.file.rec-mpzctonyx5",
+     "record:app.text-364fa91b-1",
+     "record:bib-mvs6ym7a13",
+     "record:claims-examined",
+     "record:clm-modikj2dx1",
+     "record:ctnf-mvs6ym6w13",
+     "record:drw.nonbw-modikj27x1",
+     "record:drw.supp-036e8dbf-1",
+     "record:fwclm-mvs6ym7413",
+     "record:m327-mpzctoo4x5",
+     "record:n417-modikj2hx1",
+     "record:n417.pymt-modikj2jx1",
+     "record:ntc.pub-mvsxyxgv17",
+     "record:pa-modikj26x1",
+     "record:score-modiqg02x7",
+     "record:spec-modikj2bx1",
+     "record:srfw-mvs6ym7213",
+     "record:srnt-mvs6ym7613",
+     "record:srnt-mvs6ym7813",
+     "record:srnt-mvs6ym7c13",
+     "record:trna-modikj28x1",
+     "record:trna.fee-modikj29x1",
+     "record:welcome.let-mpzctoo7x5",
+     "record:wfee-mpzctoo2x5",
+     "ref:Denton:cache",
+     "ref:Denton:text",
+     "ref:Shinde:cache",
+     "ref:Shinde:text",
+     "ref:Vladimirova:cache",
+     "ref:Vladimirova:text",
+     "spec",
+     "spec_pageline"
+    ],
+    "dropped_by_code": [],
+    "dropped_count": 0,
+    "reading_read_by": "Opus sub-session, not confirmed by a person"
+   },
+   "left_out_or_changed": [
+    "LEFT OUT OR CHANGED: R4: the pipeline lists claims [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 15, 16, 19, 20], the reading [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13]; the union is used"
+   ],
+   "null_or_unconfirmed": {
+    "parse_confirmed_by": null,
+    "effective_filing_date": null,
+    "final": false,
+    "final_quote_in_reading": null,
+    "references_language_null": [],
+    "references_translation_null": [
+     "vladimirova",
+     "denton",
+     "shinde"
+    ],
+    "read_by_values_saying_not_confirmed": 6,
+    "read_by_values_null": [
+     "rejections.mappings (no element table)"
+    ]
+   },
+   "code_checks": {
+    "element_in_claim (element-not-in-claim)": {
+     "n": 60,
+     "fail": []
+    },
+    "examiner_words_in_action": {
+     "n": 56,
+     "fail": []
+    },
+    "unmapped_part_slice_of_element": {
+     "n": 1,
+     "fail": []
+    },
+    "unmapped_part_equals_whole_element": 1,
+    "quotes_verbatim_in_action": {
+     "interpretations.examiner_words": {
+      "n": 5,
+      "fail": 0
+     },
+     "items.examiner_words": {
+      "n": 23,
+      "fail": 0
+     },
+     "rationale.examiner_words": {
+      "n": 2,
+      "fail": 0
+     },
+     "statement": {
+      "n": 6,
+      "fail": 0
+     }
+    },
+    "hold_rerun_on_example_files": {
+     "dropped": 3,
+     "entries": [
+      "row_notes: E46 is not an element-table row",
+      "row_notes: E54 is not an element-table row",
+      "row_notes: E55 is not an element-table row"
+     ],
+     "note": "rows reconstructed from matter mappings' et_row; a row_notes id with no mapping shows up as 'not an element-table row'"
+    }
+   },
+   "row_notes_without_mapping": [
+    "E46",
+    "E54",
+    "E55"
+   ],
+   "row3_features": {
+    "n_feature_strings": 111,
+    "kind": {
+     "figure": 59,
+     "text": 52
+    },
+    "chars": {
+     "n": 111,
+     "min": 6,
+     "p10": 11,
+     "p25": 16,
+     "median": 36,
+     "p75": 53,
+     "p90": 102,
+     "max": 200,
+     "mean": 49.2
+    },
+    "tokens": {
+     "n": 111,
+     "min": 1,
+     "p10": 2,
+     "p25": 2,
+     "median": 5,
+     "p75": 10,
+     "p90": 12,
+     "max": 28,
+     "mean": 6.8
+    },
+    "bare_numerals": 0,
+    "bare_numerals_pct": 0.0,
+    "bare_numeral_examples": [],
+    "le_3_chars": 0,
+    "le_3_chars_pct": 0.0,
+    "one_token": 10,
+    "one_token_pct": 9.0,
+    "occurrences_in_action_wholeword": {
+     "n": 111,
+     "min": 1,
+     "p10": 1,
+     "p25": 1,
+     "median": 2,
+     "p75": 3,
+     "p90": 4,
+     "max": 8,
+     "mean": 2.4
+    },
+    "found_more_than_once_wholeword": 80,
+    "found_more_than_once_pct": 72.1,
+    "found_5plus_times": 7,
+    "substring_occurrences_ge_wholeword": 0,
+    "feature_not_in_own_row_examiner_words": 32,
+    "feature_not_in_own_row_examples": [
+     "1.b 'generating a clinical prediction 608'",
+     "1.d 'labeled data sources include modalities such as EMR, pathology report, radiology report 530, RNA-sequence, RNA expression, Gene sequence, Protein sequence, molecular data 524 and biopsy image data 522'",
+     "1.g 'multi-modal data'",
+     "9.a 'The molecular data can be post-processed, such as normalization, mapping to a set of numerical codes to facilitate processing by the machine learning model'",
+     "16.a 'trending lymphocytes biopsy image data'",
+     "16.b 'trending lymphocytes biopsy image data'",
+     "16.c 'aggregated subsets of molecular and image features and training data set'",
+     "16.g 'Numerical feature vectors can be generated to represent the molecular data based on, for example, a mapping between the molecular data (e.g., gene expressions) and pre-determined codes'",
+     "16.g 'P0060-P0060-P0064'",
+     "16.i 'the molecular data may include, for example, RNA-seq, miRNA-seq, protein expression data, gene mutation data, deoxyribonucleic acid (DNA) methylation data, copy number variation (CNV) data, etc.'",
+     "16.i 'P0060-P0060-P0064'",
+     "19.f 'labeled data sources include modalities such as EMR, pathology report, radiology report 530, RNA-sequence, RNA expression, Gene sequence, Protein sequence, molecular data 524 and biopsy image data 522'",
+     "20.a 'preprocessor 320'",
+     "20.a 'processor 350'",
+     "20.e 'labeled data sources include modalities such as EMR, pathology report, radiology report 530, RNA-sequence, RNA expression, Gene sequence, Protein sequence, molecular data 524 and biopsy image data 522'"
+    ],
+    "feature_strings_shaped_like_a_pinpoint": [
+     "P0096-P0097",
+     "P0060-P0060-P0064",
+     "P0060-P0060-P0064",
+     "P0086-P0087",
+     "P0086-P0087",
+     "P0086-P0087",
+     "P0086-P0087",
+     "P0086-P0087",
+     "P0086-P0087"
+    ],
+    "mappings_no_feature_and_whole_element_unmapped": 1,
+    "adjacent_rows_same_claim_identical_features": 7,
+    "mappings_with_no_feature": 5,
+    "mappings_with_empty_where": 5
+   },
+   "claims_check": {
+    "n_claims": 20,
+    "n_dependent": 17,
+    "depends_on_vs_first_claim_N_disagree": [],
+    "depends_on_not_lower_number": [],
+    "claims_in_no_rejection": [],
+    "claims_in_art_rejection": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20
+    ],
+    "pending_sentences_in_action": [
+     "Claims 1-20 are currently pending and have been examined."
+    ]
+   },
+   "leftover_elements": {
+    "elements_in_art_rejected_claims": 60,
+    "unmapped_elements": 8,
+    "unmapped_ids": [
+     "1.a",
+     "2.b",
+     "11.b",
+     "16.d",
+     "16.f",
+     "16.h",
+     "19.c",
+     "20.b"
+    ],
+    "of_which_preamble_of_independent_claim": 1,
+    "preamble_ids": [
+     "1.a"
+    ],
+    "unmapped_token_lengths": {
+     "n": 8,
+     "min": 7,
+     "p10": 13,
+     "p25": 15,
+     "median": 19,
+     "p75": 26,
+     "p90": 28,
+     "max": 33,
+     "mean": 19.5
+    },
+    "elements_not_found_by_plain_find (coverage blind spot)": [],
+    "element_pairs_one_inside_other": [],
+    "element_pairs_one_inside_other_n": 0
+   },
+   "two_sources": {
+    "rejection_claims_reading_vs_matter(union)": [
+     {
+      "id": "R4",
+      "reading": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12,
+       13
+      ],
+      "matter": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12,
+       13,
+       15,
+       16,
+       19,
+       20
+      ],
+      "extra_in_matter": [
+       15,
+       16,
+       19,
+       20
+      ]
+     }
+    ],
+    "rejection_claims_vs_claims_it_maps": [
+     {
+      "id": "R4",
+      "claims_mapped_not_in_rejection": [],
+      "rejection_claims_with_no_mapping": [],
+      "of_those_reached_by_reference_or_builds_on": []
+     },
+     {
+      "id": "R5",
+      "claims_mapped_not_in_rejection": [],
+      "rejection_claims_with_no_mapping": [],
+      "of_those_reached_by_reference_or_builds_on": []
+     },
+     {
+      "id": "R6",
+      "claims_mapped_not_in_rejection": [],
+      "rejection_claims_with_no_mapping": [],
+      "of_those_reached_by_reference_or_builds_on": []
+     }
+    ],
+    "claim_status_vs_rejection_membership": [],
+    "by_reference_claims_outside_rejection": [],
+    "item_claims_outside_rejection": [],
+    "reading_reference_names_vs_matter_ids": []
+   },
+   "row5_six_word_tie": {
+    "concessions": 4,
+    "with_row_id": 4,
+    "tied_by_six_words": 0,
+    "tied_to_2plus_rows": 0,
+    "untied": 0,
+    "untied_quotes": [],
+    "multi_tied": [],
+    "matter_mappings_acknowledged_missing_true": 4,
+    "matter_acknowledged_unattached": 0
+   },
+   "mapping_pinpoints": {
+    "distinct_where_per_mapping_total": 105,
+    "by_form": {
+     "compound (several pinpoints)": 67,
+     "PNNNN-PNNNN range": 14,
+     "single figure": 5,
+     "other": 17,
+     "PNNNN (examiner form)": 2
+    },
+    "resolve_to_a_passage": {
+     "compound (several pinpoints) | NOT keyed": 67,
+     "PNNNN-PNNNN range | NOT keyed": 14,
+     "single figure | NOT keyed": 5,
+     "other | NOT keyed": 17,
+     "PNNNN (examiner form) | NOT keyed": 2
+    },
+    "keyed_total": 0,
+    "not_keyed_examples": [
+     "vladimirova 'Fig. 3, P0038'",
+     "vladimirova 'P0099-P0100'",
+     "vladimirova 'Fig. 6, P0080-P0083'",
+     "vladimirova 'Fig. 3, P0035-P0038'",
+     "vladimirova 'Fig. 5'",
+     "vladimirova 'Fig. 5, P0072-P0074'",
+     "vladimirova 'Fig. 5, P0070-P0072'",
+     "vladimirova 'P0071, P0090'",
+     "vladimirova 'Fig. 4C, P0044-P0046'",
+     "vladimirova 'Fig. 4A, 5-6, P0021, P0080-P0083'",
+     "vladimirova 'P0039-P0041, P0058-P0060'",
+     "vladimirova 'P0072, P0090, P0093-P0094'"
+    ],
+    "note": "a not-keyed examiner pinpoint means the same-passage question shows '(text not loaded)' for the examiner side and same_place() can never match a response's [NNNN] form"
+   },
+   "oa_page": {
+    "n": 92,
+    "value_forms": {
+     "N": 79,
+     "N-M": 11,
+     "empty (not placed)": 2
+    },
+    "empty_by_field": {
+     "mapping": 2
+    },
+    "non_plain_values": [],
+    "action_page_keys": [
+     "p. 2",
+     "p. 3",
+     "p. 4",
+     "p. 5",
+     "p. 6",
+     "p. 7",
+     "p. 8",
+     "p. 9",
+     "p. 10",
+     "p. 11",
+     "p. 12",
+     "p. 13",
+     "p. 14",
+     "p. 15",
+     "p. 16",
+     "p. 17",
+     "p. 18",
+     "p. 19",
+     "p. 20",
+     "p. 21",
+     "p. 22",
+     "p. 23",
+     "p. 24"
+    ]
+   },
+   "passage_index": {
+    "vladimirova": {
+     "keys": {
+      "abstract": 1,
+      "[NNNN]": 109,
+      "claim N": 20
+     },
+     "paragraphs": 109,
+     "first_last": [
+      1,
+      109
+     ],
+     "numbering_gaps": 0,
+     "paragraph_numbers_missing": 0,
+     "gap_examples": [],
+     "paragraphs_not_ending_in_sentence_punctuation": 13,
+     "no_end_examples": [
+      "[0023]",
+      "[0026]",
+      "[0033]",
+      "[0038]",
+      "[0049]",
+      "[0061]",
+      "[0068]",
+      "[0078]"
+     ],
+     "paragraphs_under_40_chars": 2,
+     "short_examples": [
+      "[0049]",
+      "[0061]"
+     ],
+     "paragraphs_containing_another_marker": 0,
+     "spec_page_line_gaps": null,
+     "spec_pages": null
+    },
+    "denton": {
+     "keys": {
+      "abstract": 1,
+      "[NNNN]": 150,
+      "claim N": 20
+     },
+     "paragraphs": 150,
+     "first_last": [
+      1,
+      150
+     ],
+     "numbering_gaps": 0,
+     "paragraph_numbers_missing": 0,
+     "gap_examples": [],
+     "paragraphs_not_ending_in_sentence_punctuation": 4,
+     "no_end_examples": [
+      "[0063]",
+      "[0068]",
+      "[0089]",
+      "[0100]"
+     ],
+     "paragraphs_under_40_chars": 0,
+     "short_examples": [],
+     "paragraphs_containing_another_marker": 0,
+     "spec_page_line_gaps": null,
+     "spec_pages": null
+    },
+    "shinde": {
+     "keys": {
+      "abstract": 1,
+      "[NNNN]": 191,
+      "claim N": 20
+     },
+     "paragraphs": 191,
+     "first_last": [
+      1,
+      191
+     ],
+     "numbering_gaps": 0,
+     "paragraph_numbers_missing": 0,
+     "gap_examples": [],
+     "paragraphs_not_ending_in_sentence_punctuation": 19,
+     "no_end_examples": [
+      "[0001]",
+      "[0012]",
+      "[0014]",
+      "[0015]",
+      "[0092]",
+      "[0094]",
+      "[0095]",
+      "[0096]"
+     ],
+     "paragraphs_under_40_chars": 16,
+     "short_examples": [
+      "[0092]",
+      "[0093]",
+      "[0094]",
+      "[0095]",
+      "[0096]",
+      "[0097]",
+      "[0098]",
+      "[0099]"
+     ],
+     "paragraphs_containing_another_marker": 0,
+     "spec_page_line_gaps": null,
+     "spec_pages": null
+    },
+    "action": {
+     "keys": {
+      "p. N": 23
+     },
+     "paragraphs": 0,
+     "first_last": null,
+     "numbering_gaps": 0,
+     "paragraph_numbers_missing": 0,
+     "gap_examples": [],
+     "paragraphs_not_ending_in_sentence_punctuation": 0,
+     "no_end_examples": [],
+     "paragraphs_under_40_chars": 0,
+     "short_examples": [],
+     "paragraphs_containing_another_marker": 0,
+     "spec_page_line_gaps": null,
+     "spec_pages": null
+    },
+    "spec": {
+     "keys": {
+      "p. N, l. M": 4099,
+      "p. N": 135
+     },
+     "paragraphs": 0,
+     "first_last": null,
+     "numbering_gaps": 0,
+     "paragraph_numbers_missing": 0,
+     "gap_examples": [],
+     "paragraphs_not_ending_in_sentence_punctuation": 0,
+     "no_end_examples": [],
+     "paragraphs_under_40_chars": 0,
+     "short_examples": [],
+     "paragraphs_containing_another_marker": 0,
+     "spec_page_line_gaps": 12,
+     "spec_pages": 135
+    }
+   },
+   "record": {
+    "entries": 31,
+    "text_status": {
+     "None": 5,
+     "page images only, no text layer; not OCR'd here": 24,
+     "the PDF's own text layer (not OCR); pages keyed 'p. N' by PDF page": 2
+    },
+    "with_passages": 3,
+    "kinds": {
+     "specification": 4,
+     "reference": 3,
+     "claims_version": 2,
+     "other": 13,
+     "drawings": 2,
+     "notice": 5,
+     "ids": 1,
+     "office_action": 1
+    },
+    "codes_without_kind": [
+     "ADS",
+     "BIB",
+     "FWCLM",
+     "N417.PYMT",
+     "PA..",
+     "SCORE",
+     "SRFW",
+     "SRNT",
+     "TRNA",
+     "TRNA.FEE",
+     "WFEE"
+    ],
+    "dated_after_mailed": [],
+    "dated_same_day_as_mailed": [
+     "892 2026-10-29",
+     "BIB 2026-10-29",
+     "CTNF 2026-10-29",
+     "FWCLM 2026-10-29",
+     "NTC.PUB 2026-10-29",
+     "SRFW 2026-10-29",
+     "SRNT 2026-10-29",
+     "SRNT 2026-10-29",
+     "SRNT 2026-10-29"
+    ],
+    "no_date": [
+     "ref-vladimirova",
+     "ref-denton",
+     "ref-shinde"
+    ],
+    "record_notes": [
+     "The file history holds only the current round: no earlier office action, response or amendment is dated on or before the action, so this is the first action on the merits.",
+     "23 documents have no text here (image-only PDFs, or listed but not captured): 892, ABST, ADS, APP.FILE.REC, BIB, CLM, DRW.NONBW, FWCLM, M327, N417, N417.PYMT, NTC.PUB, PA.., SCORE, SPEC, SRFW, SRNT, TRNA, TRNA.FEE, WELCOME.LET, WFEE. A fuller capture would fetch: the XML archive where the wrapper offers one (CLM, SPEC, ABST, IDS, CTNF), otherwise OCR of the PDF pages (892, 1449, FWCLM, BIB, SRNT, ADS, notices)."
+    ]
+   },
+   "figures": {
+    "vladimirova": {
+     "figure_entries": 16,
+     "figure_names": 0,
+     "figure_keys_in_passages": 0
+    },
+    "denton": {
+     "figure_entries": 0,
+     "figure_names": 0,
+     "figure_keys_in_passages": 0
+    },
+    "shinde": {
+     "figure_entries": 0,
+     "figure_names": 0,
+     "figure_keys_in_passages": 0
+    }
+   }
+  },
+  "real_18411942": {
+   "case": "real_18411942",
+   "counts": {
+    "claims": 20,
+    "claim_numbers_contiguous_1_to_N": true,
+    "elements": 64,
+    "rejections": 3,
+    "rejections_by_ground": {
+     "odp": 1,
+     "objection": 2
+    },
+    "mappings": 63,
+    "mappings_by_rejection": {
+     "R1": 63,
+     "X1": 0,
+     "X2": 0
+    },
+    "mappings_with_et_row": 0,
+    "mappings_conceded_extra (no et_row features, acknowledged_missing)": 0,
+    "items": 2,
+    "items_by_rejection": {
+     "X1": 1,
+     "X2": 1
+    },
+    "by_reference_pairs": 0,
+    "acknowledged_unattached": 0,
+    "rationales": 1,
+    "builds_on": {},
+    "interpretations": 0,
+    "prior_rounds": 0,
+    "not_expressible": 10,
+    "claim_status": {
+     "rejected": 19,
+     "objected-allowable": 1
+    },
+    "references_with_text": [
+     "wang",
+     "action"
+    ]
+   },
+   "read_by": {
+    "claims.text": "code: record/app/claims.md as captured",
+    "claims.depends_on": "code: patents.parse.depends_on",
+    "claims.elements": "code: verbatim slices cut where the reading's mappings cut them; leftover claim words cut by code",
+    "claims.status": "pipeline inventory (oa_parse.py (corrected by reading the action), code over the action and PTOL-326 OCR), 03-b/matter/OUT/inventory.json + Opus sub-session, not confirmed by a person (action.reading.json)",
+    "rejections.ground/statute/claims/references": "pipeline inventory (oa_parse.py (corrected by reading the action), code over the action and PTOL-326 OCR), 03-b/matter/OUT/inventory.json + Opus sub-session, not confirmed by a person (action.reading.json)",
+    "rejections.statement": "Opus sub-session, not confirmed by a person (action.reading.json)",
+    "rejections.mappings.element/reference/examiner_words": "Opus sub-session, not confirmed by a person (action.reading.json)",
+    "rejections.mappings.where/feature/features/unmapped_part/acknowledged_missing": "Opus sub-session, not confirmed by a person (action.reading.json)",
+    "rejections.mappings (no element table)": "Opus sub-session, not confirmed by a person (action.reading.json)",
+    "rejections.rationale/builds_on/by_reference/items/acknowledged": "Opus sub-session, not confirmed by a person (action.reading.json)",
+    "final/interpretations/prior_rounds/not_expressible": "Opus sub-session, not confirmed by a person (action.reading.json)",
+    "oa_page": "code (patents.load) over the pipeline's text captures (OCR of the action's PDF, oa-pages.txt)",
+    "references.passages/spec.passages": "code (patents.load) over the pipeline's text captures (reference text as cached; OCR for some captures)",
+    "record": "code (patents.load) over the pipeline's text captures: wrapper document list, dates and codes from file names or the capture's index; text only from a PDF's own text layer (nothing OCR'd)"
+   },
+   "source": {
+    "files_hashed": [
+     "action",
+     "action_pages",
+     "biblio",
+     "claims",
+     "inventory",
+     "pack_info",
+     "record:892-m4mrtvz2wf",
+     "record:capture",
+     "record:claims-examined",
+     "record:documents.json",
+     "ref:Wang:cache",
+     "ref:Wang:text",
+     "spec",
+     "spec_pageline"
+    ],
+    "dropped_by_code": [],
+    "dropped_count": 0,
+    "reading_read_by": "Opus sub-session, not confirmed by a person"
+   },
+   "left_out_or_changed": [],
+   "null_or_unconfirmed": {
+    "parse_confirmed_by": null,
+    "effective_filing_date": null,
+    "final": false,
+    "final_quote_in_reading": null,
+    "references_language_null": [],
+    "references_translation_null": [
+     "wang"
+    ],
+    "read_by_values_saying_not_confirmed": 8,
+    "read_by_values_null": []
+   },
+   "code_checks": {
+    "element_in_claim (element-not-in-claim)": {
+     "n": 64,
+     "fail": []
+    },
+    "examiner_words_in_action": {
+     "n": 63,
+     "fail": []
+    },
+    "unmapped_part_slice_of_element": {
+     "n": 3,
+     "fail": []
+    },
+    "unmapped_part_equals_whole_element": 3,
+    "quotes_verbatim_in_action": {
+     "items.examiner_words": {
+      "n": 2,
+      "fail": 0
+     },
+     "rationale.examiner_words": {
+      "n": 1,
+      "fail": 0
+     },
+     "statement": {
+      "n": 3,
+      "fail": 0
+     }
+    },
+    "hold_rerun_on_example_files": {
+     "dropped": 0,
+     "entries": [],
+     "note": "rows reconstructed from matter mappings' et_row; a row_notes id with no mapping shows up as 'not an element-table row'"
+    }
+   },
+   "row_notes_without_mapping": [],
+   "row3_features": {
+    "n_feature_strings": 60,
+    "kind": {
+     "text": 60
+    },
+    "chars": {
+     "n": 60,
+     "min": 15,
+     "p10": 39,
+     "p25": 44,
+     "median": 77,
+     "p75": 110,
+     "p90": 149,
+     "max": 193,
+     "mean": 85.6
+    },
+    "tokens": {
+     "n": 60,
+     "min": 3,
+     "p10": 8,
+     "p25": 9,
+     "median": 13,
+     "p75": 19,
+     "p90": 25,
+     "max": 33,
+     "mean": 14.7
+    },
+    "bare_numerals": 0,
+    "bare_numerals_pct": 0.0,
+    "bare_numeral_examples": [],
+    "le_3_chars": 0,
+    "le_3_chars_pct": 0.0,
+    "one_token": 0,
+    "one_token_pct": 0.0,
+    "occurrences_in_action_wholeword": {
+     "n": 60,
+     "min": 1,
+     "p10": 1,
+     "p25": 2,
+     "median": 2,
+     "p75": 3,
+     "p90": 6,
+     "max": 10,
+     "mean": 2.8
+    },
+    "found_more_than_once_wholeword": 52,
+    "found_more_than_once_pct": 86.7,
+    "found_5plus_times": 7,
+    "substring_occurrences_ge_wholeword": 2,
+    "feature_not_in_own_row_examiner_words": 20,
+    "feature_not_in_own_row_examples": [
+     "1.d 'having an opening which is passed through by the optical axis'",
+     "1.f 'a driving assembly, disposed on the fixed portion for driving the guiding element to move relative to the fixed portion in a first moving dimension'",
+     "2.c 'a driving assembly, disposed on the fixed portion for driving the guiding element to move relative to the fixed portion in a first moving dimension'",
+     "2.d 'the first blade is driven by the guiding element to move relative to the fixed portion in a second moving dimension, and the first moving dimension and the second moving dimension are different'",
+     "10.a '10. An aperture unit having an optical axis, comprising:'",
+     "10.c 'a driving assembly, disposed on the fixed portion for driving the guiding element to move relative to the fixed portion in a first moving dimension'",
+     "10.e 'wherein when the guiding element moves relative to the fixed portion in the first moving dimension, the second blade moves relative to the fixed portion in a third moving dimension'",
+     "11.a '10. An aperture unit having an optical axis, comprising:'",
+     "11.b 'wherein the first moving dimension, the second moving dimension, and the third moving dimension are different'",
+     "12.a '11. The aperture unit as claimed in claim 10'",
+     "13.a '12. The aperture unit as claimed in claim 11'",
+     "14.a '13. The aperture unit as claimed in claim 10'",
+     "15.a '14. The aperture unit as claimed in claim 10'",
+     "15.b 'wherein the fixed portion comprises a bottom, the bottom comprises a bottom opening and a protective structure'",
+     "16.a '15. The aperture unit as claimed in claim 14'"
+    ],
+    "feature_strings_shaped_like_a_pinpoint": [],
+    "mappings_no_feature_and_whole_element_unmapped": 3,
+    "adjacent_rows_same_claim_identical_features": 0,
+    "mappings_with_no_feature": 3,
+    "mappings_with_empty_where": 0
+   },
+   "claims_check": {
+    "n_claims": 20,
+    "n_dependent": 19,
+    "depends_on_vs_first_claim_N_disagree": [],
+    "depends_on_not_lower_number": [],
+    "claims_in_no_rejection": [],
+    "claims_in_art_rejection": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19
+    ],
+    "pending_sentences_in_action": []
+   },
+   "leftover_elements": {
+    "elements_in_art_rejected_claims": 63,
+    "unmapped_elements": 0,
+    "unmapped_ids": [],
+    "of_which_preamble_of_independent_claim": 0,
+    "preamble_ids": [],
+    "unmapped_token_lengths": {},
+    "elements_not_found_by_plain_find (coverage blind spot)": [],
+    "element_pairs_one_inside_other": [],
+    "element_pairs_one_inside_other_n": 0
+   },
+   "two_sources": {
+    "rejection_claims_reading_vs_matter(union)": [],
+    "rejection_claims_vs_claims_it_maps": [
+     {
+      "id": "R1",
+      "claims_mapped_not_in_rejection": [],
+      "rejection_claims_with_no_mapping": [],
+      "of_those_reached_by_reference_or_builds_on": []
+     }
+    ],
+    "claim_status_vs_rejection_membership": [],
+    "by_reference_claims_outside_rejection": [],
+    "item_claims_outside_rejection": [],
+    "reading_reference_names_vs_matter_ids": []
+   },
+   "row5_six_word_tie": {
+    "concessions": 0,
+    "with_row_id": 0,
+    "tied_by_six_words": 0,
+    "tied_to_2plus_rows": 0,
+    "untied": 0,
+    "untied_quotes": [],
+    "multi_tied": [],
+    "matter_mappings_acknowledged_missing_true": 0,
+    "matter_acknowledged_unattached": 0
+   },
+   "mapping_pinpoints": {
+    "distinct_where_per_mapping_total": 63,
+    "by_form": {
+     "claim N": 63
+    },
+    "resolve_to_a_passage": {
+     "claim N | keyed": 63
+    },
+    "keyed_total": 63,
+    "not_keyed_examples": [],
+    "note": "a not-keyed examiner pinpoint means the same-passage question shows '(text not loaded)' for the examiner side and same_place() can never match a response's [NNNN] form"
+   },
+   "oa_page": {
+    "n": 70,
+    "value_forms": {
+     "N": 67,
+     "N-M": 1,
+     "empty (not placed)": 2
+    },
+    "empty_by_field": {
+     "mapping": 2
+    },
+    "non_plain_values": [],
+    "action_page_keys": [
+     "p. 2",
+     "p. 3",
+     "p. 4",
+     "p. 5",
+     "p. 6",
+     "p. 7",
+     "p. 8",
+     "p. 9",
+     "p. 10",
+     "p. 11",
+     "p. 12",
+     "p. 13",
+     "p. 14"
+    ]
+   },
+   "passage_index": {
+    "wang": {
+     "keys": {
+      "abstract": 1,
+      "claim N": 19
+     },
+     "paragraphs": 0,
+     "first_last": null,
+     "numbering_gaps": 0,
+     "paragraph_numbers_missing": 0,
+     "gap_examples": [],
+     "paragraphs_not_ending_in_sentence_punctuation": 0,
+     "no_end_examples": [],
+     "paragraphs_under_40_chars": 0,
+     "short_examples": [],
+     "paragraphs_containing_another_marker": 0,
+     "spec_page_line_gaps": null,
+     "spec_pages": null
+    },
+    "action": {
+     "keys": {
+      "p. N": 13
+     },
+     "paragraphs": 0,
+     "first_last": null,
+     "numbering_gaps": 0,
+     "paragraph_numbers_missing": 0,
+     "gap_examples": [],
+     "paragraphs_not_ending_in_sentence_punctuation": 0,
+     "no_end_examples": [],
+     "paragraphs_under_40_chars": 0,
+     "short_examples": [],
+     "paragraphs_containing_another_marker": 0,
+     "spec_page_line_gaps": null,
+     "spec_pages": null
+    },
+    "spec": {
+     "keys": {
+      "[NNNN]": 1148
+     },
+     "paragraphs": 1148,
+     "first_last": [
+      1,
+      1148
+     ],
+     "numbering_gaps": 0,
+     "paragraph_numbers_missing": 0,
+     "gap_examples": [],
+     "paragraphs_not_ending_in_sentence_punctuation": 32,
+     "no_end_examples": [
+      "[0001]",
+      "[0002]",
+      "[0004]",
+      "[0030]",
+      "[0040]",
+      "[0178]",
+      "[0190]",
+      "[0329]"
+     ],
+     "paragraphs_under_40_chars": 23,
+     "short_examples": [
+      "[0332]",
+      "[0394]",
+      "[0433]",
+      "[0458]",
+      "[0477]",
+      "[0534]",
+      "[0568]",
+      "[0605]"
+     ],
+     "paragraphs_containing_another_marker": 0,
+     "spec_page_line_gaps": null,
+     "spec_pages": null
+    }
+   },
+   "record": {
+    "entries": 34,
+    "text_status": {
+     "None": 4,
+     "page images only, no text layer; not OCR'd here": 1,
+     "listed in the capture's wrapper index only; not captured": 27,
+     "captured as the specification (spec.txt)": 1,
+     "captured as the claims as examined (record/claims-examined.txt)": 1
+    },
+    "with_passages": 1,
+    "kinds": {
+     "office_action": 1,
+     "specification": 4,
+     "reference": 1,
+     "claims_version": 2,
+     "ids": 3,
+     "other": 15,
+     "notice": 6,
+     "drawings": 2
+    },
+    "codes_without_kind": [
+     "ADS",
+     "BIB",
+     "ECOMM.AUTH",
+     "FWCLM",
+     "N417.PYMT",
+     "OATH",
+     "PA..",
+     "SCORE",
+     "SRFW",
+     "SRNT",
+     "TRAN.LET",
+     "TRNA",
+     "WFEE"
+    ],
+    "dated_after_mailed": [],
+    "dated_same_day_as_mailed": [
+     "CTNF 2024-12-17",
+     "892 2024-12-17",
+     "FWCLM 2024-12-17",
+     "SRFW 2024-12-17",
+     "SRNT 2024-12-17",
+     "BIB 2024-12-17",
+     "1449 2024-12-17"
+    ],
+    "no_date": [
+     "app",
+     "ref-wang"
+    ],
+    "record_notes": [
+     "The file history holds only the current round: no earlier office action, response or amendment is dated on or before the action, so this is the first action on the merits.",
+     "28 documents have no text here (image-only PDFs, or listed but not captured): 1449, 892, ABST, ADS, APP.FILE.REC, APP.TEXT, BIB, DRW.NONBW, DRW.SUPP, ECOMM.AUTH, FWCLM, IDS, M327, N417, N417.PYMT, NTC.PUB, OATH, PA.., SCORE, SRFW, SRNT, TRAN.LET, TRNA, WELCOME.LET, WFEE. A fuller capture would fetch: the XML archive where the wrapper offers one (CLM, SPEC, ABST, IDS, CTNF), otherwise OCR of the PDF pages (892, 1449, FWCLM, BIB, SRNT, ADS, notices)."
+    ]
+   },
+   "figures": {
+    "wang": {
+     "figure_entries": 0,
+     "figure_names": 0,
+     "figure_keys_in_passages": 0
+    }
+   }
+  }
+ }
+}

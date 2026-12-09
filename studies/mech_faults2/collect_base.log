@@ -1,0 +1,60 @@
+{
+ "19082775": {
+  "programs": {
+   "raw": 23,
+   "error": null,
+   "unique_candidates": 23,
+   "status_today": {
+    "verified": 23
+   }
+  },
+  "adapt": {
+   "raw": 114,
+   "duplicate": 64,
+   "unique_candidates": 50,
+   "status_today": {
+    "verified": 43,
+    "failed": 7
+   }
+  }
+ },
+ "19658292": {
+  "programs": {
+   "raw": 18,
+   "error": null,
+   "unique_candidates": 18,
+   "status_today": {
+    "verified": 18
+   }
+  },
+  "adapt": {
+   "raw": 168,
+   "duplicate": 84,
+   "unique_candidates": 84,
+   "status_today": {
+    "verified": 73,
+    "found": 3,
+    "failed": 8
+   }
+  }
+ },
+ "18411942": {
+  "programs": {
+   "raw": 1,
+   "error": null,
+   "unique_candidates": 1,
+   "status_today": {
+    "verified": 1
+   }
+  },
+  "adapt": {
+   "raw": 28,
+   "duplicate": 14,
+   "unique_candidates": 14,
+   "status_today": {
+    "verified": 12,
+    "failed": 2
+   }
+  }
+ }
+}

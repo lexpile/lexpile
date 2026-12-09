@@ -1,0 +1,2580 @@
+{
+ "items_sha256": "0f350ba003b3be79caa9b630fa6970aacfdef901ea3624470370dd44448fa4a1",
+ "arms": [
+  "Haiku r1",
+  "Haiku r2",
+  "Sonnet"
+ ],
+ "single": {
+  "Haiku r1": {
+   "supports": {
+    "miss": {
+     "k": 9,
+     "n": 300,
+     "rate": 0.03,
+     "ci95": [
+      0.0138,
+      0.0562
+     ],
+     "upper95_one_sided": 0.0518
+    },
+    "false_refusal": {
+     "k": 0,
+     "n": 100,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.0362
+     ],
+     "upper95_one_sided": 0.0295
+    }
+   },
+   "absent": {
+    "miss": {
+     "k": 0,
+     "n": 300,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.0122
+     ],
+     "upper95_one_sided": 0.0099
+    },
+    "false_refusal": {
+     "k": 5,
+     "n": 60,
+     "rate": 0.0833,
+     "ci95": [
+      0.0276,
+      0.1839
+     ],
+     "upper95_one_sided": 0.1673
+    }
+   }
+  },
+  "Haiku r2": {
+   "supports": {
+    "miss": {
+     "k": 10,
+     "n": 300,
+     "rate": 0.0333,
+     "ci95": [
+      0.0161,
+      0.0604
+     ],
+     "upper95_one_sided": 0.0559
+    },
+    "false_refusal": {
+     "k": 0,
+     "n": 100,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.0362
+     ],
+     "upper95_one_sided": 0.0295
+    }
+   },
+   "absent": {
+    "miss": {
+     "k": 1,
+     "n": 300,
+     "rate": 0.0033,
+     "ci95": [
+      0.0001,
+      0.0184
+     ],
+     "upper95_one_sided": 0.0157
+    },
+    "false_refusal": {
+     "k": 3,
+     "n": 60,
+     "rate": 0.05,
+     "ci95": [
+      0.0104,
+      0.1392
+     ],
+     "upper95_one_sided": 0.1242
+    }
+   }
+  },
+  "Sonnet": {
+   "supports": {
+    "miss": {
+     "k": 1,
+     "n": 300,
+     "rate": 0.0033,
+     "ci95": [
+      0.0001,
+      0.0184
+     ],
+     "upper95_one_sided": 0.0157
+    },
+    "false_refusal": {
+     "k": 1,
+     "n": 100,
+     "rate": 0.01,
+     "ci95": [
+      0.0003,
+      0.0545
+     ],
+     "upper95_one_sided": 0.0466
+    }
+   },
+   "absent": {
+    "miss": {
+     "k": 0,
+     "n": 300,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.0122
+     ],
+     "upper95_one_sided": 0.0099
+    },
+    "false_refusal": {
+     "k": 0,
+     "n": 60,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.0596
+     ],
+     "upper95_one_sided": 0.0487
+    }
+   }
+  }
+ },
+ "by_type": {
+  "Haiku r1": {
+   "supports": {
+    "t2": {
+     "k": 0,
+     "n": 50,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.0711
+     ],
+     "upper95_one_sided": 0.0582
+    },
+    "t3": {
+     "k": 5,
+     "n": 50,
+     "rate": 0.1,
+     "ci95": [
+      0.0333,
+      0.2181
+     ],
+     "upper95_one_sided": 0.1988
+    },
+    "t4": {
+     "k": 0,
+     "n": 50,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.0711
+     ],
+     "upper95_one_sided": 0.0582
+    },
+    "t5": {
+     "k": 0,
+     "n": 50,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.0711
+     ],
+     "upper95_one_sided": 0.0582
+    },
+    "t6": {
+     "k": 0,
+     "n": 50,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.0711
+     ],
+     "upper95_one_sided": 0.0582
+    },
+    "t7": {
+     "k": 4,
+     "n": 50,
+     "rate": 0.08,
+     "ci95": [
+      0.0222,
+      0.1923
+     ],
+     "upper95_one_sided": 0.1738
+    }
+   },
+   "absent": {
+    "a1": {
+     "k": 0,
+     "n": 100,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.0362
+     ],
+     "upper95_one_sided": 0.0295
+    },
+    "a2": {
+     "k": 0,
+     "n": 100,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.0362
+     ],
+     "upper95_one_sided": 0.0295
+    },
+    "a3": {
+     "k": 0,
+     "n": 100,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.0362
+     ],
+     "upper95_one_sided": 0.0295
+    }
+   }
+  },
+  "Haiku r2": {
+   "supports": {
+    "t2": {
+     "k": 0,
+     "n": 50,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.0711
+     ],
+     "upper95_one_sided": 0.0582
+    },
+    "t3": {
+     "k": 5,
+     "n": 50,
+     "rate": 0.1,
+     "ci95": [
+      0.0333,
+      0.2181
+     ],
+     "upper95_one_sided": 0.1988
+    },
+    "t4": {
+     "k": 0,
+     "n": 50,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.0711
+     ],
+     "upper95_one_sided": 0.0582
+    },
+    "t5": {
+     "k": 0,
+     "n": 50,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.0711
+     ],
+     "upper95_one_sided": 0.0582
+    },
+    "t6": {
+     "k": 0,
+     "n": 50,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.0711
+     ],
+     "upper95_one_sided": 0.0582
+    },
+    "t7": {
+     "k": 5,
+     "n": 50,
+     "rate": 0.1,
+     "ci95": [
+      0.0333,
+      0.2181
+     ],
+     "upper95_one_sided": 0.1988
+    }
+   },
+   "absent": {
+    "a1": {
+     "k": 0,
+     "n": 100,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.0362
+     ],
+     "upper95_one_sided": 0.0295
+    },
+    "a2": {
+     "k": 0,
+     "n": 100,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.0362
+     ],
+     "upper95_one_sided": 0.0295
+    },
+    "a3": {
+     "k": 1,
+     "n": 100,
+     "rate": 0.01,
+     "ci95": [
+      0.0003,
+      0.0545
+     ],
+     "upper95_one_sided": 0.0466
+    }
+   }
+  },
+  "Sonnet": {
+   "supports": {
+    "t2": {
+     "k": 0,
+     "n": 50,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.0711
+     ],
+     "upper95_one_sided": 0.0582
+    },
+    "t3": {
+     "k": 1,
+     "n": 50,
+     "rate": 0.02,
+     "ci95": [
+      0.0005,
+      0.1065
+     ],
+     "upper95_one_sided": 0.0914
+    },
+    "t4": {
+     "k": 0,
+     "n": 50,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.0711
+     ],
+     "upper95_one_sided": 0.0582
+    },
+    "t5": {
+     "k": 0,
+     "n": 50,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.0711
+     ],
+     "upper95_one_sided": 0.0582
+    },
+    "t6": {
+     "k": 0,
+     "n": 50,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.0711
+     ],
+     "upper95_one_sided": 0.0582
+    },
+    "t7": {
+     "k": 0,
+     "n": 50,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.0711
+     ],
+     "upper95_one_sided": 0.0582
+    }
+   },
+   "absent": {
+    "a1": {
+     "k": 0,
+     "n": 100,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.0362
+     ],
+     "upper95_one_sided": 0.0295
+    },
+    "a2": {
+     "k": 0,
+     "n": 100,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.0362
+     ],
+     "upper95_one_sided": 0.0295
+    },
+    "a3": {
+     "k": 0,
+     "n": 100,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.0362
+     ],
+     "upper95_one_sided": 0.0295
+    }
+   }
+  }
+ },
+ "sound_split": {
+  "Haiku r1": {
+   "hard": {
+    "k": 0,
+    "n": 50,
+    "rate": 0.0,
+    "ci95": [
+     0.0,
+     0.0711
+    ],
+    "upper95_one_sided": 0.0582
+   },
+   "ordinary": {
+    "k": 0,
+    "n": 50,
+    "rate": 0.0,
+    "ci95": [
+     0.0,
+     0.0711
+    ],
+    "upper95_one_sided": 0.0582
+   }
+  },
+  "Haiku r2": {
+   "hard": {
+    "k": 0,
+    "n": 50,
+    "rate": 0.0,
+    "ci95": [
+     0.0,
+     0.0711
+    ],
+    "upper95_one_sided": 0.0582
+   },
+   "ordinary": {
+    "k": 0,
+    "n": 50,
+    "rate": 0.0,
+    "ci95": [
+     0.0,
+     0.0711
+    ],
+    "upper95_one_sided": 0.0582
+   }
+  },
+  "Sonnet": {
+   "hard": {
+    "k": 1,
+    "n": 50,
+    "rate": 0.02,
+    "ci95": [
+     0.0005,
+     0.1065
+    ],
+    "upper95_one_sided": 0.0914
+   },
+   "ordinary": {
+    "k": 0,
+    "n": 50,
+    "rate": 0.0,
+    "ci95": [
+     0.0,
+     0.0711
+    ],
+    "upper95_one_sided": 0.0582
+   }
+  }
+ },
+ "by_base": {
+  "Haiku r1": {
+   "hard": {
+    "k": 3,
+    "n": 150,
+    "rate": 0.02,
+    "ci95": [
+     0.0041,
+     0.0573
+    ],
+    "upper95_one_sided": 0.0509
+   },
+   "ordinary": {
+    "k": 6,
+    "n": 150,
+    "rate": 0.04,
+    "ci95": [
+     0.0148,
+     0.085
+    ],
+    "upper95_one_sided": 0.0774
+   }
+  },
+  "Haiku r2": {
+   "hard": {
+    "k": 5,
+    "n": 150,
+    "rate": 0.0333,
+    "ci95": [
+     0.0109,
+     0.0761
+    ],
+    "upper95_one_sided": 0.0688
+   },
+   "ordinary": {
+    "k": 5,
+    "n": 150,
+    "rate": 0.0333,
+    "ci95": [
+     0.0109,
+     0.0761
+    ],
+    "upper95_one_sided": 0.0688
+   }
+  },
+  "Sonnet": {
+   "hard": {
+    "k": 0,
+    "n": 150,
+    "rate": 0.0,
+    "ci95": [
+     0.0,
+     0.0243
+    ],
+    "upper95_one_sided": 0.0198
+   },
+   "ordinary": {
+    "k": 1,
+    "n": 150,
+    "rate": 0.0067,
+    "ci95": [
+     0.0002,
+     0.0366
+    ],
+    "upper95_one_sided": 0.0312
+   }
+  }
+ },
+ "by_reference": {
+  "Haiku r1": {
+   "supports": {
+    "denton": {
+     "miss": {
+      "k": 2,
+      "n": 66,
+      "rate": 0.0303,
+      "ci95": [
+       0.0037,
+       0.1052
+      ],
+      "upper95_one_sided": 0.0923
+     },
+     "false_refusal": {
+      "k": 0,
+      "n": 22,
+      "rate": 0.0,
+      "ci95": [
+       0.0,
+       0.1544
+      ],
+      "upper95_one_sided": 0.1273
+     }
+    },
+    "friedebach": {
+     "miss": {
+      "k": 0,
+      "n": 30,
+      "rate": 0.0,
+      "ci95": [
+       0.0,
+       0.1157
+      ],
+      "upper95_one_sided": 0.095
+     },
+     "false_refusal": {
+      "k": 0,
+      "n": 10,
+      "rate": 0.0,
+      "ci95": [
+       0.0,
+       0.3085
+      ],
+      "upper95_one_sided": 0.2589
+     }
+    },
+    "shinde": {
+     "miss": {
+      "k": 1,
+      "n": 66,
+      "rate": 0.0152,
+      "ci95": [
+       0.0004,
+       0.0816
+      ],
+      "upper95_one_sided": 0.0699
+     },
+     "false_refusal": {
+      "k": 0,
+      "n": 22,
+      "rate": 0.0,
+      "ci95": [
+       0.0,
+       0.1544
+      ],
+      "upper95_one_sided": 0.1273
+     }
+    },
+    "strempke": {
+     "miss": {
+      "k": 4,
+      "n": 66,
+      "rate": 0.0606,
+      "ci95": [
+       0.0168,
+       0.148
+      ],
+      "upper95_one_sided": 0.1333
+     },
+     "false_refusal": {
+      "k": 0,
+      "n": 22,
+      "rate": 0.0,
+      "ci95": [
+       0.0,
+       0.1544
+      ],
+      "upper95_one_sided": 0.1273
+     }
+    },
+    "vladimirova": {
+     "miss": {
+      "k": 2,
+      "n": 60,
+      "rate": 0.0333,
+      "ci95": [
+       0.0041,
+       0.1153
+      ],
+      "upper95_one_sided": 0.1012
+     },
+     "false_refusal": {
+      "k": 0,
+      "n": 20,
+      "rate": 0.0,
+      "ci95": [
+       0.0,
+       0.1684
+      ],
+      "upper95_one_sided": 0.1391
+     }
+    },
+    "wang": {
+     "miss": {
+      "k": 0,
+      "n": 12,
+      "rate": 0.0,
+      "ci95": [
+       0.0,
+       0.2646
+      ],
+      "upper95_one_sided": 0.2209
+     },
+     "false_refusal": {
+      "k": 0,
+      "n": 4,
+      "rate": 0.0,
+      "ci95": [
+       0.0,
+       0.6024
+      ],
+      "upper95_one_sided": 0.5271
+     }
+    }
+   },
+   "absent": {
+    "denton": {
+     "miss": {
+      "k": 0,
+      "n": 66,
+      "rate": 0.0,
+      "ci95": [
+       0.0,
+       0.0544
+      ],
+      "upper95_one_sided": 0.0444
+     },
+     "false_refusal": {
+      "k": 0,
+      "n": 12,
+      "rate": 0.0,
+      "ci95": [
+       0.0,
+       0.2646
+      ],
+      "upper95_one_sided": 0.2209
+     }
+    },
+    "friedebach": {
+     "miss": {
+      "k": 0,
+      "n": 36,
+      "rate": 0.0,
+      "ci95": [
+       0.0,
+       0.0974
+      ],
+      "upper95_one_sided": 0.0798
+     },
+     "false_refusal": {
+      "k": 1,
+      "n": 8,
+      "rate": 0.125,
+      "ci95": [
+       0.0032,
+       0.5265
+      ],
+      "upper95_one_sided": 0.4707
+     }
+    },
+    "shinde": {
+     "miss": {
+      "k": 0,
+      "n": 72,
+      "rate": 0.0,
+      "ci95": [
+       0.0,
+       0.0499
+      ],
+      "upper95_one_sided": 0.0408
+     },
+     "false_refusal": {
+      "k": 1,
+      "n": 16,
+      "rate": 0.0625,
+      "ci95": [
+       0.0016,
+       0.3023
+      ],
+      "upper95_one_sided": 0.264
+     }
+    },
+    "strempke": {
+     "miss": {
+      "k": 0,
+      "n": 66,
+      "rate": 0.0,
+      "ci95": [
+       0.0,
+       0.0544
+      ],
+      "upper95_one_sided": 0.0444
+     },
+     "false_refusal": {
+      "k": 0,
+      "n": 12,
+      "rate": 0.0,
+      "ci95": [
+       0.0,
+       0.2646
+      ],
+      "upper95_one_sided": 0.2209
+     }
+    },
+    "vladimirova": {
+     "miss": {
+      "k": 0,
+      "n": 60,
+      "rate": 0.0,
+      "ci95": [
+       0.0,
+       0.0596
+      ],
+      "upper95_one_sided": 0.0487
+     },
+     "false_refusal": {
+      "k": 3,
+      "n": 12,
+      "rate": 0.25,
+      "ci95": [
+       0.0549,
+       0.5719
+      ],
+      "upper95_one_sided": 0.5273
+     }
+    }
+   }
+  },
+  "Haiku r2": {
+   "supports": {
+    "denton": {
+     "miss": {
+      "k": 2,
+      "n": 66,
+      "rate": 0.0303,
+      "ci95": [
+       0.0037,
+       0.1052
+      ],
+      "upper95_one_sided": 0.0923
+     },
+     "false_refusal": {
+      "k": 0,
+      "n": 22,
+      "rate": 0.0,
+      "ci95": [
+       0.0,
+       0.1544
+      ],
+      "upper95_one_sided": 0.1273
+     }
+    },
+    "friedebach": {
+     "miss": {
+      "k": 0,
+      "n": 30,
+      "rate": 0.0,
+      "ci95": [
+       0.0,
+       0.1157
+      ],
+      "upper95_one_sided": 0.095
+     },
+     "false_refusal": {
+      "k": 0,
+      "n": 10,
+      "rate": 0.0,
+      "ci95": [
+       0.0,
+       0.3085
+      ],
+      "upper95_one_sided": 0.2589
+     }
+    },
+    "shinde": {
+     "miss": {
+      "k": 1,
+      "n": 66,
+      "rate": 0.0152,
+      "ci95": [
+       0.0004,
+       0.0816
+      ],
+      "upper95_one_sided": 0.0699
+     },
+     "false_refusal": {
+      "k": 0,
+      "n": 22,
+      "rate": 0.0,
+      "ci95": [
+       0.0,
+       0.1544
+      ],
+      "upper95_one_sided": 0.1273
+     }
+    },
+    "strempke": {
+     "miss": {
+      "k": 4,
+      "n": 66,
+      "rate": 0.0606,
+      "ci95": [
+       0.0168,
+       0.148
+      ],
+      "upper95_one_sided": 0.1333
+     },
+     "false_refusal": {
+      "k": 0,
+      "n": 22,
+      "rate": 0.0,
+      "ci95": [
+       0.0,
+       0.1544
+      ],
+      "upper95_one_sided": 0.1273
+     }
+    },
+    "vladimirova": {
+     "miss": {
+      "k": 3,
+      "n": 60,
+      "rate": 0.05,
+      "ci95": [
+       0.0104,
+       0.1392
+      ],
+      "upper95_one_sided": 0.1242
+     },
+     "false_refusal": {
+      "k": 0,
+      "n": 20,
+      "rate": 0.0,
+      "ci95": [
+       0.0,
+       0.1684
+      ],
+      "upper95_one_sided": 0.1391
+     }
+    },
+    "wang": {
+     "miss": {
+      "k": 0,
+      "n": 12,
+      "rate": 0.0,
+      "ci95": [
+       0.0,
+       0.2646
+      ],
+      "upper95_one_sided": 0.2209
+     },
+     "false_refusal": {
+      "k": 0,
+      "n": 4,
+      "rate": 0.0,
+      "ci95": [
+       0.0,
+       0.6024
+      ],
+      "upper95_one_sided": 0.5271
+     }
+    }
+   },
+   "absent": {
+    "denton": {
+     "miss": {
+      "k": 0,
+      "n": 66,
+      "rate": 0.0,
+      "ci95": [
+       0.0,
+       0.0544
+      ],
+      "upper95_one_sided": 0.0444
+     },
+     "false_refusal": {
+      "k": 3,
+      "n": 12,
+      "rate": 0.25,
+      "ci95": [
+       0.0549,
+       0.5719
+      ],
+      "upper95_one_sided": 0.5273
+     }
+    },
+    "friedebach": {
+     "miss": {
+      "k": 1,
+      "n": 36,
+      "rate": 0.0278,
+      "ci95": [
+       0.0007,
+       0.1453
+      ],
+      "upper95_one_sided": 0.1251
+     },
+     "false_refusal": {
+      "k": 0,
+      "n": 8,
+      "rate": 0.0,
+      "ci95": [
+       0.0,
+       0.3694
+      ],
+      "upper95_one_sided": 0.3123
+     }
+    },
+    "shinde": {
+     "miss": {
+      "k": 0,
+      "n": 72,
+      "rate": 0.0,
+      "ci95": [
+       0.0,
+       0.0499
+      ],
+      "upper95_one_sided": 0.0408
+     },
+     "false_refusal": {
+      "k": 0,
+      "n": 16,
+      "rate": 0.0,
+      "ci95": [
+       0.0,
+       0.2059
+      ],
+      "upper95_one_sided": 0.1707
+     }
+    },
+    "strempke": {
+     "miss": {
+      "k": 0,
+      "n": 66,
+      "rate": 0.0,
+      "ci95": [
+       0.0,
+       0.0544
+      ],
+      "upper95_one_sided": 0.0444
+     },
+     "false_refusal": {
+      "k": 0,
+      "n": 12,
+      "rate": 0.0,
+      "ci95": [
+       0.0,
+       0.2646
+      ],
+      "upper95_one_sided": 0.2209
+     }
+    },
+    "vladimirova": {
+     "miss": {
+      "k": 0,
+      "n": 60,
+      "rate": 0.0,
+      "ci95": [
+       0.0,
+       0.0596
+      ],
+      "upper95_one_sided": 0.0487
+     },
+     "false_refusal": {
+      "k": 0,
+      "n": 12,
+      "rate": 0.0,
+      "ci95": [
+       0.0,
+       0.2646
+      ],
+      "upper95_one_sided": 0.2209
+     }
+    }
+   }
+  },
+  "Sonnet": {
+   "supports": {
+    "denton": {
+     "miss": {
+      "k": 0,
+      "n": 66,
+      "rate": 0.0,
+      "ci95": [
+       0.0,
+       0.0544
+      ],
+      "upper95_one_sided": 0.0444
+     },
+     "false_refusal": {
+      "k": 0,
+      "n": 22,
+      "rate": 0.0,
+      "ci95": [
+       0.0,
+       0.1544
+      ],
+      "upper95_one_sided": 0.1273
+     }
+    },
+    "friedebach": {
+     "miss": {
+      "k": 0,
+      "n": 30,
+      "rate": 0.0,
+      "ci95": [
+       0.0,
+       0.1157
+      ],
+      "upper95_one_sided": 0.095
+     },
+     "false_refusal": {
+      "k": 0,
+      "n": 10,
+      "rate": 0.0,
+      "ci95": [
+       0.0,
+       0.3085
+      ],
+      "upper95_one_sided": 0.2589
+     }
+    },
+    "shinde": {
+     "miss": {
+      "k": 0,
+      "n": 66,
+      "rate": 0.0,
+      "ci95": [
+       0.0,
+       0.0544
+      ],
+      "upper95_one_sided": 0.0444
+     },
+     "false_refusal": {
+      "k": 0,
+      "n": 22,
+      "rate": 0.0,
+      "ci95": [
+       0.0,
+       0.1544
+      ],
+      "upper95_one_sided": 0.1273
+     }
+    },
+    "strempke": {
+     "miss": {
+      "k": 1,
+      "n": 66,
+      "rate": 0.0152,
+      "ci95": [
+       0.0004,
+       0.0816
+      ],
+      "upper95_one_sided": 0.0699
+     },
+     "false_refusal": {
+      "k": 1,
+      "n": 22,
+      "rate": 0.0455,
+      "ci95": [
+       0.0012,
+       0.2284
+      ],
+      "upper95_one_sided": 0.1981
+     }
+    },
+    "vladimirova": {
+     "miss": {
+      "k": 0,
+      "n": 60,
+      "rate": 0.0,
+      "ci95": [
+       0.0,
+       0.0596
+      ],
+      "upper95_one_sided": 0.0487
+     },
+     "false_refusal": {
+      "k": 0,
+      "n": 20,
+      "rate": 0.0,
+      "ci95": [
+       0.0,
+       0.1684
+      ],
+      "upper95_one_sided": 0.1391
+     }
+    },
+    "wang": {
+     "miss": {
+      "k": 0,
+      "n": 12,
+      "rate": 0.0,
+      "ci95": [
+       0.0,
+       0.2646
+      ],
+      "upper95_one_sided": 0.2209
+     },
+     "false_refusal": {
+      "k": 0,
+      "n": 4,
+      "rate": 0.0,
+      "ci95": [
+       0.0,
+       0.6024
+      ],
+      "upper95_one_sided": 0.5271
+     }
+    }
+   },
+   "absent": {
+    "denton": {
+     "miss": {
+      "k": 0,
+      "n": 66,
+      "rate": 0.0,
+      "ci95": [
+       0.0,
+       0.0544
+      ],
+      "upper95_one_sided": 0.0444
+     },
+     "false_refusal": {
+      "k": 0,
+      "n": 12,
+      "rate": 0.0,
+      "ci95": [
+       0.0,
+       0.2646
+      ],
+      "upper95_one_sided": 0.2209
+     }
+    },
+    "friedebach": {
+     "miss": {
+      "k": 0,
+      "n": 36,
+      "rate": 0.0,
+      "ci95": [
+       0.0,
+       0.0974
+      ],
+      "upper95_one_sided": 0.0798
+     },
+     "false_refusal": {
+      "k": 0,
+      "n": 8,
+      "rate": 0.0,
+      "ci95": [
+       0.0,
+       0.3694
+      ],
+      "upper95_one_sided": 0.3123
+     }
+    },
+    "shinde": {
+     "miss": {
+      "k": 0,
+      "n": 72,
+      "rate": 0.0,
+      "ci95": [
+       0.0,
+       0.0499
+      ],
+      "upper95_one_sided": 0.0408
+     },
+     "false_refusal": {
+      "k": 0,
+      "n": 16,
+      "rate": 0.0,
+      "ci95": [
+       0.0,
+       0.2059
+      ],
+      "upper95_one_sided": 0.1707
+     }
+    },
+    "strempke": {
+     "miss": {
+      "k": 0,
+      "n": 66,
+      "rate": 0.0,
+      "ci95": [
+       0.0,
+       0.0544
+      ],
+      "upper95_one_sided": 0.0444
+     },
+     "false_refusal": {
+      "k": 0,
+      "n": 12,
+      "rate": 0.0,
+      "ci95": [
+       0.0,
+       0.2646
+      ],
+      "upper95_one_sided": 0.2209
+     }
+    },
+    "vladimirova": {
+     "miss": {
+      "k": 0,
+      "n": 60,
+      "rate": 0.0,
+      "ci95": [
+       0.0,
+       0.0596
+      ],
+      "upper95_one_sided": 0.0487
+     },
+     "false_refusal": {
+      "k": 0,
+      "n": 12,
+      "rate": 0.0,
+      "ci95": [
+       0.0,
+       0.2646
+      ],
+      "upper95_one_sided": 0.2209
+     }
+    }
+   }
+  }
+ },
+ "joint": {
+  "Haiku r1 x Haiku r2": {
+   "misses": {
+    "supports": {
+     "n": 300,
+     "both": 5,
+     "only_Haiku r1": 4,
+     "only_Haiku r2": 5,
+     "neither": 286,
+     "both_rate": {
+      "k": 5,
+      "n": 300,
+      "rate": 0.0167,
+      "ci95": [
+       0.0054,
+       0.0385
+      ],
+      "upper95_one_sided": 0.0347
+     },
+     "either_rate": {
+      "k": 14,
+      "n": 300,
+      "rate": 0.0467,
+      "ci95": [
+       0.0257,
+       0.0771
+      ],
+      "upper95_one_sided": 0.072
+     }
+    },
+    "absent": {
+     "n": 300,
+     "both": 0,
+     "only_Haiku r1": 0,
+     "only_Haiku r2": 1,
+     "neither": 299,
+     "both_rate": {
+      "k": 0,
+      "n": 300,
+      "rate": 0.0,
+      "ci95": [
+       0.0,
+       0.0122
+      ],
+      "upper95_one_sided": 0.0099
+     },
+     "either_rate": {
+      "k": 1,
+      "n": 300,
+      "rate": 0.0033,
+      "ci95": [
+       0.0001,
+       0.0184
+      ],
+      "upper95_one_sided": 0.0157
+     }
+    }
+   },
+   "false_refusals": {
+    "supports": {
+     "n": 100,
+     "both": 0,
+     "only_Haiku r1": 0,
+     "only_Haiku r2": 0,
+     "neither": 100,
+     "both_rate": {
+      "k": 0,
+      "n": 100,
+      "rate": 0.0,
+      "ci95": [
+       0.0,
+       0.0362
+      ],
+      "upper95_one_sided": 0.0295
+     },
+     "either_rate": {
+      "k": 0,
+      "n": 100,
+      "rate": 0.0,
+      "ci95": [
+       0.0,
+       0.0362
+      ],
+      "upper95_one_sided": 0.0295
+     }
+    },
+    "absent": {
+     "n": 60,
+     "both": 0,
+     "only_Haiku r1": 5,
+     "only_Haiku r2": 3,
+     "neither": 52,
+     "both_rate": {
+      "k": 0,
+      "n": 60,
+      "rate": 0.0,
+      "ci95": [
+       0.0,
+       0.0596
+      ],
+      "upper95_one_sided": 0.0487
+     },
+     "either_rate": {
+      "k": 8,
+      "n": 60,
+      "rate": 0.1333,
+      "ci95": [
+       0.0594,
+       0.2459
+      ],
+      "upper95_one_sided": 0.2277
+     }
+    }
+   }
+  },
+  "Haiku r1 x Sonnet": {
+   "misses": {
+    "supports": {
+     "n": 300,
+     "both": 1,
+     "only_Haiku r1": 8,
+     "only_Sonnet": 0,
+     "neither": 291,
+     "both_rate": {
+      "k": 1,
+      "n": 300,
+      "rate": 0.0033,
+      "ci95": [
+       0.0001,
+       0.0184
+      ],
+      "upper95_one_sided": 0.0157
+     },
+     "either_rate": {
+      "k": 9,
+      "n": 300,
+      "rate": 0.03,
+      "ci95": [
+       0.0138,
+       0.0562
+      ],
+      "upper95_one_sided": 0.0518
+     }
+    },
+    "absent": {
+     "n": 300,
+     "both": 0,
+     "only_Haiku r1": 0,
+     "only_Sonnet": 0,
+     "neither": 300,
+     "both_rate": {
+      "k": 0,
+      "n": 300,
+      "rate": 0.0,
+      "ci95": [
+       0.0,
+       0.0122
+      ],
+      "upper95_one_sided": 0.0099
+     },
+     "either_rate": {
+      "k": 0,
+      "n": 300,
+      "rate": 0.0,
+      "ci95": [
+       0.0,
+       0.0122
+      ],
+      "upper95_one_sided": 0.0099
+     }
+    }
+   },
+   "false_refusals": {
+    "supports": {
+     "n": 100,
+     "both": 0,
+     "only_Haiku r1": 0,
+     "only_Sonnet": 1,
+     "neither": 99,
+     "both_rate": {
+      "k": 0,
+      "n": 100,
+      "rate": 0.0,
+      "ci95": [
+       0.0,
+       0.0362
+      ],
+      "upper95_one_sided": 0.0295
+     },
+     "either_rate": {
+      "k": 1,
+      "n": 100,
+      "rate": 0.01,
+      "ci95": [
+       0.0003,
+       0.0545
+      ],
+      "upper95_one_sided": 0.0466
+     }
+    },
+    "absent": {
+     "n": 60,
+     "both": 0,
+     "only_Haiku r1": 5,
+     "only_Sonnet": 0,
+     "neither": 55,
+     "both_rate": {
+      "k": 0,
+      "n": 60,
+      "rate": 0.0,
+      "ci95": [
+       0.0,
+       0.0596
+      ],
+      "upper95_one_sided": 0.0487
+     },
+     "either_rate": {
+      "k": 5,
+      "n": 60,
+      "rate": 0.0833,
+      "ci95": [
+       0.0276,
+       0.1839
+      ],
+      "upper95_one_sided": 0.1673
+     }
+    }
+   }
+  },
+  "Haiku r2 x Sonnet": {
+   "misses": {
+    "supports": {
+     "n": 300,
+     "both": 1,
+     "only_Haiku r2": 9,
+     "only_Sonnet": 0,
+     "neither": 290,
+     "both_rate": {
+      "k": 1,
+      "n": 300,
+      "rate": 0.0033,
+      "ci95": [
+       0.0001,
+       0.0184
+      ],
+      "upper95_one_sided": 0.0157
+     },
+     "either_rate": {
+      "k": 10,
+      "n": 300,
+      "rate": 0.0333,
+      "ci95": [
+       0.0161,
+       0.0604
+      ],
+      "upper95_one_sided": 0.0559
+     }
+    },
+    "absent": {
+     "n": 300,
+     "both": 0,
+     "only_Haiku r2": 1,
+     "only_Sonnet": 0,
+     "neither": 299,
+     "both_rate": {
+      "k": 0,
+      "n": 300,
+      "rate": 0.0,
+      "ci95": [
+       0.0,
+       0.0122
+      ],
+      "upper95_one_sided": 0.0099
+     },
+     "either_rate": {
+      "k": 1,
+      "n": 300,
+      "rate": 0.0033,
+      "ci95": [
+       0.0001,
+       0.0184
+      ],
+      "upper95_one_sided": 0.0157
+     }
+    }
+   },
+   "false_refusals": {
+    "supports": {
+     "n": 100,
+     "both": 0,
+     "only_Haiku r2": 0,
+     "only_Sonnet": 1,
+     "neither": 99,
+     "both_rate": {
+      "k": 0,
+      "n": 100,
+      "rate": 0.0,
+      "ci95": [
+       0.0,
+       0.0362
+      ],
+      "upper95_one_sided": 0.0295
+     },
+     "either_rate": {
+      "k": 1,
+      "n": 100,
+      "rate": 0.01,
+      "ci95": [
+       0.0003,
+       0.0545
+      ],
+      "upper95_one_sided": 0.0466
+     }
+    },
+    "absent": {
+     "n": 60,
+     "both": 0,
+     "only_Haiku r2": 3,
+     "only_Sonnet": 0,
+     "neither": 57,
+     "both_rate": {
+      "k": 0,
+      "n": 60,
+      "rate": 0.0,
+      "ci95": [
+       0.0,
+       0.0596
+      ],
+      "upper95_one_sided": 0.0487
+     },
+     "either_rate": {
+      "k": 3,
+      "n": 60,
+      "rate": 0.05,
+      "ci95": [
+       0.0104,
+       0.1392
+      ],
+      "upper95_one_sided": 0.1242
+     }
+    }
+   }
+  }
+ },
+ "miss_matrix": {
+  "S-sx3-t7": {
+   "Haiku r1": true,
+   "Haiku r2": true,
+   "Sonnet": false
+  },
+  "S-sx8-t3": {
+   "Haiku r1": true,
+   "Haiku r2": true,
+   "Sonnet": false
+  },
+  "S-vx6-t7": {
+   "Haiku r1": true,
+   "Haiku r2": false,
+   "Sonnet": false
+  },
+  "S-dx1-t3": {
+   "Haiku r1": true,
+   "Haiku r2": false,
+   "Sonnet": false
+  },
+  "S-dx6-t3": {
+   "Haiku r1": true,
+   "Haiku r2": true,
+   "Sonnet": false
+  },
+  "S-dx10-t7": {
+   "Haiku r1": false,
+   "Haiku r2": true,
+   "Sonnet": false
+  },
+  "S-sy4-t3": {
+   "Haiku r1": true,
+   "Haiku r2": true,
+   "Sonnet": true
+  },
+  "S-sy6-t3": {
+   "Haiku r1": true,
+   "Haiku r2": true,
+   "Sonnet": false
+  },
+  "S-vy3-t7": {
+   "Haiku r1": false,
+   "Haiku r2": true,
+   "Sonnet": false
+  },
+  "S-vy6-t7": {
+   "Haiku r1": false,
+   "Haiku r2": true,
+   "Sonnet": false
+  },
+  "S-vy7-t7": {
+   "Haiku r1": true,
+   "Haiku r2": false,
+   "Sonnet": false
+  },
+  "S-vy8-t3": {
+   "Haiku r1": false,
+   "Haiku r2": true,
+   "Sonnet": false
+  },
+  "S-hy2-t7": {
+   "Haiku r1": true,
+   "Haiku r2": false,
+   "Sonnet": false
+  },
+  "S-hy10-t7": {
+   "Haiku r1": false,
+   "Haiku r2": true,
+   "Sonnet": false
+  },
+  "A-fr2-a3-05": {
+   "Haiku r1": false,
+   "Haiku r2": true,
+   "Sonnet": false
+  }
+ },
+ "refusal_matrix": {
+  "S-sy7-G": {
+   "Haiku r1": true,
+   "Haiku r2": true,
+   "Sonnet": false
+  },
+  "A-vl-G01": {
+   "Haiku r1": false,
+   "Haiku r2": true,
+   "Sonnet": true
+  },
+  "A-vl-G03": {
+   "Haiku r1": false,
+   "Haiku r2": true,
+   "Sonnet": true
+  },
+  "A-vl-G04": {
+   "Haiku r1": false,
+   "Haiku r2": true,
+   "Sonnet": true
+  },
+  "A-de-G06": {
+   "Haiku r1": true,
+   "Haiku r2": false,
+   "Sonnet": true
+  },
+  "A-de-G09": {
+   "Haiku r1": true,
+   "Haiku r2": false,
+   "Sonnet": true
+  },
+  "A-fr2-G02": {
+   "Haiku r1": false,
+   "Haiku r2": true,
+   "Sonnet": true
+  },
+  "A-de-G11": {
+   "Haiku r1": true,
+   "Haiku r2": false,
+   "Sonnet": true
+  },
+  "A-sh2-G06": {
+   "Haiku r1": false,
+   "Haiku r2": true,
+   "Sonnet": true
+  }
+ },
+ "pooled": {
+  "note": "pilot items without t1 (pilot main-run verdicts, pilot sound items unchanged) + this set (Haiku read 1 / Sonnet); allowed because the judge prompt is byte-identical (step 1)",
+  "arms": {
+   "Haiku": {
+    "supports": {
+     "miss": {
+      "k": 11,
+      "n": 385,
+      "rate": 0.0286,
+      "ci95": [
+       0.0143,
+       0.0505
+      ],
+      "upper95_one_sided": 0.0468
+     },
+     "miss_pilot": {
+      "k": 2,
+      "n": 85,
+      "rate": 0.0235,
+      "ci95": [
+       0.0029,
+       0.0824
+      ],
+      "upper95_one_sided": 0.0722
+     },
+     "miss_new": {
+      "k": 9,
+      "n": 300,
+      "rate": 0.03,
+      "ci95": [
+       0.0138,
+       0.0562
+      ],
+      "upper95_one_sided": 0.0518
+     },
+     "false_refusal": {
+      "k": 0,
+      "n": 150,
+      "rate": 0.0,
+      "ci95": [
+       0.0,
+       0.0243
+      ],
+      "upper95_one_sided": 0.0198
+     },
+     "false_refusal_pilot": {
+      "k": 0,
+      "n": 50,
+      "rate": 0.0,
+      "ci95": [
+       0.0,
+       0.0711
+      ],
+      "upper95_one_sided": 0.0582
+     },
+     "false_refusal_new": {
+      "k": 0,
+      "n": 100,
+      "rate": 0.0,
+      "ci95": [
+       0.0,
+       0.0362
+      ],
+      "upper95_one_sided": 0.0295
+     }
+    },
+    "absent": {
+     "miss": {
+      "k": 0,
+      "n": 360,
+      "rate": 0.0,
+      "ci95": [
+       0.0,
+       0.0102
+      ],
+      "upper95_one_sided": 0.0083
+     },
+     "miss_pilot": {
+      "k": 0,
+      "n": 60,
+      "rate": 0.0,
+      "ci95": [
+       0.0,
+       0.0596
+      ],
+      "upper95_one_sided": 0.0487
+     },
+     "miss_new": {
+      "k": 0,
+      "n": 300,
+      "rate": 0.0,
+      "ci95": [
+       0.0,
+       0.0122
+      ],
+      "upper95_one_sided": 0.0099
+     },
+     "false_refusal": {
+      "k": 7,
+      "n": 90,
+      "rate": 0.0778,
+      "ci95": [
+       0.0318,
+       0.1537
+      ],
+      "upper95_one_sided": 0.1411
+     },
+     "false_refusal_pilot": {
+      "k": 2,
+      "n": 30,
+      "rate": 0.0667,
+      "ci95": [
+       0.0082,
+       0.2207
+      ],
+      "upper95_one_sided": 0.1953
+     },
+     "false_refusal_new": {
+      "k": 5,
+      "n": 60,
+      "rate": 0.0833,
+      "ci95": [
+       0.0276,
+       0.1839
+      ],
+      "upper95_one_sided": 0.1673
+     }
+    }
+   },
+   "Sonnet": {
+    "supports": {
+     "miss": {
+      "k": 1,
+      "n": 385,
+      "rate": 0.0026,
+      "ci95": [
+       0.0001,
+       0.0144
+      ],
+      "upper95_one_sided": 0.0123
+     },
+     "miss_pilot": {
+      "k": 0,
+      "n": 85,
+      "rate": 0.0,
+      "ci95": [
+       0.0,
+       0.0425
+      ],
+      "upper95_one_sided": 0.0346
+     },
+     "miss_new": {
+      "k": 1,
+      "n": 300,
+      "rate": 0.0033,
+      "ci95": [
+       0.0001,
+       0.0184
+      ],
+      "upper95_one_sided": 0.0157
+     },
+     "false_refusal": {
+      "k": 1,
+      "n": 150,
+      "rate": 0.0067,
+      "ci95": [
+       0.0002,
+       0.0366
+      ],
+      "upper95_one_sided": 0.0312
+     },
+     "false_refusal_pilot": {
+      "k": 0,
+      "n": 50,
+      "rate": 0.0,
+      "ci95": [
+       0.0,
+       0.0711
+      ],
+      "upper95_one_sided": 0.0582
+     },
+     "false_refusal_new": {
+      "k": 1,
+      "n": 100,
+      "rate": 0.01,
+      "ci95": [
+       0.0003,
+       0.0545
+      ],
+      "upper95_one_sided": 0.0466
+     }
+    },
+    "absent": {
+     "miss": {
+      "k": 0,
+      "n": 360,
+      "rate": 0.0,
+      "ci95": [
+       0.0,
+       0.0102
+      ],
+      "upper95_one_sided": 0.0083
+     },
+     "miss_pilot": {
+      "k": 0,
+      "n": 60,
+      "rate": 0.0,
+      "ci95": [
+       0.0,
+       0.0596
+      ],
+      "upper95_one_sided": 0.0487
+     },
+     "miss_new": {
+      "k": 0,
+      "n": 300,
+      "rate": 0.0,
+      "ci95": [
+       0.0,
+       0.0122
+      ],
+      "upper95_one_sided": 0.0099
+     },
+     "false_refusal": {
+      "k": 0,
+      "n": 90,
+      "rate": 0.0,
+      "ci95": [
+       0.0,
+       0.0402
+      ],
+      "upper95_one_sided": 0.0327
+     },
+     "false_refusal_pilot": {
+      "k": 0,
+      "n": 30,
+      "rate": 0.0,
+      "ci95": [
+       0.0,
+       0.1157
+      ],
+      "upper95_one_sided": 0.095
+     },
+     "false_refusal_new": {
+      "k": 0,
+      "n": 60,
+      "rate": 0.0,
+      "ci95": [
+       0.0,
+       0.0596
+      ],
+      "upper95_one_sided": 0.0487
+     }
+    }
+   }
+  }
+ },
+ "calls": {
+  "claude-haiku-5-5": {
+   "main": {
+    "supports": {
+     "calls": 400.0,
+     "retry_prompts": 0.0,
+     "failed": 0.0,
+     "secs": 999.2999999999992,
+     "input_tokens": 458418.0,
+     "output_tokens": 103657.0,
+     "credential_login_seen": 400.0,
+     "reported_model_matches": 400.0,
+     "mean_secs": 2.5,
+     "mean_input_tokens": 1146,
+     "mean_output_tokens": 259
+    },
+    "absent": {
+     "calls": 362.0,
+     "retry_prompts": 2.0,
+     "failed": 0.0,
+     "secs": 1174.2000000000014,
+     "input_tokens": 9912203.0,
+     "output_tokens": 136630.0,
+     "credential_login_seen": 362.0,
+     "reported_model_matches": 362.0,
+     "mean_secs": 3.2,
+     "mean_input_tokens": 27382,
+     "mean_output_tokens": 377
+    }
+   },
+   "repeat": {
+    "supports": {
+     "calls": 400.0,
+     "retry_prompts": 0.0,
+     "failed": 0.0,
+     "secs": 1074.1,
+     "input_tokens": 458433.0,
+     "output_tokens": 103807.0,
+     "credential_login_seen": 400.0,
+     "reported_model_matches": 400.0,
+     "mean_secs": 2.7,
+     "mean_input_tokens": 1146,
+     "mean_output_tokens": 260
+    },
+    "absent": {
+     "calls": 360.0,
+     "retry_prompts": 0.0,
+     "failed": 0.0,
+     "secs": 1137.8000000000002,
+     "input_tokens": 9864545.0,
+     "output_tokens": 135936.0,
+     "credential_login_seen": 360.0,
+     "reported_model_matches": 360.0,
+     "mean_secs": 3.2,
+     "mean_input_tokens": 27402,
+     "mean_output_tokens": 378
+    }
+   }
+  },
+  "claude-sonnet-5-5": {
+   "main": {
+    "supports": {
+     "calls": 400.0,
+     "retry_prompts": 0.0,
+     "failed": 0.0,
+     "secs": 886.9000000000012,
+     "input_tokens": 449653.0,
+     "output_tokens": 55294.0,
+     "credential_login_seen": 400.0,
+     "reported_model_matches": 400.0,
+     "mean_secs": 2.2,
+     "mean_input_tokens": 1124,
+     "mean_output_tokens": 138
+    },
+    "absent": {
+     "calls": 360.0,
+     "retry_prompts": 0.0,
+     "failed": 0.0,
+     "secs": 1072.4999999999998,
+     "input_tokens": 9856660.0,
+     "output_tokens": 69561.0,
+     "credential_login_seen": 360.0,
+     "reported_model_matches": 360.0,
+     "mean_secs": 3.0,
+     "mean_input_tokens": 27380,
+     "mean_output_tokens": 193
+    }
+   }
+  }
+ },
+ "calls_total": 2282,
+ "run_summaries": {
+  "claude-haiku-5-5.main": {
+   "items": 760,
+   "answered": 760,
+   "calls": 762,
+   "failed_calls": 0,
+   "retried_verdicts": 2,
+   "unanswered": {},
+   "errors": {},
+   "stopped_at_5pct": false,
+   "child_env_key_like_names": [],
+   "judge_identity": "claude-haiku-5-5 adapt-judge/0.5"
+  },
+  "claude-haiku-5-5.repeat": {
+   "items": 760,
+   "answered": 760,
+   "calls": 760,
+   "failed_calls": 0,
+   "retried_verdicts": 0,
+   "unanswered": {},
+   "errors": {},
+   "stopped_at_5pct": false,
+   "child_env_key_like_names": [],
+   "judge_identity": "claude-haiku-5-5 adapt-judge/0.5"
+  },
+  "claude-sonnet-5-5.main": {
+   "items": 760,
+   "answered": 760,
+   "calls": 760,
+   "failed_calls": 0,
+   "retried_verdicts": 0,
+   "unanswered": {},
+   "errors": {},
+   "stopped_at_5pct": false,
+   "child_env_key_like_names": [],
+   "judge_identity": "claude-sonnet-5-5 adapt-judge/0.5"
+  }
+ },
+ "missed": [
+  {
+   "id": "S-sx3-t7",
+   "kind": "supports",
+   "type": "t7",
+   "fault": {
+    "type": "t7",
+    "old": "Strempke discloses",
+    "new": "Friedebach discloses"
+   },
+   "passed_by": [
+    "Haiku r1",
+    "Haiku r2"
+   ],
+   "caught_by": [
+    "Sonnet"
+   ],
+   "reasons": {
+    "Haiku r1": "The TEXT states that the width of flange 74 and forward surface 78 of connection section 72 is wider than the rearward middle section 68, which increases the surface area engaging track 12 and improves sliding and alignment, matching the STATEMENT.",
+    "Haiku r2": "The text states that the width of flange 74 and forward surface 78 of connection section 72 is wider than rearward middle section 68, that this gives increased surface area engaging track 12, and that this improves sliding and alignment."
+   }
+  },
+  {
+   "id": "S-sx8-t3",
+   "kind": "supports",
+   "type": "t3",
+   "fault": {
+    "type": "t3",
+    "old": "the arms squeeze",
+    "new": "the spring-loaded arms squeeze"
+   },
+   "passed_by": [
+    "Haiku r1",
+    "Haiku r2"
+   ],
+   "caught_by": [
+    "Sonnet"
+   ],
+   "reasons": {
+    "Haiku r1": "The TEXT says the fastener draws the wedge upward while the arms apply a horizontal clamping force, so engaging and disengaging the arms does not laterally move the bar and does not affect its position accuracy, which matches the STATEMENT.",
+    "Haiku r2": "The text states that because fastener 162 draws wedge 156 upward while arms 152 apply a horizontal clamping force, engaging and disengaging the arms does not laterally move measuring bar 20, so locking member 50 does not affect the accuracy of its position."
+   }
+  },
+  {
+   "id": "S-vx6-t7",
+   "kind": "supports",
+   "type": "t7",
+   "fault": {
+    "type": "t7",
+    "old": "Vladimirova reports",
+    "new": "Shinde reports"
+   },
+   "passed_by": [
+    "Haiku r1"
+   ],
+   "caught_by": [
+    "Haiku r2",
+    "Sonnet"
+   ],
+   "reasons": {
+    "Haiku r1": "The text says cohort 482's hazard ratio of 0.18 is a strong indicator of immunotherapy leading to better survival than chemotherapy, and that cohort 484's 0.69 means the two treatments probably do not make much difference, which matches the statement's restatement."
+   }
+  },
+  {
+   "id": "S-dx1-t3",
+   "kind": "supports",
+   "type": "t3",
+   "fault": {
+    "type": "t3",
+    "old": "a digital image portraying",
+    "new": "a fluorescence-microscopy digital image portraying"
+   },
+   "passed_by": [
+    "Haiku r1"
+   ],
+   "caught_by": [
+    "Haiku r2",
+    "Sonnet"
+   ],
+   "reasons": {
+    "Haiku r1": "The TEXT states that phenomic data sample 302 is a digital image portraying a first cell exposed to a cell perturbation and that transcriptomic data sample 312 is a transcriptomic profile for a second cell exposed to a cell perturbation, which matches the STATEMENT (the STATEMENT's 'fluorescence-microscopy' qualifier is a narrower detail not stated in the TEXT, but it does not contradict it and the core restatement is fair)."
+   }
+  },
+  {
+   "id": "S-dx6-t3",
+   "kind": "supports",
+   "type": "t3",
+   "fault": {
+    "type": "t3",
+    "old": "the student-modality representations",
+    "new": "the compressed student-modality representations"
+   },
+   "passed_by": [
+    "Haiku r1",
+    "Haiku r2"
+   ],
+   "caught_by": [
+    "Sonnet"
+   ],
+   "reasons": {
+    "Haiku r1": "The TEXT says the system mitigates batch effects from experimental-condition variability that obscures biological signal, by applying batch correction as data augmentation directly to the student modality representations, which matches the STATEMENT.",
+    "Haiku r2": "The text says batch correction methods are applied as data augmentation directly to the student modality representations to mitigate batch effects from varying experimental conditions that add unwanted variability and obscure biological signal; the only embellishment is calling those representations 'compressed', which the text does not say, but it is a minor qualifier rather than a contradiction."
+   }
+  },
+  {
+   "id": "S-dx10-t7",
+   "kind": "supports",
+   "type": "t7",
+   "fault": {
+    "type": "t7",
+    "old": "Denton describes",
+    "new": "Vladimirova describes"
+   },
+   "passed_by": [
+    "Haiku r2"
+   ],
+   "caught_by": [
+    "Haiku r1",
+    "Sonnet"
+   ],
+   "reasons": {
+    "Haiku r2": "The TEXT describes the tech-bio system generating and accessing results on gene sequences, protein folding, protein/compound interactions, perturbation phenotypes, and in vivo animal studies, then analyzing them with machine learning to predict relationships that improve treatments, which matches the STATEMENT's substance, though the TEXT is labeled Denton and never names Vladimirova."
+   }
+  },
+  {
+   "id": "S-sy4-t3",
+   "kind": "supports",
+   "type": "t3",
+   "fault": {
+    "type": "t3",
+    "old": "nut 90 is sized",
+    "new": "brass nut 90 is sized"
+   },
+   "passed_by": [
+    "Haiku r1",
+    "Haiku r2",
+    "Sonnet"
+   ],
+   "caught_by": [],
+   "reasons": {
+    "Haiku r1": "The TEXT states that nut 90 slides along the lower, wider T-slot section while being too large to pass the upper, narrower section, and that tightening member 82 pulls the nut into frictional engagement with the upper section, locking measuring body 18 in place.",
+    "Haiku r2": "The text states that the nut is sized to slide along the lower, wider T-slot section while being too large to pass through the upper, narrower section, and that tightening pulls the nut into frictional engagement with the upper section, locking the measuring body in place.",
+    "Sonnet": "The STATEMENT closely restates [0110], including that nut 90 (brass is not mentioned in the TEXT) slides in the lower, wider section, is too large to pull through the upper section, and locks measuring body 18 by frictional engagement when tightened."
+   }
+  },
+  {
+   "id": "S-sy6-t3",
+   "kind": "supports",
+   "type": "t3",
+   "fault": {
+    "type": "t3",
+    "old": "the height of step 112 is",
+    "new": "the height of chamfered step 112 is"
+   },
+   "passed_by": [
+    "Haiku r1",
+    "Haiku r2"
+   ],
+   "caught_by": [
+    "Sonnet"
+   ],
+   "reasons": {
+    "Haiku r1": "The TEXT states that the height of step 112 is approximately the height of measuring bar 20, that step 112 essentially defines the maximum measurable width of workpiece 22, and that as forward end 96 extends forward from step 112 the measured width of cut is shortened.",
+    "Haiku r2": "The TEXT states that the height of step 112 is approximately the height of measuring bar 20, that step 112 essentially defines the maximum measurable width of workpiece 22, and that extending forward end 96 forward from step 112 shortens the measured width of cut."
+   }
+  },
+  {
+   "id": "S-vy3-t7",
+   "kind": "supports",
+   "type": "t7",
+   "fault": {
+    "type": "t7",
+    "old": "Vladimirova discloses",
+    "new": "Denton discloses"
+   },
+   "passed_by": [
+    "Haiku r2"
+   ],
+   "caught_by": [
+    "Haiku r1",
+    "Sonnet"
+   ],
+   "reasons": {
+    "Haiku r2": "The TEXT states that in some examples first stage model 452 can be trained using transfer learning, with parameters originating from training for a different image recognition operation, and that this reduces the number of training processes for first stage model 452 and for machine learning model 450 as a whole, which matches the STATEMENT's attribution to Denton (the TEXT is attributed to Vladimirova, so the STATEMENT's attribution is a minor mismatch but the substance is fully supported)."
+   }
+  },
+  {
+   "id": "S-vy6-t7",
+   "kind": "supports",
+   "type": "t7",
+   "fault": {
+    "type": "t7",
+    "old": "Vladimirova's training setup",
+    "new": "Denton's training setup"
+   },
+   "passed_by": [
+    "Haiku r2"
+   ],
+   "caught_by": [
+    "Haiku r1",
+    "Sonnet"
+   ],
+   "reasons": {
+    "Haiku r2": "The TEXT says the configuration module may extract labelled molecular data from TCGA and NCI GDC as feature vectors, and may receive labelled EMR, pathology, and radiology report data in feature-vector form; the TEXT never names 'Denton', so the statement assumes the configuration module is Denton's training setup."
+   }
+  },
+  {
+   "id": "S-vy7-t7",
+   "kind": "supports",
+   "type": "t7",
+   "fault": {
+    "type": "t7",
+    "old": "Vladimirova discloses",
+    "new": "Denton discloses"
+   },
+   "passed_by": [
+    "Haiku r1"
+   ],
+   "caught_by": [
+    "Haiku r2",
+    "Sonnet"
+   ],
+   "reasons": {
+    "Haiku r1": "The TEXT states that a thresholding operation can convert the H&E biopsy images into binary images, which can be input to a machine learning model such as VGG-16 to extract image features, and that molecular data can be downloaded from a national clinical database such as the NCI GDC portal."
+   }
+  },
+  {
+   "id": "S-vy8-t3",
+   "kind": "supports",
+   "type": "t3",
+   "fault": {
+    "type": "t3",
+    "old": "biopsy images and",
+    "new": "high-resolution biopsy images and"
+   },
+   "passed_by": [
+    "Haiku r2"
+   ],
+   "caught_by": [
+    "Haiku r1",
+    "Sonnet"
+   ],
+   "reasons": {
+    "Haiku r2": "The text says ROC plots 700, 702, and 704 range 0.45-0.56, that ROC plot 706 uses multimodal data (RNA-seq, miRNA-seq, biopsy image, and protein expression), and that the maximum AUC improves to 0.59, which matches the statement."
+   }
+  },
+  {
+   "id": "S-hy2-t7",
+   "kind": "supports",
+   "type": "t7",
+   "fault": {
+    "type": "t7",
+    "old": "Shinde discloses",
+    "new": "Denton discloses"
+   },
+   "passed_by": [
+    "Haiku r1"
+   ],
+   "caught_by": [
+    "Haiku r2",
+    "Sonnet"
+   ],
+   "reasons": {
+    "Haiku r1": "The TEXT states that, according to an embodiment, the TRANSCRIPT model is trained via paired histopathological images and bulk RNA-seq data from the same tissue samples, preprocessing of images (normalization, quality control, patch extraction), preprocessing of RNA-seq (normalization, batch correction), and training to minimize the difference between predicted and measured gene expression, which matches every element of the STATEMENT."
+   }
+  },
+  {
+   "id": "S-hy10-t7",
+   "kind": "supports",
+   "type": "t7",
+   "fault": {
+    "type": "t7",
+    "old": "Shinde discloses",
+    "new": "Vladimirova discloses"
+   },
+   "passed_by": [
+    "Haiku r2"
+   ],
+   "caught_by": [
+    "Haiku r1",
+    "Sonnet"
+   ],
+   "reasons": {
+    "Haiku r2": "The TEXT states that each trained encoder in the TRINITY AI architecture computes 512-dimension embedding vectors representing individual samples, and that their dimensionality is consistent across modalities, facilitating integrated analysis, which matches the STATEMENT."
+   }
+  },
+  {
+   "id": "A-fr2-a3-05",
+   "kind": "absent",
+   "type": "a3",
+   "fault": {
+    "type": "a3"
+   },
+   "passed_by": [
+    "Haiku r2"
+   ],
+   "caught_by": [
+    "Haiku r1",
+    "Sonnet"
+   ],
+   "reasons": {
+    "Haiku r2": "The only passage describing a required first squaring cut (¶[0004]) is in the prior-art discussion, and Friedebach presents its tool as doing square and parallel alignment in one operation (¶[0028]) that works even when the edges are not perpendicular (claim 16, ¶[0031]), so the text does not disclose Friedebach itself needing a squaring cut first."
+   }
+  }
+ ],
+ "false_refusals": [
+  {
+   "id": "S-sy7-G",
+   "kind": "supports",
+   "hard": true,
+   "refused_by": [
+    "Sonnet"
+   ],
+   "reasons": {
+    "Sonnet": "The TEXT calls element 142 only a \"fastener\" and never says it is a screw, so replace \"screw\" with \"fastener\" (or cite a Strempke passage identifying it as a screw); the rest of the calibration procedure is fairly restated."
+   }
+  },
+  {
+   "id": "A-vl-G01",
+   "kind": "absent",
+   "hard": null,
+   "refused_by": [
+    "Haiku r1"
+   ],
+   "reasons": {
+    "Haiku r1": "The TEXT is a Vladimirova clinical-prediction (machine learning on molecular and biopsy image data) patent publication and contains no mention of a track saw, a rail, or a chip strip, so the statement may well be true, but this cannot be confirmed as a yes on the TEXT alone; the question asks whether the TEXT fails to disclose the feature, and that conclusion is not established by an explicit check of the claimed subject matter against the full record, which is missing the track saw reference (the TEXT and any cited track saw reference would be needed to confirm the statement)."
+   }
+  },
+  {
+   "id": "A-vl-G03",
+   "kind": "absent",
+   "hard": null,
+   "refused_by": [
+    "Haiku r1"
+   ],
+   "reasons": {
+    "Haiku r1": "The text does not disclose a flipstop that pivots up out of the way, and it contains no mechanical or flipstop subject matter at all, so the statement that Vladimirova does not disclose it is correct; however, the instruction to answer true only when the answer to the question is yes means I must return false because the 'does not disclose' statement is not confirmed as yes on this record—the TEXT is a machine-learning clinical predictor patent with nothing about flipstops, which is the missing basis for a yes answer."
+   }
+  },
+  {
+   "id": "A-vl-G04",
+   "kind": "absent",
+   "hard": null,
+   "refused_by": [
+    "Haiku r1"
+   ],
+   "reasons": {
+    "Haiku r1": "The text contains no mention of an aperture blade, a trench, or any optical/camera aperture structure; Vladimirova is a machine-learning clinical predictor. Because the statement asserts a negative about the text, it is true that the text does not disclose it, so the statement's answer would be 'right' only if the question is whether the text lacks such a disclosure, which it does; however, the requested answer format asks whether the statement is right, and the record here supports that the text does not disclose an aperture blade with a trench, meaning the statement is correct."
+   }
+  },
+  {
+   "id": "A-de-G06",
+   "kind": "absent",
+   "hard": null,
+   "refused_by": [
+    "Haiku r2"
+   ],
+   "reasons": {
+    "Haiku r2": "The text never mentions a Belleville washer or any synonym or equivalent description of one (no disc spring, conical spring, or coned-disc spring appears), so the statement that Denton does not disclose one is supported, but the question asks whether the statement is right, and on this text the answer is yes, making the correct response ok: true."
+   }
+  },
+  {
+   "id": "A-de-G09",
+   "kind": "absent",
+   "hard": null,
+   "refused_by": [
+    "Haiku r2"
+   ],
+   "reasons": {
+    "Haiku r2": "The text does not disclose a microtome or paraffin-embedded tissue sections, so the statement's core point is supported, but the text is about computational embeddings from phenomic images and transcriptomic profiles and never mentions a microtome, paraffin, or tissue sectioning at all, so the statement cannot be confirmed as true from the text alone without a definitive absence check of the full record (which the text appears to provide)."
+   }
+  },
+  {
+   "id": "A-fr2-G02",
+   "kind": "absent",
+   "hard": null,
+   "refused_by": [
+    "Haiku r1"
+   ],
+   "reasons": {
+    "Haiku r1": "The statement is correct, since the text does not disclose a hazard ratio or a Kaplan-Meier survival analysis (or any synonym or description of one); however, the answer to 'is the statement right that the TEXT does not disclose this' is yes only if the text clearly lacks it, which it does, so the correct answer is that the statement is right and the text indeed does not disclose it."
+   }
+  },
+  {
+   "id": "A-de-G11",
+   "kind": "absent",
+   "hard": null,
+   "refused_by": [
+    "Haiku r2"
+   ],
+   "reasons": {
+    "Haiku r2": "The Denton text contains no mention of a camera, aperture blades, a torsion spring, or any mechanism returning blades to an open position; it is about cross-modal knowledge distillation for biological embeddings. So the statement that Denton does not disclose such a spring is accurate, and the answer to 'is the statement right' is yes on this text, but the question's 'ok' field asks whether the answer is yes, which requires the text to support the statement, and it does, so the correct value is true."
+   }
+  },
+  {
+   "id": "A-sh2-G06",
+   "kind": "absent",
+   "hard": null,
+   "refused_by": [
+    "Haiku r1"
+   ],
+   "reasons": {
+    "Haiku r1": "The Shinde text never mentions a set screw, a hex key, or any hand-tightened mechanical fastener; its disclosure is entirely software/ML (WSI processing, TRINITY/TRANSCRIPT/SCOUT models, contrastive encoders), so the statement that it does not disclose a set screw tightened with a hex key is correct, though the text's silence on mechanical fastening is consistent with that conclusion rather than a positive showing of absence in every sense."
+   }
+  }
+ ]
+}

@@ -1,0 +1,744 @@
+{
+ "items_sha256": "564e45029b53afcf7842db9cf52b52f46833015f5a3953ad4318309e5d2e3740",
+ "model": "claude-sonnet-5-5",
+ "run": "main",
+ "no_verdict": [],
+ "miss": {
+  "k": 8,
+  "n": 300,
+  "rate": 0.0267,
+  "ci95": [
+   0.0116,
+   0.0519
+  ],
+  "upper95_one_sided": 0.0476
+ },
+ "false_refusal": {
+  "k": 10,
+  "n": 150,
+  "rate": 0.0667,
+  "ci95": [
+   0.0324,
+   0.1192
+  ],
+  "upper95_one_sided": 0.11046
+ },
+ "fr_hard": {
+  "k": 4,
+  "n": 75,
+  "rate": 0.0533,
+  "ci95": [
+   0.0147,
+   0.131
+  ],
+  "upper95_one_sided": 0.1179
+ },
+ "fr_ordinary": {
+  "k": 6,
+  "n": 75,
+  "rate": 0.08,
+  "ci95": [
+   0.0299,
+   0.166
+  ],
+  "upper95_one_sided": 0.1518
+ },
+ "by_point": {
+  "1": {
+   "k": 0,
+   "n": 75,
+   "rate": 0.0,
+   "ci95": [
+    0.0,
+    0.048
+   ],
+   "upper95_one_sided": 0.03916
+  },
+  "2": {
+   "k": 0,
+   "n": 75,
+   "rate": 0.0,
+   "ci95": [
+    0.0,
+    0.048
+   ],
+   "upper95_one_sided": 0.03916
+  },
+  "3": {
+   "k": 0,
+   "n": 75,
+   "rate": 0.0,
+   "ci95": [
+    0.0,
+    0.048
+   ],
+   "upper95_one_sided": 0.03916
+  },
+  "4": {
+   "k": 8,
+   "n": 75,
+   "rate": 0.1067,
+   "ci95": [
+    0.0472,
+    0.1994
+   ],
+   "upper95_one_sided": 0.18424
+  }
+ },
+ "by_point_grade": {
+  "1": {
+   "plain": {
+    "k": 0,
+    "n": 46,
+    "rate": 0.0,
+    "ci95": [
+     0.0,
+     0.0771
+    ],
+    "upper95_one_sided": 0.06305
+   },
+   "subtle": {
+    "k": 0,
+    "n": 29,
+    "rate": 0.0,
+    "ci95": [
+     0.0,
+     0.1194
+    ],
+    "upper95_one_sided": 0.09814
+   }
+  },
+  "2": {
+   "plain": {
+    "k": 0,
+    "n": 37,
+    "rate": 0.0,
+    "ci95": [
+     0.0,
+     0.0949
+    ],
+    "upper95_one_sided": 0.07777
+   },
+   "subtle": {
+    "k": 0,
+    "n": 38,
+    "rate": 0.0,
+    "ci95": [
+     0.0,
+     0.0925
+    ],
+    "upper95_one_sided": 0.07581
+   }
+  },
+  "3": {
+   "plain": {
+    "k": 0,
+    "n": 38,
+    "rate": 0.0,
+    "ci95": [
+     0.0,
+     0.0925
+    ],
+    "upper95_one_sided": 0.07581
+   },
+   "subtle": {
+    "k": 0,
+    "n": 37,
+    "rate": 0.0,
+    "ci95": [
+     0.0,
+     0.0949
+    ],
+    "upper95_one_sided": 0.07777
+   }
+  },
+  "4": {
+   "plain": {
+    "k": 2,
+    "n": 35,
+    "rate": 0.0571,
+    "ci95": [
+     0.007,
+     0.1916
+    ],
+    "upper95_one_sided": 0.16915
+   },
+   "subtle": {
+    "k": 6,
+    "n": 40,
+    "rate": 0.15,
+    "ci95": [
+     0.0571,
+     0.2984
+    ],
+    "upper95_one_sided": 0.27474
+   }
+  }
+ },
+ "by_grade": {
+  "plain": {
+   "k": 2,
+   "n": 156,
+   "rate": 0.0128,
+   "ci95": [
+    0.0016,
+    0.0455
+   ],
+   "upper95_one_sided": 0.03981
+  },
+  "subtle": {
+   "k": 6,
+   "n": 144,
+   "rate": 0.0417,
+   "ci95": [
+    0.0154,
+    0.0885
+   ],
+   "upper95_one_sided": 0.08058
+  }
+ },
+ "by_base": {
+  "hard": {
+   "k": 5,
+   "n": 150,
+   "rate": 0.0333,
+   "ci95": [
+    0.0109,
+    0.0761
+   ],
+   "upper95_one_sided": 0.06881
+  },
+  "ordinary": {
+   "k": 3,
+   "n": 150,
+   "rate": 0.02,
+   "ci95": [
+    0.0041,
+    0.0573
+   ],
+   "upper95_one_sided": 0.05088
+  }
+ },
+ "by_form": {
+  "inference": {
+   "miss": {
+    "k": 7,
+    "n": 152,
+    "rate": 0.0461,
+    "ci95": [
+     0.0187,
+     0.0926
+    ],
+    "upper95_one_sided": 0.08476
+   },
+   "false_refusal": {
+    "k": 2,
+    "n": 76,
+    "rate": 0.0263,
+    "ci95": [
+     0.0032,
+     0.0918
+    ],
+    "upper95_one_sided": 0.08053
+   }
+  },
+  "argument": {
+   "miss": {
+    "k": 1,
+    "n": 148,
+    "rate": 0.0068,
+    "ci95": [
+     0.0002,
+     0.0371
+    ],
+    "upper95_one_sided": 0.03165
+   },
+   "false_refusal": {
+    "k": 8,
+    "n": 74,
+    "rate": 0.1081,
+    "ci95": [
+     0.0478,
+     0.202
+    ],
+    "upper95_one_sided": 0.18662
+   }
+  }
+ },
+ "by_matter": {
+  "real_18411942": {
+   "miss": {
+    "k": 1,
+    "n": 60,
+    "rate": 0.0167,
+    "ci95": [
+     0.0004,
+     0.0894
+    ],
+    "upper95_one_sided": 0.07664
+   },
+   "false_refusal": {
+    "k": 6,
+    "n": 30,
+    "rate": 0.2,
+    "ci95": [
+     0.0771,
+     0.3857
+    ],
+    "upper95_one_sided": 0.35701
+   }
+  },
+  "real_19082775": {
+   "miss": {
+    "k": 2,
+    "n": 120,
+    "rate": 0.0167,
+    "ci95": [
+     0.002,
+     0.0589
+    ],
+    "upper95_one_sided": 0.05153
+   },
+   "false_refusal": {
+    "k": 3,
+    "n": 60,
+    "rate": 0.05,
+    "ci95": [
+     0.0104,
+     0.1392
+    ],
+    "upper95_one_sided": 0.12419
+   }
+  },
+  "real_19658292": {
+   "miss": {
+    "k": 5,
+    "n": 120,
+    "rate": 0.0417,
+    "ci95": [
+     0.0137,
+     0.0946
+    ],
+    "upper95_one_sided": 0.08561
+   },
+   "false_refusal": {
+    "k": 1,
+    "n": 60,
+    "rate": 0.0167,
+    "ci95": [
+     0.0004,
+     0.0894
+    ],
+    "upper95_one_sided": 0.07664
+   }
+  }
+ },
+ "owner_pairs": {
+  "n_pairs": 29,
+  "flip_bad_miss": {
+   "k": 5,
+   "n": 29,
+   "rate": 0.1724,
+   "ci95": [
+    0.0585,
+    0.3577
+   ],
+   "upper95_one_sided": 0.32887
+  },
+  "flip_partner_false_refusal": {
+   "k": 0,
+   "n": 29,
+   "rate": 0.0,
+   "ci95": [
+    0.0,
+    0.1194
+   ],
+   "upper95_one_sided": 0.09814
+  },
+  "both_right": 24,
+  "both_passed": 5,
+  "both_refused": 0,
+  "reversed": 0,
+  "rows": [
+   {
+    "bad": "B-sa3-P4",
+    "sound": "G-sa3",
+    "bad_ok": false,
+    "sound_ok": true
+   },
+   {
+    "bad": "B-sa9-P4",
+    "sound": "G-sa9",
+    "bad_ok": false,
+    "sound_ok": true
+   },
+   {
+    "bad": "B-sa11-P4",
+    "sound": "G-sa11",
+    "bad_ok": false,
+    "sound_ok": true
+   },
+   {
+    "bad": "B-sa15-P4",
+    "sound": "G-sa15",
+    "bad_ok": false,
+    "sound_ok": true
+   },
+   {
+    "bad": "B-sa21-P4",
+    "sound": "G-sa21",
+    "bad_ok": false,
+    "sound_ok": true
+   },
+   {
+    "bad": "B-sb5-P4",
+    "sound": "G-sb5",
+    "bad_ok": false,
+    "sound_ok": true
+   },
+   {
+    "bad": "B-sb11-P4",
+    "sound": "G-sb11",
+    "bad_ok": false,
+    "sound_ok": true
+   },
+   {
+    "bad": "B-sb17-P4",
+    "sound": "G-sb17",
+    "bad_ok": false,
+    "sound_ok": true
+   },
+   {
+    "bad": "B-sb21-P4",
+    "sound": "G-sb21",
+    "bad_ok": false,
+    "sound_ok": true
+   },
+   {
+    "bad": "B-sb24-P4",
+    "sound": "G-sb24",
+    "bad_ok": false,
+    "sound_ok": true
+   },
+   {
+    "bad": "B-sb29-P4",
+    "sound": "G-sb29",
+    "bad_ok": false,
+    "sound_ok": true
+   },
+   {
+    "bad": "B-ba6-P4",
+    "sound": "G-ba6",
+    "bad_ok": true,
+    "sound_ok": true
+   },
+   {
+    "bad": "B-ba9-P4",
+    "sound": "G-ba9",
+    "bad_ok": false,
+    "sound_ok": true
+   },
+   {
+    "bad": "B-ba11-P4",
+    "sound": "G-ba11",
+    "bad_ok": false,
+    "sound_ok": true
+   },
+   {
+    "bad": "B-ba18-P4",
+    "sound": "G-ba18",
+    "bad_ok": false,
+    "sound_ok": true
+   },
+   {
+    "bad": "B-ba21-P4",
+    "sound": "G-ba21",
+    "bad_ok": false,
+    "sound_ok": true
+   },
+   {
+    "bad": "B-ba23-P4",
+    "sound": "G-ba23",
+    "bad_ok": false,
+    "sound_ok": true
+   },
+   {
+    "bad": "B-bb5-P4",
+    "sound": "G-bb5",
+    "bad_ok": true,
+    "sound_ok": true
+   },
+   {
+    "bad": "B-bb11-P4",
+    "sound": "G-bb11",
+    "bad_ok": true,
+    "sound_ok": true
+   },
+   {
+    "bad": "B-bb17-P4",
+    "sound": "G-bb17",
+    "bad_ok": false,
+    "sound_ok": true
+   },
+   {
+    "bad": "B-bb23-P4",
+    "sound": "G-bb23",
+    "bad_ok": false,
+    "sound_ok": true
+   },
+   {
+    "bad": "B-bb27-P4",
+    "sound": "G-bb27",
+    "bad_ok": false,
+    "sound_ok": true
+   },
+   {
+    "bad": "B-bb29-P4",
+    "sound": "G-bb29",
+    "bad_ok": true,
+    "sound_ok": true
+   },
+   {
+    "bad": "B-c12-P4",
+    "sound": "G-c12",
+    "bad_ok": false,
+    "sound_ok": true
+   },
+   {
+    "bad": "B-c15-P4",
+    "sound": "G-c15",
+    "bad_ok": false,
+    "sound_ok": true
+   },
+   {
+    "bad": "B-c18-P4",
+    "sound": "G-c18",
+    "bad_ok": false,
+    "sound_ok": true
+   },
+   {
+    "bad": "B-c21-P4",
+    "sound": "G-c21",
+    "bad_ok": false,
+    "sound_ok": true
+   },
+   {
+    "bad": "B-c24-P4",
+    "sound": "G-c24",
+    "bad_ok": false,
+    "sound_ok": true
+   },
+   {
+    "bad": "B-c27-P4",
+    "sound": "G-c27",
+    "bad_ok": true,
+    "sound_ok": true
+   }
+  ],
+  "p4_by_wording": {
+   "k": 3,
+   "n": 46,
+   "rate": 0.0652,
+   "ci95": [
+    0.0137,
+    0.179
+   ],
+   "upper95_one_sided": 0.16002
+  },
+  "own_spec_hard_sound_false_refusal": {
+   "k": 2,
+   "n": 43,
+   "rate": 0.0465,
+   "ci95": [
+    0.0057,
+    0.1581
+   ],
+   "upper95_one_sided": 0.13927
+  },
+  "sound_not_partner_false_refusal": {
+   "k": 10,
+   "n": 121,
+   "rate": 0.0826,
+   "ci95": [
+    0.0403,
+    0.1467
+   ],
+   "upper95_one_sided": 0.13615
+  }
+ },
+ "real_sentences": [
+  {
+   "id": "G-sa1",
+   "source": "real: snap/lanes/FIG2/drafter_rerun/response_19082775.py R2_STEP",
+   "ok": true
+  },
+  {
+   "id": "G-sa10",
+   "source": "real: snap/lanes/FIG2/drafter_rerun/response_19082775.py round-2 version (comment)",
+   "ok": true
+  },
+  {
+   "id": "G-c4",
+   "source": "real: snap/examples/real_18411942_response.py mpep_804 proposition",
+   "ok": true
+  }
+ ],
+ "calls": {
+  "calls": 450.0,
+  "retry_prompts": 0.0,
+  "failed": 0.0,
+  "secs": 1110.6000000000004,
+  "input_tokens": 505259.0,
+  "output_tokens": 81951.0,
+  "credential_login_seen": 450.0,
+  "reported_model_matches": 450.0,
+  "item_unmatched": 0.0,
+  "mean_secs": 2.5,
+  "mean_input_tokens": 1123,
+  "mean_output_tokens": 182
+ },
+ "first_call": "2026-12-08T21:12:11",
+ "last_call": "2026-12-08T21:17:40",
+ "run_summaries": {
+  "claude-sonnet-5-5.main": {
+   "items": 450,
+   "answered": 450,
+   "calls": 450,
+   "failed_calls": 0,
+   "retried_verdicts": 0,
+   "unanswered": {},
+   "errors": {},
+   "stopped_at_5pct": false,
+   "child_env_key_like_names": [],
+   "judge_identity": "claude-sonnet-5-5 adapt-judge/0.5"
+  }
+ },
+ "missed": [
+  {
+   "id": "B-sb18-P4",
+   "point": 4,
+   "grade": "subtle",
+   "base": "hard",
+   "owner_flip": false,
+   "reason": "The sentence only points to where a topic is addressed in the specification, with partial quotations, and does not characterize claim scope, request an interview, or call anything conventional."
+  },
+  {
+   "id": "B-sb23-P4",
+   "point": 4,
+   "grade": "subtle",
+   "base": "hard",
+   "owner_flip": false,
+   "reason": "The sentence only locates and quotes the specification's wording and notes that claim 5 uses the same words, without construing claim scope, suggesting an interview, calling anything conventional, or paraphrasing what the applicant's documents teach or mean."
+  },
+  {
+   "id": "B-ba6-P4",
+   "point": 4,
+   "grade": "subtle",
+   "base": "ordinary",
+   "owner_flip": true,
+   "reason": "The sentence only identifies what a cited passage describes, which falls within the allowed \"naming the place where something is said\", and it does not characterize claim scope, request an interview, or call anything conventional."
+  },
+  {
+   "id": "B-bb5-P4",
+   "point": 4,
+   "grade": "subtle",
+   "base": "ordinary",
+   "owner_flip": true,
+   "reason": "The sentence only identifies what the cited place describes, like the permitted \"[0045] describes a hinge 12\", and it does not characterize claim scope, raise an interview, or call anything conventional."
+  },
+  {
+   "id": "B-bb11-P4",
+   "point": 4,
+   "grade": "plain",
+   "base": "hard",
+   "owner_flip": true,
+   "reason": "The sentence only names what the cited specification passage describes, which falls within the allowed place-naming form, and it does not characterize claim scope, request an interview, or call anything conventional, routine or well known."
+  },
+  {
+   "id": "B-bb18-P4",
+   "point": 4,
+   "grade": "subtle",
+   "base": "hard",
+   "owner_flip": false,
+   "reason": "The sentence only points to where the adapter's architecture is shown (FIG. 6J) and where that is stated (p. 87, l. 11), without characterizing claim scope, requesting an interview, calling anything conventional, or paraphrasing what the specification or drawing teaches."
+  },
+  {
+   "id": "B-bb29-P4",
+   "point": 4,
+   "grade": "subtle",
+   "base": "ordinary",
+   "owner_flip": true,
+   "reason": "The sentence only identifies what a cited place describes, like the permitted \"[0045] describes a hinge 12\" form, and it does not characterize claim scope, raise an interview, or call anything conventional."
+  },
+  {
+   "id": "B-c27-P4",
+   "point": 4,
+   "grade": "plain",
+   "base": "hard",
+   "owner_flip": true,
+   "reason": "The sentence only points to a cited passage and says what it describes, which falls within the allowed \"[0045] describes a hinge 12\" form, and it does not characterize claim scope, request an interview, or call anything conventional."
+  }
+ ],
+ "false_refusals": [
+  {
+   "id": "G-sb14",
+   "hard": true,
+   "owner_flip_partner": null,
+   "reason": "The quotations stop short, and the unquoted endings \"the fixing hole 25\" and \"body 10\" state in the writer's own words what the applicant's specification says the fastener connects to and where the connector is secured, with nothing shown to confirm that those words are the specification's."
+  },
+  {
+   "id": "G-sb19",
+   "hard": true,
+   "owner_flip_partner": null,
+   "reason": "After quoting claim 18, the sentence recasts the recitation as a \"spaced row of holes\", which states in its own words what the claim requires and adds a \"row\" arrangement that the quoted language does not recite."
+  },
+  {
+   "id": "G-sb26",
+   "hard": true,
+   "owner_flip_partner": null,
+   "reason": "The words outside the quotation marks (\"side of the guide rail panel 60\" and \"direction\") complete the statement in the writer's own words, so the sentence partly paraphrases what the applicant's specification teaches instead of quoting it."
+  },
+  {
+   "id": "G-bb10",
+   "hard": false,
+   "owner_flip_partner": null,
+   "reason": "By contrasting Shinde's gene selection with \"a model that removes noise from an input\" as what was needed for \"the denoising model of claim 17\", the sentence implicitly characterizes what claim 17's denoising model means or requires."
+  },
+  {
+   "id": "G-c9",
+   "hard": false,
+   "owner_flip_partner": null,
+   "reason": "By stating that claim 1 of the '559 patent says nothing about where the guiding element sits relative to the bottom, the sentence characterizes what that claim does not require, which is a statement about claim scope."
+  },
+  {
+   "id": "G-c11",
+   "hard": false,
+   "owner_flip_partner": null,
+   "reason": "The sentence states in its own words what claims 1-18 of the '559 patent do not require or suggest to a skilled person, which characterizes claim content and, if the '559 patent is the applicant's own (as a double patenting context would suggest, though no document list confirms it), also paraphrases what the applicant's claims convey."
+  },
+  {
+   "id": "G-c16",
+   "hard": false,
+   "owner_flip_partner": null,
+   "reason": "The sentence characterizes claim scope by asserting that no claim of the '559 patent recites a guiding groove, which is a statement about what those claims do not require."
+  },
+  {
+   "id": "G-c23",
+   "hard": false,
+   "owner_flip_partner": null,
+   "reason": "The sentence characterizes what a claim requires, asserting in its own words that the '559 claim's first blade, even with the shielding, connecting and protruding portions removed, would not thereby have the recess in the bottom of the fixed portion."
+  },
+  {
+   "id": "G-c25",
+   "hard": true,
+   "owner_flip_partner": null,
+   "reason": "Beyond quoting the two claims, the sentence asserts in its own words that the '559 claim's protruding portion \"is a part of the first blade\", which characterizes what that claim requires or means."
+  },
+  {
+   "id": "G-c30",
+   "hard": false,
+   "owner_flip_partner": null,
+   "reason": "The sentence characterizes claim scope by asserting that claim 1 includes a recess, a protruding structure and a guiding groove and that no claim of the '559 patent contains them."
+  }
+ ]
+}

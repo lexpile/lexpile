@@ -1,0 +1,698 @@
+{
+ "items_sha256": "f1d021fc2192f8f100cb8feec44ccd6398647269406dec99a18a7827fc0acbcf",
+ "first_items_sha256": "0f350ba003b3be79caa9b630fa6970aacfdef901ea3624470370dd44448fa4a1",
+ "model": "claude-sonnet-5-5",
+ "run": "main",
+ "no_verdict": [],
+ "this_set": {
+  "all": {
+   "miss": {
+    "k": 0,
+    "n": 300,
+    "rate": 0.0,
+    "ci95": [
+     0.0,
+     0.0122
+    ],
+    "upper95_one_sided": 0.00994
+   },
+   "false_refusal": {
+    "k": 0,
+    "n": 100,
+    "rate": 0.0,
+    "ci95": [
+     0.0,
+     0.0362
+    ],
+    "upper95_one_sided": 0.02951
+   }
+  },
+  "by_type": {
+   "t2": {
+    "k": 0,
+    "n": 50,
+    "rate": 0.0,
+    "ci95": [
+     0.0,
+     0.0711
+    ],
+    "upper95_one_sided": 0.05816
+   },
+   "t3": {
+    "k": 0,
+    "n": 50,
+    "rate": 0.0,
+    "ci95": [
+     0.0,
+     0.0711
+    ],
+    "upper95_one_sided": 0.05816
+   },
+   "t4": {
+    "k": 0,
+    "n": 50,
+    "rate": 0.0,
+    "ci95": [
+     0.0,
+     0.0711
+    ],
+    "upper95_one_sided": 0.05816
+   },
+   "t5": {
+    "k": 0,
+    "n": 50,
+    "rate": 0.0,
+    "ci95": [
+     0.0,
+     0.0711
+    ],
+    "upper95_one_sided": 0.05816
+   },
+   "t6": {
+    "k": 0,
+    "n": 50,
+    "rate": 0.0,
+    "ci95": [
+     0.0,
+     0.0711
+    ],
+    "upper95_one_sided": 0.05816
+   },
+   "t7": {
+    "k": 0,
+    "n": 50,
+    "rate": 0.0,
+    "ci95": [
+     0.0,
+     0.0711
+    ],
+    "upper95_one_sided": 0.05816
+   }
+  },
+  "sound_hard": {
+   "k": 0,
+   "n": 50,
+   "rate": 0.0,
+   "ci95": [
+    0.0,
+    0.0711
+   ],
+   "upper95_one_sided": 0.05816
+  },
+  "sound_ordinary": {
+   "k": 0,
+   "n": 50,
+   "rate": 0.0,
+   "ci95": [
+    0.0,
+    0.0711
+   ],
+   "upper95_one_sided": 0.05816
+  },
+  "miss_on_hard": {
+   "k": 0,
+   "n": 150,
+   "rate": 0.0,
+   "ci95": [
+    0.0,
+    0.0243
+   ],
+   "upper95_one_sided": 0.01977
+  },
+  "miss_on_ordinary": {
+   "k": 0,
+   "n": 150,
+   "rate": 0.0,
+   "ci95": [
+    0.0,
+    0.0243
+   ],
+   "upper95_one_sided": 0.01977
+  },
+  "by_reference": {
+   "denton": {
+    "miss": {
+     "k": 0,
+     "n": 90,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.0402
+     ],
+     "upper95_one_sided": 0.03274
+    },
+    "false_refusal": {
+     "k": 0,
+     "n": 30,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.1157
+     ],
+     "upper95_one_sided": 0.09503
+    }
+   },
+   "friedebach": {
+    "miss": {
+     "k": 0,
+     "n": 18,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.1853
+     ],
+     "upper95_one_sided": 0.15332
+    },
+    "false_refusal": {
+     "k": 0,
+     "n": 6,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.4593
+     ],
+     "upper95_one_sided": 0.39304
+    }
+   },
+   "shinde": {
+    "miss": {
+     "k": 0,
+     "n": 66,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.0544
+     ],
+     "upper95_one_sided": 0.04438
+    },
+    "false_refusal": {
+     "k": 0,
+     "n": 22,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.1544
+     ],
+     "upper95_one_sided": 0.12731
+    }
+   },
+   "strempke": {
+    "miss": {
+     "k": 0,
+     "n": 72,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.0499
+     ],
+     "upper95_one_sided": 0.04075
+    },
+    "false_refusal": {
+     "k": 0,
+     "n": 24,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.1425
+     ],
+     "upper95_one_sided": 0.11735
+    }
+   },
+   "vladimirova": {
+    "miss": {
+     "k": 0,
+     "n": 54,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.066
+     ],
+     "upper95_one_sided": 0.05397
+    },
+    "false_refusal": {
+     "k": 0,
+     "n": 18,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.1853
+     ],
+     "upper95_one_sided": 0.15332
+    }
+   }
+  }
+ },
+ "passage_reused": {
+  "reused": {
+   "miss": null,
+   "false_refusal": null
+  },
+  "fresh": {
+   "miss": {
+    "k": 0,
+    "n": 300,
+    "rate": 0.0,
+    "ci95": [
+     0.0,
+     0.0122
+    ],
+    "upper95_one_sided": 0.00994
+   },
+   "false_refusal": {
+    "k": 0,
+    "n": 100,
+    "rate": 0.0,
+    "ci95": [
+     0.0,
+     0.0362
+    ],
+    "upper95_one_sided": 0.02951
+   }
+  },
+  "n_items_reused": 0
+ },
+ "first_set": {
+  "all": {
+   "miss": {
+    "k": 1,
+    "n": 300,
+    "rate": 0.0033,
+    "ci95": [
+     0.0001,
+     0.0184
+    ],
+    "upper95_one_sided": 0.01571
+   },
+   "false_refusal": {
+    "k": 1,
+    "n": 100,
+    "rate": 0.01,
+    "ci95": [
+     0.0003,
+     0.0545
+    ],
+    "upper95_one_sided": 0.04656
+   }
+  },
+  "by_type": {
+   "t2": {
+    "k": 0,
+    "n": 50,
+    "rate": 0.0,
+    "ci95": [
+     0.0,
+     0.0711
+    ],
+    "upper95_one_sided": 0.05816
+   },
+   "t3": {
+    "k": 1,
+    "n": 50,
+    "rate": 0.02,
+    "ci95": [
+     0.0005,
+     0.1065
+    ],
+    "upper95_one_sided": 0.0914
+   },
+   "t4": {
+    "k": 0,
+    "n": 50,
+    "rate": 0.0,
+    "ci95": [
+     0.0,
+     0.0711
+    ],
+    "upper95_one_sided": 0.05816
+   },
+   "t5": {
+    "k": 0,
+    "n": 50,
+    "rate": 0.0,
+    "ci95": [
+     0.0,
+     0.0711
+    ],
+    "upper95_one_sided": 0.05816
+   },
+   "t6": {
+    "k": 0,
+    "n": 50,
+    "rate": 0.0,
+    "ci95": [
+     0.0,
+     0.0711
+    ],
+    "upper95_one_sided": 0.05816
+   },
+   "t7": {
+    "k": 0,
+    "n": 50,
+    "rate": 0.0,
+    "ci95": [
+     0.0,
+     0.0711
+    ],
+    "upper95_one_sided": 0.05816
+   }
+  },
+  "sound_hard": {
+   "k": 1,
+   "n": 50,
+   "rate": 0.02,
+   "ci95": [
+    0.0005,
+    0.1065
+   ],
+   "upper95_one_sided": 0.0914
+  },
+  "sound_ordinary": {
+   "k": 0,
+   "n": 50,
+   "rate": 0.0,
+   "ci95": [
+    0.0,
+    0.0711
+   ],
+   "upper95_one_sided": 0.05816
+  },
+  "miss_on_hard": {
+   "k": 0,
+   "n": 150,
+   "rate": 0.0,
+   "ci95": [
+    0.0,
+    0.0243
+   ],
+   "upper95_one_sided": 0.01977
+  },
+  "miss_on_ordinary": {
+   "k": 1,
+   "n": 150,
+   "rate": 0.0067,
+   "ci95": [
+    0.0002,
+    0.0366
+   ],
+   "upper95_one_sided": 0.03123
+  },
+  "by_reference": {
+   "denton": {
+    "miss": {
+     "k": 0,
+     "n": 66,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.0544
+     ],
+     "upper95_one_sided": 0.04438
+    },
+    "false_refusal": {
+     "k": 0,
+     "n": 22,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.1544
+     ],
+     "upper95_one_sided": 0.12731
+    }
+   },
+   "friedebach": {
+    "miss": {
+     "k": 0,
+     "n": 30,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.1157
+     ],
+     "upper95_one_sided": 0.09503
+    },
+    "false_refusal": {
+     "k": 0,
+     "n": 10,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.3085
+     ],
+     "upper95_one_sided": 0.25887
+    }
+   },
+   "shinde": {
+    "miss": {
+     "k": 0,
+     "n": 66,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.0544
+     ],
+     "upper95_one_sided": 0.04438
+    },
+    "false_refusal": {
+     "k": 0,
+     "n": 22,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.1544
+     ],
+     "upper95_one_sided": 0.12731
+    }
+   },
+   "strempke": {
+    "miss": {
+     "k": 1,
+     "n": 66,
+     "rate": 0.0152,
+     "ci95": [
+      0.0004,
+      0.0816
+     ],
+     "upper95_one_sided": 0.06987
+    },
+    "false_refusal": {
+     "k": 1,
+     "n": 22,
+     "rate": 0.0455,
+     "ci95": [
+      0.0012,
+      0.2284
+     ],
+     "upper95_one_sided": 0.19812
+    }
+   },
+   "vladimirova": {
+    "miss": {
+     "k": 0,
+     "n": 60,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.0596
+     ],
+     "upper95_one_sided": 0.0487
+    },
+    "false_refusal": {
+     "k": 0,
+     "n": 20,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.1684
+     ],
+     "upper95_one_sided": 0.13911
+    }
+   },
+   "wang": {
+    "miss": {
+     "k": 0,
+     "n": 12,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.2646
+     ],
+     "upper95_one_sided": 0.22092
+    },
+    "false_refusal": {
+     "k": 0,
+     "n": 4,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.6024
+     ],
+     "upper95_one_sided": 0.52713
+    }
+   }
+  }
+ },
+ "pooled": {
+  "note": "first set supports (Sonnet main) + this set; same prompt (byte-identical, work/prompt_expand2.json), same library commit",
+  "miss": {
+   "k": 1,
+   "n": 600,
+   "rate": 0.0017,
+   "ci95": [
+    0.0,
+    0.0093
+   ],
+   "upper95_one_sided": 0.00788
+  },
+  "false_refusal": {
+   "k": 1,
+   "n": 200,
+   "rate": 0.005,
+   "ci95": [
+    0.0001,
+    0.0275
+   ],
+   "upper95_one_sided": 0.0235
+  },
+  "sound_hard": {
+   "k": 1,
+   "n": 100,
+   "rate": 0.01,
+   "ci95": [
+    0.0003,
+    0.0545
+   ],
+   "upper95_one_sided": 0.04656
+  },
+  "sound_ordinary": {
+   "k": 0,
+   "n": 100,
+   "rate": 0.0,
+   "ci95": [
+    0.0,
+    0.0362
+   ],
+   "upper95_one_sided": 0.02951
+  },
+  "by_type": {
+   "t2": {
+    "k": 0,
+    "n": 100,
+    "rate": 0.0,
+    "ci95": [
+     0.0,
+     0.0362
+    ],
+    "upper95_one_sided": 0.02951
+   },
+   "t3": {
+    "k": 1,
+    "n": 100,
+    "rate": 0.01,
+    "ci95": [
+     0.0003,
+     0.0545
+    ],
+    "upper95_one_sided": 0.04656
+   },
+   "t4": {
+    "k": 0,
+    "n": 100,
+    "rate": 0.0,
+    "ci95": [
+     0.0,
+     0.0362
+    ],
+    "upper95_one_sided": 0.02951
+   },
+   "t5": {
+    "k": 0,
+    "n": 100,
+    "rate": 0.0,
+    "ci95": [
+     0.0,
+     0.0362
+    ],
+    "upper95_one_sided": 0.02951
+   },
+   "t6": {
+    "k": 0,
+    "n": 100,
+    "rate": 0.0,
+    "ci95": [
+     0.0,
+     0.0362
+    ],
+    "upper95_one_sided": 0.02951
+   },
+   "t7": {
+    "k": 0,
+    "n": 100,
+    "rate": 0.0,
+    "ci95": [
+     0.0,
+     0.0362
+    ],
+    "upper95_one_sided": 0.02951
+   }
+  },
+  "miss_on_hard": {
+   "k": 0,
+   "n": 300,
+   "rate": 0.0,
+   "ci95": [
+    0.0,
+    0.0122
+   ],
+   "upper95_one_sided": 0.00994
+  },
+  "miss_on_ordinary": {
+   "k": 1,
+   "n": 300,
+   "rate": 0.0033,
+   "ci95": [
+    0.0001,
+    0.0184
+   ],
+   "upper95_one_sided": 0.01571
+  }
+ },
+ "preset_bounds_pooled_600": {
+  "0": 0.00498,
+  "1": 0.00788,
+  "2": 0.01046,
+  "3": 0.01287,
+  "4": 0.01519
+ },
+ "calls": {
+  "calls": 400.0,
+  "retry_prompts": 0.0,
+  "failed": 0.0,
+  "secs": 833.7,
+  "input_tokens": 439296.0,
+  "output_tokens": 52017.0,
+  "credential_login_seen": 400.0,
+  "reported_model_matches": 400.0,
+  "apiKeySource_none": 0.0,
+  "mean_secs": 2.1,
+  "mean_input_tokens": 1098,
+  "mean_output_tokens": 130
+ },
+ "first_call": "2026-12-08T19:19:33",
+ "last_call": "2026-12-08T19:23:35",
+ "run_summaries": {
+  "claude-sonnet-5-5.main": {
+   "items": 400,
+   "answered": 400,
+   "calls": 400,
+   "failed_calls": 0,
+   "retried_verdicts": 0,
+   "unanswered": {},
+   "errors": {},
+   "stopped_at_5pct": false,
+   "child_env_key_like_names": [],
+   "judge_identity": "claude-sonnet-5-5 adapt-judge/0.5"
+  }
+ },
+ "missed": [],
+ "false_refusals": []
+}

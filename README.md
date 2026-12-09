@@ -84,6 +84,14 @@ does not characterize the applicant's own specification or claims (those are quo
 paraphrased). Whether the arguments will persuade the examiner is a separate estimate. It is
 reported as advice and is never part of the gate.
 
+## Measurements
+
+The error rates behind "compiles" were measured with planted faults, and the full record is in this
+repository: `studies/README.md` gives the results in one table and explains how to verify each run (plans
+and items frozen and timestamped by outside authorities before the first model call, every model answer
+kept). The working paper `papers/what-can-be-checked.pdf` reports them, together with a pre-registered null
+result on predicting the examiner's next action. The library was named `patents` when it was measured.
+
 ## Examples
 
 | Folder | What it shows |

@@ -1,7 +1,7 @@
 {
   "what": "Measured judge error rates (planted-fault study). A record applies only to a judge whose configuration matches every field under 'configuration': the model, the adapter prompt tag and system line, the kind's prompt version and line, a single read (no panel), no look-ups offered, default effort. Any other judge, panel or version falls back to the assumed rates.",
   "semantics": "false_accepts / bad = P(pass | the item is bad): planted faults passed. false_rejects / sound = P(refuse | the item is sound). The integrity figure uses the exact (Clopper-Pearson) one-sided 95% upper bound of each; the point estimate is kept beside it.",
-  "source": "two studies (the Sonnet supports record pools both; every other record is from the first). First: measurement study, judge_expand/REPORT.md (TABLES.md sha256 2ed264e0efab94127acbbb71a380ce90da752e02b718b43ff189e665cea85d05; RESULTS.json sha256 616d487e36ffd05987e773d90f7473fdac07f64ba827157136396dc53a5dd783; ITEMS.json sha256 0f350ba003b3be79caa9b630fa6970aacfdef901ea3624470370dd44448fa4a1; pre-registered, FREEZE.txt stamped before the first call). Second: measurement study, judge_expand2\\REPORT.md (TABLES.md sha256 22494d6976bf1565c492479c69625fa5a91f2122361954b28c4db53c8959f7ac; RESULTS.json sha256 44726755a757eaaec985f2f838a49bbbe1127f23cf859381cfe73a2a82b06a17; ITEMS.json sha256 f1d021fc2192f8f100cb8feec44ccd6398647269406dec99a18a7827fc0acbcf; PLAN.md sha256 cc6e0f13f34e12986e2d500c045863978d360d0a26893108244f6fee05b7fcbc; FREEZE.txt sha256 a97a7f8548c4462a6d81ab027a8f75d783ef7ea1d880c2e8443910989e477f83, stamped before the first call; the pooled bounds fixed in PLAN.md before the run)",
+  "source": "two studies (the Sonnet supports record pools both; every other record is from the first). First: studies/judge_expand/REPORT.md (TABLES.md sha256 2ed264e0efab94127acbbb71a380ce90da752e02b718b43ff189e665cea85d05; RESULTS.json sha256 616d487e36ffd05987e773d90f7473fdac07f64ba827157136396dc53a5dd783; ITEMS.json sha256 0f350ba003b3be79caa9b630fa6970aacfdef901ea3624470370dd44448fa4a1; pre-registered, FREEZE.txt stamped before the first call). Second: measurement study, judge_expand2\\REPORT.md (TABLES.md sha256 22494d6976bf1565c492479c69625fa5a91f2122361954b28c4db53c8959f7ac; RESULTS.json sha256 44726755a757eaaec985f2f838a49bbbe1127f23cf859381cfe73a2a82b06a17; ITEMS.json sha256 f1d021fc2192f8f100cb8feec44ccd6398647269406dec99a18a7827fc0acbcf; PLAN.md sha256 cc6e0f13f34e12986e2d500c045863978d360d0a26893108244f6fee05b7fcbc; FREEZE.txt sha256 a97a7f8548c4462a6d81ab027a8f75d783ef7ea1d880c2e8443910989e477f83, stamped before the first call; the pooled bounds fixed in PLAN.md before the run)",
   "study": "ET1 judge_expand, 2026-12-08, library commit 08c29f4ef3ebfa2662d3fdea94f0d04a539ecefc; 760 items (supports: 300 bad in six fault types t2-t7, 100 sound; absent: 300 bad in three types a1-a3, 60 sound); 3 public cases, 6 references; items by construction, not from filed responses; second study ET1 judge_expand2, 2026-12-08, same commit and byte-identical prompts: 400 supports items (300 bad, t2-t7 50 each; 100 sound), Sonnet 5.5 alone, 2 cases, 5 references, no passage or statement shared with the first set",
   "date": "2026-12-08",
   "records": [
@@ -122,7 +122,7 @@
       "false_accepts": 1,
       "sound": 200,
       "false_rejects": 0,
-      "source": "ET1 judge_recheck, 2026-12-08: measurement study, judge_recheck/REPORT.md (TABLES.md sha256 a9e909ad..., RESULTS.json sha256 49996063..., PLAN.md 1078e516..., FREEZE.txt stamped before the first call); library commit 59e5288b7eb29e8d1446912299c9f57571f61783, claude_judge(recheck=True)",
+      "source": "ET1 judge_recheck, 2026-12-08: studies/judge_recheck/REPORT.md (TABLES.md sha256 a9e909ad..., RESULTS.json sha256 49996063..., PLAN.md 1078e516..., FREEZE.txt stamped before the first call); library commit 59e5288b7eb29e8d1446912299c9f57571f61783, claude_judge(recheck=True)",
       "same_items_as": "the switch-off Sonnet supports record (two sets pooled)",
       "independent": false,
       "escalations_observed": 0,
@@ -148,7 +148,7 @@
       "false_accepts": 0,
       "sound": 60,
       "false_rejects": 0,
-      "source": "ET1 judge_recheck, 2026-12-08: measurement study, judge_recheck/REPORT.md (TABLES.md sha256 a9e909ad..., RESULTS.json sha256 49996063..., PLAN.md 1078e516..., FREEZE.txt stamped before the first call); library commit 59e5288b7eb29e8d1446912299c9f57571f61783, claude_judge(recheck=True)",
+      "source": "ET1 judge_recheck, 2026-12-08: studies/judge_recheck/REPORT.md (TABLES.md sha256 a9e909ad..., RESULTS.json sha256 49996063..., PLAN.md 1078e516..., FREEZE.txt stamped before the first call); library commit 59e5288b7eb29e8d1446912299c9f57571f61783, claude_judge(recheck=True)",
       "same_items_as": "the switch-off Sonnet absent record",
       "independent": false,
       "escalations_observed": 0,

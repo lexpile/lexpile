@@ -1,0 +1,6 @@
+# frozen 2026-12-08T15:44:19-05:00 before the main run
+e7447125e28a4e5807901466c1ef8bd052dc112a899616ffdd157de54ab8506d *PLAN.md
+d469fdf2bc67ac64a854cff0a93a7dafb5c79650bfdbb750e77cdeb9cb3eb031 *ITEMS.json
+66e325db40e336b0bacde8215cdca89cf0d9f2b7f4ca6c04ece9879294adca0a *scripts/items_src.py
+3ee999ade4333311076512323d8a5e8f5bf92085938b4cb045ee27a158d751ec *scripts/build_items.py
+a1aa0da7d099ec118d24c30906960919b4301fd58bb18c2c65a5f5904124c737 *scripts/run_judge.py

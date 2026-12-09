@@ -1,0 +1,224 @@
+{
+ "real_19082775:strempke": {
+  "markers_used": 176,
+  "markers_treated_as_text": 0,
+  "paragraphs_cut_at_heading": 11,
+  "cut_dropping_over_20_words": 0,
+  "examples": [
+   {
+    "para": "[0054]",
+    "heading": "BRIEF DESCRIPTION OF THE DRAWINGS",
+    "words_dropped": 5,
+    "kept_words": 203,
+    "dropped_start": "BRIEF DESCRIPTION OF THE DRAWINGS"
+   },
+   {
+    "para": "[0078]",
+    "heading": "DETAILED DESCRIPTION OF THE DISCLOSURE",
+    "words_dropped": 5,
+    "kept_words": 41,
+    "dropped_start": "DETAILED DESCRIPTION OF THE DISCLOSURE"
+   },
+   {
+    "para": "[0001]",
+    "heading": "FIELD OF THE DISCLOSURE",
+    "words_dropped": 4,
+    "kept_words": 28,
+    "dropped_start": "FIELD OF THE DISCLOSURE"
+   },
+   {
+    "para": "[0002]",
+    "heading": "BACKGROUND OF THE DISCLOSURE",
+    "words_dropped": 4,
+    "kept_words": 32,
+    "dropped_start": "BACKGROUND OF THE DISCLOSURE"
+   },
+   {
+    "para": "[0053]",
+    "heading": "SUMMARY OF THE DSISCLOSURE",
+    "words_dropped": 4,
+    "kept_words": 19,
+    "dropped_start": "SUMMARY OF THE DSISCLOSURE"
+   },
+   {
+    "para": "[0092]",
+    "heading": "SAW & GUIDE:",
+    "words_dropped": 3,
+    "kept_words": 11,
+    "dropped_start": "SAW & GUIDE:"
+   }
+  ]
+ },
+ "real_19082775:friedebach": {
+  "markers_used": 32,
+  "markers_treated_as_text": 0,
+  "paragraphs_cut_at_heading": 4,
+  "cut_dropping_over_20_words": 0,
+  "examples": [
+   {
+    "para": "[0019]",
+    "heading": "DETAILED DESCRIPTION OF THE PREFERRED EMBODIMENTS",
+    "words_dropped": 6,
+    "kept_words": 83,
+    "dropped_start": "DETAILED DESCRIPTION OF THE PREFERRED EMBODIMENTS"
+   },
+   {
+    "para": "[0001]",
+    "heading": "DISCUSSION OF THE PRIOR ART",
+    "words_dropped": 5,
+    "kept_words": 51,
+    "dropped_start": "DISCUSSION OF THE PRIOR ART"
+   },
+   {
+    "para": "[0011]",
+    "heading": "BRIEF DESCRIPTION OF THE DRAWINGS",
+    "words_dropped": 5,
+    "kept_words": 81,
+    "dropped_start": "BRIEF DESCRIPTION OF THE DRAWINGS"
+   },
+   {
+    "para": "[0005]",
+    "heading": "SUMMARY OF THE INVENTION",
+    "words_dropped": 4,
+    "kept_words": 81,
+    "dropped_start": "SUMMARY OF THE INVENTION"
+   }
+  ]
+ },
+ "real_19082775:spec": {
+  "markers_used": 0,
+  "markers_treated_as_text": 0,
+  "paragraphs_cut_at_heading": 0,
+  "cut_dropping_over_20_words": 0,
+  "examples": []
+ },
+ "real_19658292:vladimirova": {
+  "markers_used": 109,
+  "markers_treated_as_text": 0,
+  "paragraphs_cut_at_heading": 4,
+  "cut_dropping_over_20_words": 0,
+  "examples": [
+   {
+    "para": "[0007]",
+    "heading": "BRIEF DESCRIPTION OF THE DRAWINGS",
+    "words_dropped": 5,
+    "kept_words": 28,
+    "dropped_start": "BRIEF DESCRIPTION OF THE DRAWINGS"
+   },
+   {
+    "para": "[0002]",
+    "heading": "BRIEF SUMMARY",
+    "words_dropped": 2,
+    "kept_words": 163,
+    "dropped_start": "BRIEF SUMMARY"
+   },
+   {
+    "para": "[0016]",
+    "heading": "DETAILED DESCRIPTION",
+    "words_dropped": 2,
+    "kept_words": 16,
+    "dropped_start": "DETAILED DESCRIPTION"
+   },
+   {
+    "para": "[0001]",
+    "heading": "BACKGROUND",
+    "words_dropped": 1,
+    "kept_words": 33,
+    "dropped_start": "BACKGROUND"
+   }
+  ]
+ },
+ "real_19658292:denton": {
+  "markers_used": 150,
+  "markers_treated_as_text": 0,
+  "paragraphs_cut_at_heading": 3,
+  "cut_dropping_over_20_words": 0,
+  "examples": [
+   {
+    "para": "[0003]",
+    "heading": "BRIEF DESCRIPTION OF THE DRAWINGS",
+    "words_dropped": 5,
+    "kept_words": 53,
+    "dropped_start": "BRIEF DESCRIPTION OF THE DRAWINGS"
+   },
+   {
+    "para": "[0001]",
+    "heading": "BRIEF SUMMARY",
+    "words_dropped": 2,
+    "kept_words": 76,
+    "dropped_start": "BRIEF SUMMARY"
+   },
+   {
+    "para": "[0016]",
+    "heading": "DETAILED DESCRIPTION",
+    "words_dropped": 2,
+    "kept_words": 21,
+    "dropped_start": "DETAILED DESCRIPTION"
+   }
+  ]
+ },
+ "real_19658292:shinde": {
+  "markers_used": 191,
+  "markers_treated_as_text": 1,
+  "paragraphs_cut_at_heading": 5,
+  "cut_dropping_over_20_words": 1,
+  "examples": [
+   {
+    "para": "[0001]",
+    "heading": "ABSTRACT",
+    "words_dropped": 130,
+    "kept_words": 16,
+    "dropped_start": "ABSTRACT A novel multi-modal artificial neural network-based method and system for predicting patien"
+   },
+   {
+    "para": "[0054]",
+    "heading": "BRIEF DESCRIPTION OF THE DRAWINGS",
+    "words_dropped": 5,
+    "kept_words": 56,
+    "dropped_start": "BRIEF DESCRIPTION OF THE DRAWINGS"
+   },
+   {
+    "para": "[0067]",
+    "heading": "DETAILED DESCRIPTION OF THE DRAWINGS",
+    "words_dropped": 5,
+    "kept_words": 18,
+    "dropped_start": "DETAILED DESCRIPTION OF THE DRAWINGS"
+   },
+   {
+    "para": "[0002]",
+    "heading": "BACKGROUND",
+    "words_dropped": 1,
+    "kept_words": 47,
+    "dropped_start": "BACKGROUND"
+   },
+   {
+    "para": "[0006]",
+    "heading": "SUMMARY",
+    "words_dropped": 1,
+    "kept_words": 30,
+    "dropped_start": "SUMMARY"
+   }
+  ]
+ },
+ "real_19658292:spec": {
+  "markers_used": 0,
+  "markers_treated_as_text": 0,
+  "paragraphs_cut_at_heading": 0,
+  "cut_dropping_over_20_words": 0,
+  "examples": []
+ },
+ "real_18411942:wang": {
+  "markers_used": 0,
+  "markers_treated_as_text": 0,
+  "paragraphs_cut_at_heading": 0,
+  "cut_dropping_over_20_words": 0,
+  "examples": []
+ },
+ "real_18411942:spec": {
+  "markers_used": 1148,
+  "markers_treated_as_text": 0,
+  "paragraphs_cut_at_heading": 0,
+  "cut_dropping_over_20_words": 0,
+  "examples": []
+ }
+}

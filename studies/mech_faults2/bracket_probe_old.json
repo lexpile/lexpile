@@ -1,0 +1,56 @@
+[
+ {
+  "case": "19658292",
+  "ref_id": "shinde",
+  "where": "[0141]",
+  "quote": "probabilities (p ε [0,1]) were transformed into a",
+  "status": "verified",
+  "allowances": [],
+  "note": "quote found at the pinpoint"
+ },
+ {
+  "case": "19658292",
+  "ref_id": "shinde",
+  "where": "[0141]",
+  "quote": "score (s ε [0,100]) using a custom function",
+  "status": "verified",
+  "allowances": [],
+  "note": "quote found at the pinpoint"
+ },
+ {
+  "case": "19658292",
+  "ref_id": "action",
+  "where": "p. 16",
+  "quote": "codes. Also, see [P0090] The molecular data can be",
+  "status": "verified",
+  "allowances": [],
+  "note": "quote found at the pinpoint"
+ },
+ {
+  "case": "19658292",
+  "ref_id": "action",
+  "where": "p. 18",
+  "quote": "generative model (See [P0018-P0019] the molecular data may include,",
+  "status": "verified",
+  "allowances": [],
+  "note": "quote found at the pinpoint"
+ },
+ {
+  "case": "19658292",
+  "ref_id": "action",
+  "where": "p. 22",
+  "quote": "P0157-P0160. Also, see [P0028] enhancing computational efficiency and improving",
+  "status": "verified",
+  "allowances": [],
+  "note": "quote found at the pinpoint"
+ },
+ {
+  "case": "19658292",
+  "ref_id": "action",
+  "where": "p. 23",
+  "quote": "P0157-P0160. Also, see [P0028] enhancing computational efficiency and improving",
+  "status": "verified",
+  "allowances": [],
+  "note": "quote found at the pinpoint"
+ }
+]

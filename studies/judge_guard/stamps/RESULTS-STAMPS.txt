@@ -1,0 +1,6 @@
+DigiCert RFC 3161 stamps of the results (taken after the run and analysis; only hashes sent).
+TABLES.md sha256 947bfc1acdbdd60a36ad9856850acd2b1b141adfa2f92ecb96ac136990cfaa8c | Verification: OK | Time stamp: Dec  9 02:17:58 2026 GMT
+RESULTS.json sha256 eca4395e16e7cc8a2e658f784be7abd34d1215e4e9882ead0749c8d83072d161 | Verification: OK | Time stamp: Dec  9 02:17:58 2026 GMT
+MISSES.md sha256 4e6c9e21582ff10a774eac832c9838f6c9dbcf626fcd6a0efa544c97daaee19b (not stamped)
+raw/claude-sonnet-5-5.main.jsonl sha256 2196d50fd49d13de5702200b880b89fcfd04807b403722a8644936a80b8e48d3
+verdicts/claude-sonnet-5-5.main.json sha256 7585b1c289dc13356f8155b41ea0f123cdcf75c17340ea8dedb37a52bf50f87f

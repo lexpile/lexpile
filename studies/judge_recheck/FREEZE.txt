@@ -1,0 +1,13 @@
+FREEZE - judge_recheck (ET1 sub-session), written before any judge call of this re-read
+local time: 2026-12-08T20:08:55-0500
+library commit: 59e5288b7eb29e8d1446912299c9f57571f61783 (snap\, git archive)
+
+PLAN.md                  1078e516d69da1b667350a0eabb18e6325041854d204a8ac510225dab7e3339f
+judge_expand\ITEMS.json  0f350ba003b3be79caa9b630fa6970aacfdef901ea3624470370dd44448fa4a1
+judge_expand2\ITEMS.json f1d021fc2192f8f100cb8feec44ccd6398647269406dec99a18a7827fc0acbcf
+
+scripts\ (sha256):
+85eaa45269fe3bcd12a6e62ebfbc1077d31dff86be5359c451dbed1044aca300 *scripts/analyze.py
+e332190e0909159c55553d1c448df6aa05242c77386d717d82e1fade6aaadae2 *scripts/compare_probes.py
+43d2908e7eb83a06a83863970749273b4423e24a602d741e781b6af373cd21e6 *scripts/prompt_probe.py
+5144dba8bc0c61ab793a0b1d7bc0fe39ebe3e8f139cdf9d85b0ca3805795ab3f *scripts/run_recheck.py
