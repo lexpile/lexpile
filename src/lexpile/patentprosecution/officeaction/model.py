@@ -1236,6 +1236,13 @@ class Mapping:
             self.feature = self.feature or " and ".join(f.feature for f in self.features if f.feature)
 
     @property
+    def pointed(self) -> bool:
+        """Did the examiner point to something in the reference for this element: a pinpoint or a feature (lane
+        PRINTFIX)? A mapping with neither is the element listed under a reference with nothing cited there."""
+        return bool((self.where or "").strip() or (self.feature or "").strip()
+                    or any((f.feature or "").strip() or (f.where or "").strip() for f in self.features))
+
+    @property
     def scope_unclear(self) -> bool:
         return self.pinpoint_scope == "unclear"
 
@@ -1380,19 +1387,35 @@ class Rejection:
         return own
 
     def mapping(self, element: Element, _seen=None) -> Mapping | None:
-        """The mapping that supplies the element (not one where the examiner concedes it is missing)."""
+        """The mapping that supplies the element (not one where the examiner concedes it is missing). Of several, the
+        first the examiner pointed to (a pinpoint or a feature) before one with neither (lane PRINTFIX: real_18449618
+        listed a limitation under Crouch with no cite and relied on Krishnan [0033] for it)."""
         e = element.root
         seen = _seen or set()
         seen.add(id(self))
-        for m in self.mappings:
-            if m.element is e and not m.acknowledged_missing:
-                return m
+        own = [m for m in self.mappings if m.element is e and not m.acknowledged_missing]
+        if own:
+            return next((m for m in own if m.pointed), own[0])
         for r in self.leans_on:
             if id(r) not in seen:
                 hit = r.mapping(e, seen)
                 if hit is not None:
                     return hit
         return None
+
+    def positions(self, element: Element) -> list[Mapping]:
+        """The mappings a statement of the examiner's position for the element names (lane PRINTFIX): every
+        mapping the examiner pointed to (pinpoint or feature), one per reference, in order; when none is pointed,
+        the one ``mapping`` gives. Never a mapping with nothing cited beside one that cites something."""
+        first = self.mapping(element)
+        if first is None:
+            return []
+        out, refs = [], set()
+        for m in self.mappings_for(first.element):
+            if not m.acknowledged_missing and m.pointed and id(m.reference) not in refs:
+                refs.add(id(m.reference))
+                out.append(m)
+        return out or [first]
 
     def conceded(self, element: Element) -> list[Reference]:
         """References the examiner acknowledges do not have the element."""

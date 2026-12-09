@@ -1,0 +1,39 @@
+1. A device, comprising: a plurality of components; a processor; a network interface controller configured to provide access to a network; and a memory communicatively coupled to the processor, wherein the memory comprises a phase adjusting logic that is configured to: receive an input synchronization signal; generate a plurality of output synchronization signals by applying a plurality of phase adjustments to the input synchronization signal; and provide a corresponding output synchronization signal of the plurality of output synchronization signals to each of the plurality of components.
+
+2. The device of claim 1, wherein the input synchronization signal is a pulse-per-second signal.
+
+3. The device of claim 1, wherein each of the plurality of output synchronization signals is associated with a different phase adjustment of the plurality of phase adjustments.
+
+4. The device of claim 1, wherein to generate the plurality of output synchronization signals, the phase adjusting logic is further configured to: receive an input setting indicative of a delay associated with each of the plurality of components; determine a delay skew associated with each component of the plurality of components based on the input setting; and configure the plurality of phase adjustments based on the delay skew associated with each component of the plurality of components, wherein the plurality of output synchronization signals are generated in response to the configuration of the plurality of phase adjustments.
+
+5. The device of claim 4, wherein the delay comprises at least one of a trace propagation delay, a package delay, a buffer delay, or a flip-flop delay.
+
+6. The device of claim 4, wherein the plurality of phase adjustments are reconfigurable to accommodate one or more delay changes associated with one or more of the plurality of components.
+
+7. The device of claim 1, wherein the memory further comprises a reference timer configured to provide a reference time.
+
+8. The device of claim 7, wherein at least one of the plurality of components is configured to synchronize with the reference timer based on the corresponding output synchronization signal.
+
+9. The device of claim 1, wherein the plurality of output synchronization signals are phase aligned with each other.
+
+10. The device of claim 1, wherein the plurality of output synchronization signals are phase aligned with each other with a margin of error of less than or equal to a preset value.
+
+11. The device of claim 10, wherein the preset value corresponds to a maximum timing error associated with one or more functional applications of the device.
+
+12. The device of claim 1, wherein the plurality of components comprise at least one communication port.
+
+13. A device, comprising: a plurality of components; a processor; a network interface controller configured to provide access to a network; a memory communicatively coupled to the processor; and a phase adjusting logic is configured to: receive an input clock signal and an input synchronization signal; modify the input clock signal based on a delay skew associated with each of the plurality of components to obtain a plurality of output clock signals; generate a plurality of output synchronization signals based on the input synchronization signal and the plurality of output clock signals; and provide the plurality of output synchronization signals to the plurality of components.
+
+14. The device of claim 13, wherein the plurality of output clock signals are associated with a plurality of phase adjustments.
+
+15. The device of claim 14, wherein to generate the plurality of output synchronization signals, the phase adjusting logic is further configured to apply the plurality of phase adjustments associated with the plurality of output clock signals to the input synchronization signal.
+
+16. The device of claim 15, wherein each of the plurality of output synchronization signals is a mirror of the input synchronization signal with a phase shift associated with an output clock signal of the plurality of output clock signals.
+
+17. The device of claim 13, further comprising: one of a phase locked loop (PLL) or a mixed-mode clock manager (MMCM); and a plurality of buffers coupled to the one of the phase locked loop (PLL) or the mixed-mode clock manager (MMCM).
+
+18. The device of claim 17, wherein the phase adjusting logic is implemented based on the plurality of buffers and one of the PLL or the MMCM.
+
+19. A method of time synchronization, comprising: receiving an input synchronization signal; generating a plurality of output synchronization signals by applying a plurality of phase adjustments on the input synchronization signal; and synchronizing a plurality of components in a device with a reference timer based on the plurality of output synchronization signals.
+
+20. The method of claim 19, further comprising reconfiguring one or more of the plurality of phase adjustments based one or more delay changes associated with one or more of the plurality of components.

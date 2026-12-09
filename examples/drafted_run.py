@@ -2,8 +2,9 @@
 
     python examples/drafted_run.py 19082775
     python examples/drafted_run.py 19658292
+    python examples/drafted_run.py 18449618      (also 18695072, 18646573)
 
-The two programs (examples/drafted_<case>_response.py) were written by a fresh drafting session: a language
+The programs (examples/drafted_<case>_response.py) were written by a fresh drafting session: a language
 model given the package, its README and the file wrapper, with no access to earlier work on the case. The
 judge's verdicts from the drafter's own live run are cached in examples/real_<case>/drafted/verdicts.json.
 This script installs a judge that reads that cache and nothing else: a question that is not in the cache is
@@ -31,6 +32,7 @@ from lexpile.patentprosecution.officeaction import lenient, prose, use_judge, us
 from lexpile.patentprosecution.officeaction import adapters as ad  # noqa: E402
 from lexpile.patentprosecution.officeaction import judge as J  # noqa: E402
 
+CASES = ("19082775", "19658292", "18449618", "18695072", "18646573")
 SONNET, OPUS = "claude-sonnet-5-5", "claude-opus-5-5"
 MISSES: list = []
 
@@ -117,6 +119,6 @@ def run(case: str) -> int:
 
 
 if __name__ == "__main__":
-    if len(sys.argv) != 2 or sys.argv[1] not in ("19082775", "19658292"):
+    if len(sys.argv) != 2 or sys.argv[1] not in CASES:
         sys.exit(__doc__)
     sys.exit(run(sys.argv[1]))

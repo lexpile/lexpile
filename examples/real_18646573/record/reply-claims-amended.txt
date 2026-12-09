@@ -1,0 +1,41 @@
+<u>AMENDMENTS TO THE CLAIMS</u>
+
+1 1. (Currently Amended) A device, comprising: a plurality of components; a processor; a network interface controller configured to provide access to a network; and a memory communicatively coupled to the processor, wherein the memory comprises a phase adjusting logic that is configured to: receive an input synchronization signal; <u>determine a delay value associated with each of the plurality of components</u><u>;</u>⁇ <u>select a lowest delay value of the delay values as a reference delay value</u><u>;</u>⁇ <u>determine a delay skew associated with each of the plurality of components based on a difference between the delay value associated with the respective component and the reference delay value</u><u>;</u>⁇ generate a plurality of output synchronization signals by applying a plurality of phase adjustments to the input synchronization signal; and provide a corresponding output synchronization signal of the plurality of output synchronization signals to each of the plurality of components. Currently amended
+
+2 2. (Original) The device of claim 1, wherein the input synchronization signal is a pulse-per- second signal. Original
+
+3 3. (Original) The device of claim 1, wherein each of the plurality of output synchronization signals is associated with a different phase adjustment of the plurality of phase adjustments. Original
+
+4 4. (Original) The device of claim 1, wherein to generate the plurality of output synchronization signals, the phase adjusting logic is further configured to: receive an input setting indicative of a delay associated with each of the plurality of components; determine a delay skew associated with each component of the plurality of components based on the input setting; and configure the plurality of phase adjustments based on the delay skew associated with each component of the plurality of components, wherein the plurality of output synchronization signals are generated in response to the configuration of the plurality of phase adjustments. Original
+
+5 5. (Original) The device of claim 4, wherein the delay comprises at least one of a trace propagation delay, a package delay, a buffer delay, or a flip-flop delay. Original
+
+6 6. (Original) The device of claim 4, wherein the plurality of phase adjustments are reconfigurable to accommodate one or more delay changes associated with one or more of the plurality of components. Original
+
+7 7. (Original) The device of claim 1, wherein the memory further comprises a reference timer configured to provide a reference time. Original
+
+8 8. (Original) The device of claim 7, wherein at least one of the plurality of components is configured to synchronize with the reference timer based on the corresponding output synchronization signal. Original
+
+9 9. (Original) The device of claim 1, wherein the plurality of output synchronization signals are phase aligned with each other. Original
+
+10 10. (Original) The device of claim 1, wherein the plurality of output synchronization signals are phase aligned with each other with a margin of error of less than or equal to a preset value. Original
+
+11 11. (Original) The device of claim 10, wherein the preset value corresponds to a maximum timing error associated with one or more functional applications of the device. Original
+
+12 12. (Original) The device of claim 1, wherein the plurality of components comprise at least one communication port. Original
+
+13 13. (Currently Amended) A device, comprising: a plurality of components; a processor; a network interface controller configured to provide access to a network; a memory communicatively coupled to the processor; and a phase adjusting logic is configured to: receive an input clock signal and an input synchronization signal; <u>determine a delay value associated with each of the plurality of components</u><u>;</u>⁇ <u>select a lowest delay value of the delay values as a reference delay value</u><u>;</u>⁇ <u>determine a delay skew associated with each of the plurality of components based on a difference between the delay value associated with the respective component and the reference delay value</u><u>;</u>⁇ modify the input clock signal based on a delay skew associated with each of the plurality of components to obtain a plurality of output clock signals; generate a plurality of output synchronization signals based on the input synchronization signal and the plurality of output clock signals; and provide the plurality of output synchronization signals to the plurality of components. Currently amended
+
+14 14. (Original) The device of claim 13, wherein the plurality of output clock signals are associated with a plurality of phase adjustments. Original
+
+15 15. (Original) The device of claim 14, wherein to generate the plurality of output synchronization signals, the phase adjusting logic is further configured to apply the plurality of phase adjustments associated with the plurality of output clock signals to the input synchronization signal. Original
+
+16 16. (Original) The device of claim 15, wherein each of the plurality of output synchronization signals is a mirror of the input synchronization signal with a phase shift associated with an output clock signal of the plurality of output clock signals. Original
+
+17 17. (Original) The device of claim 13, further comprising: one of a phase locked loop (PLL) or a mixed-mode clock manager (MMCM); and a plurality of buffers coupled to the one of the phase locked loop (PLL) or the mixed- mode clock manager (MMCM). Original
+
+18 18. (Original) The device of claim 17, wherein the phase adjusting logic is implemented based on the plurality of buffers and one of the PLL or the MMCM. Original
+
+19 19. (Currently Amended) A method of time synchronization, comprising: receiving an input synchronization signal; <u>determining a delay value associated with each of the plurality of components</u><u>;</u>⁇ <u>selecting a lowest delay value of the delay values as a reference delay value</u><u>;</u>⁇ <u>determining a delay skew associated with each of the plurality of components based on a difference between the delay value associated with the respective component and the reference delay value</u><u>;</u>⁇ generating a plurality of output synchronization signals by applying a plurality of phase adjustments on the input synchronization signal; and synchronizing a plurality of components in a device with a reference timer based on the plurality of output synchronization signals. Currently amended
+
+20 20. (Original) The method of claim 19, further comprising reconfiguring one or more of the plurality of phase adjustments based one or more delay changes associated with one or more of the plurality of components. Original Application No. 18/646,573 Docket No.: 102454.0140P Amendment dated August 11, 2026 C/P/1043829/US/ORG/1 Reply to Office Action of May 18, 2026 24104896.1 a08/11/2026 2 24104896.1 a08/11/2026 3 24104896.1 a08/11/2026 4 24104896.1 a08/11/2026 5

@@ -6,7 +6,7 @@
  "metadata": {
   "application": "19/082,775",
   "strategy": "amend_lean",
-  "generator": "patents 0.3.0",
+  "generator": "lexpile 0.3.0",
   "compiled_with_errors": false,
   "confidence": {
    "note": "Two figures, never multiplied together. INTEGRITY estimates P(no bad item | every integrity check accepted): citations, quotations, absences, figure readings and amendment support good, the prose saying what the program says, and no sentence characterizing our own specification or claims. PERSUASION is the judge-only estimate that the persuasion points hold; whether the examiner agrees is decided by the examiner's next action, which judge rates alone do not give. Neither covers whether the office action was read into the record correctly.",

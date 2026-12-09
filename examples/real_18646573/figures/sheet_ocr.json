@@ -1,0 +1,44 @@
+{
+ "5bb2ae63c8702aead15e07543ecdc4e335e380b494daef1c74ade1f88b45ba1c": {
+  "labels": [
+   "Fig. 1"
+  ],
+  "rotation": 90
+ },
+ "df3b3de98d06ac1689efb8fbbcce80db01e6348ebb6d3d0a72c68e624ccff598": {
+  "labels": [
+   "Fig. 2"
+  ],
+  "rotation": 90
+ },
+ "f55479e2da3eb9a6e21374867e879fb636577a3fae1b610efdd532b5adf61da3": {
+  "labels": [
+   "Fig. 3A"
+  ],
+  "rotation": 90
+ },
+ "cd7f67677c839cd457852c32fe2a6b8a036ac2b7bcfa457e82a8cad32da7828a": {
+  "labels": [
+   "Fig. 3B"
+  ],
+  "rotation": 90
+ },
+ "c0bb221f9026608a0a0c710f5d74f9a2d588c09e8b089008ede6b7b6bb10395d": {
+  "labels": [],
+  "rotation": null
+ },
+ "13d2ae36e8f59c720bd2ed941deccf247bcd42ae599d04d9a429c3915a64bbb3": {
+  "labels": [],
+  "rotation": null
+ },
+ "957fe9ac731212c562f6ab82c099a8ee990a7f47dd4e3fa5aed8ca2b2e084673": {
+  "labels": [],
+  "rotation": null
+ },
+ "6640546e829a0ad966adc93ebe22f7c968f852c5de3d2f899796cbf20d5099ce": {
+  "labels": [
+   "Fig. 7"
+  ],
+  "rotation": 0
+ }
+}

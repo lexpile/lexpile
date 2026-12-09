@@ -101,6 +101,9 @@ result on predicting the examiner's next action. The library was named `patents`
 | `examples/real_18411942` | A real application. The reply as filed compiles at draft level; the Office allowed the application. |
 | `examples/drafted_19082775_response.py` | A real application, answered by a fresh drafting session (a language model given the package, its README and the file wrapper). Four strategies over the same facts; all four compile from the cached verdicts (integrity 0.9934 to 0.9978 on assumed and measured rates). |
 | `examples/drafted_19658292_response.py` | A second real application, answered the same way from a two-sentence brief. It compiles (integrity 0.9956) and answers every rejection. |
+| `examples/drafted_18449618_response.py` | A prosecuted application at final rejection (§103), answered by a fresh drafting session that saw the file wrapper only up to the action. No amendment; compiles (integrity 0.9912). Known defect in the record: the claim listing still carries words struck by an earlier amendment. |
+| `examples/drafted_18695072_response.py` | A prosecuted application (§101 and §103), answered the same way without amendment; compiles (integrity 0.9912). The judge doubts most of the §101 arguments, which is advice and not a gate. |
+| `examples/drafted_18646573_response.py` | A prosecuted application (§112(b) and §102), answered the same way with an amendment and a new claim; compiles (integrity 0.9912). |
 | `examples/real_19082775_response.py`, `examples/real_19658292_response.py` | Early hand-written programs for the same two applications. They do not compile under the current checks on printed text and are kept as regression fixtures, not as models. |
 
 Run the drafted examples with `python examples/drafted_run.py <case>`. No model is called: the judge's

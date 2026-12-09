@@ -324,11 +324,46 @@ def load_pack(p: Pack, out_dir: str | Path | None = None, *,
                     mappings.append({"element": eid, "reference": other, "where": "", "feature": "",
                                      "oa_page": pages.find(a["quote"]), "examiner_words": a["quote"],
                                      "acknowledged_missing": True, "et_row": row["id"]})
+        def _pointed(x):
+            return bool((x.get("where") or "").strip() or any(
+                (f.get("feature") or "").strip() or (f.get("where") or "").strip() for f in x.get("features") or []))
+
+        def _key(x):
+            return x["claim"], normalize(re.sub(r"\s+", " ", x["element"]).strip())
+        pointed_refs: dict = {}  # (claim, element) -> references the examiner cited something in for it
+        for x in rr.get("mappings", []):
+            if _pointed(x) and rid_of(x.get("reference")):
+                pointed_refs.setdefault(_key(x), set()).add(rid_of(x.get("reference")))
         for mp in rr.get("mappings", []):
             eid = el_id.get((mp["claim"], normalize(re.sub(r"\s+", " ", mp["element"]).strip())))
             ref = rid_of(mp.get("reference"))
             if eid is None or ref is None:
                 left_out.append(f"{rid}: reading mapping for claim {mp['claim']} not entered (element or reference unknown)")
+                continue
+            others = pointed_refs.get(_key(mp), set()) - {ref}
+            if not _pointed(mp) and others:
+                # lane PRINTFIX (real_18449618 18.n, 18.o, 18.v, 19.b): the action lists the limitation under one
+                # reference with nothing cited there, then cites another reference for it. The examiner relied on the
+                # other one; a pinpoint-less mapping to the first would print as "asserts that <first> discloses".
+                # A concession of record for this reference makes it an acknowledged-missing mapping instead.
+                head = normalize(mp["element"]).split()[:6]
+                conc = [a for a in rr.get("acknowledged_missing", []) or [] if not a.get("row")
+                        and rid_of(a.get("reference")) == ref and a.get("claim") in (None, mp["claim"])
+                        # the concession quotes the element's opening words (4 of its first 6: a claim typo or a
+                        # leading "wherein" the examiner dropped does not hide it)
+                        and sum(w in normalize(a.get("quote", "")).split() for w in head) >= min(4, len(head))]
+                names = ", ".join(sorted(others))
+                if conc:
+                    mappings.append({"element": eid, "reference": ref, "where": "", "feature": "",
+                                     "oa_page": pages.find(conc[0]["quote"]), "examiner_words": conc[0]["quote"],
+                                     "acknowledged_missing": True})
+                    left_out.append(f"{rid}: claim {mp['claim']} element {eid}: the {ref} mapping cites nothing and "
+                                    f"the action concedes {ref} lacks it; entered as acknowledged missing (the "
+                                    f"examiner cited {names} for it)")
+                else:
+                    left_out.append(f"{rid}: claim {mp['claim']} element {eid}: reading mapping to {ref} not entered: "
+                                    f"it cites no place or feature in {ref}, and the action cites {names} for the "
+                                    f"same limitation (the examiner's words: {str(mp.get('quote'))[:90]!r})")
                 continue
             feats = mp.get("features", [])
             m = {"element": eid, "reference": ref, "where": mp.get("where", ""),

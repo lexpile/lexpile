@@ -1,0 +1,75 @@
+ZR UNITED STATES PATENT AND TRADEMARK OFFICE
+ky UNITED STATES DEPARTMENT OF COMMERCE
+f| SEN E United States Patent and Trademark Office
+SRE OS 8 Address: COMMISSIONER FOR PATENTS
+Pe NS P.O. Box 1450
+On ey Alexandria, Virginia 22313-1450
+Oa www.uspto.gov
+18/646,573 04/25/2024 Jiayou Meng 102454.0140P 8838
+CISCO/Rutan
+18575 Jamboree Road, 9th Floor TRAN, THINH D
+Irvine, CA 92612
+2466
+07/23/2026 ELECTRONIC
+Please find below and/or attached an Office communication concerning this application or proceeding.
+The time period for reply, if any, is set in the attached communication.
+Notice of the Office communication was sent electronically on above-indicated "Notification Date" to the
+following e-mail address(es):
+Patents@Rutan.com
+rmohan@rutan.com
+PTOL-90A (Rev. 04/07)
+
+Application No. Applicant(s)
+18/646,573 Meng et al.
+5 xgr p Examiner Art AIA (First Inventor Page
+Applicant-Initiated Interview Summary THINH D TRAN Unit _| to File) Status 9
+2466 Yes 1 of 2
+representative, PTOpesonne) =—
+THINH D TRAN
+[RaviMohan Attorney
+Date of Interview: 20 July 2026
+Issues Discussed:
+Proposed Amendment(s)
+The amendment and proposed amendment were discussed, "determine a delay skew associated with
+each of the plurality of components, wherein the delay skew associated with each of the plurality of
+components is determined based on an input setting; and/or wherein the delay skew associated with a
+component indicates a difference between the delay associated with the component and a reference
+delay". As indicated by the examiner, the amendment "determine a delay skew associated with each of
+the plurality of components, wherein the delay skew associated with each of the plurality of components
+is determined based on an input setting" is being disclosed by SARDA as indicated by claim 4 and "
+wherein the delay skew associated with a component indicates a difference between the delay
+associated with the component and a reference delay" would be disclosed by SARDA given the broadest
+reasonable interpretation that the SYNC in SARDA would consider as a reference delay as being 0. As
+further discussed of possible amendment according to par. 73 and 74 of the pgpub, the adjusting based
+on phase adjustment as in par. 74 of the pgpub as indicated by examiner would be disclosed by SARDA
+but further determining delay skew with the reference delay as in par. 73 of the pgpub is different from
+the cited paragraph of SARDA.
+Further consideration and search are needed.
+/THINH D TRAN/
+Examiner, Art Unit 2466
+Applicant is reminded that a complete written statement as to the substance of the interview must be made of record in
+the application file. It is the applicants responsibility to provide the written statement, unless the interview was initiated
+by the Examiner and the Examiner has indicated that a written summary will be provided. See MPEP 713.04
+Please further see:
+MPEP 713.04
+Title 37 Code of Federal Regulations (CFR) § 1.133 Interviews, paragraph (b)
+37 CFR § 1.2 Business to be transacted in writing
+Applicant recordation instructions: The formal written reply to the last Office action must include the substance of the
+interview. (See MPEP section 713.04). If a reply to the last Office action has already been filed, applicant is given a
+non-extendable period of the longer of one month or thirty days from this interview date, or the mailing date of this
+interview summary form, whichever is later, to file a statement of the substance of the interview.
+U.S. Patent and Trademark Office
+PTOL-413/413b (Rev. Oct. 2019) Interview Summary Paper No. 20260720
+
+Application No. Applicant(s)
+18/646,573 Meng et al.
+5 xgr PD Examiner Art AIA (First Inventor Page
+Applicant-Initiated Interview Summary THINH D TRAN Unit _| to File) Status
+2466 =| Yes 20f2
+Examiner recordation instructions: Examiners must summarize the substance of any interview of record. A complete
+and proper recordation of the substance of an interview should include the items listed in MPEP 713.04 for complete
+and proper recordation including the identification of the general thrust of each argument or issue discussed, a general
+indication of any other pertinent matters discussed regarding patentability and the general results or outcome of the
+interview, to include an indication as to whether or not agreement was reached on the issues raised.
+U.S. Patent and Trademark Office
+PTOL-413/413b (Rev. Oct. 2019) Interview Summary Paper No. 20260720

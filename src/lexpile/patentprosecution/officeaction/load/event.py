@@ -100,6 +100,38 @@ def _markers(body: str, doubled: bool) -> list[tuple[int, int, int]]:
         pos, n = m.end(), n + 1
 
 
+NOT_CLEANED = "NOT CLEANED: "
+_ABBREV = r"(?:e\.g|i\.e|etc|approx|vs|no|nos|fig|figs|eq|wt|ca|cf|al|ex)"
+
+
+def amendment_marks(t: str) -> tuple[str, list[str]]:
+    """37 CFR 1.121(c) markings left in a claim's text by the USPTO XML (lane LOADFIX item 2), applied by code where
+    the marking is unambiguous: a double-bracket deletion "[[;]]" is removed (a space put back when the removal glues
+    punctuation to a word: "location[[;]],and" -> "location, and"); a stray underline marker "_" at a word's edge
+    ("by_ determining") is dropped (never one between two word characters, "x_1"). ``<s>``/``<u>`` are handled by
+    ``split_listing``. What looks like markup but is not unambiguous is left in and reported with the NOT_CLEANED
+    prefix: text after a sentence-ending period that goes on in lower case (struck words whose strike-through the
+    text lost, e.g. real_18449618 claim 18). Returns (text, log)."""
+    log: list[str] = []
+    for m in re.finditer(r"\[\[([^\[\]]{0,200})\]\]", t):
+        log.append(f"double-bracket deletion removed: {m[0]}")
+    if log:
+        t = re.sub(r"\[\[[^\[\]]{0,200}\]\]([,;:])(?=[A-Za-z])", r"\1 ", t)  # at the removal site only
+        t = re.sub(r"\[\[[^\[\]]{0,200}\]\]", "", t)
+    for m in re.finditer(r"(?<=\w)_(?=\s|$)|(?<=\s)_(?=\w)|(?<=\s)_(?=\s)", t):
+        log.append(f"underline marker '_' dropped: …{t[max(0, m.start() - 20):m.end() + 20]}…")
+    t = re.sub(r"(?<=\w)_(?=\s|$)|(?<=\s)_(?=\w)|(?<=\s)_(?=\s)", "", t)
+    t = re.sub(r"\s+", " ", t).strip()
+    for m in re.finditer(r"(?<=[a-z0-9)\]])\.\s+(?=[a-z]{2,})", t):
+        before = re.search(r"(\w+)$", t[:m.start()])
+        if before and re.fullmatch(_ABBREV, before[1], re.I) or re.search(r"\b[a-z]\.[a-z]$", t[:m.start()], re.I):
+            continue
+        if True:
+            log.append(f"{NOT_CLEANED}the text goes on in lower case after a period (struck words whose strike-"
+                       f"through the source text lost?), left in: …{t[max(0, m.start() - 40):m.end() + 80]}…")
+    return t, log
+
+
 def clean_claim(text: str) -> tuple[str, list[str]]:
     """One claim's text without status labels and page furniture. Returns (text, what was removed)."""
     removed: list[str] = []
@@ -113,6 +145,8 @@ def clean_claim(text: str) -> tuple[str, list[str]]:
             removed.append(x.strip())
         t = re.sub(pat, " ", t)
     t = re.sub(r"\s+", " ", t).strip()
+    t, marks = amendment_marks(t)
+    removed += marks
     while True:  # trailing status word(s), and a trailing run of line numbers after the last period
         m = re.search(rf"(?<=[.;:,)])\s+(?:{_STATUS})\s*$", t, re.I) or re.search(r"(?<=\.)(?:\s+'?\d{1,3}){2,}\s*$", t)
         if not m:
@@ -237,6 +271,75 @@ def reference_passages_event(text: str, kind: str, claims_issued: bool) -> tuple
     if bad:
         notes.append(f"{len(bad)} passages dropped: not slices of the text ({bad[:5]})")
     return out, notes
+
+
+# ------------------------------------------------------------------ the publication's own text (lane LOADFIX item 1)
+# The event folder holds a published application's text AS FILED (USPTO XML of the application), whose [NNNN]
+# numbers need not be the publication's printed paragraph numbers the examiner cites (real_18449618: Crouch off by
+# one; real_18695072: Fujiwara's printed [0035] was the as-filed [0024]). When the case folder holds
+# refs/<number>.publication.txt (the publication's own text, written by examples/publication_texts.py from a fetched
+# page), load_event uses it for the reference and keeps the as-filed copy beside it as refs/<number>.as_filed.txt.
+PUBLICATION_SUFFIX = ".publication.txt"
+AS_FILED_SUFFIX = ".as_filed.txt"
+
+
+def publication_text(*, label: str, number: str, published: str | None, source: str, abstract: str | None,
+                     paragraphs: list[tuple[str, str]], claims: list[tuple[int, str]],
+                     title: str | None = None) -> str:
+    """A publication's text in the event layout ("=== ABST/SPEC/CLM (...) ==="), so ``reference_passages_event``
+    keys it: each paragraph on its own line under its printed label "[NNNN]", claims "N. text". ``paragraphs`` are
+    (printed label, text) in order; every label must be a printed one (the caller refuses a page without them)."""
+    bad = [lab for lab, _ in paragraphs if not re.fullmatch(r"\[\d{4,5}\]", lab)]
+    if bad or not paragraphs:
+        raise ValueError(f"{number}: paragraphs without a printed [NNNN] label: {bad[:5] or 'none at all'}")
+    where = f"publication {number}" + (f", published {published}" if published else "")
+    lines = [f"{label} (full text; [NNNN] = the publication's own paragraph numbers)",
+             f"Source: {source}. Replaces the as-filed application text (kept as the {AS_FILED_SUFFIX} file beside "
+             f"this one), whose paragraph numbers need not be the publication's.", ""]
+    if title:
+        lines += [f"TITLE: {title}", ""]
+    if abstract:
+        lines += [f"=== ABST ({where}) ===", re.sub(r"\s+", " ", abstract).strip(), ""]
+    lines += [f"=== SPEC ({where}) ==="]
+    lines += [f"{lab} {re.sub(r'\s+', ' ', t).strip()}" for lab, t in paragraphs]
+    lines += [""]
+    if claims:
+        lines += [f"=== CLM ({where}) ==="]
+        for n, t in claims:  # every claim, canceled ones too: split_listing finds claims in unbroken order
+            t = re.sub(r"\s+", " ", t).strip()
+            rng = re.fullmatch(r"(\d+)\s*\.?\s*[-–]\s*(\d+)\s*\.?\s*\(\s*cancell?ed\s*\)\.?", t, re.I)
+            if rng:  # "14. -15. (canceled)": one line per claim
+                lines += [f"{k}. (canceled)" for k in range(int(rng[1]), int(rng[2]) + 1)]
+                continue
+            lines.append(t if re.match(rf"{n}\s*\.", t) else f"{n}. {t}")
+        lines += [""]
+    return "\n".join(lines)
+
+
+def use_publication_text(out: Path, entry: dict, number: str) -> list[str] | None:
+    """If ``out/refs/<number>.publication.txt`` exists, make it the reference's text: the as-filed copy that
+    ``load_pack`` wrote as refs/<number>.txt is moved to refs/<number>.as_filed.txt, the passages are re-keyed from
+    the publication (its printed [NNNN], abstract, claims), and a source note says so. Returns notes, or None when
+    there is no publication text."""
+    pub = out / "refs" / f"{number}{PUBLICATION_SUFFIX}"
+    if not pub.is_file():
+        return None
+    asf = out / "refs" / f"{number}{AS_FILED_SUFFIX}"
+    cur = out / entry["text_file"] if entry.get("text_file") else None
+    if cur is not None and cur.is_file() and cur.resolve() != pub.resolve():
+        cur.replace(asf)
+    text = pub.read_text(encoding="utf-8")
+    passages, notes = reference_passages_event(text, "publication", claims_issued=True)
+    head = text.split("\n", 2)[1] if text.count("\n") >= 1 else ""
+    entry["text_file"] = f"refs/{pub.name}"
+    entry["passages"] = passages
+    entry["as_filed_text_file"] = f"refs/{asf.name}" if asf.is_file() else None
+    entry["text_source"] = [head.removeprefix("Source: ").split(". Replaces")[0] or "the publication's own text"]
+    entry["source_note"] = (f"The text is the publication's own, with its printed [NNNN] paragraph numbers "
+                            f"({pub.name}); it replaces the application-as-filed copy from the event folder, kept as "
+                            f"{asf.name}, whose paragraph numbers did not always match the ones the examiner cites.")
+    return [f"text replaced by the publication's own ({pub.name}; {sum(1 for k in passages if k.startswith('['))} "
+            f"printed paragraphs); the as-filed copy is kept as {asf.name}"] + notes
 
 
 # ------------------------------------------------------------------ the event
@@ -407,6 +510,26 @@ def hold_statements(ans: dict | list | None, action: str, claims: dict[int, str]
                     "claims": [c for c in cl if c in claims],
                     "refs": [{"canonical": next(x["number"] for x in refs if x["name"] == n), "name": n} for n in names],
                     "text": q})
+    # lane LOADFIX item 3: an art statement read with no reference ("Claim 20 is rejected under the same analysis as
+    # claim 4.") sits under the statement of rejection that heads it in the action ("Claims 18-20 are rejected under
+    # 35 U.S.C. 103 as being unpatentable over Crouch ... in view of Krishnan"). By code: the nearest earlier held
+    # statement in the action's text, same ground, with references, whose claims include all of this one's, gives its
+    # references. Otherwise the statement stays with none (check() then refuses to print its heading).
+    pos = {id(r): flat.find(normalize(r["text"])) for r in out}
+    for r in out:
+        if r["basis"] not in ("102", "103") or r["refs"]:
+            continue
+        heads = [h for h in out if h is not r and h["basis"] == r["basis"] and h["refs"]
+                 and 0 <= pos[id(h)] < pos[id(r)] and set(r["claims"]) <= set(h["claims"])]
+        if heads:
+            h = max(heads, key=lambda x: pos[id(x)])
+            r["refs"] = [dict(x) for x in h["refs"]]
+            r["refs_from"] = h["id"]
+            dropped.append(f"{r['id']}: the statement names no reference; it sits under {h['id']} (claims "
+                           f"{h['claims']}), whose references it takes: {', '.join(x['name'] for x in h['refs'])}")
+        else:
+            dropped.append(f"{r['id']}: a §{r['basis']} statement with no reference, and no earlier statement of the "
+                           f"same ground covering its claims names any; left with none")
     ids = [r["id"] for r in out]
     if len(set(ids)) != len(ids):
         for i, r in enumerate(out, 1):
@@ -560,8 +683,21 @@ def _pages(text: str) -> dict[str, str]:
     return out
 
 
-def event_record(ev: Event, out: Path | None, claims_clean: dict[int, str], ref_ids: dict[str, str]) \
-        -> tuple[list[dict], list[str], dict]:
+def claim_statuses(clean_log: dict[int, list[str]]) -> dict[int, str]:
+    """The 37 CFR 1.121(c) status identifier each claim carried in the listing ("Currently amended", "Original",
+    ...), from what ``clean_claim`` removed (lane LOADFIX item 2)."""
+    out = {}
+    for n, removed in clean_log.items():
+        for x in removed:
+            m = re.fullmatch(rf"\(\s*({_STATUS})\s*\)", x, re.I)
+            if m:
+                out[n] = re.sub(r"\s+", " ", m[1]).strip()
+                break
+    return out
+
+
+def event_record(ev: Event, out: Path | None, claims_clean: dict[int, str], ref_ids: dict[str, str],
+                 statuses: dict[int, str] | None = None) -> tuple[list[dict], list[str], dict]:
     """Record entries: the members already loaded, the claims as examined, earlier papers, docket entries
     without text, and, dated after the action and flagged ``postdates_action``, the as-filed reply (each paper,
     and the claims as amended) and the examiner's next action. Returns (entries, notes, summary)."""
@@ -583,14 +719,20 @@ def event_record(ev: Event, out: Path | None, claims_clean: dict[int, str], ref_
         entries.append({"id": f"ref-{rid}", "kind": "reference", "date": None, "title": name, "same_as": rid})
     raw = (ev.inputs / "02a_claims_as_examined.txt").read_text(encoding="utf-8")
     cdate = (re.search(r"\d{4}-\d{2}-\d{2}", raw[:120]) or [None])[0]
-    clean = "\n\n".join(f"{n}. {t}" for n, t in sorted(claims_clean.items()))
+    # lane LOADFIX item 2: each claim keeps its 1.121(c) status identifier as a fixed prefix, "(Currently amended)
+    # ...", where the listing gives one: Response.claims_presented_before reads it (the model's place for it)
+    statuses = statuses or {}
+    lab = {n: (f"({statuses[n]}) " if n in statuses and t != "(Cancelled)" else "") for n, t in claims_clean.items()}
+    clean = "\n\n".join(f"{n}. {lab[n]}{t}" for n, t in sorted(claims_clean.items()))
     entries.append({"id": "claims-examined", "kind": "claims_version", "date": cdate,
                     "title": "Claims as examined in the action", "text_file": write("claims-examined", clean),
-                    "passages": {f"claim {n}": t for n, t in claims_clean.items()},
+                    "passages": {f"claim {n}": lab[n] + t for n, t in claims_clean.items()},
+                    "statuses": {str(n): v for n, v in sorted(statuses.items())},
                     "sha256": sha256(ev.inputs / "02a_claims_as_examined.txt"),
                     "source": str(ev.inputs / "02a_claims_as_examined.txt"),
                     "note": "the CLM listing the action examined (USPTO XML text), split and cleaned by code "
-                            "(status labels and page furniture removed; see source.claims_cleaning)"})
+                            "(page furniture and 1.121 markings removed; see source.claims_cleaning); each passage "
+                            "starts with the claim's status identifier as the listing gives it"})
     have = set()
     for p in ev.earlier:
         t = p["file"].read_text(encoding="utf-8", errors="replace")
@@ -829,6 +971,9 @@ def load_event(event_dir: str | Path, out_dir: str | Path, *, reader: Callable |
             e["language"] = None
             notes.append("a foreign document: the text is the file-wrapper copy as in the event folder (language "
                          "and translation status not recorded)")
+        pub_notes = use_publication_text(out, e, r["number"]) if r["kind"] == "publication" else None
+        if pub_notes is not None:
+            notes = pub_notes
         ref_notes += [f"{e['short']}: {n}" for n in notes]
     for r in refs:
         if not r["text"]:
@@ -847,7 +992,7 @@ def load_event(event_dir: str | Path, out_dir: str | Path, *, reader: Callable |
     m["final"] = ev.action_code == "CTFR"
     # ---- record
     ref_ids = {e["short"]: e["id"] for e in m["references"] if e["kind"] == "prior_art"}
-    record, rec_notes, summary = event_record(ev, out, claims, ref_ids)
+    record, rec_notes, summary = event_record(ev, out, claims, ref_ids, claim_statuses(clean_log))
     m["record"], m["record_notes"] = record, rec_notes
     m["as_filed"], m["next_action"] = summary["reply"], summary["next_action"]
     reply_text = as_filed_text(ev)
@@ -860,6 +1005,8 @@ def load_event(event_dir: str | Path, out_dir: str | Path, *, reader: Callable |
              "spec": ev.inputs / "08_specification.txt", "drawings": ev.inputs / "09_drawings.pdf",
              "metadata": ev.inputs / "07_metadata.json", "applied_references": ev.inputs / "applied_references.json"}
     files.update({f"ref:{r['name']}": ev.inputs / r["text"] for r in refs if r["text"]})
+    files.update({f"ref:{r['name']}:publication": out / "refs" / f"{r['number']}{PUBLICATION_SUFFIX}" for r in refs
+                  if (out / "refs" / f"{r['number']}{PUBLICATION_SUFFIX}").is_file()})
     if ev.next_action_file:
         files["next_action"] = ev.next_action_file
     r0p = ev.dir.parent.parent / "baseline_inputs" / ev.id / "r0.json"
@@ -873,6 +1020,9 @@ def load_event(event_dir: str | Path, out_dir: str | Path, *, reader: Callable |
                                 "sha256": hashlib.sha256(json.dumps(raw, sort_keys=True).encode()).hexdigest(),
                                 "dropped_by_code": built.dropped} if raw is not None else None),
                    "claims_cleaning": {str(k): v for k, v in clean_log.items()}}
+    for k, v in m["source"]["files"].items():  # the case folder's own files: relative to it, wherever it was loaded
+        if k.endswith(":publication"):
+            v["path"] = f"refs/{Path(v['path']).name}"
     m["note"] = (f"A real office action ({ev.action_label}, mailed {ev.action_date}, art unit "
                  f"{ev.metadata.get('groupArtUnitNumber')}) with the reply actually filed and the examiner's next action, "
                  f"loaded by {LOADER} from public USPTO file-wrapper material (empirics event {ev.dir.parent.name}/{ev.id}).")
@@ -883,7 +1033,9 @@ def load_event(event_dir: str | Path, out_dir: str | Path, *, reader: Callable |
     m["caveats"] = event_caveats(ev, st, raw, clean_log, fig_stats) + keep + \
         [f"STATEMENTS: {x}" for x in st_dropped] + [f"READING: {x}" for x in patch_notes] + \
         [f"REFERENCES: {x}" for x in ref_notes] + [f"FIGURES: {x}" for x in fig_notes] + \
-        [f"CROSS-CHECK: {x}" for x in cross]
+        [f"CROSS-CHECK: {x}" for x in cross] + \
+        [f"CLAIMS: claim {n}: {x[len(NOT_CLEANED):]}" for n, xs in sorted(clean_log.items()) for x in xs
+         if x.startswith(NOT_CLEANED)]
     if raw is not None and reading_final is not None and bool(reading_final) != m["final"]:
         m["caveats"].append(f"FINAL: the document code is {ev.action_code}; the reading said final={reading_final}. "
                             f"The code is used.")
@@ -928,9 +1080,11 @@ def event_caveats(ev: Event, st, raw, clean_log, fig_stats) -> list[str]:
         f"{ev.id}, {ev.dir}; read-only). The action text is USPTO XML flattened to one line: no page numbers, so no "
         f"oa_page anywhere" + (f"; {n_img} inline images (formulas or tables) appear only as 'media_image' "
                                 f"placeholders" if n_img else "") + ". Nothing was checked against the PDF.",
-        f"CLAIMS: the CLM listing the action examined (02a, USPTO XML), split by code. Status labels and page furniture "
-        f"were removed by code from {len(clean_log)} claims (listed in source.claims_cleaning); a running header the "
-        f"patterns do not know would remain inside a claim's text.",
+        f"CLAIMS: the CLM listing the action examined (02a, USPTO XML), split by code. Status labels, page furniture "
+        f"and unambiguous 1.121 markings (double-bracket deletions, stray underline markers) were removed by code from "
+        f"{len(clean_log)} claims (listed in source.claims_cleaning; each claim's status identifier is kept on the "
+        f"record's claims-examined passage); a running header the patterns do not know would remain inside a claim's "
+        f"text, and struck words whose strike-through the XML text lost stay in (listed below where code sees them).",
         "ELEMENTS AND MAPPINGS: there is no element table. Elements are cut where the reading's mappings cut the claims "
         "(one 'mappings' question per art rejection, every element held to the claim's words); the rest is cut by code.",
         "REJECTIONS: the list (ground, statute, claims, references, statement) comes from one narrow statements "

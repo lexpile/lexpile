@@ -1,0 +1,51 @@
+{
+ "answer": {
+  "rejections": [
+   {
+    "id": "R1",
+    "ground": "101",
+    "statute": "101",
+    "claims": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ],
+    "references": [],
+    "quote": "Claims 1-12 are rejected under 35 U.S.C. 101 because the claimed invention is directed to an abstract idea without significantly more."
+   },
+   {
+    "id": "R2",
+    "ground": "103",
+    "statute": "103",
+    "claims": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     8,
+     9,
+     12
+    ],
+    "references": [
+     "Fujiwara",
+     "Kimura"
+    ],
+    "quote": "Claim(s) 1-6, 8-9 and 12 is/are rejected under 35 U.S.C. 103 as being unpatentable over Fujiwara et al (US PUB. 20230073260, herein Fujiwara) in view of Kimura et al (US PUB. 20140219235, herein Kimura)."
+   }
+  ],
+  "tail": "Conclusion Any inquiry concerning this communication or earlier communications from the examiner"
+ },
+ "read_by": "claude-opus-5-5 via claude -p (lane REALSET reader, patents/action-reading@1, realset-statements/0.1)",
+ "question": "realset-statements/0.1"
+}

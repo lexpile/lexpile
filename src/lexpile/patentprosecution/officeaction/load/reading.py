@@ -194,6 +194,17 @@ def _hold_objection_fields(it: dict, rid: str, in_action, dropped: list) -> dict
     return it
 
 
+def _other_statute_heading(item: dict, ground) -> str | None:
+    """The statute an item names when it is another ground's heading, not an issue of this rejection: the item lists
+    no claim, its words name 35 U.S.C. 101/102/103/112 and never this rejection's own section. Code only."""
+    g = str(ground or "")[:3]
+    if item.get("claims") or g not in ("101", "102", "103", "112"):
+        return None
+    words = " ".join(str(item.get(k) or "") for k in ("quote", "examiner_words"))
+    named = set(re.findall(r"35\s*U\.?\s*S\.?\s*C\.?\s*(?:§+\s*)?(10[123]|112)\b", words))
+    return sorted(named)[0] if named and g not in named else None
+
+
 def hold(reading: dict, action_text: str, claims: dict[int, str], rows: dict[str, dict],
          rejection_ids: set[str]) -> tuple[dict, list[str]]:
     """Hold a reading to the action's words. Returns the kept reading and what was dropped.
@@ -253,6 +264,12 @@ def hold(reading: dict, action_text: str, claims: dict[int, str], rows: dict[str
         r["acknowledged_missing"] = keep
         keep = []
         for it in r.get("items", []) or []:
+            other = _other_statute_heading(it, r.get("ground"))
+            if other:  # lane LOADFIX item 6 (real_18695072: the §103 heading read in as an item of the §101 rejection)
+                dropped.append(f"{rid}: item {it.get('id')} names 35 U.S.C. {other}, not this §{r.get('ground')} "
+                               f"rejection, and no claim (a heading or the statute's quotation read in as an "
+                               f"issue); dropped: {str(it.get('quote'))[:80]!r}")
+                continue
             if in_action(it.get("quote")) and it.get("text"):
                 it = _hold_objection_fields(dict(it), rid, in_action, dropped) if r.get("ground") == "objection" else it
                 keep.append(it)

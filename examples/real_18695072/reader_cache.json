@@ -1,0 +1,436 @@
+{
+ "46303c064f1d562a05b38502567f360ffb455679a5b7e6184d3112060d7c1134": {
+  "answer": {
+   "rejections": [
+    {
+     "id": "R1",
+     "ground": "101",
+     "statute": "101",
+     "claims": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+     ],
+     "references": [],
+     "quote": "Claims 1-12 are rejected under 35 U.S.C. 101 because the claimed invention is directed to an abstract idea without significantly more."
+    },
+    {
+     "id": "R2",
+     "ground": "103",
+     "statute": "103",
+     "claims": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      8,
+      9,
+      12
+     ],
+     "references": [
+      "Fujiwara",
+      "Kimura"
+     ],
+     "quote": "Claim(s) 1-6, 8-9 and 12 is/are rejected under 35 U.S.C. 103 as being unpatentable over Fujiwara et al (US PUB. 20230073260, herein Fujiwara) in view of Kimura et al (US PUB. 20140219235, herein Kimura)."
+    }
+   ],
+   "tail": "Conclusion Any inquiry concerning this communication or earlier communications from the examiner"
+  },
+  "model": "claude-opus-5-5",
+  "attempts": 1,
+  "prompt_head": "List every statement of rejection in this office action: each sentence of the form \"Claim(s) ... is/are rejected under ."
+ },
+ "8cccf45b1c440eef1eab957f9f1dc0936e98f990fac7993ff4f7f6a944eff9e4": {
+  "answer": [
+   {
+    "id": "101-overall",
+    "claims": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ],
+    "text": "The examiner rejects claims 1-12 under 35 U.S.C. 101 as directed to an abstract idea without significantly more.",
+    "quote": "Claims 1-12 are rejected under 35 U.S.C. 101 because the claimed invention is directed to an abstract idea without significantly more."
+   },
+   {
+    "id": "c1-mental-process",
+    "claims": [
+     1
+    ],
+    "text": "The examiner says the searching and deciding in claim 1 is a mental process that can be done in the mind using pen and paper.",
+    "quote": "The search and deciding pertains to a mental process since these steps can be performed in the mind using pen and paper"
+   },
+   {
+    "id": "c1-no-practical-application",
+    "claims": [
+     1
+    ],
+    "text": "The examiner says the search unit and notification unit are recited at a high level of generality and are mere data gathering, which is insignificant extra-solution activity, so the claim does not integrate the exception into a practical application.",
+    "quote": "These limitations are recited at a high level of generality and amount to mere data gathering which is a form of insignificant extra solution activity (MPEP 2106.05(g))"
+   },
+   {
+    "id": "c1-particular-machine",
+    "claims": [
+     1
+    ],
+    "text": "The examiner states that the searching unit and notification unit are recited at a high level of generality and amount to a particular machine, citing MPEP 2106.05(b).",
+    "quote": "Further, the searching unit and notification unit are recited at a high level of generality and amount to a particular machine (2106.05(b))"
+   },
+   {
+    "id": "c1-wurc",
+    "claims": [
+     1
+    ],
+    "text": "The examiner says the notifying is well-understood, routine, and conventional data gathering and transmission, so the claim lacks significantly more.",
+    "quote": "the acquiring steps of notifying can also be understood as pertaining to well-understood, routine, and conventional activity i.e. data gathering and transmission issuance"
+   },
+   {
+    "id": "c2-mental-process",
+    "claims": [
+     2
+    ],
+    "text": "The examiner says generating the relational model in claim 2 is a mental process.",
+    "quote": "The generating pertains to a mental process"
+   },
+   {
+    "id": "c3-mental-process",
+    "claims": [
+     3
+    ],
+    "text": "The examiner says the selecting by the selection unit in claim 3 is a mental process.",
+    "quote": "Claim 3 recites a selection unit that selects the individual indicators or the operating parameters which are capable of controlling the overall indicator. The selecting pertains to a mental process"
+   },
+   {
+    "id": "c4-mental-process",
+    "claims": [
+     4
+    ],
+    "text": "The examiner says selecting based on a correlation threshold in claim 4 is a mental process.",
+    "quote": "a correlation with the overall indicator is equal to or more than a certain value. The selecting pertains to a mental process"
+   },
+   {
+    "id": "c5-mental-process",
+    "claims": [
+     5
+    ],
+    "text": "The examiner says the \"selecting\" in claim 5 is a mental process, though the claim as recited by the examiner describes applying the relational model to a search problem.",
+    "quote": "Claim 5 recites comprising a search problem setting unit that applies the relational model to a search problem to search for the conditions of the individual indicators or the operating parameters which will improve the overall indicator. The selecting pertains to a mental process"
+   },
+   {
+    "id": "c6-mental-process",
+    "claims": [
+     6
+    ],
+    "text": "The examiner says selecting characteristics of the search problem in claim 6 is a mental process.",
+    "quote": "selects characteristics of the search problem by a formation method of the relational model. The selecting pertains to a mental process"
+   },
+   {
+    "id": "c7-mental-process",
+    "claims": [
+     7
+    ],
+    "text": "The examiner says the \"selecting\" in claim 7 is a mental process, though the claim as recited by the examiner describes receiving acceptability and constraints and deciding conditions again.",
+    "quote": "the search unit decides the conditions of the individual indicators or the operating parameters again based on the constraints. The selecting pertains to a mental process"
+   },
+   {
+    "id": "c8-mental-process",
+    "claims": [
+     8
+    ],
+    "text": "The examiner says deciding conditions to improve a plurality of overall indicators in claim 8 is a mental process.",
+    "quote": "so as to improve the plurality of overall indicators. The deciding pertains to a mental process"
+   },
+   {
+    "id": "c9-mental-process",
+    "claims": [
+     9
+    ],
+    "text": "The examiner says deciding conditions using priority-limited search ranges in claim 9 is a mental process.",
+    "quote": "with a second priority lower than the first priority. The deciding pertains to a mental process"
+   },
+   {
+    "id": "c10-mental-process",
+    "claims": [
+     10
+    ],
+    "text": "The examiner says judging whether a conflict exists in claim 10 is a mental process.",
+    "quote": "The judging pertains to a mental process"
+   },
+   {
+    "id": "c11-field-of-use",
+    "claims": [
+     11
+    ],
+    "text": "The examiner says the upper or lower limit in claim 11 is a field of use that does not integrate the judicial exception.",
+    "quote": "These limitations do not integrate the judicial exceptions but instead represents a field of use that is necessary for use of the recited judicial exception (2106.05(h))"
+   },
+   {
+    "id": "c12-mental-process",
+    "claims": [
+     12
+    ],
+    "text": "The examiner says the \"deciding\" in claim 12 is a mental process, though the claim as recited by the examiner describes displaying the decided conditions on a display screen.",
+    "quote": "are displayed on a display screen. The deciding pertains to a mental process"
+   },
+   {
+    "id": "103-heading-no-claims",
+    "claims": [],
+    "text": "The action includes a 35 U.S.C. 103 heading and quotes the statute, but this text does not reject any specific claims under 103.",
+    "quote": "The following is a quotation of 35 U.S.C. 103 which forms the basis for all obviousness rejections set forth in this Office action"
+   }
+  ],
+  "model": "claude-opus-5-5",
+  "attempts": 1,
+  "prompt_head": "List each separate issue this rejection or objection raises, one per entry: [{\"id\": short id, \"claims\": [...], \"text\": t"
+ },
+ "850c01718b18e49b182a55d0394b1a8d616e02982da932f76f03b2ad789066ea": {
+  "answer": {
+   "text": "it would have been obvious to modify the teachings of Fujiwara with Kimura because Kimura teaches a means that is beneficial if a mechanism is achieved which can properly control accumulative interferences from a plurality of secondary systems without excessively increasing the signaling.",
+   "quote": "It would have been obvious to one of ordinary skill in the art before the effective filing date of the instant application to have modified the teachings of Fujiwara with Kimura since Kimura teaches a means “beneficial if a mechanism is achieved which can properly control accumulative interferences from a plurality of secondary systems without excessively increasing the signaling” (0009)."
+  },
+  "model": "claude-opus-5-5",
+  "attempts": 1,
+  "prompt_head": "What reason to combine or modify references does this rejection state? Return {\"text\": the reason, phrased to follow \"th"
+ },
+ "9e1b45a71291ff3b283020682b351e495d2fa780e82bad5857d48964732fc937": {
+  "answer": {
+   "builds_on_claims": [
+    1,
+    8
+   ],
+   "builds_on_quote": "the cited prior art teach The cooperative management system according to claim 1",
+   "by_reference": []
+  },
+  "model": "claude-opus-5-5",
+  "attempts": 1,
+  "prompt_head": "Does this rejection rely on findings made for other claims (\"as set forth in claim 1 above\"), or reject a claim \"on the "
+ },
+ "4350cfb1889f68084848d176ecb1e3d4eb0eec09ce4e2eee4839c6fe456ed123": {
+  "answer": [
+   {
+    "claim": 1,
+    "reference": "Fujiwara",
+    "quote": "The cited prior art do not teach and a notification unit that notifies the respective individual systems of the conditions of the individual indicators or the operating parameters which are decided by the search unit."
+   }
+  ],
+  "model": "claude-opus-5-5",
+  "attempts": 1,
+  "prompt_head": "Where does this rejection concede that a reference does not teach something? Return a list [{\"claim\": n, \"reference\": na"
+ },
+ "f688927a79a6d6ebcdfeb973099942e40b8034d4df18e9ba6b1eaad2056ce0f4": {
+  "answer": [
+   {
+    "claim": 1,
+    "element": "A cooperative management system for causing a plurality of individual systems to operate in cooperation with each other as one overall system",
+    "reference": "Fujiwara",
+    "where": "0008",
+    "features": [
+     {
+      "feature": "a plurality of individual systems; and a host system configured to communicate to and from the plurality of individual systems",
+      "where": "0008",
+      "kind": "text"
+     }
+    ],
+    "quote": "Fujiwara teaches A cooperative management system for causing a plurality of individual systems to operate in cooperation with each other as one overall system (0008 “a plurality of individual systems; and a host system configured to communicate to and from the plurality of individual systems”)"
+   },
+   {
+    "claim": 1,
+    "element": "a search unit that, by using a relational model between an overall indicator which is an evaluation indicator regarding the overall system, and individual indicators which are evaluation indicators regarding respective individual systems or operating parameters of the respective individual systems for controlling the individual indicators, searches for and decides conditions of the individual indicators or the operating parameters which will improve the overall indicator",
+    "reference": "Fujiwara",
+    "where": "0009",
+    "features": [
+     {
+      "feature": "the plurality of optimization calculation results may each include a prediction value of a demand for energy received from the energy source in a corresponding one of the plurality of individual systems, and the host calculation module may be configured to derive a prediction value of a total imbalance amount being an index indicating an energy supply/demand balance obtained by totaling the plurality of individual systems based on the plurality of optimization calculation results, and to derive the incentive based on the prediction value of the total imbalance amount",
+      "where": "0009",
+      "kind": "text"
+     }
+    ],
+    "quote": "searches for and decides conditions of the individual indicators or the operating parameters which will improve the overall indicator (0009 “the plurality of optimization calculation results may each include a prediction value of a demand for energy"
+   },
+   {
+    "claim": 1,
+    "element": "a notification unit that notifies the respective individual systems of the conditions of the individual indicators or the operating parameters which are decided by the search unit",
+    "reference": "Fujiwara",
+    "where": "",
+    "features": [],
+    "quote": "The cited prior art do not teach and a notification unit that notifies the respective individual systems of the conditions of the individual indicators or the operating parameters which are decided by the search unit."
+   },
+   {
+    "claim": 1,
+    "element": "a notification unit that notifies the respective individual systems of the conditions of the individual indicators or the operating parameters which are decided by the search unit",
+    "reference": "Kimura",
+    "where": "0010",
+    "features": [
+     {
+      "feature": "a notification unit configured to notify each secondary system of a value of a second transmission power which is decided depending on a value of a first transmission power distributed by the power distribution unit. Upon updating the transmission power, only in a case where a value of the second transmission power which is previously notified and a value of the first transmission power which is newly distributed by the power distribution unit satisfy a predetermined condition with respect to a certain secondary system, the notification unit notifies the secondary system of a new value of the second transmission power",
+      "where": "0010",
+      "kind": "text"
+     }
+    ],
+    "quote": "Kimura teaches and a notification unit that notifies the respective individual systems of the conditions of the individual indicators or the operating parameters which are decided by the search unit (0010 “a notification unit configured to notify each secondary system of a value of a second transmission power"
+   },
+   {
+    "claim": 2,
+    "element": "a model generation unit that generates the relational model based on the overall indicator and the individual indicators or the operating parameters",
+    "reference": "Fujiwara",
+    "where": "0008",
+    "features": [],
+    "quote": "Fujiwara teaches further comprising a model generation unit that generates the relational model based on the overall indicator and the individual indicators or the operating parameters (0008)."
+   },
+   {
+    "claim": 3,
+    "element": "a selection unit that selects the individual indicators or the operating parameters which are capable of controlling the overall indicator",
+    "reference": "Fujiwara",
+    "where": "0008",
+    "features": [],
+    "quote": "Fujiwara teaches further comprising a selection unit that selects the individual indicators or the operating parameters which are capable of controlling the overall indicator (0008)."
+   },
+   {
+    "claim": 4,
+    "element": "wherein the selection unit selects the individual indicators or the operating parameters regarding each of which a correlation with the overall indicator is equal to or more than a certain value",
+    "reference": "Fujiwara",
+    "where": "0008",
+    "features": [
+     {
+      "feature": "host calculation module configured to derive an incentive based on a plurality of optimization calculation results each derived by a corresponding one of the plurality of individual systems, and wherein the optimization calculation module is configured to again execute the optimization calculation based on the incentive derived by the host calculation module.",
+      "where": "0008",
+      "kind": "text"
+     }
+    ],
+    "quote": "Fujiwara teaches wherein the selection unit selects the individual indicators or the operating parameters regarding each of which a correlation with the overall indicator is equal to or more than a certain value (0008 “host calculation module configured to derive an incentive"
+   },
+   {
+    "claim": 5,
+    "element": "a search problem setting unit that applies the relational model to a search problem to search for the conditions of the individual indicators or the operating parameters which will improve the overall indicator",
+    "reference": "Fujiwara",
+    "where": "0009",
+    "features": [
+     {
+      "feature": "the plurality of optimization calculation results may each include a prediction value of a demand for energy received from the energy source in a corresponding one of the plurality of individual systems, and the host calculation module may be configured to derive a prediction value of a total imbalance amount being an index indicating an energy supply/demand balance obtained by totaling the plurality of individual systems based on the plurality of optimization calculation results, and to derive the incentive based on the prediction value of the total imbalance amount",
+      "where": "0009",
+      "kind": "text"
+     }
+    ],
+    "quote": "Fujiwara teaches further comprising a search problem setting unit that applies the relational model to a search problem to search for the conditions of the individual indicators or the operating parameters which will improve the overall indicator (0009"
+   },
+   {
+    "claim": 6,
+    "element": "wherein the search problem setting unit selects characteristics of the search problem by a formation method of the relational model",
+    "reference": "Fujiwara",
+    "where": "0035",
+    "features": [
+     {
+      "feature": "objective function is set for each individual system 20. For example, in the individual system 20a, the electricity price at the business site is set as the objective function. Moreover, for example, in the individual system 20b, the number of charge/discharge cycles of the battery is set as the objective function.",
+      "where": "0035",
+      "kind": "text"
+     },
+     {
+      "feature": "in the individual system 20c, an error between a target value and a prediction value of a state of charge (SOC) at a scheduled charge end time of the battery of the EV is set as the objective function",
+      "where": "0035",
+      "kind": "text"
+     }
+    ],
+    "quote": "Fujiwara teaches wherein the search problem setting unit selects characteristics of the search problem by a formation method of the relational model (0035 “objective function is set for each individual system 20."
+   },
+   {
+    "claim": 8,
+    "element": "wherein the overall indicator is provided in plurality",
+    "reference": "Fujiwara",
+    "where": "0035",
+    "features": [],
+    "quote": "Fujiwara teaches wherein the overall indicator is provided in plurality; and wherein the search unit decides the conditions of the individual indicators or the operating parameters so as to improve the plurality of overall indicators (0035)."
+   },
+   {
+    "claim": 8,
+    "element": "wherein the search unit decides the conditions of the individual indicators or the operating parameters so as to improve the plurality of overall indicators",
+    "reference": "Fujiwara",
+    "where": "0035",
+    "features": [],
+    "quote": "Fujiwara teaches wherein the overall indicator is provided in plurality; and wherein the search unit decides the conditions of the individual indicators or the operating parameters so as to improve the plurality of overall indicators (0035)."
+   },
+   {
+    "claim": 9,
+    "element": "wherein the search unit sets a range of the conditions of the individual indicators or the operating parameters, which are decided for the overall indicators with a first priority among the plurality of overall indicators, to be a condition for limiting a search range when deciding the conditions of the individual indicators or the operating parameters for the overall indicators with a second priority lower than the first priority",
+    "reference": "Fujiwara",
+    "where": "0035",
+    "features": [
+     {
+      "feature": "objective function is set for each individual system 20. For example, in the individual system 20a, the electricity price at the business site is set as the objective function. Moreover, for example, in the individual system 20b, the number of charge/discharge cycles of the battery is set as the objective function.",
+      "where": "0035",
+      "kind": "text"
+     },
+     {
+      "feature": "in the individual system 20c, an error between a target value and a prediction value of a state of charge (SOC) at a scheduled charge end time of the battery of the EV is set as the objective function",
+      "where": "0035",
+      "kind": "text"
+     }
+    ],
+    "quote": "for the overall indicators with a second priority lower than the first priority (0035 “objective function is set for each individual system 20."
+   },
+   {
+    "claim": 12,
+    "element": "wherein the conditions of the individual indicators or the operating parameters which are decided by the search unit are displayed on a display screen",
+    "reference": "Fujiwara",
+    "where": "0008, 0035",
+    "features": [],
+    "quote": "Fujiwara teaches wherein the conditions of the individual indicators or the operating parameters which are decided by the search unit are displayed on a display screen (0008 0035)."
+   }
+  ],
+  "model": "claude-opus-5-5",
+  "attempts": 1,
+  "prompt_head": "This rejection sets the CLAIMS against a reference without an element table. For each claim, cut it into limitations (ex"
+ },
+ "c3865bf625290ef903c181d72f85e125f9b76136ebfb3881e98c1777b6e62860": {
+  "answer": {
+   "final": false,
+   "quote": "CTNF"
+  },
+  "model": "claude-opus-5-5",
+  "attempts": 1,
+  "prompt_head": "Is this action final? Return {\"final\": true|false, \"quote\": the words that say so, or null}.\nReturn JSON only. Every \"qu"
+ },
+ "6df20e660d383b86a603faf7aae15a1d940e1644d6c06068e7cde0e6f220c276": {
+  "answer": [],
+  "model": "claude-opus-5-5",
+  "attempts": 1,
+  "prompt_head": "Which claims does this part of the action allow, call allowable if rewritten, or treat as withdrawn or cancelled? Return"
+ },
+ "2133742f77b5ee1ed717c97493d88e860fea1bbf994391dfb9bd3a7e3608010f": {
+  "answer": [],
+  "model": "claude-opus-5-5",
+  "attempts": 1,
+  "prompt_head": "List each objection (to claims, specification, title, abstract or drawings) in this part of the action: [{\"claims\": [..."
+ },
+ "19770d27b697093b49d01a35f73e46621e6db565942e8578348a11519f84d8b0": {
+  "answer": [],
+  "model": "claude-opus-5-5",
+  "attempts": 1,
+  "prompt_head": "List each claim interpretation the action states (for example a limitation read under 35 U.S.C. 112(f)): [{\"kind\": \"112f"
+ },
+ "522a84c7d3a5bde2d3eaea48c20d5b07e5b5a032b7504839ad3d5f39842bc85e": {
+  "answer": null,
+  "model": "claude-opus-5-5",
+  "attempts": 1,
+  "prompt_head": "If this part of the action answers arguments the applicant made earlier (Response to Arguments), list them: {\"arguments\""
+ }
+}

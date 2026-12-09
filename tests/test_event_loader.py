@@ -339,3 +339,124 @@ def test_paragraph_marker_forms_and_carry_over():
     assert ref.resolve("par. 35, 41") == (["[0035]", "[0041]"], [])
     assert ref.resolve("paras [0005] and [0059]") == (["[0005]", "[0059]"], [])
     assert ref.resolve("par. 35, 77") == (["[0035]"], ["77"])
+
+
+# ------------------------------------------------------------------ lane LOADFIX
+def test_statement_with_no_reference_takes_its_heading(event):
+    """Item 3 (real_18449618 R2): "Claim 20 is rejected under the same analysis as claim 4." was read with no
+    reference and printed "unpatentable over ."; it takes the references of the statement that heads it."""
+    ev = read_event(event)
+    cl, _, _ = split_listing(CLAIMS_EXAMINED)
+    from lexpile.patentprosecution.officeaction.load.event import ref_entries
+    action = ev.action_text.replace("in order to save space.", "in order to save space. Claim 3 is rejected under "
+                                    "the same analysis as claim 1.")
+    ans = stub_reader(STATEMENTS)
+    ans["rejections"] = ans["rejections"][:2] + [
+        {"id": "R3", "ground": "103", "statute": "103", "claims": [3], "references": [],
+         "quote": "Claim 3 is rejected under the same analysis as claim 1."},
+        {"id": "R4", "ground": "102", "statute": "102", "claims": [4], "references": [],
+         "quote": "Claim 4 is objected to as being dependent upon a rejected base claim"}]
+    rj, _, dropped = hold_statements(ans, action, cl, ref_entries(ev))
+    r3 = next(r for r in rj if r["id"] == "R3")
+    assert [x["name"] for x in r3["refs"]] == ["Smith", "Jones"] and r3["refs_from"] == "R2"
+    assert any("R3" in d and "sits under R2" in d for d in dropped)
+    r4 = next(r for r in rj if r["id"] == "R4")  # claim 4 is under no earlier 102 statement: left with none, listed
+    assert r4["refs"] == [] and any("R4" in d and "left with none" in d for d in dropped)
+
+
+def test_check_refuses_an_art_rejection_with_no_references():
+    from lexpile.patentprosecution.officeaction import Matter
+    here = Path(__file__).resolve().parents[1] / "examples" / "hinge" / "matter.json"
+    d = json.loads(here.read_text(encoding="utf-8"))
+    for r in d["rejections"]:
+        if r["id"] == "rej-103":
+            r["references"] = []
+            r.pop("builds_on", None)
+    m = Matter.from_dict(d, base=here.parent)
+    rep = m.respond(name="x").check()
+    assert any(i.code == "art-rejection-no-references" and i.rejection == "rej-103" for i in rep.issues)
+    assert not any(i.code == "art-rejection-no-references" and i.rejection == "rej-102" for i in rep.issues)
+
+
+def test_publication_text_replaces_the_as_filed_copy(event, tmp_path):
+    """Item 1: the publication's own text, with its printed [NNNN], is used when the case folder holds it; the as-
+    filed copy is kept beside it; a rerun reproduces the same entry."""
+    from lexpile.patentprosecution.officeaction.load.event import publication_text
+    out = tmp_path / "real_00000001"
+    (out / "refs").mkdir(parents=True)
+    pub = publication_text(
+        label="Smith (US 2020/0000001 A1)", number="US20200000001A1", published="2020-01-02",
+        source="a test page", abstract="A box with a lid.",
+        paragraphs=[("[0011]", "The container includes a base 10 having four side walls."),
+                    ("[0012]", "A lid 14 rests on the base 10. A latch 22 holds the lid closed."),
+                    ("[0013]", "The lid 14 is molded from clear acrylic. T(1)=[m(1) n(1)]")],
+        claims=[(1, "1. A box comprising a lid."), (2, "2. -3. (canceled)"), (4, "4. The box of claim 1, wherein the "
+                                                                              "lid is clear.")])
+    (out / "refs" / "US20200000001.publication.txt").write_text(pub, encoding="utf-8")
+    load_event(event, out, reader=stub_reader, ocr=False)
+    d = json.loads((out / "matter.json").read_text(encoding="utf-8"))
+    smith = next(r for r in d["references"] if r["id"] == "smith")
+    assert smith["text_file"] == "refs/US20200000001.publication.txt"
+    assert smith["as_filed_text_file"] == "refs/US20200000001.as_filed.txt"
+    assert (out / "refs" / "US20200000001.as_filed.txt").read_text(encoding="utf-8").startswith("=== ABST (as filed")
+    assert not (out / "refs" / "US20200000001.txt").exists()
+    assert smith["passages"]["[0012]"].startswith("A lid 14") and smith["passages"]["abstract"] == "A box with a lid."
+    assert smith["passages"]["claim 4"].startswith("The box of claim 1") and "claim 2" not in smith["passages"]
+    assert "replaces the application-as-filed copy" in smith["source_note"]
+    assert any("Smith: text replaced by the publication" in c for c in d["caveats"])
+    assert "ref:Smith:publication" in d["source"]["files"]
+    m = Matter.from_json(out / "matter.json")
+    assert m.references["smith"].cite("molded from clear acrylic", "[0013]").status == "verified"
+    dv = json.loads((out / "matter.drafter.json").read_text(encoding="utf-8"))
+    assert next(r for r in dv["references"] if r["id"] == "smith")["passages"] == smith["passages"]
+    first = (out / "matter.json").read_text(encoding="utf-8")
+    load_event(event, out, reader=stub_reader, ocr=False)  # a rerun: the same matter
+    assert (out / "matter.json").read_text(encoding="utf-8") == first
+    with pytest.raises(ValueError):
+        publication_text(label="x", number="US1", published=None, source="s", abstract=None,
+                         paragraphs=[("p1", "synthesized label")], claims=[])
+
+
+def test_amendment_markings_cleaned_and_statuses_kept(event, tmp_path):
+    """Item 2: "[[;]]" deletions and stray underline markers are removed by code and logged; struck words the text
+    lost are left in with a caveat; each claim's 1.121 status identifier stays on the record's claims passage."""
+    from lexpile.patentprosecution.officeaction.load.event import NOT_CLEANED, amendment_marks, claim_statuses
+    t, log = amendment_marks("setting the location as the reference location[[;]],and calculating it by_ determining "
+                             "a relationship of x_1 between a[[,]] and b.")
+    assert t == "setting the location as the reference location, and calculating it by determining a relationship " \
+                "of x_1 between a and b."
+    assert sum("double-bracket" in x for x in log) == 2 and sum("underline" in x for x in log) == 1
+    t2, log2 = amendment_marks("determining a position based on the angle. calculate the location based on the "
+                               "reference, e.g. a landmark.")
+    assert t2.endswith("e.g. a landmark.") and "calculate the location" in t2
+    assert [x for x in log2 if x.startswith(NOT_CLEANED)] and len(log2) == 1
+    cl, _, lg = split_listing("1 1. (Currently amended) A box[[;]], comprising by_ a lid. Currently amended "
+                              "2 2. (Original) The box of claim 1. Original")
+    assert cl[1] == "A box, comprising by a lid." and claim_statuses(lg) == {1: "Currently amended", 2: "Original"}
+    out = tmp_path / "real_00000001"
+    load_event(event, out, reader=stub_reader, ocr=False)
+    d = json.loads((out / "matter.json").read_text(encoding="utf-8"))
+    ce = next(e for e in d["record"] if e["id"] == "claims-examined")
+    assert ce["passages"]["claim 1"].startswith("(Currently amended) A container") and ce["statuses"]["2"] == "Original"
+    assert d["claims"][0]["text"].startswith("A container comprising")
+    r = Matter.from_json(out / "matter.json").respond(name="x")
+    assert 1 in r.claims_presented_before()  # the model reads the identifier there (Previously Presented next time)
+
+
+def test_item_naming_another_statute_is_dropped():
+    """Item 6 (real_18695072): the §103 heading read in as an item of the §101 rejection."""
+    action = ("Claims 1-2 are rejected under 35 U.S.C. 101 because the claimed invention is directed to an abstract "
+              "idea. The deciding pertains to a mental process. The following is a quotation of 35 U.S.C. 103 which "
+              "forms the basis for all obviousness rejections set forth in this Office action.")
+    reading = {"rejections": [{"id": "R1", "ground": "101", "claims": [1, 2],
+                               "quote": "Claims 1-2 are rejected under 35 U.S.C. 101",
+                               "items": [{"id": "c1", "claims": [1], "text": "mental process",
+                                          "quote": "The deciding pertains to a mental process"},
+                                         {"id": "h", "claims": [], "text": "a 103 heading",
+                                          "quote": "The following is a quotation of 35 U.S.C. 103 which forms the "
+                                                   "basis for all obviousness rejections"},
+                                         {"id": "all", "claims": [], "text": "the whole ground",
+                                          "quote": "rejected under 35 U.S.C. 101 because the claimed invention"}]}]}
+    kept, dropped = rd.hold(reading, action, {1: "a", 2: "b"}, {}, {"R1"})
+    assert [i["id"] for i in kept["rejections"][0]["items"]] == ["c1", "all"]
+    assert any("item h names 35 U.S.C. 103" in x for x in dropped)

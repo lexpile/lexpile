@@ -66,3 +66,39 @@ def test_straight_quoted_words_are_not_an_empty_slot():
     prose = importlib.import_module("lexpile.patentprosecution.officeaction.prose")
     assert prose._mask('which read "wherein , and when". The') == 'which read "Q". The'
     assert not any(rx.search(prose._mask('which read "wherein , and when". The')) for rx, _ in prose._EMPTY)
+
+
+def test_a_date_is_not_a_backwards_page_range():
+    """Lane LOADFIX item 4: the absence argument over the action cited "Office Action mailed 2026-05-12"."""
+    ids = ["R1"]
+    for cite in ("Office Action mailed 2026-05-12", "Office Action mailed 05-12-2026", "Office Action of 5/12/2026",
+                 "Office Action mailed 2026-12-01, at 3-4"):
+        assert not paragraph_flags(f"It is absent. ⟦{cite}⟧", ids), cite
+    # a real backwards range beside a date is still caught
+    assert any(c == "bad-page-range" for c, _ in paragraph_flags("It is. ⟦Office Action mailed 2026-05-12, at 13-11⟧", ids))
+
+
+def test_an_amended_element_can_be_argued():
+    """Lane LOADFIX item 5: an element changed by an insertion or replacement prints the amended words; the printed-
+    text check compared them to the original claim and the bare amendment words only (printed-quotation-altered)."""
+    from pathlib import Path
+
+    from lexpile.patentprosecution.officeaction import Absent, Matter, MissingElement
+    m = Matter.from_json(Path(__file__).resolve().parents[1] / "examples" / "hinge" / "matter.json")
+    absent = Absent(m.references["smith"], "any hinge or other pivotal coupling between the lid and the base",
+                    terms=("hinge", "pivot", "rotat", "swing"))
+    for kw in ({"insert": ("about a pivot axis parallel to a rear edge of the base",
+                           "pivotally coupling the lid to the base")},
+               {"replace": ("pivotally coupling", "pivotally and releasably coupling")}):
+        r = m.respond(name="amend")
+        a = r.amend(1, **kw)
+        assert a.new_elements and a.new_elements[0].text != m.claims[1].element("hinge").text
+        r.attack(m.rejection("rej-102"), MissingElement(a.new_elements[0], absent))
+        codes = [i.code for i in r.check().issues]
+        assert "printed-quotation-altered" not in codes, kw
+        assert "unclaimed-feature" not in codes, kw
+    # the original element, once amended away, is still not a limitation of the claim
+    r = m.respond(name="amend-old")
+    r.amend(1, replace=("pivotally coupling", "pivotally and releasably coupling"))
+    r.attack(m.rejection("rej-102"), MissingElement(m.claims[1].element("hinge"), absent))
+    assert "unclaimed-feature" in [i.code for i in r.check().issues]

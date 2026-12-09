@@ -1,0 +1,596 @@
+AS-FILED REPLY to the Non-Final Rejection mailed 2026-04-03 in application 18695072
+(public USPTO file wrapper; papers as in C:\dev\vigillabs7\_oa3_work\lanes\nx_expred\data\TUNING\T-031\inputs\03_reply; text from USPTO XML or the PDF text layer)
+
+===== 2026-07-02 A... (2026-07-02_A____00.txt) =====
+PATENT
+IN THE UNITED STATES PATENT AND TRADEMARK OFFICE
+In the PATENT APPLICATION of:
+Hitachi, Ltd. Our File: HITACHI4-
+Application No.: 18/695,072 342100132US01
+Confirmation No.: 5867 Date: July 2, 2026
+Filed: March 25, 2024
+For: COOPERATIVE MANAGEMENT
+SYSTEM AND COOPERATIVE
+MANAGEMENT METHOD
+Group: 2116
+Examiner: TAMEEM SIDDIQUEE
+RESPONSE PURSUANT TO 387 C.F.R. §1.111
+Mail Stop Amendment [Patent Center]
+Commissioner for Patents
+P.O. Box 1450
+Alexandria, VA 22313-1450
+This Response is being timely filed in response to the Non-Final Office Action
+dated April 03, 2026.
+Please amend the application without prejudice or disclaimer as follows:
+9683958.1
+
+===== 2026-07-02 A... (2026-07-02_A____01.txt) =====
+9683958.1 
+PATENT 
+IN THE UNITED STATES PATENT AND TRADEMARK OFFICE 
+In the PATENT APPLICATION of: 
+Hitachi, Ltd. 
+Application No.: 18/695,072 
+Confirmation No.:  5867
+Filed:
+March 25, 2024
+For:   COOPERATIVE MANAGEMENT 
+SYSTEM AND COOPERATIVE 
+MANAGEMENT METHOD 
+Group: 
+2116  
+Examiner: 
+TAMEEM SIDDIQUEE  
+Our File: 
+HITACHI4-
+342100132US01 
+Date:  
+July 2, 2026 
+RESPONSE PURSUANT TO 37 C.F.R. §1.111 
+Mail Stop Amendment [Patent Center] 
+Commissioner for Patents 
+P.O. Box 1450 
+Alexandria, VA  22313-1450 
+This Response is being timely filed in response to the Non-Final Office Action 
+dated April 03, 2026.  
+Please amend the application without prejudice or disclaimer as follows: 
+
+Applicant: Hitachi, Ltd.  
+Application No.: 18/695,072 
+- 2 - 
+Amendments to the Claims:              
+This listing of the claims will replace all prior versions of the claims in the 
+application: 
+1. 
+(Currently Amended) 
+A 
+cooperative 
+management 
+system 
+for 
+causing a plurality of individual systems to operate in cooperation with each other as 
+one overall system, the cooperative management system comprising: 
+a search unit a communication interface configured to communicate with the 
+plurality of individual systems; 
+a memory storing instructions; and 
+one or more processors configured to execute the instructions to: 
+that, by using a relational model between an overall indicator which is an 
+evaluation indicator regarding the overall system, and individual indicators which 
+acquire, via the communication interface from the plurality of individual systems, 
+values of candidate individual indicators that are evaluation indicators regarding 
+respective individual systems and candidate [[or]] operating parameters of the 
+respective individual systems for controlling the candidate individual indicators, 
+searches for and decides  
+select, from the candidate individual indicators or the candidate operating 
+parameters, a subset to be used for management of an overall indicator that is an 
+evaluation indicator regarding the overall system;  
+
+Applicant: Hitachi, Ltd.  
+Application No.: 18/695,072 
+- 3 - 
+ generate and store in the memory a relational model between the overall 
+indicator and the selected subset; 
+set a search problem using the relational model and current values of the 
+selected subset; 
+execute the search problem to determine conditions of the individual indicators 
+or the operating parameters which will improve the overall indicator; and a 
+notification unit that notifies the respective individual systems of the conditions of 
+the individual indicators or the operating parameters which are decided by the search 
+unit conditions of the selected subset that improves the overall indicator; and 
+transmit, via the communication interface to the respective individual 
+systems, the determined conditions of the selected subset. 
+2. 
+(Currently Amended) 
+The 
+cooperative 
+management 
+system 
+according to claim 1,  further comprising a model generation unit that generates the 
+relational model based on the overall indicator and the individual indicators or the 
+operating parameters wherein the one or more processors are further configured to 
+generate the relational model based on operational data including values of the 
+overall indicator and values of the selected subset acquired over time. 
+3. 
+(Currently Amended) 
+The 
+cooperative 
+management 
+system 
+according to claim 2, further comprising a selection unit that selects the individual 
+
+Applicant: Hitachi, Ltd.  
+Application No.: 18/695,072 
+- 4 - 
+indicators or the operating parameters which are capable of controlling the overall 
+indicator wherein the one or more processors are further configured to select, as the 
+selected subset, individual indicators or operating parameters that are capable of 
+controlling the overall indicator. 
+4. 
+(Currently Amended) 
+The 
+cooperative 
+management 
+system 
+according to claim 3, wherein the selection unit selects the individual indicators or 
+the operating parameters regarding each of which a correlation with the overall 
+indicator is equal to or more than a certain value the one or more processors select, 
+as the selected subset, individual indicators or operating parameters each having a 
+correlation with the overall indicator equal to or greater than a threshold value. 
+5. 
+(Currently Amended) 
+The 
+cooperative 
+management 
+system 
+according to claim 1, further comprising a search problem setting unit that applies 
+the relational model to a search problem to search for the conditions of the individual 
+indicators or the operating parameters which will improve the overall indicator 
+wherein the one or more processors are further configured to set the search problem 
+by applying the relational model to at least one of an objective function, a constraint 
+equation, or a simulator used to search for the conditions of the selected subset. 
+
+Applicant: Hitachi, Ltd.  
+Application No.: 18/695,072 
+- 5 - 
+6. 
+(Currently Amended) 
+The 
+cooperative 
+management 
+system 
+according to claim 5, wherein the one or more processors are further configured to 
+select the search problem setting unit selects characteristics of the search problem in 
+accordance [[by]] a formation method of the relational model.  
+7.  
+(Currently Amended) 
+The 
+cooperative 
+management 
+system 
+according to claim 1, wherein the notification unit receives acceptability of each of the 
+conditions of the individual indicators or the operating parameters, which has been 
+reported to each of the individual systems, from each individual system; and if the 
+conditions of the individual indicators or the operating parameters are not acceptable, 
+the notification unit receives constraints for the individual indicators or constraints 
+for the operating parameters from the respective individual systems; and 
+wherein the search unit decides the conditions of the individual indicators or 
+the operating parameters again based on the constraints the one or more processors 
+are further configured to: 
+receive, from each individual system, an indication of whether the 
+determined conditions are acceptable; 
+when one or more of the determined conditions are not acceptable, 
+receive, from the respective individual systems, constraints for the selected 
+individual indicators or constraints for the selected operating parameters; and 
+
+Applicant: Hitachi, Ltd.  
+Application No.: 18/695,072 
+- 6 - 
+re-execute the search problem based on the received constraints to determine 
+updated conditions of the selected subset. 
+ 8. 
+(Currently Amended) 
+The 
+cooperative 
+management 
+system 
+according to claim 1, wherein the overall indicator is provided in plurality; and 
+wherein the search unit decides the conditions of the individual indicators or the 
+operating parameters comprises a plurality of overall indicators, and wherein the one 
+or more processors are further configured to determine the conditions of the selected 
+subset so as to improve the plurality of overall indicators.  
+9. 
+(Currently Amended) 
+The 
+cooperative 
+management 
+system 
+according to claim 8, wherein the one or more processors are further configured to set 
+a range of the conditions determined for an overall indicator having a first priority 
+among the plurality of overall indicators as a condition for limiting a search range 
+when determining conditions for an overall indicator having the search unit sets a 
+range of the conditions of the individual indicators or the operating parameters, 
+which are decided for the overall indicators with a first priority among the plurality 
+of overall indicators, to be a condition for limiting a search range when deciding the 
+conditions of the individual indicators or the operating parameters for the overall 
+indicators with a second priority lower than the first priority. 
+
+Applicant: Hitachi, Ltd.  
+Application No.: 18/695,072 
+- 7 - 
+ 10. 
+(Currently Amended) 
+The 
+cooperative 
+management 
+system 
+according to claim 1, wherein the search unit judges whether any conflict exists in a 
+combination of the individual indicators; and when deciding the conditions of the 
+individual indicators or the operating parameters for controlling the individual 
+indicators for the combination of the individual indicators with the conflict, the search 
+unit sets an additional condition the one or more processors are further configured to 
+determine whether a conflict exists in a combination of the selected individual 
+indicators, and, when determining the conditions of the selected subset for a 
+combination of the selected individual indicators having the conflict, to set an 
+additional condition. 
+11. 
+(Currently Amended) 
+The 
+cooperative 
+management 
+system 
+according to claim 10, wherein the additional condition comprises [[is]] an upper 
+limitor lower limit of the conditions of the individual indicators or the operating 
+parameters, a lower limit, or a range of the conditions of the selected subset. 
+12. 
+(Currently Amended) The cooperative management system according to 
+claim 1, wherein the conditions of the individual indicators or the operating 
+parameters which are decided by the search unit are displayed the one or more 
+processors are further configured to display the determined conditions of the selected 
+subset on a display screen. 
+
+Applicant: Hitachi, Ltd.  
+Application No.: 18/695,072 
+- 8 - 
+13. 
+(Currently amended) 
+A cooperative management method executed 
+by a cooperative management system for causing a plurality of individual systems to 
+operate in cooperation with each other as one overall system, the cooperative 
+management method comprising each of the following processing:  
+by using a relational model between an overall indicator which is an evaluation 
+indicator regarding the overall system, and individual indicators which acquiring, via 
+a communication interface from the plurality of individual systems, values of 
+candidate individual indicators that  are evaluation indicators regarding respective 
+individual systems and candidate [[or]] operating parameters of the respective 
+individual systems for controlling the candidate individual indicators, searching for 
+and deciding 
+selecting, from the candidate individual indicators or the candidate operating 
+parameters, a subset to be used for management of an overall indicator that is an 
+evaluation indicator regarding the overall system; 
+generating and storing a relational model between the overall indicator and 
+the selected subset; 
+setting a search problem using the relational model and current values of the 
+selected subset; 
+executing the search problem to determine conditions of the individual 
+indicators or the operating parameters which will improve the overall indicator; and  
+
+Applicant: Hitachi, Ltd.  
+Application No.: 18/695,072 
+- 9 - 
+notifying the respective individual systems of the conditions of the individual 
+indicators or the operating parameters which are decided conditions of the selected 
+subset that improves the overall indicator; and 
+transmitting, via the communication interface to the respective individual 
+systems, the determined conditions of the selected subset. 
+14. 
+(New) The cooperative management method according to claim 13, 
+further comprising generating the relational model based on operational data 
+including values of the overall indicator and values of the selected subset acquired 
+over time. 
+15.  
+(New) The cooperative management method according to claim 14, 
+further comprising selecting, as the selected subset, individual indicators or 
+operating parameters that are capable of controlling the overall indicator. 
+16.  
+(New) The cooperative management method according to claim 15, 
+wherein selecting the selected subset comprises selecting individual indicators or 
+operating parameters each having a correlation with the overall indicator equal to or 
+greater than a threshold value. 
+
+Applicant: Hitachi, Ltd.  
+Application No.: 18/695,072 
+- 10 - 
+17.  
+(New) The cooperative management method according to claim 13, 
+wherein setting the search problem comprises applying the relational model to at 
+least one of an objective function, a constraint equation, or a simulator used to search 
+for the conditions of the selected subset. 
+18.  
+(New) The cooperative management method according to claim 17, 
+further comprising selecting characteristics of the search problem in accordance with 
+a formation method of the relational model. 
+19.  
+(New) The cooperative management method according to claim 13, 
+further comprising: 
+receiving, from each individual system, an indication of whether the 
+determined conditions are acceptable; 
+when one or more of the determined conditions are not acceptable, receiving, 
+from the respective individual systems, constraints for the selected individual 
+indicators or constraints for the selected operating parameters; and 
+re-executing the search problem based on the received constraints to determine 
+updated conditions of the selected subset. 
+
+Applicant: Hitachi, Ltd.  
+Application No.: 18/695,072 
+- 11 - 
+20. 
+(New)  The cooperative management method according to claim 13, 
+wherein the overall indicator comprises a plurality of overall indicators, and wherein 
+executing the search problem comprises determining the conditions of the selected 
+subset so as to improve the plurality of overall indicators. 
+
+Applicant: Hitachi, Ltd.  
+Application No.: 18/695,072 
+- 12 - 
+REMARKS/ARGUMENTS 
+ After the foregoing Amendment, claims 1-20 are pending, with claims 1 and 
+13 being independent. Claims 1-13 have been amended. New claims 14-20 have been 
+added.  
+Support for the above amendments can be found throughout the original 
+specification and in particular paragraphs [0008],[0041]-[0049], [0051]-[0057], [0062], 
+[0068]-[0069], [0072], [0078], [0081], [0083], [0085-0092] [0094], [0099]-[0105], [0110]-
+[0111], [0131], and [0135] in the publication. No new matter is introduced. 
+Potential 35 U.S.C. § 112(f) 
+The Office Action does not expressly reject the claims under 35 U.S.C. § 112(f). 
+Nonetheless, Applicant has amended the claims to remove any possible ambiguity on 
+that issue. Prior claim language recited various “units,” including a search unit, a 
+notification unit, a model generation unit, a selection unit, and a search problem 
+setting unit. Amended claim 1 now expressly recites a communication interface, a 
+memory storing instructions, and one or more processors configured to execute the 
+recited operations. Dependent claims 2-13 have been conformed accordingly. The 
+claims now recite concrete structural components and processor-executed operations 
+rather than generalized “unit” language. Applicant respectfully submits that any 
+potential concern under 35 U.S.C. § 112(f) has therefore been resolved by amendment.  
+Claim Rejections - 35 U.S.C. § 101
+Claims 1-12 stand rejected under 35 U.S.C. § 101. 
+
+Applicant: Hitachi, Ltd.  
+Application No.: 18/695,072 
+- 13 - 
+Applicant respectfully traverses the rejection under 35 U.S.C. § 101. As 
+amended, claim 1 is not directed merely to a mental process. The Office Action 
+characterized prior claim 1 as reciting searching and deciding steps that allegedly 
+could be performed in the human mind using pen and paper, and further 
+characterized notification as insignificant extra-solution activity. However, amended 
+claim 1 now recites a specific processor-implemented cooperative management 
+system that acquires values of candidate individual indicators and candidate 
+operating parameters from a plurality of communicating individual systems, selects 
+a subset to be used for management of an overall indicator, generates and stores a 
+relational model between the overall indicator and the selected subset, sets a search 
+problem using the relational model and current values of the selected subset, executes 
+the search problem to determine conditions that improve the overall indicator, and 
+transmits those determined conditions back to the respective individual systems. 
+That claimed sequence is not a disembodied thought process. Rather, it is a concrete 
+machine-implemented control architecture for coordinated operation of multiple 
+communicating systems.  
+Even assuming arguendo that some aspect of the amended claim could be 
+viewed as involving an abstract concept, the claim as amended clearly integrates any 
+such concept into a practical application. The claimed processors do not merely 
+observe, classify, or report information. They use acquired information from a 
+plurality of individual systems to generate and store a relational model, use that 
+
+Applicant: Hitachi, Ltd.  
+Application No.: 18/695,072 
+- 14 - 
+stored model to set and execute a search problem, and then transmit the resulting 
+conditions to the individual systems so that the plurality of individual systems 
+operate in cooperation as one overall system. The communication and transmission 
+recited in the claim are therefore not peripheral post-solution activity, but rather part 
+of the operative inter-system control loop itself. The present specification describes 
+this architecture in concrete technical terms, including model generation, selection of 
+influential indicators or operating parameters, search-problem setting, and iterative 
+coordination with the individual systems. Thus, the amended claim is directed to a 
+specific technological implementation for cooperative management of multiple 
+systems, not to a generalized abstract idea.  
+The amendments also directly address the Office Action’s concern that the 
+claims were previously recited at too high a level of generality. Amended claim 1 now 
+recites specific structural components and a specific ordered sequence of processor-
+executed operations. The claim also expressly requires selecting a subset of candidate 
+indicators or candidate operating parameters for management of the overall indicator 
+and generating a relational model from that selected subset before setting and 
+executing the search problem. These limitations materially narrow the claim and 
+confine it to a concrete technological implementation. Accordingly, the Applicant 
+respectfully submits that amended claim 1 and claims depending therefrom are 
+directed to patent-eligible subject matter, and the withdrawal of the 35 U.S.C. § 101 
+rejection of claims 1-12 is respectfully requested. 
+
+Applicant: Hitachi, Ltd.  
+Application No.: 18/695,072 
+- 15 - 
+Claim Rejections - 35 U.S.C. § 103
+Claims 1-6, 8-9, and 12-13 stand rejected under 35 U.S.C. § 103 over U.S. Pat. 
+Pub. No. 2023/0073260 to Fujiwara (hereinafter Fujiwara) in view of U.S. Pat. Pub. 
+No. 2014/0219235 to Kimura (hereinafter Kimura). 
+Fujiwara discloses an optimization system having a host system and a 
+plurality of individual systems in an energy-management context. Fujiwara teaches 
+that each individual system executes optimization calculation based on an objective 
+function and constraint condition, and that the host system derives an incentive from 
+optimization calculation results and a total imbalance amount, whereafter the 
+individual systems again execute optimization calculation based on the incentive. 
+Fujiwara also discloses examples of objective functions such as the electricity price, 
+the number of charge/discharge cycles, and the state of charge (SOC) error. However, 
+Fujiwara does not disclose or suggest the presently claimed cooperative management 
+architecture in which candidate individual indicators and candidate operating 
+parameters are acquired from the plurality of individual systems, a subset thereof is 
+selected for management of an overall indicator, a relational model between the 
+overall indicator and that selected subset is generated and stored, and a search 
+problem is set and executed using that relational model and current values of the 
+selected subset to determine conditions to be transmitted to the individual systems. 
+Fujiwara instead relies on a host-derived incentive that causes the individual systems 
+
+Applicant: Hitachi, Ltd.  
+Application No.: 18/695,072 
+- 16 - 
+to re-run their own local optimization. That is materially different from the presently 
+claimed relational-model-based search and control framework.  
+Kimura does not cure those deficiencies. Kimura is directed to communication 
+control for secondary wireless systems and describes notifying a secondary system of 
+a new transmission-power value depending on a previously notified value and a newly 
+distributed value, in order to suppress signaling while controlling interference. 
+Kimura’s disclosure is concerned with whether and when to notify a system of a 
+changed transmission-power value in a wireless interference-control environment. 
+Kimura does not disclose or suggest selecting indicators or operating parameters for 
+management of an overall indicator, generating a relational model between an overall 
+indicator and a selected subset of indicators or operating parameters, or setting and 
+executing a search problem using such a relational model. At most, Kimura provides 
+a selective-notification concept. It does not supply the missing relational-model 
+generation and search-problem features that are central to amended claim 1.  
+Accordingly, even if Fujiwara and Kimura were combined, the resulting 
+combination would still fail to teach or suggest amended claim 1 as a whole. The 
+applied references do not disclose acquiring candidate individual indicators and 
+candidate operating parameters from the plurality of individual systems, selecting a 
+subset therefrom for management of an overall indicator, generating and storing a 
+relational model between the overall indicator and the selected subset, setting a 
+search problem using the relational model and current values of the selected subset, 
+
+Applicant: Hitachi, Ltd.  
+Application No.: 18/695,072 
+- 17 - 
+executing the search problem to determine conditions that improve the overall 
+indicator, and transmitting the determined conditions to the respective individual 
+systems. Those limitations are neither taught by Fujiwara nor supplied by Kimura, 
+and the Office Action does not identify a persuasive reason why a person of ordinary 
+skill in the art would have modified Fujiwara to arrive at the presently claimed 
+cooperative management architecture.  
+Although claim 13 is drafted in method form rather than system form, it recites 
+the same substantive features as claim 1 and is patentable for at least the same 
+reasons set forth above. 
+The dependent claims are further patentable for at least the following reasons. 
+Amended claims 3 and 4 now recite selecting indicators or operating parameters 
+based on their ability to control the overall indicator and, in claim 4, based on a 
+correlation threshold. The portions of Fujiwara cited in the Office Action describe 
+individual-system objective functions and host-side incentive derivation, not 
+threshold-based selection of indicators or operating parameters according to a 
+correlation with an overall indicator. Amended claim 5 now expressly requires setting 
+the search problem by applying the relational model to at least one of an objective 
+function, a constraint equation, or a simulator used to search for the conditions of the 
+selected subset. That limitation is supported by the present disclosure but is not 
+taught or suggested by Fujiwara’s incentive framework or Kimura’s transmission-
+power notification logic. Amended claim 6 similarly recites selecting characteristics 
+
+Applicant: Hitachi, Ltd.  
+Application No.: 18/695,072 
+- 18 - 
+of the search problem in accordance with a formation method of the relational model, 
+which is also not taught or suggested by the applied references. Amended claims 8 
+and 9 recite a plurality of overall indicators and a priority-based limitation of a search 
+range for lower-priority overall indicators, again not taught or suggested by Fujiwara 
+and Kimura. Amended claim 12 recites the display of the determined conditions of 
+the selected subset in the context of the amended independent claim, which remains 
+non-obvious for the reasons above.  
+For at least the foregoing reasons, Applicant respectfully submits that claims 
+1-6, 8-9, and 12, as amended, are not obvious over Fujiwara in view of Kimura, and 
+withdrawal of the § 103 rejection is respectfully requested. 
+Potential 35 U.S.C. § 102(a)(1) 
+The present Office Action does not expressly set forth a rejection under 35 
+U.S.C. § 102(a)(1). Nevertheless, Applicant notes that the amendments also clarify 
+the claims such that no single cited reference reads on amended claim 1. Fujiwara 
+does not disclose the claimed generation and storage of a relational model between 
+an overall indicator and a selected subset of candidate individual indicators or 
+candidate operating parameters, nor does Fujiwara disclose the setting and execution 
+of a search problem using such a relational model to determine conditions to be 
+transmitted to the individual systems. Kimura likewise does not disclose cooperative 
+management of an overall indicator across a plurality of individual systems using a 
+
+Applicant: Hitachi, Ltd.  
+Application No.: 18/695,072 
+- 19 - 
+generated relational model and a search problem. Thus, amended claim 1 is not 
+anticipated by either cited reference standing alone.  
+New Claims 
+Applicant has added new method claims 14-20 to present method claim 
+coverage corresponding to the previously presented system claim scope. More 
+specifically, claims 14-20 mirror the subject matter of claims 2-8 in method form, such 
+that the dependent method claims recite substantially the same limitations as the 
+corresponding dependent system claims, but are directed to performance of the 
+recited operations by the cooperative management method rather than to structural 
+components of the cooperative management system. Thus, these added claims do not 
+introduce new subject matter or materially expand the invention, but instead provide 
+parallel statutory protection for the same disclosed inventive concepts, including 
+relational-model generation based on operational data, selection of indicators or 
+parameters capable of controlling the overall indicator, threshold-based correlation 
+selection, application of the relational model to a search problem, selection of search 
+problem characteristics in accordance with the relational model formation method, 
+re-execution based on acceptability feedback and constraints, and operation with a 
+plurality of overall indicators. To the extent helpful for clarity, claim 20 corresponds 
+to system claim 8. 
+
+Applicant: Hitachi, Ltd.  
+Application No.: 18/695,072 
+- 20 - 
+Conclusion 
+If the Examiner believes that any additional minor formal matters need to be 
+addressed in order to place this application in condition for allowance, or that a 
+telephonic interview will help to materially advance the prosecution of this 
+application, the Examiner is invited to contact the undersigned by telephone at the 
+Examiner's convenience. 
+In view of the foregoing, Applicant respectfully submits that the present 
+application is in condition for allowance and a notice to that effect is respectfully 
+requested. 
+Respectfully submitted, 
+Hitachi, Ltd. 
+By__/John D. Wilt/____________ 
+    John D. Wilt 
+    
+    Registration No. 76,110 
+Volpe Koenig 
+30 South 17th Street 
+Philadelphia, PA  19103-4009 
+Telephone: (215) 568-6400 
+Facsimile:  (215) 568-6499 
+JDW/teh 
+
+===== 2026-07-02 REM (2026-07-02_REM_03.txt) =====
+REM 18695072 9 49 2026-07-02 76,110 REMARKS/ARGUMENTS After the foregoing Amendment, claims 1-20 are pending, with claims 1 and 13 being independent. Claims 1-13 have been amended. New claims 14-20 have been added. Support for the above amendments can be found throughout the original specification and in particular paragraphs [0008],[0041]-[0049], [0051]-[0057], [0062], [0068]-[0069], [0072], [0078], [0081], [0083], [0085-0092] [0094], [0099]-[0105], [0110]- [0111], [0131], and [0135] in the publication. No new matter is introduced. Potential 35 U.S.C. § 112(f) The Office Action does not expressly reject the claims under 35 U.S.C. § 112(f). Nonetheless, Applicant has amended the claims to remove any possible ambiguity on that issue. Prior claim language recited various "units," including a search unit, a notification unit, a model generation unit, a selection unit, and a search problem setting unit. Amended claim 1 now expressly recites a communication interface, a memory storing instructions, and one or more processors configured to execute the recited operations. Dependent claims 2-13 have been conformed accordingly. The claims now recite concrete structural components and processor-executed operations rather than generalized "unit" language. Applicant respectfully submits that any potential concern under 35 U.S.C. § 112(f) has therefore been resolved by amendment. Claim Rejections - 35 U.S.C. § 101 Claims 1-12 stand rejected under 35 U.S.C. § 101. Applicant respectfully traverses the rejection under 35 U.S.C. § 101. As amended, claim 1 is not directed merely to a mental process. The Office Action characterized prior claim 1 as reciting searching and deciding steps that allegedly could be performed in the human mind using pen and paper, and further characterized notification as insignificant extra-solution activity. However, amended claim 1 now recites a specific processor-implemented cooperative management system that acquires values of candidate individual indicators and candidate operating parameters from a plurality of communicating individual systems, selects a subset to be used for management of an overall indicator, generates and stores a relational model between the overall indicator and the selected subset, sets a search problem using the relational model and current values of the selected subset, executes the search problem to determine conditions that improve the overall indicator, and transmits those determined conditions back to the respective individual systems. That claimed sequence is not a disembodied thought process. Rather, it is a concrete machine-implemented control architecture for coordinated operation of multiple communicating systems. Even assuming arguendo that some aspect of the amended claim could be viewed as involving an abstract concept, the claim as amended clearly integrates any such concept into a practical application. The claimed processors do not merely observe, classify, or report information. They use acquired information from a plurality of individual systems to generate and store a relational model, use that stored model to set and execute a search problem, and then transmit the resulting conditions to the individual systems so that the plurality of individual systems operate in cooperation as one overall system. The communication and transmission recited in the claim are therefore not peripheral post-solution activity, but rather part of the operative inter-system control loop itself. The present specification describes this architecture in concrete technical terms, including model generation, selection of influential indicators or operating parameters, search-problem setting, and iterative coordination with the individual systems. Thus, the amended claim is directed to a specific technological implementation for cooperative management of multiple systems, not to a generalized abstract idea. The amendments also directly address the Office Action's concern that the claims were previously recited at too high a level of generality. Amended claim 1 now recites specific structural components and a specific ordered sequence of processor- executed operations. The claim also expressly requires selecting a subset of candidate indicators or candidate operating parameters for management of the overall indicator and generating a relational model from that selected subset before setting and executing the search problem. These limitations materially narrow the claim and confine it to a concrete technological implementation. Accordingly, the Applicant respectfully submits that amended claim 1 and claims depending therefrom are directed to patent-eligible subject matter, and the withdrawal of the 35 U.S.C. § 101 rejection of claims 1-12 is respectfully requested. Claim Rejections - 35 U.S.C. § 103 Claims 1-6, 8-9, and 12-13 stand rejected under 35 U.S.C. § 103 over U.S. Pat. Pub. No. 2023/0073260 to Fujiwara (hereinafter Fujiwara) in view of U.S. Pat. Pub. No. 2014/0219235 to Kimura (hereinafter Kimura). Fujiwara discloses an optimization system having a host system and a plurality of individual systems in an energy-management context. Fujiwara teaches that each individual system executes optimization calculation based on an objective function and constraint condition, and that the host system derives an incentive from optimization calculation results and a total imbalance amount, whereafter the individual systems again execute optimization calculation based on the incentive. Fujiwara also discloses examples of objective functions such as the electricity price, the number of charge/discharge cycles, and the state of charge (SOC) error. However, Fujiwara does not disclose or suggest the presently claimed cooperative management architecture in which candidate individual indicators and candidate operating parameters are acquired from the plurality of individual systems, a subset thereof is selected for management of an overall indicator, a relational model between the overall indicator and that selected subset is generated and stored, and a search problem is set and executed using that relational model and current values of the selected subset to determine conditions to be transmitted to the individual systems. Fujiwara instead relies on a host-derived incentive that causes the individual systems to re-run their own local optimization. That is materially different from the presently claimed relational-model-based search and control framework. Kimura does not cure those deficiencies. Kimura is directed to communication control for secondary wireless systems and describes notifying a secondary system of a new transmission-power value depending on a previously notified value and a newly distributed value, in order to suppress signaling while controlling interference. Kimura's disclosure is concerned with whether and when to notify a system of a changed transmission-power value in a wireless interference-control environment. Kimura does not disclose or suggest selecting indicators or operating parameters for management of an overall indicator, generating a relational model between an overall indicator and a selected subset of indicators or operating parameters, or setting and executing a search problem using such a relational model. At most, Kimura provides a selective-notification concept. It does not supply the missing relational-model generation and search-problem features that are central to amended claim 1. Accordingly, even if Fujiwara and Kimura were combined, the resulting combination would still fail to teach or suggest amended claim 1 as a whole. The applied references do not disclose acquiring candidate individual indicators and candidate operating parameters from the plurality of individual systems, selecting a subset therefrom for management of an overall indicator, generating and storing a relational model between the overall indicator and the selected subset, setting a search problem using the relational model and current values of the selected subset, executing the search problem to determine conditions that improve the overall indicator, and transmitting the determined conditions to the respective individual systems. Those limitations are neither taught by Fujiwara nor supplied by Kimura, and the Office Action does not identify a persuasive reason why a person of ordinary skill in the art would have modified Fujiwara to arrive at the presently claimed cooperative management architecture. Although claim 13 is drafted in method form rather than system form, it recites the same substantive features as claim 1 and is patentable for at least the same reasons set forth above. The dependent claims are further patentable for at least the following reasons. Amended claims 3 and 4 now recite selecting indicators or operating parameters based on their ability to control the overall indicator and, in claim 4, based on a correlation threshold. The portions of Fujiwara cited in the Office Action describe individual-system objective functions and host-side incentive derivation, not threshold-based selection of indicators or operating parameters according to a correlation with an overall indicator. Amended claim 5 now expressly requires setting the search problem by applying the relational model to at least one of an objective function, a constraint equation, or a simulator used to search for the conditions of the selected subset. That limitation is supported by the present disclosure but is not taught or suggested by Fujiwara's incentive framework or Kimura's transmission- power notification logic. Amended claim 6 similarly recites selecting characteristics of the search problem in accordance with a formation method of the relational model, which is also not taught or suggested by the applied references. Amended claims 8 and 9 recite a plurality of overall indicators and a priority-based limitation of a search range for lower-priority overall indicators, again not taught or suggested by Fujiwara and Kimura. Amended claim 12 recites the display of the determined conditions of the selected subset in the context of the amended independent claim, which remains non-obvious for the reasons above. For at least the foregoing reasons, Applicant respectfully submits that claims 1-6, 8-9, and 12, as amended, are not obvious over Fujiwara in view of Kimura, and withdrawal of the § 103 rejection is respectfully requested. Potential 35 U.S.C. § 102(a)(1) The present Office Action does not expressly set forth a rejection under 35 U.S.C. § 102(a)(1). Nevertheless, Applicant notes that the amendments also clarify the claims such that no single cited reference reads on amended claim 1. Fujiwara does not disclose the claimed generation and storage of a relational model between an overall indicator and a selected subset of candidate individual indicators or candidate operating parameters, nor does Fujiwara disclose the setting and execution of a search problem using such a relational model to determine conditions to be transmitted to the individual systems. Kimura likewise does not disclose cooperative management of an overall indicator across a plurality of individual systems using a generated relational model and a search problem. Thus, amended claim 1 is not anticipated by either cited reference standing alone. New Claims Applicant has added new method claims 14-20 to present method claim coverage corresponding to the previously presented system claim scope. More specifically, claims 14-20 mirror the subject matter of claims 2-8 in method form, such that the dependent method claims recite substantially the same limitations as the corresponding dependent system claims, but are directed to performance of the recited operations by the cooperative management method rather than to structural components of the cooperative management system. Thus, these added claims do not introduce new subject matter or materially expand the invention, but instead provide parallel statutory protection for the same disclosed inventive concepts, including relational-model generation based on operational data, selection of indicators or parameters capable of controlling the overall indicator, threshold-based correlation selection, application of the relational model to a search problem, selection of search problem characteristics in accordance with the relational model formation method, re-execution based on acceptability feedback and constraints, and operation with a plurality of overall indicators. To the extent helpful for clarity, claim 20 corresponds to system claim 8. Conclusion If the Examiner believes that any additional minor formal matters need to be addressed in order to place this application in condition for allowance, or that a telephonic interview will help to materially advance the prosecution of this application, the Examiner is invited to contact the undersigned by telephone at the Examiner's convenience. In view of the foregoing, Applicant respectfully submits that the present application is in condition for allowance and a notice to that effect is respectfully requested. Respectfully submitted, Hitachi, Ltd. By /John D. Wilt/ John D. Wilt Registration No. 76,110 Volpe Koenig 30 South 17th Street Philadelphia, PA 19103-4009 Telephone: (215) 568-6400 Facsimile: (215) 568-6499 JDW/teh Applicant: Hitachi, Ltd. Application No.: 18/695,072 - 12 - Applicant: Hitachi, Ltd. Application No.: 18/695,072 - 13 - Applicant: Hitachi, Ltd. Application No.: 18/695,072 - 14 - Applicant: Hitachi, Ltd. Application No.: 18/695,072 - 15 - Applicant: Hitachi, Ltd. Application No.: 18/695,072 - 16 - Applicant: Hitachi, Ltd. Application No.: 18/695,072 - 17 - Applicant: Hitachi, Ltd. Application No.: 18/695,072 - 18 - Applicant: Hitachi, Ltd. Application No.: 18/695,072 - 19 - Applicant: Hitachi, Ltd. Application No.: 18/695,072 - 20 -
+===== 2026-07-02 CLM, claims as amended (1.121(c) markup: <s>struck</s>, <u>inserted</u>) =====
+<u>Amendments to the Claims:</u> This listing of the claims will replace all prior versions of the claims in the application:
+
+1 1. (Currently Amended) A cooperative management system for causing a plurality of individual systems to operate in cooperation with each other as one overall system, the cooperative management system comprising: <s>a sc</s>⁇<s>arch unit</s> <u>a communication interface confi</u><u>g</u>⁇<u>ured to communicate with the</u> <u>p</u>⁇<u>lurality of individual systems</u><u>;</u>⁇ <u>a memory storing instructions and one or more processors confi</u><u>g</u>⁇<u>ured to execute the instructions to:</u> <s>that, by using a r</s><s>e</s>⁇<s>lational mod</s><s>e</s>⁇<s>l b</s><s>etwee</s>⁇<s>n an ov</s><s>e</s>⁇<s>rall indicator which i</s><s>s</s>⁇ <s>an</s> <s>e</s>⁇<s>valuation indicator r</s><s>e</s>⁇<s>garding th</s><s>e</s>⁇ <s>ov</s><s>e</s>⁇<s>rall syst</s><s>e</s>⁇<s>m, and individual indicators which</s> <u>acquire, via the communication interface from the</u> <u>p</u>⁇<u>lurality of individual systems</u><u>,</u>⁇ <u>values of candidate individual indicators that</u> are evaluation indicators regarding respective individual systems <u>and candidate</u> [[or]] operating parameters of the respective individual systems for controlling the <u>candidate</u> individual indicators-<s>sc</s>⁇<s>arch</s><s>e</s>⁇<s>s for and d</s><s>e</s>⁇<s>cid</s><s>es</s>⁇ <u>select, from the candidate individual indicators or the candidate o</u><u>p</u>⁇<u>eratin</u><u>g</u>⁇ <u>parameters, a subset to be used for management of an overall indicator that is an evaluation indicator re</u><u>g</u>⁇<u>ardin</u><u>g</u>⁇ <u>the overall system</u><u>;</u>⁇ <u>g</u>⁇<u>enerate and store in the memory a relational model between the overall indicator and the selected subset</u><u>;</u>⁇ <u>set a search</u> <u>p</u>⁇<u>roblem using the relational model and current values of the selected subset</u><u>;</u>⁇ <u>execute the search</u> <u>p</u>⁇<u>roblem to determine</u> <s>conditions of th</s><s>e</s>⁇ <s>individual indicators or th</s><s>e</s>⁇ <s>op</s><s>e</s>⁇<s>rating param</s><s>eters</s>⁇ <s>which will improv</s><s>e</s>⁇ <s>th</s><s>e</s>⁇ <s>ov</s><s>e</s>⁇<s>rall indicator; and a notification unit that notifi</s><s>es</s>⁇ <s>th</s><s>e respe</s>⁇<s>ctiv</s><s>e</s>⁇ <s>individual</s> <s>systems</s>⁇ <s>of th</s><s>e</s>⁇ <s>conditions of</s> <s>the</s>⁇ <s>individual indicators or th</s><s>e</s>⁇ <s>op</s><s>e</s>⁇<s>rating param</s><s>ete</s>⁇<s>rs which arc d</s><s>e</s>⁇<s>cid</s><s>e</s>⁇<s>d by th</s><s>e sc</s>⁇<s>arch unit</s> <u>conditions of the selected subset that im</u><u>p</u>⁇<u>roves the overall indicator</u><u>;</u>⁇ <u>and</u> <u>transmit, via the communication interface to the respective individual systems, the determined conditions of the selected subset.</u> Currently amended
+
+2 2. (Currently Amended) The cooperative management system according to claim 1, <s>furth</s><s>e</s>⁇<s>r comprising a mod</s><s>e</s>⁇<s>l g</s><s>ene</s>⁇<s>ration unit that g</s><s>ene</s>⁇<s>rat</s><s>e</s>⁇<s>s th</s><s>e</s>⁇<s>re</s>⁇<s>lational mod</s><s>e</s>⁇<s>l ba</s><s>se</s>⁇<s>d on th</s><s>e</s>⁇ <s>ov</s><s>e</s>⁇<s>rall indicator and th</s><s>e</s>⁇ <s>individual indicators or th</s><s>e</s>⁇<s>ope</s>⁇<s>rating param</s><s>eters</s>⁇<u>wherein the one or more processors are further configured to</u> <u>g</u>⁇<u>enerate the relational model based on o</u><u>p</u>⁇<u>erational data including values of the overall indicator and values of the selected subset acquired over time.</u> Currently amended
+
+3 3. (Currently Amended) The cooperative management system according to claim 2, <s>furth</s><s>e</s>⁇<s>r comprising a</s> <s>selce</s>⁇<s>tion unit that</s> <s>selects</s>⁇ <s>th</s><s>e</s>⁇ <s>individual</s> <s>indicators or th</s><s>e</s>⁇ <s>op</s><s>e</s>⁇<s>rating param</s><s>eters</s>⁇ <s>which ar</s><s>e</s>⁇ <s>capab</s><s>le</s>⁇ <s>of controlling th</s><s>e</s>⁇ <s>ov</s><s>e</s>⁇<s>rall indicator</s> <u>wherein the one or more processors are further confi</u><u>g</u>⁇<u>ured to select, as the selected subset, individual indicators or o</u><u>p</u>⁇<u>eratin</u><u>g p</u>⁇<u>arameters that are ca</u><u>p</u>⁇<u>able of controlling the overall indicator.</u> Currently amended
+
+4 4. (Currently Amended) The cooperative management system according to claim 3, wherein <s>th</s><s>e selce</s>⁇<s>tion unit</s> <s>selects</s>⁇ <s>th</s><s>e</s>⁇ <s>individual indicators or</s> <s>the</s>⁇ <s>op</s><s>e</s>⁇<s>rating param</s><s>eters re</s>⁇<s>garding</s> <s>e</s>⁇<s>ach of which a corr</s><s>e</s>⁇<s>lation with th</s><s>e</s>⁇ <s>ov</s><s>e</s>⁇<s>rall indicator is</s> <s>e</s>⁇<s>qual to or mor</s><s>e</s>⁇ <s>than a c</s><s>e</s>⁇<s>rtain valu</s><s>e</s>⁇<u>the one or more</u> <u>p</u>⁇<u>rocessors select</u><u>,</u>⁇ <u>as the selected subset, individual indicators or o</u><u>p</u>⁇<u>eratin</u><u>g p</u>⁇<u>arameters each having a correlation with the overall indicator e</u><u>q</u>⁇<u>ual to or</u> <u>g</u>⁇<u>reater than a threshold value.</u> Currently amended
+
+5 5. (Currently Amended) The cooperative management system according to claim 1, <s>furth</s><s>e</s>⁇<s>r comprising a s</s><s>c</s>⁇<s>arch probl</s><s>e</s>⁇<s>m s</s><s>e</s>⁇<s>tting unit that appli</s><s>es</s>⁇<s>the re</s>⁇<s>lational mod</s><s>e</s>⁇<s>l to a s</s><s>c</s>⁇<s>arch probl</s><s>e</s>⁇<s>m to s</s><s>c</s>⁇<s>arch for th</s><s>e</s>⁇ <s>conditions of th</s><s>e</s>⁇ <s>individual indicators or th</s><s>e</s>⁇ <s>op</s><s>e</s>⁇<s>rating param</s><s>eters</s>⁇ <s>which will improv</s><s>e</s>⁇ <s>th</s><s>e</s>⁇ <s>ov</s><s>e</s>⁇<s>rall indicator</s> <u>wherein the one or more processors are further confi</u><u>g</u>⁇<u>ured to set the search problem by a</u><u>pplying</u>⁇ <u>the relational model to at least one of an ob</u><u>i</u>⁇<u>ective function, a constraint equation, or a simulator used to search for the conditions of the selected subset.</u> Currently amended
+
+6 6. (Currently Amended) The cooperative management system according to claim 5, wherein <u>the one or more processors are further configured to select</u> <s>th</s><s>e sc</s>⁇<s>arch probl</s><s>e</s>⁇<s>m s</s><s>e</s>⁇<s>tting unit s</s><s>elce</s>⁇<s>ts</s> characteristics of the search problem <u>in accordance</u> <u>[[</u>⁇<s>b</s>⁇<s>y</s><u>]]</u> a formation method of the relational model. Currently amended
+
+7 7. (Currently Amended) The cooperative management system according to claim 1, wherein <s>th</s><s>e</s>⁇ <s>notification unit r</s><s>eceives</s>⁇ <s>acc</s><s>e</s>⁇<s>ptability of</s> <s>e</s>⁇<s>ach of th</s><s>e</s>⁇ <s>conditions of th</s><s>e</s>⁇ <s>individual indicators or th</s><s>e</s>⁇ <s>op</s><s>e</s>⁇<s>rating param</s><s>ete</s>⁇<s>rs, which has b</s><s>een</s>⁇<s>re</s>⁇<s>port</s><s>e</s>⁇<s>d to</s> <s>e</s>⁇<s>ach of th</s><s>e</s>⁇ <s>individual syst</s><s>e</s>⁇<s>ms, from</s> <s>c</s>⁇<s>ach individual syst</s><s>e</s>⁇<s>m; and if th</s><s>e</s>⁇ <s>conditions of th</s><s>e</s>⁇ <s>individual indicators or th</s><s>e</s>⁇ <s>op</s><s>e</s>⁇<s>rating param</s><s>eters</s>⁇ <s>ar</s><s>e</s>⁇ <s>not acc</s><s>e</s>⁇<s>ptabl</s><s>e,</s>⁇ <s>the</s>⁇ <s>notification unit r</s><s>eceives</s>⁇ <s>con</s><s>s</s>⁇<s>traint</s><s>s</s>⁇ <s>for th</s><s>e</s>⁇ <s>individual indicators or con</s><s>s</s>⁇<s>traint</s><s>s</s>⁇ <s>for th</s><s>e</s>⁇ <s>op</s><s>e</s>⁇<s>rating param</s><s>eters</s>⁇ <s>from th</s><s>e respe</s>⁇<s>ctiv</s><s>e</s>⁇ <s>individual</s> <s>systems</s>⁇<s>; and</s> <s>where</s>⁇<s>in th</s><s>e sc</s>⁇<s>arch unit d</s><s>e</s>⁇<s>cid</s><s>e</s>⁇<s>s th</s><s>e</s>⁇ <s>conditions of th</s><s>e</s>⁇ <s>individual indicators or</s> <s>the</s>⁇ <s>op</s><s>e</s>⁇<s>rating param</s><s>ete</s>⁇<s>rs again bas</s><s>e</s>⁇<s>d on th</s><s>e</s>⁇ <s>constraints</s> <u>the one or more</u> <u>p</u>⁇<u>rocessors are further confi</u><u>g</u>⁇<u>ured to:</u> <u>receive, from each individual system, an indication of whether the determined conditions are acce</u><u>p</u>⁇<u>table when one or more of the determined conditions are not acce</u><u>p</u>⁇<u>table</u><u>,</u>⁇ <u>receive, from the res</u><u>p</u>⁇<u>ective individual systems, constraints for the selected individual indicators or constraints for the selected operatin</u><u>g</u>⁇ <u>parameters</u><u>;</u>⁇ <u>and</u> <u>re-execute the search problem based on the received constraints to determine updated conditions of the selected subset.</u> Currently amended
+
+8 8. (Currently Amended) The cooperative management system according to claim 1, wherein the overall indicator <s>is provid</s><s>e</s>⁇<s>d in plurality; and</s> <s>where</s>⁇<s>in th</s><s>e sc</s>⁇<s>arch unit d</s><s>e</s>⁇<s>cid</s><s>es</s>⁇ <s>th</s><s>e</s>⁇ <s>conditions of th</s><s>e</s>⁇ <s>individual indicators or th</s><s>e</s>⁇<s>ope</s>⁇<s>rating param</s><s>eters</s>⁇ <s>c</s><u>omprises a plurality of overall indicators, and wherein the one or more</u> <u>p</u>⁇<u>rocessors are further configured to determine the conditions of the selected subset</u> so as to improve the plurality of overall indicators. Currently amended
+
+9 9. (Currently Amended) The cooperative management system according to claim 8, wherein <u>the one or more processors are further configured to set a ran</u><u>g</u>⁇<u>e of the conditions determined for an overall indicator having a first</u> <u>p</u>⁇<u>riorit</u><u>y</u>⁇ <u>among the</u> <u>p</u>⁇<u>luralit</u><u>y</u>⁇ <u>of overall indicators as a condition for limiting a search ran</u><u>ge</u>⁇ <u>when determining conditions for an overall indicator having</u> <s>th</s><s>e sc</s>⁇<s>arch unit</s> <s>sets a</s>⁇ <s>rang</s><s>e</s>⁇ <s>of th</s><s>e</s>⁇ <s>conditions of th</s><s>e</s>⁇ <s>individual indicators or th</s><s>e</s>⁇ <s>op</s><s>e</s>⁇<s>rating param</s><s>eters,</s>⁇ <s>which arc d</s><s>e</s>⁇<s>cid</s><s>e</s>⁇<s>d for th</s><s>e</s>⁇ <s>ov</s><s>e</s>⁇<s>rall indicators with a first priority among th</s><s>e</s>⁇ <s>plurality of ov</s><s>e</s>⁇<s>rall indicators, to b</s><s>e</s>⁇ <s>a condition for limiting a s</s><s>c</s>⁇<s>arch rang</s><s>e</s>⁇ <s>wh</s><s>e</s>⁇<s>n d</s><s>e</s>⁇<s>ciding th</s><s>e</s>⁇ <s>conditions of th</s><s>e</s>⁇ <s>individual indicators or th</s><s>e</s>⁇ <s>op</s><s>e</s>⁇<s>rating param</s><s>ete</s>⁇<s>rs for th</s><s>e</s>⁇ <s>ov</s><s>e</s>⁇<s>rall indicators with</s> a second priority lower than the first priority. Currently amended
+
+10 10. (Currently Amended) The cooperative management system according to claim 1, wherein <s>th</s><s>e sc</s>⁇<s>arch unit judg</s><s>es</s>⁇ <s>wh</s><s>ethe</s>⁇<s>r any conflict</s> <s>exists</s>⁇ <s>in a combination of th</s><s>e</s>⁇ <s>individual indicators; and wh</s><s>e</s>⁇<s>n d</s><s>e</s>⁇<s>ciding th</s><s>e</s>⁇ <s>conditions of th</s><s>e</s>⁇ <s>individual indicators or th</s><s>e</s>⁇ <s>op</s><s>e</s>⁇<s>rating param</s><s>ete</s>⁇<s>rs for controlling th</s><s>e</s>⁇ <s>individual indicators for th</s><s>e</s>⁇ <s>combination of th</s><s>e</s>⁇ <s>individual indicators with th</s><s>e</s>⁇ <s>conflict, th</s><s>e sc</s>⁇<s>arch unit</s> <s>sets</s>⁇ <s>an additional condition</s> the one or more processors are further configured to determine whether a conflict exists in a combination of the selected individual indicators, and, when determining the conditions of the selected subset for a combination of the selected individual indicators having the conflict, to set an additional condition. Currently amended
+
+11 11. (Currently Amended) The cooperative management system according to claim 10, wherein the additional condition <u>com</u><u>p</u>⁇<u>rises</u> [[is]] an upper limit<s>or low</s><s>e</s>⁇<s>r limit of th</s><s>e</s>⁇ <s>conditions of th</s><s>e</s>⁇ <s>individual indicators or th</s><s>e</s>⁇ <s>op</s><s>e</s>⁇<s>rating param</s><s>eters</s>⁇<u>, a lower limit, or a ran</u><u>g</u>⁇<u>e of the conditions of the selected subset.</u> Currently amended
+
+12 12. (Currently Amended) The cooperative management system according to claim 1, wherein <s>th</s><s>e</s>⁇ <s>conditions of th</s><s>e</s>⁇ <s>individual indicators or th</s><s>e</s>⁇ <s>op</s><s>e</s>⁇<s>rating param</s><s>ete</s>⁇<s>rs which arc d</s><s>e</s>⁇<s>cid</s><s>e</s>⁇<s>d by th</s><s>e sc</s>⁇<s>arch unit arc display</s><s>e</s>⁇<s>d</s> <u>the one or more processors are further configured to display the determined conditions of the selected subset</u> on a display screen. Currently amended
+
+13 13. (Currently amended) A cooperative management method executed by a cooperative management system for causing a plurality of individual systems to operate in cooperation with each other as one overall system, the cooperative management method comprising each of the following processing: <s>by using a r</s><s>e</s>⁇<s>lational mod</s><s>e</s>⁇<s>l b</s><s>etwee</s>⁇<s>n an ov</s><s>e</s>⁇<s>rall indicator which is an</s> <s>e</s>⁇<s>valuation indicator r</s><s>e</s>⁇<s>garding th</s><s>e</s>⁇ <s>ov</s><s>e</s>⁇<s>rall</s> <s>syste</s>⁇<s>m, and individual indicators which</s> <u>ac</u><u>q</u>⁇<u>uiring, via a communication interface from the plurality of individual systems, values of candidate individual indicators that</u> are evaluation indicators regarding respective individual systems <u>and candidate</u> [[or]]-operating parameters of the respective individual systems for controlling the <u>candidate</u> individual indicators, <s>sc</s>⁇<s>arching for and d</s><s>e</s>⁇<s>ciding</s> <u>selecting, from the candidate individual indicators or the candidate operating</u> <u>p</u>⁇<u>arameters</u><u>,</u>⁇ <u>a subset to be used for management of an overall indicator that is an evaluation indicator re</u><u>g</u>⁇<u>ardin</u><u>g</u>⁇ <u>the overall system</u><u>:</u>⁇ <u>g</u>⁇<u>eneratin</u><u>g</u>⁇ <u>and storing a relational model between the overall indicator and the selected subset</u><u>;</u>⁇ <u>setting a search</u> <u>p</u>⁇<u>roblem using the relational model and current values of the selected subset executing the search</u> <u>p</u>⁇<u>roblem to determine</u> <s>conditions of th</s><s>e</s>⁇ <s>individual indicators or th</s><s>e</s>⁇ <s>op</s><s>e</s>⁇<s>rating param</s><s>eters</s>⁇ <s>which will improv</s><s>e</s>⁇ <s>th</s><s>e</s>⁇ <s>ov</s><s>e</s>⁇<s>rall indicator; and</s> <s>notifying th</s><s>e respe</s>⁇<s>ctiv</s><s>e</s>⁇ <s>individual</s> <s>systems</s>⁇ <s>of th</s><s>e</s>⁇ <s>conditions of th</s><s>e</s>⁇ <s>individual indicators or th</s><s>e</s>⁇ <s>op</s><s>e</s>⁇<s>rating param</s><s>eters</s>⁇ <s>which ar</s><s>e de</s>⁇<s>cid</s><s>e</s>⁇<s>d c</s><u>onditions of the selected subset that im</u><u>p</u>⁇<u>roves the overall indicator</u><u>;</u>⁇ <u>and</u> <u>transmitting</u><u>,</u>⁇ <u>via the communication interface to the res</u><u>p</u>⁇<u>ective individual systems, the determined conditions of the selected subset.</u> Currently amended
+
+14 14. (New) The cooperative management method according to The cooperative management method according to further comprising generating the relational model based on operational data including values of the overall indicator and values of the selected subset acquired over time. New
+
+15 15. (New) The cooperative management method according to The cooperative management method according to further comprising selecting, as the selected subset, individual indicators or operating parameters that are capable of controlling the overall indicator. New
+
+16 16. (New) The cooperative management method according to The cooperative management method according to wherein selecting the selected subset comprises selecting individual indicators or operating parameters each having a correlation with the overall indicator equal to or greater than a threshold value. New
+
+17 17. (New) The cooperative management method according to The cooperative management method according to wherein setting the search problem comprises applying the relational model to at least one of an objective function, a constraint equation, or a simulator used to search for the conditions of the selected subset. New
+
+18 18. (New) The cooperative management method according to The cooperative management method according to further comprising selecting characteristics of the search problem in accordance with a formation method of the relational model. New
+
+19 19. (New) The cooperative management method according to The cooperative management method according to further comprising: receiving, from each individual system, an indication of whether the determined conditions are acceptable; when one or more of the determined conditions are not acceptable, receiving, from the respective individual systems, constraints for the selected individual indicators or constraints for the selected operating parameters; and re-executing the search problem based on the received constraints to determine updated conditions of the selected subset.
+
+20. (New) The cooperative management method according to claim 13, wherein the overall indicator comprises a plurality of overall indicators, and wherein executing the search problem comprises determining the conditions of the selected subset so as to improve the plurality of overall indicators. New Applicant: Hitachi, Ltd. Application No.: 18/695,072 -2- -3- -4- -5- -6- -7- -8- -9- - 10 - - 11 -

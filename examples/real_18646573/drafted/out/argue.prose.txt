@@ -1,0 +1,82 @@
+Response to Office Action
+Application No. 18646573
+
+AMENDMENTS TO THE CLAIMS
+
+This listing of claims replaces all prior versions and listings of claims in the application. Added text is marked <u>underlined</u>; deleted text <s>struck through</s> or in [[double brackets]].
+
+1. (Currently Amended) A device, comprising: a plurality of components; a processor; a network interface controller configured to provide access to a network; and a memory communicatively coupled to the processor, <s>wherein the memory comprises a phase adjusting logic</s> <u>wherein the memory stores a phase adjusting logic</u> <s>that is configured to</s> <u>that, when executed by the processor, is configured to</u>: receive an input synchronization signal; generate a plurality of output synchronization signals by applying a plurality of phase adjustments to the input synchronization signal; and provide a corresponding output synchronization signal of the plurality of output synchronization signals to each of the plurality of components.
+
+2. (Original) The device of claim 1, wherein the input synchronization signal is a pulse-per-second signal.
+
+3. (Original) The device of claim 1, wherein each of the plurality of output synchronization signals is associated with a different phase adjustment of the plurality of phase adjustments.
+
+4. (Original) The device of claim 1, wherein to generate the plurality of output synchronization signals, the phase adjusting logic is further configured to: receive an input setting indicative of a delay associated with each of the plurality of components; determine a delay skew associated with each component of the plurality of components based on the input setting; and configure the plurality of phase adjustments based on the delay skew associated with each component of the plurality of components, wherein the plurality of output synchronization signals are generated in response to the configuration of the plurality of phase adjustments.
+
+5. (Original) The device of claim 4, wherein the delay comprises at least one of a trace propagation delay, a package delay, a buffer delay, or a flip-flop delay.
+
+6. (Original) The device of claim 4, wherein the plurality of phase adjustments are reconfigurable to accommodate one or more delay changes associated with one or more of the plurality of components.
+
+7. (Currently Amended) The device of claim 1, wherein <s>the memory further comprises a reference timer</s> <u>the device further comprises a reference timer</u> configured to provide a reference time.
+
+8. (Original) The device of claim 7, wherein at least one of the plurality of components is configured to synchronize with the reference timer based on the corresponding output synchronization signal.
+
+9. (Original) The device of claim 1, wherein the plurality of output synchronization signals are phase aligned with each other.
+
+10. (Original) The device of claim 1, wherein the plurality of output synchronization signals are phase aligned with each other with a margin of error of less than or equal to a preset value.
+
+11. (Original) The device of claim 10, wherein the preset value corresponds to a maximum timing error associated with one or more functional applications of the device.
+
+12. (Original) The device of claim 1, wherein the plurality of components comprise at least one communication port.
+
+13. (Original) A device, comprising: a plurality of components; a processor; a network interface controller configured to provide access to a network; a memory communicatively coupled to the processor; and a phase adjusting logic is configured to: receive an input clock signal and an input synchronization signal; modify the input clock signal based on a delay skew associated with each of the plurality of components to obtain a plurality of output clock signals; generate a plurality of output synchronization signals based on the input synchronization signal and the plurality of output clock signals; and provide the plurality of output synchronization signals to the plurality of components.
+
+14. (Original) The device of claim 13, wherein the plurality of output clock signals are associated with a plurality of phase adjustments.
+
+15. (Original) The device of claim 14, wherein to generate the plurality of output synchronization signals, the phase adjusting logic is further configured to apply the plurality of phase adjustments associated with the plurality of output clock signals to the input synchronization signal.
+
+16. (Original) The device of claim 15, wherein each of the plurality of output synchronization signals is a mirror of the input synchronization signal with a phase shift associated with an output clock signal of the plurality of output clock signals.
+
+17. (Original) The device of claim 13, further comprising: one of a phase locked loop (PLL) or a mixed-mode clock manager (MMCM); and a plurality of buffers coupled to the one of the phase locked loop (PLL) or the mixed-mode clock manager (MMCM).
+
+18. (Original) The device of claim 17, wherein the phase adjusting logic is implemented based on the plurality of buffers and one of the PLL or the MMCM.
+
+19. (Original) A method of time synchronization, comprising: receiving an input synchronization signal; generating a plurality of output synchronization signals by applying a plurality of phase adjustments on the input synchronization signal; and synchronizing a plurality of components in a device with a reference timer based on the plurality of output synchronization signals.
+
+20. (Original) The method of claim 19, further comprising reconfiguring one or more of the plurality of phase adjustments based one or more delay changes associated with one or more of the plurality of components.
+
+21. (New) <u>The device of claim 4, wherein the delay skew associated with each component of the plurality of components indicates a difference between the delay associated with the component and a reference delay, and wherein one of the delays associated with the plurality of components is selected as the reference delay.</u>
+
+REMARKS
+
+AMENDMENTS TO THE CLAIMS
+
+Claim 1 is amended to replace “wherein the memory comprises a phase adjusting logic” with “wherein the memory stores a phase adjusting logic”. Specification of 18646573 as filed ¶ [00126]. Claim 1 is amended to replace “that is configured to” with “that, when executed by the processor, is configured to”. Spec. ¶ [00126]. Claim 7 is amended to replace “the memory further comprises a reference timer” with “the device further comprises a reference timer”. New claim 21 is presented. Spec. ¶ [0095].
+
+REJECTION OF CLAIMS 1 AND 7 UNDER 35 U.S.C. § 112(b)
+
+The Office Action rejects claims 1 and 7 under 35 U.S.C. § 112(b). Office Action, passim. The Office Action states: “The term ‘memory’ in claims 1, 7 is used by the claim to mean ‘processing or executing,’ while the accepted meaning is ‘storing instruction or logic for processing or executing.’ The term is indefinite because the specification does not clearly redefine the term”. Office Action, passim. The position stated above is answered by the amendments of claims 1 and 7. The §112(b) rejection of claims 1 and 7 is therefore answered.
+
+REJECTION OF CLAIMS 1–20 UNDER 35 U.S.C. § 102(a)(1)
+
+The Office Action rejects claims 1–20 under 35 U.S.C. § 102(a)(1) as anticipated by SARDA. Office Action, passim. The Office Action asserts that SARDA discloses “provide a corresponding output synchronization signal of the plurality of output synchronization signals to each of the plurality of components” at fig. 1, par. 25, pointing to “The SYNC output from the master timing card (TC) is the global SYNC used by all the line cards(LC) for their ToD rollover alignment”. Office Action, passim.
+
+“A claim is anticipated only if each and every element as set forth in the claim is found, either expressly or inherently described, in a single prior art reference.” Verdegaal Bros. v. Union Oil Co. of Cal., 814 F.2d 628, 631 (Fed. Cir. 1987); MPEP § 2131. Claim 1 recites “provide a corresponding output synchronization signal of the plurality of output synchronization signals to each of the plurality of components”. The Office Action states: “The master timing card 103 supplies a SYNC signal and system clock signal (SYSCLK) to the slave line card 101 generated using PLL 117 and dividers (not shown)”. Office Action, passim. The Office Action states: “provide a corresponding output synchronization signal of the plurality of output synchronization signals to each of the plurality of components (fig. 1, par. 25, The SYNC output from the master timing card (TC) is the global SYNC used by all the line cards(LC) for their ToD rollover alignment)”. Office Action, passim. SARDA states: “The SYNC output from the master timing card (TC) is the global SYNC used by all the line cards(LC) for their ToD rollover alignment”. SARDA (US 20230421345) ¶ [0026]. SARDA states: “The master timing card 103 supplies the SYSCLK and SYNC signal to all of the master line cards 105 over backplane 119”. SARDA ¶ [0026]. The Office Action reads the claimed input synchronization signal on the SYNC signal that SARDA's master timing card supplies to the line cards, and reads the output synchronization signal provided to each component on the global SYNC output from that same master timing card; in SARDA that global SYNC is one signal, the same for every line card, so on the Office Action's own reading the signal provided to each component is the input signal itself.
+
+The cited passage of SARDA does not disclose “provide a corresponding output synchronization signal of the plurality of output synchronization signals to each of the plurality of components” as recited in claim 1.
+
+The Office Action asserts that SARDA discloses “generate a plurality of output synchronization signals by applying a plurality of phase adjustments to the input synchronization signal” at par. 26, 28, pointing to “Each of the line cards 101 and 105 generate the SYNC signal by dividing the SYSCLK generated by PLL 121 in a divider” and “the line card PLLs generate a local SYSCLK and SYNC signal that is phase and frequency aligned with the distributed SYSCLK and SYNC signal”. Office Action, passim. Claim 1 recites “generate a plurality of output synchronization signals by applying a plurality of phase adjustments to the input synchronization signal”. SARDA states: “Each of the line cards 101 and 105 generate the SYNC signal by dividing the SYSCLK generated by PLL 121 in a divider”. SARDA ¶ [0026]. SARDA states: “SYNC is an integer divided down and edge aligned version of the system clock signal SYSCLK”. SARDA ¶ [0026]. SARDA states: “The distributed SYSCLK is supplied as a reference clock to the PLL 121 within each of the line cards and the line card PLLs generate a local SYSCLK and SYNC signal that is phase and frequency aligned with the distributed SYSCLK and SYNC signal”. SARDA ¶ [0028]. In the passages the Office Action cites, each SARDA line card makes its SYNC by dividing down a clock, the local SYSCLK of that card's own PLL, and that local SYNC is phase and frequency aligned with the distributed SYNC: the line card regenerates the SYNC it receives from its own clock rather than shifting the received SYNC.
+
+The cited passage of SARDA does not disclose “generate a plurality of output synchronization signals by applying a plurality of phase adjustments to the input synchronization signal” as recited in claim 1.
+
+The Office Action asserts that SARDA discloses “generating a plurality of output synchronization signals by applying a plurality of phase adjustments on the input synchronization signal” at par. 26, 28, pointing to “Each of the line cards 101 and 105 generate the SYNC signal by dividing the SYSCLK generated by PLL 121 in a divider” and “the line card PLLs generate a local SYSCLK and SYNC signal that is phase and frequency aligned with the distributed SYSCLK and SYNC signal”. Office Action, passim. Claim 19 recites “generating a plurality of output synchronization signals by applying a plurality of phase adjustments on the input synchronization signal”. As to this position, Applicant also relies on SARDA [0026] and SARDA [0028], quoted above. The cited passage of SARDA does not disclose “generating a plurality of output synchronization signals by applying a plurality of phase adjustments on the input synchronization signal” as recited in claim 19.
+
+The Office Action asserts that SARDA discloses “modify the input clock signal based on a delay skew associated with each of the plurality of components to obtain a plurality of output clock signals” at fig. 4A, par. 30, 31, pointing to “The Δt boxes shown in FIG. 4A represent the adjustments made to account for the delay in the SYNC and SYSCLK signals supplied from the master timing card 401” and “input delay adjustments in the line card realign the SYSCLK edges back to the original alignment reference line 421”. Office Action, passim. Claim 13 recites “modify the input clock signal based on a delay skew associated with each of the plurality of components to obtain a plurality of output clock signals”. SARDA states: “FIG. 4A shows a master timing card 401 supplying a line card 403 with the SYSCLK signal 405 and the SYNC signal 407 through backplane drivers, receivers and PCB traces 409”. SARDA ¶ [0031]. SARDA states: “The Δt boxes shown in FIG. 4A represent the adjustments made to account for the delay in the SYNC and SYSCLK signals supplied from the master timing card 401”. SARDA ¶ [0031]. SARDA states: “At D, input delay adjustments in the line card realign the SYSCLK edges back to the original alignment reference line 421 but do not realign SYSCLK and SYNC”. SARDA ¶ [0031]. In the passage the Office Action cites, the Fig. 4A adjustments are made in a line card to the SYSCLK and SYNC that this one card receives from the master timing card, to account for the delay of the signals supplied to it, and they bring that card's SYSCLK edges back to the original alignment reference line.
+
+The cited passage of SARDA does not disclose “modify the input clock signal based on a delay skew associated with each of the plurality of components to obtain a plurality of output clock signals” as recited in claim 13.
+
+SARDA therefore does not anticipate claims 1, 13 and 19. Claim 2 recites “The device of claim 1”. Claim 3 recites “The device of claim 1”. Claim 4 recites “The device of claim 1”. Claim 5 recites “The device of claim 4”. Claim 6 recites “The device of claim 4”. Claim 7 recites “The device of claim 1”. Claim 8 recites “The device of claim 7”. Claim 9 recites “The device of claim 1”. Claim 10 recites “The device of claim 1”. Claim 11 recites “The device of claim 10”. Claim 12 recites “The device of claim 1”. Claim 14 recites “The device of claim 13”. Claim 15 recites “The device of claim 14”. Claim 16 recites “The device of claim 15”. Claim 17 recites “The device of claim 13”. Claim 18 recites “The device of claim 17”. Claim 20 recites “The method of claim 19”. Claims 2–12, 14–18 and 20 depend from the claims addressed above and are patentable over SARDA for at least the same reasons.
+
+CONCLUSION
+
+Applicant requests withdrawal of the rejection of claims 1 and 7 under 35 U.S.C. § 112(b). Applicant requests withdrawal of the rejection of claims 1–20 under 35 U.S.C. § 102(a)(1).

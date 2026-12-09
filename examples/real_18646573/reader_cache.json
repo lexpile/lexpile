@@ -1,0 +1,848 @@
+{
+ "0aaabb2ac6917cdccf1e6f5db47d87d442c2bd53109c50e024426ea26b2f538f": {
+  "answer": {
+   "rejections": [
+    {
+     "id": "R1",
+     "ground": "112b",
+     "statute": "112(b)",
+     "claims": [
+      1,
+      7
+     ],
+     "references": [],
+     "quote": "Claims 1, 7 rejected under 35 U.S.C. 112(b) or 35 U.S.C. 112 (pre-AIA), second paragraph, as being indefinite for failing to particularly point out and distinctly claim the subject matter which the inventor or a joint inventor (or for applications subject to pre-AIA 35 U.S.C. 112, the applicant), regards as the invention."
+    },
+    {
+     "id": "R2",
+     "ground": "102",
+     "statute": "102(a)(1)",
+     "claims": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+     ],
+     "references": [
+      "SARDA"
+     ],
+     "quote": "Claim(s) 1-20 is/are rejected under 35 U.S.C. 102(a)(1) as being anticipated by SARDA (US 20230421345)."
+    }
+   ],
+   "tail": "Conclusion 07-96 AIA The prior art made of record and not relied upon is considered pertinent"
+  },
+  "model": "claude-opus-5-5",
+  "attempts": 1,
+  "prompt_head": "List every statement of rejection in this office action: each sentence of the form \"Claim(s) ... is/are rejected under ."
+ },
+ "3a71b4f6f97986c0da78fd1e527b37c8d557314f7981017485525351c4651d80": {
+  "answer": [
+   {
+    "id": "112b-memory",
+    "claims": [
+     1,
+     7
+    ],
+    "text": "The examiner rejects claims 1 and 7 as indefinite because they use the term \"memory\" to mean \"processing or executing\" instead of its accepted meaning, and the specification does not clearly redefine the term.",
+    "quote": "The term “memory” in claims 1, 7 is used by the claim to mean “processing or executing,” while the accepted meaning is “storing instruction or logic for processing or executing.” The term is indefinite because the specification does not clearly redefine the term."
+   }
+  ],
+  "model": "claude-opus-5-5",
+  "attempts": 1,
+  "prompt_head": "List each separate issue this rejection or objection raises, one per entry: [{\"id\": short id, \"claims\": [...], \"text\": t"
+ },
+ "5e21c27f5b49d9a176e260df5c070881fbda75d1c98aae9293e232733cd8bf57": {
+  "answer": {
+   "builds_on_claims": [],
+   "builds_on_quote": null,
+   "by_reference": []
+  },
+  "model": "claude-opus-5-5",
+  "attempts": 1,
+  "prompt_head": "Does this rejection rely on findings made for other claims (\"as set forth in claim 1 above\"), or reject a claim \"on the "
+ },
+ "ec26c87ea51392a7dde118dbe41672233ec5e43fbead4a2e75f2bb208619e4a3": {
+  "answer": [],
+  "model": "claude-opus-5-5",
+  "attempts": 1,
+  "prompt_head": "Where does this rejection concede that a reference does not teach something? Return a list [{\"claim\": n, \"reference\": na"
+ },
+ "90dc8eae0e1fd281f3dd1130f206e92a7f36081f81dc5541913b8f63a2a25c4a": {
+  "answer": [
+   {
+    "claim": 1,
+    "element": "a plurality of components",
+    "reference": "SARDA (US 20230421345)",
+    "where": "fig. 1, par. 35",
+    "features": [
+     {
+      "feature": "SLAVE LINE CARD 101",
+      "where": "fig. 1, par. 35",
+      "kind": "text"
+     },
+     {
+      "feature": "MASTER LINE CARD 105",
+      "where": "fig. 1, par. 35",
+      "kind": "text"
+     },
+     {
+      "feature": "PHY",
+      "where": "fig. 1, par. 35",
+      "kind": "text"
+     }
+    ],
+    "quote": "a plurality of components (fig. 1, par. 35, SLAVE LINE CARD 101, MASTER LINE CARD 105, PHY implemented)"
+   },
+   {
+    "claim": 1,
+    "element": "a processor",
+    "reference": "SARDA (US 20230421345)",
+    "where": "fig. 1, par. 35",
+    "features": [
+     {
+      "feature": "MASTER TIMING CARD",
+      "where": "fig. 1, par. 35",
+      "kind": "text"
+     }
+    ],
+    "quote": "a processor (fig. 1, par. 35, MASTER TIMING CARD implemented)"
+   },
+   {
+    "claim": 1,
+    "element": "a network interface controller configured to provide access to a network",
+    "reference": "SARDA (US 20230421345)",
+    "where": "fig. 1, par. 25, 35",
+    "features": [],
+    "quote": "a network interface controller configured to provide access to a network (fig. 1, par. 25, 35, implemented)"
+   },
+   {
+    "claim": 1,
+    "element": "a memory communicatively coupled to the processor, wherein the memory comprises a phase adjusting logic",
+    "reference": "SARDA (US 20230421345)",
+    "where": "fig. 1, par. 26, 35",
+    "features": [],
+    "quote": "a memory communicatively coupled to the processor, wherein the memory comprises a phase adjusting logic (fig. 1, par. 26, 35)"
+   },
+   {
+    "claim": 1,
+    "element": "receive an input synchronization signal",
+    "reference": "SARDA (US 20230421345)",
+    "where": "par. 26",
+    "features": [
+     {
+      "feature": "The master timing card 103 supplies a SYNC signal and system clock signal (SYSCLK) to the slave line card 101",
+      "where": "par. 26",
+      "kind": "text"
+     },
+     {
+      "feature": "The master timing card 103 supplies the SYSCLK and SYNC signal to all of the master line cards 105 over backplane 119",
+      "where": "par. 26",
+      "kind": "text"
+     }
+    ],
+    "quote": "The master timing card 103 supplies a SYNC signal and system clock signal (SYSCLK) to the slave line card 101 generated using PLL 117 and dividers (not shown)"
+   },
+   {
+    "claim": 1,
+    "element": "generate a plurality of output synchronization signals by applying a plurality of phase adjustments to the input synchronization signal",
+    "reference": "SARDA (US 20230421345)",
+    "where": "par. 26, 28",
+    "features": [
+     {
+      "feature": "Each of the line cards 101 and 105 generate the SYNC signal by dividing the SYSCLK generated by PLL 121 in a divider",
+      "where": "par. 26",
+      "kind": "text"
+     },
+     {
+      "feature": "the line card PLLs generate a local SYSCLK and SYNC signal that is phase and frequency aligned with the distributed SYSCLK and SYNC signal",
+      "where": "par. 28",
+      "kind": "text"
+     }
+    ],
+    "quote": "The distributed SYSCLK is supplied as a reference clock to the PLL 121 within each of the line cards and the line card PLLs generate a local SYSCLK and SYNC signal that is phase and frequency aligned with the distributed SYSCLK and SYNC signal"
+   },
+   {
+    "claim": 1,
+    "element": "provide a corresponding output synchronization signal of the plurality of output synchronization signals to each of the plurality of components",
+    "reference": "SARDA (US 20230421345)",
+    "where": "fig. 1, par. 25",
+    "features": [
+     {
+      "feature": "The SYNC output from the master timing card (TC) is the global SYNC used by all the line cards(LC) for their ToD rollover alignment",
+      "where": "par. 25",
+      "kind": "text"
+     }
+    ],
+    "quote": "The SYNC output from the master timing card (TC) is the global SYNC used by all the line cards(LC) for their ToD rollover alignment"
+   },
+   {
+    "claim": 2,
+    "element": "wherein the input synchronization signal is a pulse-per-second signal",
+    "reference": "SARDA (US 20230421345)",
+    "where": "par. 26",
+    "features": [
+     {
+      "feature": "In many network systems the SYNC signal is 1 pulse per second (1PPS)",
+      "where": "par. 26",
+      "kind": "text"
+     }
+    ],
+    "quote": "In many network systems the SYNC signal is 1 pulse per second (1PPS)"
+   },
+   {
+    "claim": 3,
+    "element": "wherein each of the plurality of output synchronization signals is associated with a different phase adjustment of the plurality of phase adjustments",
+    "reference": "SARDA (US 20230421345)",
+    "where": "par. 26, 28, 33, 35",
+    "features": [
+     {
+      "feature": "Each of the line cards 101 and 105 generate the SYNC signal by dividing the SYSCLK generated by PLL 121 in a divider (not shown in FIG. 1) to the desired frequency",
+      "where": "par. 26",
+      "kind": "text"
+     },
+     {
+      "feature": "the line card PLLs generate a local SYSCLK and SYNC signal that is phase and frequency aligned with the distributed SYSCLK and SYNC signal",
+      "where": "par. 28",
+      "kind": "text"
+     }
+    ],
+    "quote": "Each of the line cards 101 and 105 generate the SYNC signal by dividing the SYSCLK generated by PLL 121 in a divider (not shown in FIG. 1) to the desired frequency"
+   },
+   {
+    "claim": 4,
+    "element": "wherein to generate the plurality of output synchronization signals",
+    "reference": "SARDA (US 20230421345)",
+    "where": "par. 26, 28",
+    "features": [],
+    "quote": "wherein to generate the plurality of output synchronization signals (par. 26, 28)"
+   },
+   {
+    "claim": 4,
+    "element": "receive an input setting indicative of a delay associated with each of the plurality of components",
+    "reference": "SARDA (US 20230421345)",
+    "where": "par. 31, 32, 33, 35",
+    "features": [
+     {
+      "feature": "if the IO delay is measured and the adjustment is made to SYNC based on the IO delay, the error can be reduced to ±50 ps",
+      "where": "par. 31, 32, 33, 35",
+      "kind": "text"
+     },
+     {
+      "feature": "The measured IO delay can include delay caused by input buffers, the PLL 511, divide logic 517, and other clock tree buffers on the line card",
+      "where": "par. 31, 32, 33, 35",
+      "kind": "text"
+     },
+     {
+      "feature": "The fine adjustment is made by adjusting an offset to the phase and frequency detector (PFD) 901 on the feedback divider 905 of the PTP PLL 511",
+      "where": "par. 31, 32, 33, 35",
+      "kind": "text"
+     },
+     {
+      "feature": "The combination of the coarse adjustment and the fine adjustment substantially eliminates the measured IO delay associated with the SYNC_out signal",
+      "where": "par. 31, 32, 33, 35",
+      "kind": "text"
+     }
+    ],
+    "quote": "The measured IO delay can include delay caused by input buffers, the PLL 511, divide logic 517, and other clock tree buffers on the line card"
+   },
+   {
+    "claim": 4,
+    "element": "determine a delay skew associated with each component of the plurality of components based on the input setting",
+    "reference": "SARDA (US 20230421345)",
+    "where": "par. 31, 32, 33, 35",
+    "features": [
+     {
+      "feature": "if the IO delay is measured and the adjustment is made to SYNC based on the IO delay, the error can be reduced to ±50 ps",
+      "where": "par. 31, 32, 33, 35",
+      "kind": "text"
+     },
+     {
+      "feature": "The fine adjustment is made by adjusting an offset to the phase and frequency detector (PFD) 901 on the feedback divider 905 of the PTP PLL 511",
+      "where": "par. 31, 32, 33, 35",
+      "kind": "text"
+     },
+     {
+      "feature": "The combination of the coarse adjustment and the fine adjustment substantially eliminates the measured IO delay associated with the SYNC_out signal",
+      "where": "par. 31, 32, 33, 35",
+      "kind": "text"
+     }
+    ],
+    "quote": "While open loop and zero delay options provide solutions, if the IO delay is measured and the adjustment is made to SYNC based on the IO delay, the error can be reduced to ±50 ps"
+   },
+   {
+    "claim": 4,
+    "element": "configure the plurality of phase adjustments based on the delay skew associated with each component of the plurality of components",
+    "reference": "SARDA (US 20230421345)",
+    "where": "par. 31, 32, 33, 35",
+    "features": [],
+    "quote": "configure the plurality of phase adjustments based on the delay skew associated with each component of the plurality of components (par. 31, 32, 33, 35)"
+   },
+   {
+    "claim": 4,
+    "element": "wherein the plurality of output synchronization signals are generated in response to the configuration of the plurality of phase adjustments",
+    "reference": "SARDA (US 20230421345)",
+    "where": "par. 31, 32, 33, 35",
+    "features": [
+     {
+      "feature": "if the IO delay is measured and the adjustment is made to SYNC based on the IO delay, the error can be reduced to ±50 ps",
+      "where": "par. 31, 32, 33, 35",
+      "kind": "text"
+     },
+     {
+      "feature": "The fine adjustment is made by adjusting an offset to the phase and frequency detector (PFD) 901 on the feedback divider 905 of the PTP PLL 511",
+      "where": "par. 31, 32, 33, 35",
+      "kind": "text"
+     },
+     {
+      "feature": "The combination of the coarse adjustment and the fine adjustment substantially eliminates the measured IO delay associated with the SYNC_out signal (or applies any desired offset to the SYNC_out signal)",
+      "where": "par. 31, 32, 33, 35",
+      "kind": "text"
+     }
+    ],
+    "quote": "The combination of the coarse adjustment and the fine adjustment substantially eliminates the measured IO delay associated with the SYNC_out signal (or applies any desired offset to the SYNC_out signal)"
+   },
+   {
+    "claim": 5,
+    "element": "wherein the delay comprises at least one of a trace propagation delay, a package delay, a buffer delay, or a flip-flop delay",
+    "reference": "SARDA (US 20230421345)",
+    "where": "par. 31, 32, 33, 35",
+    "features": [
+     {
+      "feature": "The measured IO delay can include delay caused by input buffers, the PLL 511, divide logic 517, and other clock tree buffers on the line card",
+      "where": "par. 31, 32, 33, 35",
+      "kind": "text"
+     }
+    ],
+    "quote": "The measured IO delay can include delay caused by input buffers, the PLL 511, divide logic 517, and other clock tree buffers on the line card"
+   },
+   {
+    "claim": 6,
+    "element": "wherein the plurality of phase adjustments are reconfigurable to accommodate one or more delay changes associated with one or more of the plurality of components",
+    "reference": "SARDA (US 20230421345)",
+    "where": "par. 31, 32, 33, 35",
+    "features": [
+     {
+      "feature": "if the IO delay is measured and the adjustment is made to SYNC based on the IO delay, the error can be reduced to ±50 ps",
+      "where": "par. 31, 32, 33, 35",
+      "kind": "text"
+     },
+     {
+      "feature": "The fine adjustment is made by adjusting an offset to the phase and frequency detector (PFD) 901 on the feedback divider 905 of the PTP PLL 511",
+      "where": "par. 31, 32, 33, 35",
+      "kind": "text"
+     },
+     {
+      "feature": "The combination of the coarse adjustment and the fine adjustment substantially eliminates the measured IO delay associated with the SYNC_out signal (or applies any desired offset to the SYNC_out signal)",
+      "where": "par. 31, 32, 33, 35",
+      "kind": "text"
+     }
+    ],
+    "quote": "The fine adjustment is made by adjusting an offset to the phase and frequency detector (PFD) 901 on the feedback divider 905 of the PTP PLL 511 shown in FIG. 9 in more detail."
+   },
+   {
+    "claim": 7,
+    "element": "wherein the memory further comprises a reference timer configured to provide a reference time",
+    "reference": "SARDA (US 20230421345)",
+    "where": "par. 34, 35",
+    "features": [
+     {
+      "feature": "The time stamp logic functions as a time to digital converter and converts the transitions of the SYNC_FB signal and the input SYNC signal to digital values based on an available timing reference",
+      "where": "par. 34",
+      "kind": "text"
+     },
+     {
+      "feature": "SYSCLK 515 as the reference clock signal",
+      "where": "par. 35",
+      "kind": "text"
+     }
+    ],
+    "quote": "The time stamp logic functions as a time to digital converter and converts the transitions of the SYNC_FB signal and the input SYNC signal to digital values based on an available timing reference"
+   },
+   {
+    "claim": 8,
+    "element": "wherein at least one of the plurality of components is configured to synchronize with the reference timer based on the corresponding output synchronization signal",
+    "reference": "SARDA (US 20230421345)",
+    "where": "par. 28, 34",
+    "features": [
+     {
+      "feature": "the line card PLLs generate a local SYSCLK and SYNC signal that is phase and frequency aligned with the distributed SYSCLK and SYNC signal",
+      "where": "par. 28",
+      "kind": "text"
+     },
+     {
+      "feature": "converts the transitions of the SYNC_FB signal and the input SYNC signal to digital values based on an available timing reference",
+      "where": "par. 34",
+      "kind": "text"
+     },
+     {
+      "feature": "Difference logic 605 receives the two time stamps and determines the difference between the time stamps of SYNC_FB 503 and the currently valid SYNC signal 507",
+      "where": "par. 34",
+      "kind": "text"
+     },
+     {
+      "feature": "That difference 611 represents the input/output (IO) delay",
+      "where": "par. 34",
+      "kind": "text"
+     }
+    ],
+    "quote": "Difference logic 605 receives the two time stamps and determines the difference between the time stamps of SYNC_FB 503 and the currently valid SYNC signal 507. That difference 611 represents the input/output (IO) delay."
+   },
+   {
+    "claim": 9,
+    "element": "wherein the plurality of output synchronization signals are phase aligned with each other",
+    "reference": "SARDA (US 20230421345)",
+    "where": "Par. 25, 30",
+    "features": [
+     {
+      "feature": "maintain the ToD counters across different line cards in alignment over process, voltage, and temperature (PVT) variations so that all data_out 109 with their time stamps are aligned with each other",
+      "where": "Par. 25",
+      "kind": "text"
+     },
+     {
+      "feature": "A mismatch exists in SYNC signal delivery due to PVT differences between the line cards",
+      "where": "Par. 30",
+      "kind": "text"
+     }
+    ],
+    "quote": "maintain the ToD counters across different line cards in alignment over process, voltage, and temperature (PVT) variations so that all data_out 109 with their time stamps are aligned with each other and the incoming network time supplied on data_in 116"
+   },
+   {
+    "claim": 10,
+    "element": "wherein the plurality of output synchronization signals are phase aligned with each other with a margin of error of less than or equal to a preset value",
+    "reference": "SARDA (US 20230421345)",
+    "where": "par. 30, 31",
+    "features": [
+     {
+      "feature": "A mismatch exists in SYNC signal delivery due to PVT differences between the line cards including the slave line card and the master line cards",
+      "where": "par. 30",
+      "kind": "text"
+     },
+     {
+      "feature": "Continuous Time Error (CTE) budget of 5 ns for a Class D network box",
+      "where": "par. 30",
+      "kind": "text"
+     }
+    ],
+    "quote": "That mismatch impacts the accuracy of the timestamps in every Master LC and impacts the Continuous Time Error (CTE) budget of 5 ns for a Class D network box"
+   },
+   {
+    "claim": 11,
+    "element": "wherein the preset value corresponds to a maximum timing error associated with one or more functional applications of the device",
+    "reference": "SARDA (US 20230421345)",
+    "where": "par. 30, 31",
+    "features": [
+     {
+      "feature": "Continuous Time Error (CTE) budget of 5 ns for a Class D network box",
+      "where": "par. 30",
+      "kind": "text"
+     },
+     {
+      "feature": "the error can be reduced to ±50 ps",
+      "where": "par. 31",
+      "kind": "text"
+     }
+    ],
+    "quote": "That mismatch impacts the accuracy of the timestamps in every Master LC and impacts the Continuous Time Error (CTE) budget of 5 ns for a Class D network box"
+   },
+   {
+    "claim": 12,
+    "element": "wherein the plurality of components comprise at least one communication port",
+    "reference": "SARDA (US 20230421345)",
+    "where": "par. 27",
+    "features": [
+     {
+      "feature": "Synchronous Ethernet (SyncE) packet stream to the slave line card 101",
+      "where": "par. 27",
+      "kind": "text"
+     },
+     {
+      "feature": "an upstream PHY and the downstream pHY (e.g. PHY 123 in FIG. 1)",
+      "where": "par. 27",
+      "kind": "text"
+     }
+    ],
+    "quote": "an upstream PHY and the downstream pHY (e.g. PHY 123 in FIG. 1)"
+   },
+   {
+    "claim": 13,
+    "element": "a plurality of components",
+    "reference": "SARDA (US 20230421345)",
+    "where": "fig. 1, par. 25, 35",
+    "features": [
+     {
+      "feature": "SLAVE LINE CARD 101",
+      "where": "fig. 1, par. 25, 35",
+      "kind": "text"
+     },
+     {
+      "feature": "MASTER LINE CARD 105",
+      "where": "fig. 1, par. 25, 35",
+      "kind": "text"
+     },
+     {
+      "feature": "PHY",
+      "where": "fig. 1, par. 25, 35",
+      "kind": "text"
+     }
+    ],
+    "quote": "a plurality of components (fig. 1, par. 25, 35, SLAVE LINE CARD 101, MASTER LINE CARD 105, PHY implemented)"
+   },
+   {
+    "claim": 13,
+    "element": "a processor",
+    "reference": "SARDA (US 20230421345)",
+    "where": "fig. 1, par. 25, 35",
+    "features": [
+     {
+      "feature": "MASTER TIMING CARD",
+      "where": "fig. 1, par. 25, 35",
+      "kind": "text"
+     }
+    ],
+    "quote": "a processor (fig. 1, par. 25, 35, MASTER TIMING CARD implemented)"
+   },
+   {
+    "claim": 13,
+    "element": "a network interface controller configured to provide access to a network",
+    "reference": "SARDA (US 20230421345)",
+    "where": "fig. 1, par. 25, 35",
+    "features": [],
+    "quote": "a network interface controller configured to provide access to a network (fig. 1, par. 25, 35, implemented)"
+   },
+   {
+    "claim": 13,
+    "element": "a memory communicatively coupled to the processor",
+    "reference": "SARDA (US 20230421345)",
+    "where": "fig. 1, par. 26, 35",
+    "features": [],
+    "quote": "a memory communicatively coupled to the processor (fig. 1, par. 26, 35)"
+   },
+   {
+    "claim": 13,
+    "element": "a phase adjusting logic",
+    "reference": "SARDA (US 20230421345)",
+    "where": "fig. 1, par. 26, 35",
+    "features": [],
+    "quote": "a phase adjusting logic (fig. 1, par. 26, 35)"
+   },
+   {
+    "claim": 13,
+    "element": "receive an input clock signal and an input synchronization signal",
+    "reference": "SARDA (US 20230421345)",
+    "where": "par. 26",
+    "features": [
+     {
+      "feature": "The master timing card 103 supplies a SYNC signal and system clock signal (SYSCLK) to the slave line card 101",
+      "where": "par. 26",
+      "kind": "text"
+     },
+     {
+      "feature": "The master timing card 103 supplies the SYSCLK and SYNC signal to all of the master line cards 105 over backplane 119",
+      "where": "par. 26",
+      "kind": "text"
+     }
+    ],
+    "quote": "The master timing card 103 supplies the SYSCLK and SYNC signal to all of the master line cards 105 over backplane 119"
+   },
+   {
+    "claim": 13,
+    "element": "modify the input clock signal based on a delay skew associated with each of the plurality of components to obtain a plurality of output clock signals",
+    "reference": "SARDA (US 20230421345)",
+    "where": "fig. 4A, par. 30, 31",
+    "features": [
+     {
+      "feature": "The Δt boxes shown in FIG. 4A represent the adjustments made to account for the delay in the SYNC and SYSCLK signals supplied from the master timing card 401",
+      "where": "fig. 4A, par. 30, 31",
+      "kind": "text"
+     },
+     {
+      "feature": "input delay adjustments in the line card realign the SYSCLK edges back to the original alignment reference line 421",
+      "where": "fig. 4A, par. 30, 31",
+      "kind": "text"
+     }
+    ],
+    "quote": "At D, input delay adjustments in the line card realign the SYSCLK edges back to the original alignment reference line 421 but do not realign SYSCLK and SYNC"
+   },
+   {
+    "claim": 13,
+    "element": "generate a plurality of output synchronization signals based on the input synchronization signal and the plurality of output clock signals",
+    "reference": "SARDA (US 20230421345)",
+    "where": "fig. 4A, par. 30, 31, 33",
+    "features": [
+     {
+      "feature": "The Δt boxes shown in FIG. 4A represent the adjustments made to account for the delay in the SYNC and SYSCLK signals supplied from the master timing card 401",
+      "where": "fig. 4A, par. 30, 31, 33",
+      "kind": "text"
+     },
+     {
+      "feature": "a zero delay mode with respect to the SYSCLK can achieve±100 ps as shown at 427",
+      "where": "fig. 4A, par. 30, 31, 33",
+      "kind": "text"
+     },
+     {
+      "feature": "The SYNC signal 507 is received at buffer 509 and is used, along with SYSCLK 515, to adjust the PLL 511 to ensure the SYNC_OUT and local SYSCLK 521 generated in the line card is phase and frequency aligned with the input SYNC and SYSCLK from the master timing card",
+      "where": "fig. 4A, par. 30, 31, 33",
+      "kind": "text"
+     }
+    ],
+    "quote": "The SYNC signal 507 is received at buffer 509 and is used, along with SYSCLK 515, to adjust the PLL 511 to ensure the SYNC_OUT and local SYSCLK 521 generated in the line card is phase and frequency aligned with the input SYNC and SYSCLK from the master timing card"
+   },
+   {
+    "claim": 13,
+    "element": "provide the plurality of output synchronization signals to the plurality of components",
+    "reference": "SARDA (US 20230421345)",
+    "where": "fig. 1, par. 25",
+    "features": [
+     {
+      "feature": "The SYNC output from the master timing card (TC) is the global SYNC used by all the line cards(LC) for their ToD rollover alignment",
+      "where": "par. 25",
+      "kind": "text"
+     }
+    ],
+    "quote": "The SYNC output from the master timing card (TC) is the global SYNC used by all the line cards(LC) for their ToD rollover alignment"
+   },
+   {
+    "claim": 14,
+    "element": "wherein the plurality of output clock signals are associated with a plurality of phase adjustments",
+    "reference": "SARDA (US 20230421345)",
+    "where": "par. 26, 28, 33, 35",
+    "features": [
+     {
+      "feature": "Each of the line cards 101 and 105 generate the SYNC signal by dividing the SYSCLK generated by PLL 121 in a divider (not shown in FIG. 1) to the desired frequency",
+      "where": "par. 26",
+      "kind": "text"
+     },
+     {
+      "feature": "the line card PLLs generate a local SYSCLK and SYNC signal that is phase and frequency aligned with the distributed SYSCLK and SYNC signal",
+      "where": "par. 28",
+      "kind": "text"
+     }
+    ],
+    "quote": "The distributed SYSCLK is supplied as a reference clock to the PLL 121 within each of the line cards and the line card PLLs generate a local SYSCLK and SYNC signal that is phase and frequency aligned with the distributed SYSCLK and SYNC signal"
+   },
+   {
+    "claim": 15,
+    "element": "wherein to generate the plurality of output synchronization signals, the phase adjusting logic is further configured to apply the plurality of phase adjustments associated with the plurality of output clock signals to the input synchronization signal",
+    "reference": "SARDA (US 20230421345)",
+    "where": "par. 26",
+    "features": [
+     {
+      "feature": "Each of the line cards 101 and 105 generate the SYNC signal by dividing the SYSCLK generated by PLL 121 in a divider",
+      "where": "par. 26",
+      "kind": "text"
+     }
+    ],
+    "quote": "Each of the line cards 101 and 105 generate the SYNC signal by dividing the SYSCLK generated by PLL 121 in a divider"
+   },
+   {
+    "claim": 16,
+    "element": "wherein each of the plurality of output synchronization signals is a mirror of the input synchronization signal with a phase shift associated with an output clock signal of the plurality of output clock signals",
+    "reference": "SARDA (US 20230421345)",
+    "where": "fig. 1, par. 26, 28",
+    "features": [
+     {
+      "feature": "Each of the line cards 101 and 105 generate the SYNC signal by dividing the SYSCLK generated by PLL 121 in a divider",
+      "where": "par. 26",
+      "kind": "text"
+     },
+     {
+      "feature": "the line card PLLs generate a local SYSCLK and SYNC signal that is phase and frequency aligned with the distributed SYSCLK and SYNC signal",
+      "where": "par. 28",
+      "kind": "text"
+     }
+    ],
+    "quote": "The distributed SYSCLK is supplied as a reference clock to the PLL 121 within each of the line cards and the line card PLLs generate a local SYSCLK and SYNC signal that is phase and frequency aligned with the distributed SYSCLK and SYNC signal"
+   },
+   {
+    "claim": 17,
+    "element": "one of a phase locked loop (PLL) or a mixed-mode clock manager (MMCM)",
+    "reference": "SARDA (US 20230421345)",
+    "where": "fig. 1, par. 25",
+    "features": [
+     {
+      "feature": "PLL coupled with IO BUFFERS",
+      "where": "fig. 1, par. 25",
+      "kind": "text"
+     }
+    ],
+    "quote": "one of a phase locked loop (PLL) or a mixed-mode clock manager (MMCM) (fig. 1, par. 25, PLL coupled with IO BUFFERS)"
+   },
+   {
+    "claim": 17,
+    "element": "a plurality of buffers coupled to the one of the phase locked loop (PLL) or the mixed-mode clock manager (MMCM)",
+    "reference": "SARDA (US 20230421345)",
+    "where": "fig. 1, par. 25",
+    "features": [
+     {
+      "feature": "PLL coupled with IO BUFFERS",
+      "where": "fig. 1, par. 25",
+      "kind": "text"
+     }
+    ],
+    "quote": "a plurality of buffers coupled to the one of the phase locked loop (PLL) or the mixed-mode clock manager (MMCM) (fig. 1, par. 25, PLL coupled with IO BUFFERS)"
+   },
+   {
+    "claim": 18,
+    "element": "wherein the phase adjusting logic is implemented based on the plurality of buffers and one of the PLL or the MMCM",
+    "reference": "SARDA (US 20230421345)",
+    "where": "par. 32, 33",
+    "features": [
+     {
+      "feature": "the SYNC input signal 507 received on input buffer 509",
+      "where": "par. 32",
+      "kind": "text"
+     },
+     {
+      "feature": "The measured IO delay can include delay caused by input buffers, the PLL 511, divide logic 517, and other clock tree buffers on the line card",
+      "where": "par. 32",
+      "kind": "text"
+     },
+     {
+      "feature": "The SYNC signal 507 is received at buffer 509 and is used, along with SYSCLK 515, to adjust the PLL 511",
+      "where": "par. 33",
+      "kind": "text"
+     }
+    ],
+    "quote": "The SYNC signal 507 is received at buffer 509 and is used, along with SYSCLK 515, to adjust the PLL 511 to ensure the SYNC_OUT and local SYSCLK 521 generated in the line card is phase and frequency aligned with the input SYNC and SYSCLK from the master timing card"
+   },
+   {
+    "claim": 19,
+    "element": "receiving an input synchronization signal",
+    "reference": "SARDA (US 20230421345)",
+    "where": "par. 26",
+    "features": [
+     {
+      "feature": "The master timing card 103 supplies a SYNC signal and system clock signal (SYSCLK) to the slave line card 101",
+      "where": "par. 26",
+      "kind": "text"
+     },
+     {
+      "feature": "The master timing card 103 supplies the SYSCLK and SYNC signal to all of the master line cards 105 over backplane 119",
+      "where": "par. 26",
+      "kind": "text"
+     }
+    ],
+    "quote": "The master timing card 103 supplies a SYNC signal and system clock signal (SYSCLK) to the slave line card 101 generated using PLL 117 and dividers (not shown)"
+   },
+   {
+    "claim": 19,
+    "element": "generating a plurality of output synchronization signals by applying a plurality of phase adjustments on the input synchronization signal",
+    "reference": "SARDA (US 20230421345)",
+    "where": "par. 26, 28",
+    "features": [
+     {
+      "feature": "Each of the line cards 101 and 105 generate the SYNC signal by dividing the SYSCLK generated by PLL 121 in a divider",
+      "where": "par. 26",
+      "kind": "text"
+     },
+     {
+      "feature": "the line card PLLs generate a local SYSCLK and SYNC signal that is phase and frequency aligned with the distributed SYSCLK and SYNC signal",
+      "where": "par. 28",
+      "kind": "text"
+     }
+    ],
+    "quote": "The distributed SYSCLK is supplied as a reference clock to the PLL 121 within each of the line cards and the line card PLLs generate a local SYSCLK and SYNC signal that is phase and frequency aligned with the distributed SYSCLK and SYNC signal"
+   },
+   {
+    "claim": 19,
+    "element": "synchronizing a plurality of components in a device with a reference timer based on the plurality of output synchronization signals",
+    "reference": "SARDA (US 20230421345)",
+    "where": "par. 28, 34",
+    "features": [
+     {
+      "feature": "the line card PLLs generate a local SYSCLK and SYNC signal that is phase and frequency aligned with the distributed SYSCLK and SYNC signal",
+      "where": "par. 28",
+      "kind": "text"
+     },
+     {
+      "feature": "converts the transitions of the SYNC_FB signal and the input SYNC signal to digital values based on an available timing reference",
+      "where": "par. 34",
+      "kind": "text"
+     },
+     {
+      "feature": "That difference 611 represents the input/output (IO) delay",
+      "where": "par. 34",
+      "kind": "text"
+     }
+    ],
+    "quote": "The time stamp logic functions as a time to digital converter and converts the transitions of the SYNC_FB signal and the input SYNC signal to digital values based on an available timing reference"
+   },
+   {
+    "claim": 20,
+    "element": "reconfiguring one or more of the plurality of phase adjustments based one or more delay changes associated with one or more of the plurality of components",
+    "reference": "SARDA (US 20230421345)",
+    "where": "par. 31, 32, 33, 35",
+    "features": [
+     {
+      "feature": "if the IO delay is measured and the adjustment is made to SYNC based on the IO delay, the error can be reduced to ±50 ps",
+      "where": "par. 31, 32, 33, 35",
+      "kind": "text"
+     },
+     {
+      "feature": "The fine adjustment is made by adjusting an offset to the phase and frequency detector (PFD) 901 on the feedback divider 905 of the PTP PLL 511",
+      "where": "par. 31, 32, 33, 35",
+      "kind": "text"
+     },
+     {
+      "feature": "The combination of the coarse adjustment and the fine adjustment substantially eliminates the measured IO delay associated with the SYNC_out signal (or applies any desired offset to the SYNC_out signal)",
+      "where": "par. 31, 32, 33, 35",
+      "kind": "text"
+     }
+    ],
+    "quote": "The combination of the coarse adjustment and the fine adjustment substantially eliminates the measured IO delay associated with the SYNC_out signal (or applies any desired offset to the SYNC_out signal)"
+   }
+  ],
+  "model": "claude-opus-5-5",
+  "attempts": 1,
+  "prompt_head": "This rejection sets the CLAIMS against a reference without an element table. For each claim, cut it into limitations (ex"
+ },
+ "95aa7f6bac1487d8be298d40c9f7fd97b463c6c50a20056cb4d50b0613a4c2ba": {
+  "answer": {
+   "final": false,
+   "quote": "CTNF"
+  },
+  "model": "claude-opus-5-5",
+  "attempts": 1,
+  "prompt_head": "Is this action final? Return {\"final\": true|false, \"quote\": the words that say so, or null}.\nReturn JSON only. Every \"qu"
+ },
+ "42cb68a3f7c49dc02c6d3e9c66941269516f8245e7a9aeb083e976dcd3923078": {
+  "answer": [],
+  "model": "claude-opus-5-5",
+  "attempts": 1,
+  "prompt_head": "Which claims does this part of the action allow, call allowable if rewritten, or treat as withdrawn or cancelled? Return"
+ },
+ "13455ec21bc5628b90c67d821d0ea612f22a01753afa5b8729db91441a01e048": {
+  "answer": [],
+  "model": "claude-opus-5-5",
+  "attempts": 1,
+  "prompt_head": "List each objection (to claims, specification, title, abstract or drawings) in this part of the action: [{\"claims\": [..."
+ },
+ "f72e262e6aa41e8194db221a1e1115ca127f8582debce070a0e7bd40a18e9a7a": {
+  "answer": [],
+  "model": "claude-opus-5-5",
+  "attempts": 1,
+  "prompt_head": "List each claim interpretation the action states (for example a limitation read under 35 U.S.C. 112(f)): [{\"kind\": \"112f"
+ },
+ "c253e00809b92be871dd5d16286689021c3ce9df42a737ca620d90236c97f2b0": {
+  "answer": null,
+  "model": "claude-opus-5-5",
+  "attempts": 1,
+  "prompt_head": "If this part of the action answers arguments the applicant made earlier (Response to Arguments), list them: {\"arguments\""
+ }
+}

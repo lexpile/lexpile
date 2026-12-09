@@ -1,0 +1,465 @@
+AS-FILED REPLY to the Final Rejection mailed 2026-05-12 in application 18449618
+(public USPTO file wrapper; papers as in C:\dev\vigillabs7\_oa3_work\lanes\nx_expred\data\TUNING4\TU4-021\inputs\03_reply; text from USPTO XML or the PDF text layer)
+
+===== 2026-06-16 A.NE (2026-06-16_A_NE_00.txt) =====
+Application No. 18/449,618 
+Reply to Office Action of May 12, 2026 
+ 
+1 
+Application No. 
+18/449,618 
+ 
+ 
+Customer No.  
+193398 
+Confirmation No. 
+1752  
+ 
+ 
+Examiner 
+ 
+Kimberly Y Jenkins 
+First Inventor  
+Mohammad Emadi 
+ 
+Attorney Dkt. No. 
+UTU2025-10-21  
+Filing Date 
+ 
+08/14/2023 
+ 
+ 
+ 
+Commissioner for Patents 
+P.O. Box 1450 
+Alexandria VA 22313-1450 
+ 
+ 
+RESPONSE AND AMENDMENT TO THE OFFICE ACTION OF MAY 12, 2026  
+ 
+In response to the Office action of May 12, 2026, please amend the above-identified 
+application as follows: 
+Amendments to the Claims are reflected in the listing of claims which begins on page 2 
+of this response. 
+Remarks/Arguments begin on page 9 of this response. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+Application No. 18/449,618 
+Reply to Office Action of May 12, 2026 
+ 
+2 
+Amendments to the Claims: 
+This listing of claims will replace all prior versions, and listings, of claims in the application: 
+ 
+Listing of Claims: 
+ 
+1. 
+(Previously presented) A radar system for improved angular resolution, 
+comprising: 
+a first radar on a vehicular platform, the first radar being associated with a 
+reference location, the reference location corresponding to a set of coordinates, the first radar 
+configured to receive first signals reflected from objects within an environment, the first signals 
+being responsive to a first set of a plurality of signals emitted by the first radar;  
+a second radar on the vehicular platform, the second radar being associated with a 
+location to be determined relative to the first radar, the second radar configured to receive second 
+signals reflected from the objects within the environment, the second signals being responsive to 
+a second set of a plurality of signals emitted by the second radar; 
+a computing device processor; and 
+a memory device including instructions that, when executed by the computing 
+device processor, enables the radar system to: 
+receive a first pre-detected target data from the first radar based on 
+preliminary beamforming of the first signals, the first pre-detected target data including a 
+first location of a landmark; 
+receive a second pre-detected target data from the second radar based on 
+preliminary beamforming of the second signals, the second pre-detected target data 
+including a second location of the landmark; and 
+
+Application No. 18/449,618 
+Reply to Office Action of May 12, 2026 
+ 
+3 
+calibrate the first radar and the second radar, by using the reference 
+location as a reference point, setting the first radar's location as the reference location, 
+and calculating the second radar's location by determining a geometric relationship 
+between the first location of the landmark and the second location of the landmark, the 
+geometric relationship defining a relative position of the second radar with respect to the 
+first radar. 
+ 
+2. 
+(Original) The radar system of claim 1, wherein the instructions, when 
+executed to calibrate the first radar and the second radar, further enable the radar system to: 
+determine a phase difference between the first radar and the second radar; and 
+compensate for the phase difference in the second radar by adjusting alignment of 
+the received second signals, thereby aligning a phase of the received first signals with the 
+received second signals. 
+ 
+3. 
+(Original) The radar system of claim 2, wherein the phase difference 
+quantifies a relative positional or timing misalignment between the received first signals and the 
+received second signals. 
+ 
+4. 
+(Original) The radar system of claim 1, wherein the instructions, when 
+executed, further enable the radar system to: 
+receive fine beamforming data based on the received first signals from a 
+calibrated first radar; 
+
+Application No. 18/449,618 
+Reply to Office Action of May 12, 2026 
+ 
+4 
+process the fine beamforming data in conjunction with the received first signals to 
+identify the first pre-detected target data; and 
+combine the first pre-detected target data with the fine beamforming data to 
+cancel out grating lobes.  
+ 
+5. 
+(Original) The radar system of claim 1, wherein the instructions, when 
+executed, further enable the radar system to: 
+extract phase information from the first pre-detected target data; and 
+perform fine beamforming on the first pre-detected target data, using a calibrated 
+first radar, based on the extracted phase information. 
+ 
+6. 
+(Original) The radar system of claim 1, wherein the landmark is one of a 
+static target or dynamic target. 
+ 
+7. 
+(Original) The radar system of claim 1, wherein the landmark is one of a 
+pre-existing target or an introduced target. 
+ 
+8. 
+(Original) The radar system of claim 1, wherein the first radar and the 
+second radar are positioned at a predetermined distance. 
+ 
+9. 
+(Original) The radar system of claim 1, wherein the instructions, when 
+executed, further enable the radar system to: 
+
+Application No. 18/449,618 
+Reply to Office Action of May 12, 2026 
+ 
+5 
+filter data sent through the first radar and the second radar using a sequential 
+detector, comprising:  
+receiving analog-to-digital converter (ADC) data from the first radar and 
+the second radar,  
+passing the ADC data through range and/or doppler processing,  
+extracting phase and amplitude information for pre-detected targets, and 
+whereby calibration of the first radar and the second radar is operable to 
+improve angular resolution and reduce data transfer rate, computational burden, and 
+latency within the first radar and the second radar. 
+ 
+10. 
+(Previously presented) A computer-implemented method, comprising: 
+receiving first signals from a first radar, the first signals reflecting objects within 
+an environment, the first radar being associated with a reference location, the reference location 
+corresponding to a set of coordinates; 
+performing preliminary beamforming on the first signals to obtain a first pre-
+detected target data, the first pre-detected target data including a first location of a landmark, the 
+landmark being one of the objects within the environment; 
+receiving second signals from a second radar, the second signals reflecting the 
+objects within the environment, the second radar being associated with a location to be 
+determined relative to the first radar; 
+performing preliminary beamforming on the second signals to obtain a second 
+pre-detected target data, the second pre-detected target data including a second location of the 
+landmark; 
+
+Application No. 18/449,618 
+Reply to Office Action of May 12, 2026 
+ 
+6 
+using the reference location as a reference point to calibrate the first radar and the 
+second radar; 
+setting the first radar's location as the reference location; and 
+calibrating the first radar and the second radar, by using the reference location as a 
+reference point, setting the first radar's location as the reference location, and calculating the 
+second radar's location by determining a geometric relationship between the first location of the 
+landmark and the second location of the landmark, wherein the geometric relationship defines a 
+relative position of the second radar with respect to the first radar. 
+ 
+11. 
+(Previously presented) The computer-implemented method of claim 10, 
+wherein calculating the second radar’s location comprises: 
+expressing the first location of the landmark as a range, an azimuth angle, and an 
+elevation angle relative to the first radar; 
+expressing the second location of the landmark as a range, an azimuth angle, and 
+an elevation angle relative to the second radar; and 
+determining a relative Cartesian position of the second radar with respect to the 
+first radar based on the expressed ranges and angles. 
+ 
+12. 
+(Original) The computer-implemented method of claim 10, further 
+comprising:  
+calibrating the first radar and the second radar by applying calibration parameters 
+to align the first radar's location with the reference location and determining the second radar's 
+location based on the first location of the landmark and the second location of the landmark. 
+
+Application No. 18/449,618 
+Reply to Office Action of May 12, 2026 
+ 
+7 
+ 
+13. 
+(Original) The computer-implemented method of claim 10, further 
+comprising: 
+determining a phase difference between the first radar and the second radar; and 
+compensating for the phase difference in the second radar by adjusting alignment 
+of the received second signals, thereby aligning a phase of the received first signals with the 
+received second signals. 
+ 
+14. 
+(Original) The computer-implemented method of claim 13, wherein the 
+phase difference quantifies a relative positional or timing misalignment between the received 
+first signals and the received second signals. 
+ 
+15. 
+(Original) The computer-implemented method of claim 10, further 
+comprising: 
+receiving fine beamforming data based on the received first signals from a 
+calibrated first radar; 
+processing the fine beamforming data in conjunction with the received first 
+signals to identify the first pre-detected target data; and 
+combining the first pre-detected target data with the fine beamforming data to 
+cancel out grating lobes. 
+ 
+16. 
+(Original) The computer-implemented method of claim 10, further 
+comprising: 
+
+Application No. 18/449,618 
+Reply to Office Action of May 12, 2026 
+ 
+8 
+extracting phase information from the first pre-detected target data; and 
+performing fine beamforming on the first pre-detected target data, using a 
+calibrated first radar, based on the extracted phase information. 
+ 
+17. 
+(Original) The computer-implemented method of claim 10, wherein the 
+landmark is one of a static target, dynamic target, pre-existing target, or an introduced target. 
+ 
+18. 
+(Cancelled)  
+ 
+19. 
+(Cancelled)  
+ 
+20. 
+(Cancelled)  
+
+Application No. 18/449,618 
+Response to the Office Action of May 12, 2026 
+ 
+ 
+9 
+ 
+ 
+REMARKS/ARGUMENTS 
+In response to the Final Office Action dated May 12, 2026 (“Office Action”), Applicant 
+respectfully submits the following remarks and claim amendments. 
+Pursuant to the present amendment, Claims 1–17 remain unchanged, and Claims 18–20 
+have been canceled without prejudice.  
+ 
+I. 
+Interview Summary, Dated June 10, 2026 
+An interview was conducted on June 10, 2026, between Examiner Kimberly Jenkins and 
+the undersigned representative. Consistent with the Final Office Action dated May 12, 2026, 
+Claims 1–17 were indicated as allowable, while Claims 18–20 remained rejected. 
+In view of the allowance of Claims 1–17, the Examiner and the undersigned representative 
+discussed Applicant's intention to proceed with Claims 1–17 and cancel Claims 18–20 without 
+prejudice. A copy of the proposed After-Final Amendment was attached to the interview agenda 
+and provided to the Examiner for review prior to the interview. The Examiner confirmed that the 
+filing of an after-final response incorporating the proposed amendments—namely, to proceed 
+with Claims 1–17 and cancel Claims 18–20 without prejudice—would place the application in 
+condition for allowance. 
+Based on the foregoing interview, Applicant hereby submits the present After-Final 
+Amendment and Remarks, incorporating the amendments discussed during the interview, and 
+respectfully requests that the application be passed to allowance and that a Notice of Allowance 
+be issued. 
+ 
+II. 
+Claim Rejections Under 35 USC § 103 
+ 
+The Examiner has rejected Claims 18-20 under 35 U.S.C. § 103 as being unpatentable 
+over Crouch et al. (US 20220099817 A1)  in view of Krishnan et al. (US 20210278511). 
+ 
+In response, and solely for purposes of advancing prosecution, Applicant hereby cancels 
+Claims 18–20 without prejudice. Accordingly, the rejection of Claims 18–20 is rendered moot. 
+
+Application No. 18/449,618 
+Response to the Office Action of May 12, 2026 
+ 
+ 
+10 
+ 
+ 
+III. 
+Allowable Subject Matter 
+As set forth in the Final Office Action dated May 12, 2026, Claims 1–17 were indicated 
+as allowable, while Claims 18–20 were rejected. (See Final Office Action dated May 12, 2026, 
+paragraphs 5 and 13). 
+Accordingly, consistent with the interview conducted on June 10, 2026 as discussed 
+above, Applicant has elected to proceed with allowable Claims 1–17 as presently pending and has 
+canceled Claims 18–20 without prejudice. 
+In view of the foregoing, Applicant respectfully submits that the application is in condition 
+for allowance and respectfully requests issuance of a Notice of Allowance. 
+ 
+ 
+ 
+
+Application No. 18/449,618 
+Response to the Office Action of May 12, 2026 
+ 
+ 
+11 
+ 
+CONCLUSION 
+ 
+In view of the foregoing arguments and the amendments submitted herewith, the 
+Applicant respectfully submits that all pending claims are now in condition for allowance. If any 
+further discussion would aid in advancing prosecution of the application, the undersigned 
+representative is available and may be contacted by telephone or email as indicated at the end of 
+this response. 
+The USPTO is hereby authorized to charge any deficiencies in necessary fees associated 
+with the filing of this submission, to Deposit Account No. 607327, and to credit any overpayment 
+to the same account. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Respectfully submitted, 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+/Mehdi Poursoltani/ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Mehdi Poursoltani 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+USPTO Reg No. 79079 
+Date: June 16, 2026  
+193398 - UTULAW PC 
+8131 Rosecrans Ave, Ste 101 
+Paramount, CA 90723 
+UNITED STATES 
+(949) 800-6055 
+info@utulawpc.com 
+ 
+
+===== 2026-06-16 A.NE (2026-06-16_A_NE_01.txt) =====
+Application No. 18/449,618
+Reply to Office Action of May 12, 2026
+Application No. 18/449,618 Customer No. 193398
+Confirmation No. 1752 Examiner Kimberly Y Jenkins
+First Inventor Mohammad Emadi Attorney Dkt. No. © UTU2025-10-21
+Filing Date 08/14/2023
+Commissioner for Patents
+P.O. Box 1450
+Alexandria VA 22313-1450
+RESPONSE AND AMENDMENT TO THE OFFICE ACTION OF MAY 12, 2026
+
+In response to the Office action of May 12, 2026, please amend the above-identified
+application as follows:
+
+Amendments to the Claims are reflected in the listing of claims which begins on page 2
+of this response.
+
+Remarks/Arguments begin on page 9 of this response.
+
+1
+
+===== 2026-06-16 REM (2026-06-16_REM_03.txt) =====
+REM 18449618 3 26 2026-06-16 79079 REMARKS/ARGUMENTS In response to the Final Office Action dated May 12, 2026 ("Office Action"), Applicant respectfully submits the following remarks and claim amendments. Pursuant to the present amendment, Claims 1-17 remain unchanged, and Claims 18-20 have been canceled without prejudice. I. Interview Summary, Dated June 10, 2026 An interview was conducted on June 10, 2026, between Examiner Kimberly Jenkins and the undersigned representative. Consistent with the Final Office Action dated May 12, 2026, Claims 1-17 were indicated as allowable, while Claims 18-20 remained rejected. In view of the allowance of Claims 1-17, the Examiner and the undersigned representative discussed Applicant's intention to proceed with Claims 1-17 and cancel Claims 18-20 without prejudice. A copy of the proposed After-Final Amendment was attached to the interview agenda and provided to the Examiner for review prior to the interview. The Examiner confirmed that the filing of an after-final response incorporating the proposed amendments-namely, to proceed with Claims 1-17 and cancel Claims 18-20 without prejudice-would place the application in condition for allowance. Based on the foregoing interview, Applicant hereby submits the present After-Final Amendment and Remarks, incorporating the amendments discussed during the interview, and respectfully requests that the application be passed to allowance and that a Notice of Allowance be issued. II. Claim Rejections Under 35 USC &amp; 103 The Examiner has rejected Claims 18-20 under 35 U.S.C. § 103 as being unpatentable over Crouch et al. (US 20220099817 Al) in view of Krishnan et al. (US 20210278511). In response, and solely for purposes of advancing prosecution, Applicant hereby cancels Claims 18-20 without prejudice. Accordingly, the rejection of Claims 18-20 is rendered moot. III. Allowable Subject Matter As set forth in the Final Office Action dated May 12, 2026, Claims 1-17 were indicated as allowable, while Claims 18-20 were rejected. (See Final Office Action dated May 12, 2026, paragraphs 5 and 13). Accordingly, consistent with the interview conducted on June 10, 2026 as discussed above, Applicant has elected to proceed with allowable Claims 1-17 as presently pending and has canceled Claims 18-20 without prejudice. In view of the foregoing, Applicant respectfully submits that the application is in condition for allowance and respectfully requests issuance of a Notice of Allowance. CONCLUSION In view of the foregoing arguments and the amendments submitted herewith, the Applicant respectfully submits that all pending claims are now in condition for allowance. If any further discussion would aid in advancing prosecution of the application, the undersigned representative is available and may be contacted by telephone or email as indicated at the end of this response. The USPTO is hereby authorized to charge any deficiencies in necessary fees associated with the filing of this submission, to Deposit Account No. 607327, and to credit any overpayment to the same account. Respectfully submitted, SVG 18449618.06-16-2026.MQHFOL9ZX12X170.REM.3.13.1650.1403.2049.1495.svg 0.307 1.33 Chemistry Black and white USPTO Reg No. 79079 Date: June 16, 2026 193398 - UTULAW PC 8131 Rosecrans Ave, Ste 101 Paramount, CA 90723 UNITED STATES (949) 800-6055 info@utulawpc.com Application No. 18/449,618 Response to the Office Action of May 12, 2026 9 Application No. 18/449,618 Response to the Office Action of May 12, 2026 10 Application No. 18/449,618 Response to the Office Action of May 12, 2026 11
+===== 2026-06-16 CLM, claims as amended (1.121(c) markup: <s>struck</s>, <u>inserted</u>) =====
+Amendments to the Claims: This listing of claims will replace all prior versions, and listings, of claims in the application: Listing of Claims:
+
+1 1. (Previously presented) A radar system for improved angular resolution, comprising: a first radar on a vehicular platform, the first radar being associated with a reference location, the reference location corresponding to a set of coordinates, the first radar configured to receive first signals reflected from objects within an environment, the first signals being responsive to a first set of a plurality of signals emitted by the first radar; a second radar on the vehicular platform, the second radar being associated with a location to be determined relative to the first radar, the second radar configured to receive second signals reflected from the objects within the environment, the second signals being responsive to a second set of a plurality of signals emitted by the second radar; a computing device processor; and a memory device including instructions that, when executed by the computing device processor, enables the radar system to: receive a first pre-detected target data from the first radar based on preliminary beamforming of the first signals, the first pre-detected target data including a first location of a landmark; receive a second pre-detected target data from the second radar based on preliminary beamforming of the second signals, the second pre-detected target data including a second location of the landmark; and calibrate the first radar and the second radar, by using the reference location as a reference point, setting the first radar's location as the reference location, and calculating the second radar's location by determining a geometric relationship between the first location of the landmark and the second location of the landmark, the geometric relationship defining a relative position of the second radar with respect to the first radar. Previously presented
+
+2 2. (Original) The radar system of claim 1, wherein the instructions, when executed to calibrate the first radar and the second radar, further enable the radar system to: determine a phase difference between the first radar and the second radar; and compensate for the phase difference in the second radar by adjusting alignment of the received second signals, thereby aligning a phase of the received first signals with the received second signals. Original
+
+3 3. (Original) The radar system of claim 2, wherein the phase difference quantifies a relative positional or timing misalignment between the received first signals and the received second signals. Original
+
+4 4. (Original) The radar system of claim 1, wherein the instructions, when executed, further enable the radar system to: receive fine beamforming data based on the received first signals from a calibrated first radar; process the fine beamforming data in conjunction with the received first signals to identify the first pre-detected target data; and combine the first pre-detected target data with the fine beamforming data to cancel out grating lobes. Original
+
+5 5. (Original) The radar system of claim 1, wherein the instructions, when executed, further enable the radar system to: extract phase information from the first pre-detected target data; and perform fine beamforming on the first pre-detected target data, using a calibrated first radar, based on the extracted phase information. Original
+
+6 6. (Original) The radar system of claim 1, wherein the landmark is one of a static target or dynamic target. Original
+
+7 7. (Original) The radar system of claim 1, wherein the landmark is one of a pre-existing target or an introduced target. Original
+
+8 8. (Original) The radar system of claim 1, wherein the first radar and the second radar are positioned at a predetermined distance. Original
+
+9 9. (Original) The radar system of claim 1, wherein the instructions, when executed, further enable the radar system to: filter data sent through the first radar and the second radar using a sequential detector, comprising: receiving analog-to-digital converter (ADC) data from the first radar and the second radar, passing the ADC data through range and/or doppler processing, extracting phase and amplitude information for pre-detected targets, and whereby calibration of the first radar and the second radar is operable to improve angular resolution and reduce data transfer rate, computational burden, and latency within the first radar and the second radar. Original
+
+10 10. (Previously presented) A computer-implemented method, comprising: receiving first signals from a first radar, the first signals reflecting objects within an environment, the first radar being associated with a reference location, the reference location corresponding to a set of coordinates; performing preliminary beamforming on the first signals to obtain a first pre- detected target data, the first pre-detected target data including a first location of a landmark, the landmark being one of the objects within the environment; receiving second signals from a second radar, the second signals reflecting the objects within the environment, the second radar being associated with a location to be determined relative to the first radar; performing preliminary beamforming on the second signals to obtain a second pre-detected target data, the second pre-detected target data including a second location of the landmark; using the reference location as a reference point to calibrate the first radar and the second radar; setting the first radar's location as the reference location; and calibrating the first radar and the second radar, by using the reference location as a reference point, setting the first radar's location as the reference location, and calculating the second radar's location by determining a geometric relationship between the first location of the landmark and the second location of the landmark, wherein the geometric relationship defines a relative position of the second radar with respect to the first radar. Previously presented
+
+11 11. (Previously presented) The computer-implemented method of claim 10, wherein calculating the second radar's location comprises: expressing the first location of the landmark as a range, an azimuth angle, and an elevation angle relative to the first radar; expressing the second location of the landmark as a range, an azimuth angle, and an elevation angle relative to the second radar; and determining a relative Cartesian position of the second radar with respect to the first radar based on the expressed ranges and angles. Previously presented
+
+12 12. (Original) The computer-implemented method of claim 10, further comprising: calibrating the first radar and the second radar by applying calibration parameters to align the first radar's location with the reference location and determining the second radar's location based on the first location of the landmark and the second location of the landmark. Original
+
+13 13. (Original) The computer-implemented method of claim 10, further comprising: determining a phase difference between the first radar and the second radar; and compensating for the phase difference in the second radar by adjusting alignment of the received second signals, thereby aligning a phase of the received first signals with the received second signals. Original
+
+14 14. (Original) The computer-implemented method of claim 13, wherein the phase difference quantifies a relative positional or timing misalignment between the received first signals and the received second signals. Original
+
+15 15. (Original) The computer-implemented method of claim 10, further comprising: receiving fine beamforming data based on the received first signals from a calibrated first radar; processing the fine beamforming data in conjunction with the received first signals to identify the first pre-detected target data; and combining the first pre-detected target data with the fine beamforming data to cancel out grating lobes. Original
+
+16 16. (Original) The computer-implemented method of claim 10, further comprising: Reply to Office Action of May 12, 2026 extracting phase information from the first pre-detected target data; and performing fine beamforming on the first pre-detected target data, using a calibrated first radar, based on the extracted phase information. Original
+
+17 17. (Original) The computer-implemented method of claim 10, wherein the landmark is one of a static target, dynamic target, pre-existing target, or an introduced target. Original
+
+18 18. (Cancelled) Canceled
+
+19 19. (Cancelled) Canceled
+
+20 20. (Cancelled) Canceled Application No. 18/449,618 Reply to Office Action of May 12, 2026 2 3 4 5 6 7 8

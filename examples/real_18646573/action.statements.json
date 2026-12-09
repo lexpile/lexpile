@@ -1,0 +1,51 @@
+{
+ "answer": {
+  "rejections": [
+   {
+    "id": "R1",
+    "ground": "112b",
+    "statute": "112(b)",
+    "claims": [
+     1,
+     7
+    ],
+    "references": [],
+    "quote": "Claims 1, 7 rejected under 35 U.S.C. 112(b) or 35 U.S.C. 112 (pre-AIA), second paragraph, as being indefinite for failing to particularly point out and distinctly claim the subject matter which the inventor or a joint inventor (or for applications subject to pre-AIA 35 U.S.C. 112, the applicant), regards as the invention."
+   },
+   {
+    "id": "R2",
+    "ground": "102",
+    "statute": "102(a)(1)",
+    "claims": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20
+    ],
+    "references": [
+     "SARDA"
+    ],
+    "quote": "Claim(s) 1-20 is/are rejected under 35 U.S.C. 102(a)(1) as being anticipated by SARDA (US 20230421345)."
+   }
+  ],
+  "tail": "Conclusion 07-96 AIA The prior art made of record and not relied upon is considered pertinent"
+ },
+ "read_by": "claude-opus-5-5 via claude -p (lane REALSET reader, patents/action-reading@1, realset-statements/0.1)",
+ "question": "realset-statements/0.1"
+}

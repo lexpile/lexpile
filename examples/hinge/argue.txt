@@ -15,9 +15,9 @@ No claim is amended by this reply. This listing of claims replaces all prior ver
 
 REMARKS
 
-REJECTION OF CLAIMS 1–2 UNDER 35 U.S.C. § 102(A)(1)
+REJECTION OF CLAIMS 1–2 UNDER 35 U.S.C. § 102(a)(1)
 
-The Office Action rejects claims 1–2 under 35 U.S.C. § 102(a)(1) as anticipated by Smith. Office Action at 2. The Office Action asserts that Smith's latch 22 corresponds to the claimed “a hinge pivotally coupling the lid to the base”. Office Action at 3.
+The Office Action rejects claims 1–2 under 35 U.S.C. § 102(a)(1) as anticipated by Smith. Office Action at 2. The Office Action asserts that Smith discloses “a hinge pivotally coupling the lid to the base” at 4:10-25. Office Action at 3.
 
 “A claim is anticipated only if each and every element as set forth in the claim is found, either expressly or inherently described, in a single prior art reference.” Verdegaal Bros. v. Union Oil Co. of Cal., 814 F.2d 628, 631 (Fed. Cir. 1987); MPEP § 2131. Claim 1 recites “a hinge pivotally coupling the lid to the base”. Smith does not disclose any hinge or other pivotal coupling between the lid and the base. See generally Smith, U.S. Pat. No. X,XXX,XXX (fictional). Because Smith does not disclose any hinge or other pivotal coupling between the lid and the base, Smith does not describe every element of claim 1.
 

@@ -177,18 +177,32 @@ class _Doc:
         return self.once(("rej", rej.id), make)
 
     def mapping_position(self, rej: Rejection, e: Element, section: str, attr: str | None = None) -> str | None:
-        mp = rej.mapping(e)
-        if mp is None:
+        # lane PRINTFIX: every reference the examiner pointed to for the element (a pinpoint or a feature), never one
+        # the element is merely listed under when another mapping cites something (real_18449618: "asserts that
+        # Crouch discloses" for a limitation the action cites only Krishnan for)
+        mps = self.resp.positions(rej, e)
+        if not mps:
             return None
 
+        def clause(mp, first: bool) -> str:
+            what = f"“{e.text}”" if first else "it"
+            at = f" at {mp.where.strip()}" if (mp.where or "").strip() else ""  # never an empty pinpoint
+            feats = [f.feature for f in mp.features if (f.feature or "").strip()] or (
+                [mp.feature] if (mp.feature or "").strip() else [])
+            # the examiner's feature is the action's words: quoted as such, never pasted into the sentence (lane
+            # PRINTFIX: "SARDA's The SYNC output from ... corresponds to"); words not verbatim in the action are left out
+            shown = [quote_marks(f) for f in feats if self.resp.in_action_text(f)]
+            return f"{mp.reference.short} discloses {what}{at}" + (f", pointing to {join_names(shown)}" if shown else "")
+
         def make():
-            text = (f"The Office Action asserts that {mp.reference.short}'s {mp.feature} corresponds to the "
-                    f"claimed “{e.text}”" if mp.feature else
-                    f"The Office Action asserts that {mp.reference.short} discloses “{e.text}”"
-                    + (f" at {mp.where}" if (mp.where or "").strip() else ""))  # never an empty pinpoint
-            return self.add("examiner_position", text, section, support=[self.oa(mp.oa_page or rej.oa_page)],
+            parts = [clause(mp, i == 0) for i, mp in enumerate(mps)]
+            text = "The Office Action asserts that " + (
+                parts[0] if len(parts) == 1 else
+                ", ".join(f"that {p}" if i else p for i, p in enumerate(parts[:-1])) + f", and that {parts[-1]}")
+            links = list({(mp.oa_page or rej.oa_page): self.oa(mp.oa_page or rej.oa_page) for mp in mps}.values())
+            return self.add("examiner_position", text, section, support=links,
                             attrs={"mapping": attr} if attr else None)
-        sid = self.once(("map", id(mp)), make)
+        sid = self.once(("map", tuple(id(mp) for mp in mps)), make)
         if attr:  # the sentence may have been made earlier, by an argument that set no attribute
             next(s for s in self.sentences if s["id"] == sid)["attrs"] = {"mapping": attr}
         return sid
@@ -208,13 +222,36 @@ class _Doc:
         position that …" (the page is in the sentence, so no citation follows it)."""
         resp = self.resp
         at = resp.action_page_of(words, page) if words else None
-        if at:
-            link = {**self.oa(at), "quote": words.strip()}
-            return self.add("examiner_position", f"The Office Action states: {quote_marks(words)}", section,
-                            support=[link])
+        # lane PRINTFIX: an action text with no page numbers (USPTO XML flattened) still holds the examiner's words;
+        # they are quoted from it, cited to the action as a whole, instead of being forced into "takes the position
+        # that <words>" ("takes the position that provide a corresponding output ...")
+        whole = (not at and words and not resp.action_has_pages() and resp.in_action_text(words))
+        if at or whole:
+            key = ("exq", normalize(words), section)  # the same words quoted twice in one section print once
+            if key in self.memo:
+                return self.memo[key]
+            link = {**self.oa(at or ""), "quote": words.strip()}
+            self.memo[key] = self.add("examiner_position", f"The Office Action states: {quote_marks(words)}",
+                                      section, support=[link])
+            return self.memo[key]
         s = (summary or words or "").strip().rstrip(".")
-        s = s[:1].lower() + s[1:] if s[:1].isupper() and not s[:2].isupper() else s
+        # lane PRINTFIX: a reader's paraphrase ("the examiner says the searching ...", "the examiner rejects claims 1
+        # and 7 as ...") is not printed as what the action "takes the position" the examiner says
+        # a verb of saying is dropped ("the examiner says X" -> "takes the position that X"); a verb whose object is not
+        # a clause ("finds it unclear", "considers X to be") keeps its sentence with the action as subject
+        lead_verb = re.match(r"(?i)the examiner\s+(says|states|asserts|contends|notes|argues|explains|concludes|"
+                             r"maintains)\s+that\s+|the examiner\s+(says|states|asserts|contends)\s+", s)
+        act = re.match(r"(?i)the examiner\s+(rejects|objects|requires|interprets|treats|reads|maps|relies|finds|"
+                       r"considers|notes|explains|concludes|maintains|argues)\b", s)
+        if lead_verb:
+            act = None
         pp = resp.page_phrase(page)
+        if act:
+            text = "The Office Action " + s[len("the examiner"):].strip()  # the page follows as its citation
+            return self.add("examiner_position", text, section, support=[self.oa(page)])
+        if lead_verb:
+            s = s[lead_verb.end():]
+        s = s[:1].lower() + s[1:] if s[:1].isupper() and not s[:2].isupper() else s
         lead = f"The Office Action, at {pp}, takes the position that " if pp else "The Office Action takes the position that "
         return self.add("examiner_position", lead + s, section, support=[self.oa(page)])
 
@@ -284,7 +321,12 @@ class _Doc:
                 search = {"method": f.method}
                 if f.terms:
                     search["terms"] = list(f.terms)
-                return self.add("absence", f.text, section, support=[{
+                # lane PRINTFIX: the action is not a prior-art reference: "Action does not disclose any part of
+                # Crouch ... designated" becomes "The Office Action does not identify ..." (the judge's statement,
+                # f.text, is unchanged)
+                text = (f"The Office Action does not identify {f.what}" if getattr(f.ref, "kind", "") == "office_action"
+                        else f.text)
+                return self.add("absence", text, section, support=[{
                     "source": f.ref.id, "whole_source": True, "search": search, "verification": ver}])
             if isinstance(f, Definition):  # the premise reports the quotation; the construction sentence is f.text
                 return self.add("fact", f"The specification states: “{f.cite.quote}”", section,
@@ -366,13 +408,22 @@ class _Doc:
         with an earlier answer), print one sentence pointing to them, so the answer's paragraph says what it rests
         on and is not a bare traversal in print. Names the claims and places, never characterizes them."""
         idx = {s["id"]: i for i, s in enumerate(self.sentences)}
+        # an amendment is printed under its own heading and the answer that rests on it names it ("answered by the
+        # amendment of claim 1"); it is not pointed back to (lane PRINTFIX: that gave "relies on Spec. [00126], quoted
+        # above", the amendment's support passage, which was cited there, never quoted)
         sub = [self.sentences[idx[s]] for s in dict.fromkeys(sids) if s in idx
-               and self.sentences[idx[s]]["type"] in SUBSTANCE_TYPES]
-        if not sub or any(idx[s["id"]] >= before for s in sub):
+               and self.sentences[idx[s]]["type"] in SUBSTANCE_TYPES and self.sentences[idx[s]]["type"] != "amendment"]
+        if not sub:
+            return None
+        # lane PRINTFIX: also when only SOME premises were printed earlier in the section (a fact two arguments share
+        # prints once, under the first): the later answer cites them, so it does not read as resting on less
+        partial = any(idx[s["id"]] >= before for s in sub)
+        sub = [s for s in sub if idx[s["id"]] < before]
+        if not sub:
             return None
         claims = sorted({int(l["locator"]["text"]) for s in sub if s["type"] == "claim_language"
                          for l in s.get("support", []) if str(l.get("locator", {}).get("text", "")).isdigit()})
-        places = []
+        quoted, cited = [], []  # lane PRINTFIX: "quoted above" only for a quotation in fact printed above
         for s in sub:
             if s["type"] == "claim_language":
                 continue
@@ -384,18 +435,30 @@ class _Doc:
                 loc = l.get("locator") or {}
                 pin = str(loc.get("para") or loc.get("page") or loc.get("text") or loc.get("section") or "")
                 if l.get("whole_source"):
-                    places.append(cite.replace(", {pin}", "").replace(" at {pin}", ""))
+                    place = cite.replace(", {pin}", "").replace(" at {pin}", "")
                 elif "{pin}" in cite:
-                    places.append(cite.replace("{pin}", pin))
+                    place = cite.replace("{pin}", pin)
                 elif loc.get("scheme") == "col-line":
-                    places.append(f"{cite}, col. {loc.get('col')}, ll. {loc.get('lines')}")
+                    place = f"{cite}, col. {loc.get('col')}, ll. {loc.get('lines')}"
                 else:
-                    places.append(f"{cite} {pin}".strip())
-        what = ([f"the language of {claims_phrase(claims)}"] if claims else []) + list(dict.fromkeys(places))
-        if not what:
+                    place = f"{cite} {pin}".strip()
+                q = (l.get("quote") or "").strip()
+                printed = bool(q) and (f"“{q}”" in s["text"] or quote_marks(q) in s["text"])
+                (quoted if printed else cited).append(place)
+        quoted = list(dict.fromkeys(quoted))
+        cited = [c for c in dict.fromkeys(cited) if c not in quoted]
+        q_what = ([f"the language of {claims_phrase(claims)}"] if claims else []) + quoted
+        if not q_what and not cited:
             return None
-        return self.add("procedural", f"As to this position, Applicant relies on {join_names(what)}, quoted above",
-                        section)
+        also = "also " if partial else ""
+        if q_what and cited:
+            text = (f"As to this position, Applicant {also}relies on {join_names(q_what)}, quoted above, and on "
+                    f"{join_names(cited)}, cited above")
+        elif q_what:
+            text = f"As to this position, Applicant {also}relies on {join_names(q_what)}, quoted above"
+        else:
+            text = f"As to this position, Applicant {also}relies on {join_names(cited)}, cited above"
+        return self.add("procedural", text, section)
 
     def cure_text(self, rej: Rejection, arg: Argument) -> str:
         """The result a cure states, by template: "<the item> is answered by <the act>" (no reason, no rule)."""
@@ -403,9 +466,15 @@ class _Doc:
         item = self.resp._item(rej, arg) if arg.target == "item" else None
         about = self.resp.printed_about(rej, item)  # lane OUTPUT: the action's terms, no item id
         a = getattr(arg, "amendment", None)
+        # lane PRINTFIX: every amendment the cure is given is named (a combined Argue(..., item, a1, a1b, a7) printed
+        # only "the amendment of claim 1")
+        amends = [x for x in getattr(arg, "premises", []) if type(x).__name__ == "Amendment"] or (
+            [a] if a is not None else [])
+        cl = sorted({x.claim for x in amends})
         by = ("the replacement drawing sheets" if isinstance(arg, CorrectedDrawings) else
               "the amendment of the specification" if isinstance(arg, AmendSpecification) else
-              f"the amendment of claim {a.claim}" if a is not None else "the amendment")
+              f"the amendment of claim {cl[0]}" if len(amends) == 1 else
+              f"the amendments of {claims_phrase(cl)}" if amends else "the amendment")
         return f"{about[0].upper()}{about[1:]} is answered by {by}"
 
     def argument(self, rej: Rejection | None, arg: Argument, section: str, holder: str | None = None) -> str:
@@ -475,6 +544,12 @@ class _Doc:
             if p.tag in ("rationale", "item", "finding", "final") and sid not in challenges:
                 challenges.append(sid)
         self.point_back(premises + sides, before, section)
+        miss = resp._missing(arg) if type(arg).__name__ == "NoRationale" else ""
+        if miss and any(s["text"].strip().rstrip(".") == miss.strip().rstrip(".") for s in self.sentences
+                        if s["section"] == section):
+            # lane PRINTFIX: the reason is the author's Inference, already printed as this answer's premise; it is not
+            # printed a second time after a colon (18449618, 18695072: the paragraph printed twice)
+            text = "For the reasons stated above, the Office Action does not articulate a reasoned basis for the proposed combination"
         sid = self.add(ctype, text, section, challenges=challenges)
         iid = self.infer(sid, premises, arg.scheme, sides)
         self.arg_sid[id(arg)] = (sid, iid)
@@ -554,7 +629,20 @@ def compile_response(resp: Response, report: Report | None = None) -> dict:
         if not args or not won:
             continue
         all_won = all(s.overcome for s in mine)
-        roots = [c for c in won if not any(a in won for a in resp.ancestors(c))]
+        # lane PRINTFIX: in a non-art rejection a claim with its own item answered here, or its own amendment given to
+        # an answer here, is answered in its own right, not "for at least the same reasons" as its parent
+        # (real_18646573: claim 7, its own §112(b) point and its own amendment, printed as riding on claim 1)
+        own: set[int] = set()
+        if not rej.art:
+            for r_, a_ in resp.attacks:
+                if r_ is not rej or a_.target != "item":
+                    continue
+                it = resp._item(rej, a_)
+                own |= set(getattr(it, "claims", None) or [])
+                own |= {x.claim for x in getattr(a_, "premises", []) if type(x).__name__ == "Amendment"}
+                if getattr(a_, "amendment", None) is not None:
+                    own.add(a_.amendment.claim)
+        roots = [c for c in won if c in own or not any(a in won for a in resp.ancestors(c))]
         deps = [c for c in won if c not in roots]
         tail = (f"{refs_phrase(rej)} therefore does not anticipate {claims_phrase(roots)}" if rej.ground == "102"
                 else f"{claims_phrase(roots).capitalize()} therefore would not have been obvious over {refs_phrase(rej)}"

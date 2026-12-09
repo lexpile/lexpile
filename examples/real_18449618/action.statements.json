@@ -1,0 +1,34 @@
+{
+ "answer": {
+  "rejections": [
+   {
+    "id": "R1",
+    "ground": "103",
+    "statute": "103",
+    "claims": [
+     18,
+     19,
+     20
+    ],
+    "references": [
+     "Crouch",
+     "Krishnan"
+    ],
+    "quote": "Claims 18-20 are rejected under 35 U.S.C. 103 as being unpatentable over Crouch et al (US 20220099817 A1) in view of Krishnan et al (US 20210278511), hereinafter Krishnan"
+   },
+   {
+    "id": "R2",
+    "ground": "103",
+    "statute": null,
+    "claims": [
+     20
+    ],
+    "references": [],
+    "quote": "Claim 20 is rejected under the same analysis as claim 4."
+   }
+  ],
+  "tail": "References Cited But Not Relied Upon 07-96 AIA The prior art made of record"
+ },
+ "read_by": "claude-opus-5-5 via claude -p (lane REALSET reader, patents/action-reading@1, realset-statements/0.1)",
+ "question": "realset-statements/0.1"
+}

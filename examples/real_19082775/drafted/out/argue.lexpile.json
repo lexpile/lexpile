@@ -6,7 +6,7 @@
  "metadata": {
   "application": "19/082,775",
   "strategy": "argue",
-  "generator": "patents 0.3.0",
+  "generator": "lexpile 0.3.0",
   "compiled_with_errors": false,
   "confidence": {
    "note": "Two figures, never multiplied together. INTEGRITY estimates P(no bad item | every integrity check accepted): citations, quotations, absences, figure readings and amendment support good, the prose saying what the program says, and no sentence characterizing our own specification or claims. PERSUASION is the judge-only estimate that the persuasion points hold; whether the examiner agrees is decided by the examiner's next action, which judge rates alone do not give. Neither covers whether the office action was read into the record correctly.",
@@ -204,7 +204,7 @@
    "id": "s2",
    "type": "examiner_position",
    "section": "R1",
-   "text": "The Office Action asserts that Strempke's top and bottom direction in Figure 5 corresponds to the claimed “having a second direction extending along a length direction of the connector and being perpendicular to the first direction of the body”",
+   "text": "The Office Action asserts that Strempke discloses “having a second direction extending along a length direction of the connector and being perpendicular to the first direction of the body” at Figure 5, pointing to “top and bottom direction in Figure 5”",
    "support": [
     {
      "source": "oa",
@@ -360,7 +360,7 @@
    "id": "s10",
    "type": "examiner_position",
    "section": "R1",
-   "text": "The Office Action asserts that Strempke's 180 corresponds to the claimed “a side abutting plate connected to a side face of the top abutting plate along the first direction such that an inner side of the side abutting plate is perpendicular to a bottom side of the top abutting plate”",
+   "text": "The Office Action asserts that Strempke discloses “a side abutting plate connected to a side face of the top abutting plate along the first direction such that an inner side of the side abutting plate is perpendicular to a bottom side of the top abutting plate”, pointing to “180” and “connection via 18”",
    "support": [
     {
      "source": "oa",

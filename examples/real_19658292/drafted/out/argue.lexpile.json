@@ -6,7 +6,7 @@
  "metadata": {
   "application": "19/658,292",
   "strategy": "argue-as-filed",
-  "generator": "patents 0.3.0",
+  "generator": "lexpile 0.3.0",
   "compiled_with_errors": false,
   "confidence": {
    "note": "Two figures, never multiplied together. INTEGRITY estimates P(no bad item | every integrity check accepted): citations, quotations, absences, figure readings and amendment support good, the prose saying what the program says, and no sentence characterizing our own specification or claims. PERSUASION is the judge-only estimate that the persuasion points hold; whether the examiner agrees is decided by the examiner's next action, which judge rates alone do not give. Neither covers whether the office action was read into the record correctly.",
@@ -432,7 +432,7 @@
    "id": "s15",
    "type": "examiner_position",
    "section": "R1",
-   "text": "The Office Action, at page 8, takes the position that the examiner finds the additional limitations using a (the) trained multimodal generative model to be merely using a computer to perform the abstract idea (MPEP 2106.05(f))",
+   "text": "The Office Action finds the additional limitations using a (the) trained multimodal generative model to be merely using a computer to perform the abstract idea (MPEP 2106.05(f))",
    "support": [
     {
      "source": "oa",
@@ -488,6 +488,12 @@
   },
   {
    "id": "s18",
+   "type": "procedural",
+   "section": "R1",
+   "text": "As to this position, Applicant also relies on the language of claim 1, quoted above"
+  },
+  {
+   "id": "s19",
    "type": "argument",
    "section": "R1",
    "text": "Applicant traverses the position the Office Action takes at page 8",
@@ -496,7 +502,7 @@
    ]
   },
   {
-   "id": "s19",
+   "id": "s20",
    "type": "examiner_position",
    "section": "R1",
    "text": "The Office Action states: “For instance, there is no indication that the additional elements, when considered as a whole, reflect an improvements in the functioning of a computer or an improvement to another technology or technical field”",
@@ -515,7 +521,7 @@
    ]
   },
   {
-   "id": "s20",
+   "id": "s21",
    "type": "fact",
    "section": "R1",
    "text": "Spec. states: “Conventional computational pipelines for multimodal biomedical analysis generally are not designed to operate on arbitrary subsets of modalities”",
@@ -535,16 +541,22 @@
    ]
   },
   {
-   "id": "s21",
+   "id": "s22",
+   "type": "procedural",
+   "section": "R1",
+   "text": "As to this position, Applicant also relies on the language of claim 1 and Spec. 16, quoted above"
+  },
+  {
+   "id": "s23",
    "type": "argument",
    "section": "R1",
    "text": "Applicant traverses the position the Office Action takes at page 8",
    "challenges": [
-    "s19"
+    "s20"
    ]
   },
   {
-   "id": "s22",
+   "id": "s24",
    "type": "rule",
    "section": "R1",
    "text": "Evaluating additional elements to determine whether they amount to an inventive concept requires considering them both individually and in combination to ensure that they amount to significantly more than the judicial exception itself",
@@ -564,7 +576,7 @@
    ]
   },
   {
-   "id": "s23",
+   "id": "s25",
    "type": "rule",
    "section": "R1",
    "text": "Examiners should not assert that an additional element (or combination of elements) is well-understood, routine, or conventional unless the examiner finds, and expressly supports the rejection in writing with one or more of the following",
@@ -584,7 +596,7 @@
    ]
   },
   {
-   "id": "s24",
+   "id": "s26",
    "type": "examiner_position",
    "section": "R1",
    "text": "The Office Action states: “Thus, representative independent claim 1 and analogous independent claims 19 and 20 do not include additional elements (considered both individually and as an ordered combination) that are sufficient to amount to significantly more than the judicial exception”",
@@ -603,366 +615,37 @@
    ]
   },
   {
-   "id": "s25",
+   "id": "s27",
    "type": "procedural",
    "section": "R1",
    "text": "As to this position, Applicant relies on the language of claim 1 and Spec. 16, quoted above"
   },
   {
-   "id": "s26",
+   "id": "s28",
    "type": "argument",
    "section": "R1",
    "text": "Applicant traverses the position the Office Action takes at page 9",
    "challenges": [
-    "s24"
+    "s26"
    ]
   },
   {
-   "id": "s27",
+   "id": "s29",
    "type": "conclusion",
    "section": "R1",
    "text": "The positions the Office Action takes as to claims 2, 7–8, 13–14 and 17 (page 4), claims 3–6, 9–12, 15–16 and 18 (page 5), claims 1 and 19–20 (page 7), claims 1 and 19–20 (page 8) and claims 2–18 (page 9) rest on the positions answered above and fall with them"
   },
   {
-   "id": "s28",
-   "type": "conclusion",
-   "section": "R1",
-   "text": "The §101 rejection of claims 1 and 19–20 is therefore answered"
-  },
-  {
-   "id": "s29",
-   "type": "claim_language",
-   "section": "R1",
-   "text": "Claim 2 recites “The method of claim 1”",
-   "support": [
-    {
-     "source": "claims",
-     "locator": {
-      "scheme": "pinpoint",
-      "text": "2"
-     },
-     "quote": "The method of claim 1",
-     "verification": {
-      "status": "verified"
-     }
-    }
-   ]
-  },
-  {
    "id": "s30",
-   "type": "claim_language",
-   "section": "R1",
-   "text": "Claim 3 recites “The method of claim 1”",
-   "support": [
-    {
-     "source": "claims",
-     "locator": {
-      "scheme": "pinpoint",
-      "text": "3"
-     },
-     "quote": "The method of claim 1",
-     "verification": {
-      "status": "verified"
-     }
-    }
-   ]
-  },
-  {
-   "id": "s31",
-   "type": "claim_language",
-   "section": "R1",
-   "text": "Claim 4 recites “The method of claim 3”",
-   "support": [
-    {
-     "source": "claims",
-     "locator": {
-      "scheme": "pinpoint",
-      "text": "4"
-     },
-     "quote": "The method of claim 3",
-     "verification": {
-      "status": "verified"
-     }
-    }
-   ]
-  },
-  {
-   "id": "s32",
-   "type": "claim_language",
-   "section": "R1",
-   "text": "Claim 5 recites “The method of claim 1”",
-   "support": [
-    {
-     "source": "claims",
-     "locator": {
-      "scheme": "pinpoint",
-      "text": "5"
-     },
-     "quote": "The method of claim 1",
-     "verification": {
-      "status": "verified"
-     }
-    }
-   ]
-  },
-  {
-   "id": "s33",
-   "type": "claim_language",
-   "section": "R1",
-   "text": "Claim 6 recites “The method of claim 1”",
-   "support": [
-    {
-     "source": "claims",
-     "locator": {
-      "scheme": "pinpoint",
-      "text": "6"
-     },
-     "quote": "The method of claim 1",
-     "verification": {
-      "status": "verified"
-     }
-    }
-   ]
-  },
-  {
-   "id": "s34",
-   "type": "claim_language",
-   "section": "R1",
-   "text": "Claim 7 recites “The method of claim 1”",
-   "support": [
-    {
-     "source": "claims",
-     "locator": {
-      "scheme": "pinpoint",
-      "text": "7"
-     },
-     "quote": "The method of claim 1",
-     "verification": {
-      "status": "verified"
-     }
-    }
-   ]
-  },
-  {
-   "id": "s35",
-   "type": "claim_language",
-   "section": "R1",
-   "text": "Claim 8 recites “The method of claim 1”",
-   "support": [
-    {
-     "source": "claims",
-     "locator": {
-      "scheme": "pinpoint",
-      "text": "8"
-     },
-     "quote": "The method of claim 1",
-     "verification": {
-      "status": "verified"
-     }
-    }
-   ]
-  },
-  {
-   "id": "s36",
-   "type": "claim_language",
-   "section": "R1",
-   "text": "Claim 9 recites “The method of claim 1”",
-   "support": [
-    {
-     "source": "claims",
-     "locator": {
-      "scheme": "pinpoint",
-      "text": "9"
-     },
-     "quote": "The method of claim 1",
-     "verification": {
-      "status": "verified"
-     }
-    }
-   ]
-  },
-  {
-   "id": "s37",
-   "type": "claim_language",
-   "section": "R1",
-   "text": "Claim 10 recites “The method of claim 1”",
-   "support": [
-    {
-     "source": "claims",
-     "locator": {
-      "scheme": "pinpoint",
-      "text": "10"
-     },
-     "quote": "The method of claim 1",
-     "verification": {
-      "status": "verified"
-     }
-    }
-   ]
-  },
-  {
-   "id": "s38",
-   "type": "claim_language",
-   "section": "R1",
-   "text": "Claim 11 recites “The method of claim 1”",
-   "support": [
-    {
-     "source": "claims",
-     "locator": {
-      "scheme": "pinpoint",
-      "text": "11"
-     },
-     "quote": "The method of claim 1",
-     "verification": {
-      "status": "verified"
-     }
-    }
-   ]
-  },
-  {
-   "id": "s39",
-   "type": "claim_language",
-   "section": "R1",
-   "text": "Claim 12 recites “The method of claim 1”",
-   "support": [
-    {
-     "source": "claims",
-     "locator": {
-      "scheme": "pinpoint",
-      "text": "12"
-     },
-     "quote": "The method of claim 1",
-     "verification": {
-      "status": "verified"
-     }
-    }
-   ]
-  },
-  {
-   "id": "s40",
-   "type": "claim_language",
-   "section": "R1",
-   "text": "Claim 13 recites “The method of claim 1”",
-   "support": [
-    {
-     "source": "claims",
-     "locator": {
-      "scheme": "pinpoint",
-      "text": "13"
-     },
-     "quote": "The method of claim 1",
-     "verification": {
-      "status": "verified"
-     }
-    }
-   ]
-  },
-  {
-   "id": "s41",
-   "type": "claim_language",
-   "section": "R1",
-   "text": "Claim 14 recites “The method of claim 1”",
-   "support": [
-    {
-     "source": "claims",
-     "locator": {
-      "scheme": "pinpoint",
-      "text": "14"
-     },
-     "quote": "The method of claim 1",
-     "verification": {
-      "status": "verified"
-     }
-    }
-   ]
-  },
-  {
-   "id": "s42",
-   "type": "claim_language",
-   "section": "R1",
-   "text": "Claim 15 recites “The method of claim 1”",
-   "support": [
-    {
-     "source": "claims",
-     "locator": {
-      "scheme": "pinpoint",
-      "text": "15"
-     },
-     "quote": "The method of claim 1",
-     "verification": {
-      "status": "verified"
-     }
-    }
-   ]
-  },
-  {
-   "id": "s43",
-   "type": "claim_language",
-   "section": "R1",
-   "text": "Claim 16 recites “The method of claim 1”",
-   "support": [
-    {
-     "source": "claims",
-     "locator": {
-      "scheme": "pinpoint",
-      "text": "16"
-     },
-     "quote": "The method of claim 1",
-     "verification": {
-      "status": "verified"
-     }
-    }
-   ]
-  },
-  {
-   "id": "s44",
-   "type": "claim_language",
-   "section": "R1",
-   "text": "Claim 17 recites “The method of claim 16”",
-   "support": [
-    {
-     "source": "claims",
-     "locator": {
-      "scheme": "pinpoint",
-      "text": "17"
-     },
-     "quote": "The method of claim 16",
-     "verification": {
-      "status": "verified"
-     }
-    }
-   ]
-  },
-  {
-   "id": "s45",
-   "type": "claim_language",
-   "section": "R1",
-   "text": "Claim 18 recites “The method of claim 16”",
-   "support": [
-    {
-     "source": "claims",
-     "locator": {
-      "scheme": "pinpoint",
-      "text": "18"
-     },
-     "quote": "The method of claim 16",
-     "verification": {
-      "status": "verified"
-     }
-    }
-   ]
-  },
-  {
-   "id": "s46",
    "type": "conclusion",
    "section": "R1",
-   "text": "Claims 2–18 depend from the claims addressed above, and the §101 rejection of claims 2–18 is answered for at least the same reasons",
+   "text": "The §101 rejection of claims 1–20 is therefore answered",
    "resolves": [
     "R1"
    ]
   },
   {
-   "id": "s47",
+   "id": "s31",
    "type": "examiner_position",
    "section": "R2",
    "text": "The Office Action rejects claims 1–20 under 35 U.S.C. § 112(a)",
@@ -980,7 +663,7 @@
    ]
   },
   {
-   "id": "s48",
+   "id": "s32",
    "type": "rule",
    "section": "R2",
    "text": "To satisfy the written description requirement, a patent specification must describe the claimed invention in sufficient detail that one skilled in the art can reasonably conclude that the inventor had possession of the claimed invention",
@@ -1000,7 +683,7 @@
    ]
   },
   {
-   "id": "s49",
+   "id": "s33",
    "type": "rule",
    "section": "R2",
    "text": "A description as filed is presumed to be adequate, unless or until sufficient evidence or reasoning to the contrary has been presented by the examiner to rebut the presumption",
@@ -1020,7 +703,7 @@
    ]
   },
   {
-   "id": "s50",
+   "id": "s34",
    "type": "examiner_position",
    "section": "R2",
    "text": "The Office Action states: “Claims 1, 7, 13, 15-16 and 19-20 use at least one trained encoder to obtain one or more representations of the input data and processing the input data using at least one trained adapter to obtain one or more adapted representations of the input data, but does not specifically disclose what the trained encoder and trained adapter are in order to execute the steps of obtaining input data”",
@@ -1039,7 +722,7 @@
    ]
   },
   {
-   "id": "s51",
+   "id": "s35",
    "type": "claim_language",
    "section": "R2",
    "text": "Claim 1 recites “encoding the input data using at least one trained encoder to obtain one or more representations of the input data”",
@@ -1058,7 +741,7 @@
    ]
   },
   {
-   "id": "s52",
+   "id": "s36",
    "type": "claim_language",
    "section": "R2",
    "text": "Claim 1 recites “processing the one or more representations of the input data using at least one trained adapter to obtain one or more adapted representations of the input data adapted for subsequent processing using a trained multimodal generative model”",
@@ -1077,7 +760,7 @@
    ]
   },
   {
-   "id": "s53",
+   "id": "s37",
    "type": "fact",
    "section": "R2",
    "text": "Spec. states: “Examples of types of encoders that may be used to encode input data include autoencoders (e.g., VAE, VQ-VAE), masked autoencoder, latent image autoencoder (LIAE), etc.), transformers (e.g., ViT), convolutional neural networks (CNNs)”",
@@ -1097,7 +780,7 @@
    ]
   },
   {
-   "id": "s54",
+   "id": "s38",
    "type": "fact",
    "section": "R2",
    "text": "Spec. states: “The trained adapter may comprise one or more linear projection layers, non-linear activation layers, normalization layers, reshaping operations, and/or attention-based aggregation mechanisms, or any combination thereof”",
@@ -1117,16 +800,16 @@
    ]
   },
   {
-   "id": "s55",
+   "id": "s39",
    "type": "argument",
    "section": "R2",
    "text": "Applicant traverses the position the Office Action takes at page 12",
    "challenges": [
-    "s50"
+    "s34"
    ]
   },
   {
-   "id": "s56",
+   "id": "s40",
    "type": "examiner_position",
    "section": "R2",
    "text": "The Office Action states: “Applicant's specification only makes broad and general statements of what the trained encoder and trained adapter are”",
@@ -1145,7 +828,7 @@
    ]
   },
   {
-   "id": "s57",
+   "id": "s41",
    "type": "fact",
    "section": "R2",
    "text": "Spec. states: “a vision transformer (ViT) is used to encode H&E images, while respective vector-quantized variational autoencoders (VQ-VAEs) are used to encode cfRNA and RNA-seq data”",
@@ -1165,7 +848,7 @@
    ]
   },
   {
-   "id": "s58",
+   "id": "s42",
    "type": "fact",
    "section": "R2",
    "text": "Spec. states: “an expression projection head is used to process expression embeddings to obtain adapted representations of the expression data”",
@@ -1185,16 +868,22 @@
    ]
   },
   {
-   "id": "s59",
+   "id": "s43",
+   "type": "procedural",
+   "section": "R2",
+   "text": "As to this position, Applicant also relies on the language of claim 1, quoted above"
+  },
+  {
+   "id": "s44",
    "type": "argument",
    "section": "R2",
    "text": "Applicant traverses the position the Office Action takes at page 12",
    "challenges": [
-    "s56"
+    "s40"
    ]
   },
   {
-   "id": "s60",
+   "id": "s45",
    "type": "examiner_position",
    "section": "R2",
    "text": "The Office Action states: “The applicant is not disclosing whether the trained encoder and trained adapter are physical or not physical and does not describe to one of ordinary skill in the art of what the trained encoder and trained adapter are”",
@@ -1213,7 +902,7 @@
    ]
   },
   {
-   "id": "s61",
+   "id": "s46",
    "type": "fact",
    "section": "R2",
    "text": "Spec. states: “Software (e.g., software 250 shown in FIG. 2) executing on computing device(s) 110 may be configured to process the input data 108 to generate the data 128 of the target modality”",
@@ -1233,16 +922,22 @@
    ]
   },
   {
-   "id": "s62",
+   "id": "s47",
+   "type": "procedural",
+   "section": "R2",
+   "text": "As to this position, Applicant also relies on the language of claim 1, quoted above"
+  },
+  {
+   "id": "s48",
    "type": "argument",
    "section": "R2",
    "text": "Applicant traverses the position the Office Action takes at page 12",
    "challenges": [
-    "s60"
+    "s45"
    ]
   },
   {
-   "id": "s63",
+   "id": "s49",
    "type": "examiner_position",
    "section": "R2",
    "text": "The Office Action states: “The applicant only broadly defines the trained encoder and trained adapter as a tool included in an intelligent question-answering system”",
@@ -1261,7 +956,7 @@
    ]
   },
   {
-   "id": "s64",
+   "id": "s50",
    "type": "fact",
    "section": "R2",
    "text": "Spec. states: “The multimodal foundation model comprises one or more trained encoders, one or more trained adapters, and one or more trained generative models”",
@@ -1281,37 +976,37 @@
    ]
   },
   {
-   "id": "s65",
+   "id": "s51",
+   "type": "procedural",
+   "section": "R2",
+   "text": "As to this position, Applicant also relies on the language of claim 1, Spec. 23 and Spec. 25, quoted above"
+  },
+  {
+   "id": "s52",
    "type": "argument",
    "section": "R2",
    "text": "Applicant traverses the position the Office Action takes at page 12",
    "challenges": [
-    "s63"
+    "s49"
    ]
   },
   {
-   "id": "s66",
+   "id": "s53",
    "type": "conclusion",
    "section": "R2",
    "text": "The position the Office Action takes as to claims 2–6 and 8–18 (page 12) rests on the positions answered above and falls with them"
   },
   {
-   "id": "s67",
+   "id": "s54",
    "type": "conclusion",
    "section": "R2",
-   "text": "The §112(a) rejection of claims 1 and 19–20 is therefore answered"
-  },
-  {
-   "id": "s68",
-   "type": "conclusion",
-   "section": "R2",
-   "text": "Claims 2–18 depend from the claims addressed above, and the §112(a) rejection of claims 2–18 is answered for at least the same reasons",
+   "text": "The §112(a) rejection of claims 1–20 is therefore answered",
    "resolves": [
     "R2"
    ]
   },
   {
-   "id": "s69",
+   "id": "s55",
    "type": "examiner_position",
    "section": "R3",
    "text": "The Office Action rejects claims 1–20 under 35 U.S.C. § 112(b)",
@@ -1329,7 +1024,7 @@
    ]
   },
   {
-   "id": "s70",
+   "id": "s56",
    "type": "rule",
    "section": "R3",
    "text": "[A] claim limitation that does not use the term \"means\" or \"step\" will trigger the rebuttable presumption that 35 U.S.C. 112(f) does not apply",
@@ -1349,10 +1044,10 @@
    ]
   },
   {
-   "id": "s71",
+   "id": "s57",
    "type": "examiner_position",
    "section": "R3",
-   "text": "The Office Action, at page 13, takes the position that the examiner finds it unclear from the specification what \"at least one trained encoder\" refers to; the term is said to invoke 112 sixth paragraph (the action lists all five terms together for claims 1, 7, 13, 15-16 and 19-20; the claims here are those whose text contains this term)",
+   "text": "The Office Action finds it unclear from the specification what \"at least one trained encoder\" refers to; the term is said to invoke 112 sixth paragraph (the action lists all five terms together for claims 1, 7, 13, 15-16 and 19-20; the claims here are those whose text contains this term)",
    "support": [
     {
      "source": "oa",
@@ -1367,7 +1062,7 @@
    ]
   },
   {
-   "id": "s72",
+   "id": "s58",
    "type": "claim_language",
    "section": "R3",
    "text": "Claim 1 recites “encoding the input data using at least one trained encoder to obtain one or more representations of the input data”",
@@ -1386,7 +1081,7 @@
    ]
   },
   {
-   "id": "s73",
+   "id": "s59",
    "type": "fact",
    "section": "R3",
    "text": "Spec. states: “Examples of types of encoders that may be used to encode input data include autoencoders (e.g., VAE, VQ-VAE), masked autoencoder, latent image autoencoder (LIAE), etc.), transformers (e.g., ViT), convolutional neural networks (CNNs)”",
@@ -1406,7 +1101,7 @@
    ]
   },
   {
-   "id": "s74",
+   "id": "s60",
    "type": "fact",
    "section": "R3",
    "text": "Spec. states: “a vision transformer (ViT) is used to encode H&E images, while respective vector-quantized variational autoencoders (VQ-VAEs) are used to encode cfRNA and RNA-seq data”",
@@ -1426,19 +1121,19 @@
    ]
   },
   {
-   "id": "s75",
+   "id": "s61",
    "type": "argument",
    "section": "R3",
    "text": "Applicant traverses the position the Office Action takes at page 13",
    "challenges": [
-    "s71"
+    "s57"
    ]
   },
   {
-   "id": "s76",
+   "id": "s62",
    "type": "examiner_position",
    "section": "R3",
-   "text": "The Office Action, at page 13, takes the position that the examiner finds it unclear from the specification what \"at least one trained adapter\" refers to; the term is said to invoke 112 sixth paragraph (the action lists all five terms together for claims 1, 7, 13, 15-16 and 19-20; the claims here are those whose text contains this term)",
+   "text": "The Office Action finds it unclear from the specification what \"at least one trained adapter\" refers to; the term is said to invoke 112 sixth paragraph (the action lists all five terms together for claims 1, 7, 13, 15-16 and 19-20; the claims here are those whose text contains this term)",
    "support": [
     {
      "source": "oa",
@@ -1453,7 +1148,7 @@
    ]
   },
   {
-   "id": "s77",
+   "id": "s63",
    "type": "claim_language",
    "section": "R3",
    "text": "Claim 1 recites “processing the one or more representations of the input data using at least one trained adapter to obtain one or more adapted representations of the input data adapted for subsequent processing using a trained multimodal generative model”",
@@ -1472,7 +1167,7 @@
    ]
   },
   {
-   "id": "s78",
+   "id": "s64",
    "type": "fact",
    "section": "R3",
    "text": "Spec. states: “The trained adapter may comprise one or more linear projection layers, non-linear activation layers, normalization layers, reshaping operations, and/or attention-based aggregation mechanisms, or any combination thereof”",
@@ -1492,7 +1187,7 @@
    ]
   },
   {
-   "id": "s79",
+   "id": "s65",
    "type": "fact",
    "section": "R3",
    "text": "Spec. states: “an expression projection head is used to process expression embeddings to obtain adapted representations of the expression data”",
@@ -1512,19 +1207,19 @@
    ]
   },
   {
-   "id": "s80",
+   "id": "s66",
    "type": "argument",
    "section": "R3",
    "text": "Applicant traverses the position the Office Action takes at page 13",
    "challenges": [
-    "s76"
+    "s62"
    ]
   },
   {
-   "id": "s81",
+   "id": "s67",
    "type": "examiner_position",
    "section": "R3",
-   "text": "The Office Action, at page 13, takes the position that the examiner finds it unclear from the specification what \"a respective modality-specific encoder\" refers to; the term is said to invoke 112 sixth paragraph (the action lists all five terms together for claims 1, 7, 13, 15-16 and 19-20; the claims here are those whose text contains this term)",
+   "text": "The Office Action finds it unclear from the specification what \"a respective modality-specific encoder\" refers to; the term is said to invoke 112 sixth paragraph (the action lists all five terms together for claims 1, 7, 13, 15-16 and 19-20; the claims here are those whose text contains this term)",
    "support": [
     {
      "source": "oa",
@@ -1539,7 +1234,7 @@
    ]
   },
   {
-   "id": "s82",
+   "id": "s68",
    "type": "claim_language",
    "section": "R3",
    "text": "Claim 7 recites “the at least one encoder comprises a respective modality-specific encoder for each of the one or more modalities”",
@@ -1558,7 +1253,7 @@
    ]
   },
   {
-   "id": "s83",
+   "id": "s69",
    "type": "fact",
    "section": "R3",
    "text": "Spec. states: “In some embodiments, a respective trained encoder is used to encode the input data of each modality”",
@@ -1578,19 +1273,19 @@
    ]
   },
   {
-   "id": "s84",
+   "id": "s70",
    "type": "argument",
    "section": "R3",
    "text": "Applicant traverses the position the Office Action takes at page 13",
    "challenges": [
-    "s81"
+    "s67"
    ]
   },
   {
-   "id": "s85",
+   "id": "s71",
    "type": "examiner_position",
    "section": "R3",
-   "text": "The Office Action, at page 13, takes the position that the examiner finds it unclear from the specification what \"a respective trained encoder\" refers to; the term is said to invoke 112 sixth paragraph (the action lists all five terms together for claims 1, 7, 13, 15-16 and 19-20; the claims here are those whose text contains this term)",
+   "text": "The Office Action finds it unclear from the specification what \"a respective trained encoder\" refers to; the term is said to invoke 112 sixth paragraph (the action lists all five terms together for claims 1, 7, 13, 15-16 and 19-20; the claims here are those whose text contains this term)",
    "support": [
     {
      "source": "oa",
@@ -1605,7 +1300,7 @@
    ]
   },
   {
-   "id": "s86",
+   "id": "s72",
    "type": "claim_language",
    "section": "R3",
    "text": "Claim 13 recites “each of the one or more modalities has a respective trained encoder and a respective trained adapter”",
@@ -1624,19 +1319,25 @@
    ]
   },
   {
-   "id": "s87",
+   "id": "s73",
+   "type": "procedural",
+   "section": "R3",
+   "text": "As to this position, Applicant also relies on Spec. 23, quoted above"
+  },
+  {
+   "id": "s74",
    "type": "argument",
    "section": "R3",
    "text": "Applicant traverses the position the Office Action takes at page 13",
    "challenges": [
-    "s85"
+    "s71"
    ]
   },
   {
-   "id": "s88",
+   "id": "s75",
    "type": "examiner_position",
    "section": "R3",
-   "text": "The Office Action, at page 13, takes the position that the examiner finds it unclear from the specification what \"a respective trained adapter\" refers to; the term is said to invoke 112 sixth paragraph (the action lists all five terms together for claims 1, 7, 13, 15-16 and 19-20; the claims here are those whose text contains this term)",
+   "text": "The Office Action finds it unclear from the specification what \"a respective trained adapter\" refers to; the term is said to invoke 112 sixth paragraph (the action lists all five terms together for claims 1, 7, 13, 15-16 and 19-20; the claims here are those whose text contains this term)",
    "support": [
     {
      "source": "oa",
@@ -1651,7 +1352,7 @@
    ]
   },
   {
-   "id": "s89",
+   "id": "s76",
    "type": "fact",
    "section": "R3",
    "text": "Spec. states: “In some embodiments, a respective trained adapter is used to process the representation of each input modality”",
@@ -1671,16 +1372,22 @@
    ]
   },
   {
-   "id": "s90",
+   "id": "s77",
+   "type": "procedural",
+   "section": "R3",
+   "text": "As to this position, Applicant also relies on the language of claim 13 and Spec. 25, quoted above"
+  },
+  {
+   "id": "s78",
    "type": "argument",
    "section": "R3",
    "text": "Applicant traverses the position the Office Action takes at page 13",
    "challenges": [
-    "s88"
+    "s75"
    ]
   },
   {
-   "id": "s91",
+   "id": "s79",
    "type": "rule",
    "section": "R3",
    "text": "[A] claim is indefinite when the boundaries of the protected subject matter are not clearly delineated and the scope is unclear",
@@ -1700,7 +1407,7 @@
    ]
   },
   {
-   "id": "s92",
+   "id": "s80",
    "type": "examiner_position",
    "section": "R3",
    "text": "The Office Action states: “Are the trained encoders and trained adapters disclosed as programmed software on a microcontroller, an algorithm, a hardware server or a storage medium?”",
@@ -1719,7 +1426,7 @@
    ]
   },
   {
-   "id": "s93",
+   "id": "s81",
    "type": "fact",
    "section": "R3",
    "text": "Spec. states: “Software (e.g., software 250 shown in FIG. 2) executing on computing device(s) 110 may be configured to process the input data 108 to generate the data 128 of the target modality”",
@@ -1739,37 +1446,37 @@
    ]
   },
   {
-   "id": "s94",
+   "id": "s82",
+   "type": "procedural",
+   "section": "R3",
+   "text": "As to this position, Applicant also relies on the language of claim 1, quoted above"
+  },
+  {
+   "id": "s83",
    "type": "argument",
    "section": "R3",
    "text": "Applicant traverses the position the Office Action takes at page 13",
    "challenges": [
-    "s92"
+    "s80"
    ]
   },
   {
-   "id": "s95",
+   "id": "s84",
    "type": "conclusion",
    "section": "R3",
    "text": "The position the Office Action takes as to claims 2–6 and 8–18 (page 12) rests on the positions answered above and falls with them"
   },
   {
-   "id": "s96",
+   "id": "s85",
    "type": "conclusion",
    "section": "R3",
-   "text": "The §112(b) rejection of claims 1 and 19–20 is therefore answered"
-  },
-  {
-   "id": "s97",
-   "type": "conclusion",
-   "section": "R3",
-   "text": "Claims 2–18 depend from the claims addressed above, and the §112(b) rejection of claims 2–18 is answered for at least the same reasons",
+   "text": "The §112(b) rejection of claims 1–20 is therefore answered",
    "resolves": [
     "R3"
    ]
   },
   {
-   "id": "s98",
+   "id": "s86",
    "type": "examiner_position",
    "section": "R4",
    "text": "The Office Action rejects claims 1–13, 15–16 and 19–20 under 35 U.S.C. § 102(a)(1) as anticipated by Vladimirova",
@@ -1787,10 +1494,10 @@
    ]
   },
   {
-   "id": "s99",
+   "id": "s87",
    "type": "examiner_position",
    "section": "R4",
-   "text": "The Office Action asserts that Vladimirova's file format conversion and reduction corresponds to the claimed “processing the one or more representations of the input data using at least one trained adapter to obtain one or more adapted representations of the input data adapted for subsequent processing using a trained multimodal generative model”",
+   "text": "The Office Action asserts that Vladimirova discloses “processing the one or more representations of the input data using at least one trained adapter to obtain one or more adapted representations of the input data adapted for subsequent processing using a trained multimodal generative model” at P0071, P0090, pointing to “file format conversion and reduction” and “first, second and third stage models 452, 454 and 456”",
    "support": [
     {
      "source": "oa",
@@ -1805,7 +1512,7 @@
    ]
   },
   {
-   "id": "s100",
+   "id": "s88",
    "type": "rule",
    "section": "R4",
    "text": "A claim is anticipated only if each and every element as set forth in the claim is found, either expressly or inherently described, in a single prior art reference",
@@ -1837,7 +1544,7 @@
    ]
   },
   {
-   "id": "s101",
+   "id": "s89",
    "type": "claim_language",
    "section": "R4",
    "text": "Claim 1 recites “processing the one or more representations of the input data using at least one trained adapter to obtain one or more adapted representations of the input data adapted for subsequent processing using a trained multimodal generative model”",
@@ -1856,7 +1563,7 @@
    ]
   },
   {
-   "id": "s102",
+   "id": "s90",
    "type": "fact",
    "section": "R4",
    "text": "Vladimirova states: “certain pre-processing of biopsy images data 522 (e.g., file format conversion, file size reduction, etc.) can be performed, and the pre-processed biopsy images data 522 can be processed by machine learning model 450 to extract image feature vectors 522”",
@@ -1876,7 +1583,7 @@
    ]
   },
   {
-   "id": "s103",
+   "id": "s91",
    "type": "fact",
    "section": "R4",
    "text": "Vladimirova states: “First stage model 452 can receive pixel data of a biopsy image”",
@@ -1896,7 +1603,7 @@
    ]
   },
   {
-   "id": "s104",
+   "id": "s92",
    "type": "fact",
    "section": "R4",
    "text": "Vladimirova states: “Third stage model 456 can perform additional processing of intermediate outputs 455 to compute feature vectors 457”",
@@ -1916,19 +1623,19 @@
    ]
   },
   {
-   "id": "s105",
+   "id": "s93",
    "type": "argument",
    "section": "R4",
    "text": "The Office Action does not establish the §102(a)(1) rejection as to “processing the one or more representations of the input data using at least one trained adapter to obtain one or more adapted representations of the input data adapted for subsequent processing using a trained multimodal generative model” in claim 1",
    "challenges": [
-    "s99"
+    "s87"
    ]
   },
   {
-   "id": "s106",
+   "id": "s94",
    "type": "examiner_position",
    "section": "R4",
-   "text": "The Office Action asserts that Vladimirova's file format conversion and reduction corresponds to the claimed “processing the one or more representations of the input data using at least one trained adapter to obtain one or more adapted representations of the input data adapted for subsequent processing using a trained multimodal generative model”",
+   "text": "The Office Action asserts that Vladimirova discloses “processing the one or more representations of the input data using at least one trained adapter to obtain one or more adapted representations of the input data adapted for subsequent processing using a trained multimodal generative model” at P0071, P0090, pointing to “file format conversion and reduction” and “first, second and third stage models 452, 454 and 456”",
    "support": [
     {
      "source": "oa",
@@ -1943,7 +1650,7 @@
    ]
   },
   {
-   "id": "s107",
+   "id": "s95",
    "type": "claim_language",
    "section": "R4",
    "text": "Claim 19 recites “processing the one or more representations of the input data using at least one trained adapter to obtain one or more adapted representations of the input data adapted for subsequent processing using a trained multimodal generative model”",
@@ -1962,19 +1669,25 @@
    ]
   },
   {
-   "id": "s108",
+   "id": "s96",
+   "type": "procedural",
+   "section": "R4",
+   "text": "As to this position, Applicant also relies on Vladimirova [0071], Vladimirova [0044] and Vladimirova [0045], quoted above"
+  },
+  {
+   "id": "s97",
    "type": "argument",
    "section": "R4",
    "text": "The Office Action does not establish the §102(a)(1) rejection as to “processing the one or more representations of the input data using at least one trained adapter to obtain one or more adapted representations of the input data adapted for subsequent processing using a trained multimodal generative model” in claim 19",
    "challenges": [
-    "s106"
+    "s94"
    ]
   },
   {
-   "id": "s109",
+   "id": "s98",
    "type": "examiner_position",
    "section": "R4",
-   "text": "The Office Action asserts that Vladimirova's file format conversion and reduction corresponds to the claimed “processing the one or more representations of the input data using at least one trained adapter to obtain one or more adapted representations of the input data adapted for subsequent processing using a trained multimodal generative model”",
+   "text": "The Office Action asserts that Vladimirova discloses “processing the one or more representations of the input data using at least one trained adapter to obtain one or more adapted representations of the input data adapted for subsequent processing using a trained multimodal generative model” at P0071, P0090, pointing to “file format conversion and reduction” and “first, second and third stage models 452, 454 and 456”",
    "support": [
     {
      "source": "oa",
@@ -1989,7 +1702,7 @@
    ]
   },
   {
-   "id": "s110",
+   "id": "s99",
    "type": "claim_language",
    "section": "R4",
    "text": "Claim 20 recites “processing the one or more representations of the input data using at least one trained adapter to obtain one or more adapted representations of the input data adapted for subsequent processing using a trained multimodal generative model”",
@@ -2008,22 +1721,294 @@
    ]
   },
   {
-   "id": "s111",
+   "id": "s100",
+   "type": "procedural",
+   "section": "R4",
+   "text": "As to this position, Applicant also relies on Vladimirova [0071], Vladimirova [0044] and Vladimirova [0045], quoted above"
+  },
+  {
+   "id": "s101",
    "type": "argument",
    "section": "R4",
    "text": "The Office Action does not establish the §102(a)(1) rejection as to “processing the one or more representations of the input data using at least one trained adapter to obtain one or more adapted representations of the input data adapted for subsequent processing using a trained multimodal generative model” in claim 20",
    "challenges": [
-    "s109"
+    "s98"
    ]
   },
   {
-   "id": "s112",
+   "id": "s102",
    "type": "conclusion",
    "section": "R4",
    "text": "Vladimirova therefore does not anticipate claims 1 and 19–20"
   },
   {
+   "id": "s103",
+   "type": "claim_language",
+   "section": "R4",
+   "text": "Claim 2 recites “The method of claim 1”",
+   "support": [
+    {
+     "source": "claims",
+     "locator": {
+      "scheme": "pinpoint",
+      "text": "2"
+     },
+     "quote": "The method of claim 1",
+     "verification": {
+      "status": "verified"
+     }
+    }
+   ]
+  },
+  {
+   "id": "s104",
+   "type": "claim_language",
+   "section": "R4",
+   "text": "Claim 3 recites “The method of claim 1”",
+   "support": [
+    {
+     "source": "claims",
+     "locator": {
+      "scheme": "pinpoint",
+      "text": "3"
+     },
+     "quote": "The method of claim 1",
+     "verification": {
+      "status": "verified"
+     }
+    }
+   ]
+  },
+  {
+   "id": "s105",
+   "type": "claim_language",
+   "section": "R4",
+   "text": "Claim 4 recites “The method of claim 3”",
+   "support": [
+    {
+     "source": "claims",
+     "locator": {
+      "scheme": "pinpoint",
+      "text": "4"
+     },
+     "quote": "The method of claim 3",
+     "verification": {
+      "status": "verified"
+     }
+    }
+   ]
+  },
+  {
+   "id": "s106",
+   "type": "claim_language",
+   "section": "R4",
+   "text": "Claim 5 recites “The method of claim 1”",
+   "support": [
+    {
+     "source": "claims",
+     "locator": {
+      "scheme": "pinpoint",
+      "text": "5"
+     },
+     "quote": "The method of claim 1",
+     "verification": {
+      "status": "verified"
+     }
+    }
+   ]
+  },
+  {
+   "id": "s107",
+   "type": "claim_language",
+   "section": "R4",
+   "text": "Claim 6 recites “The method of claim 1”",
+   "support": [
+    {
+     "source": "claims",
+     "locator": {
+      "scheme": "pinpoint",
+      "text": "6"
+     },
+     "quote": "The method of claim 1",
+     "verification": {
+      "status": "verified"
+     }
+    }
+   ]
+  },
+  {
+   "id": "s108",
+   "type": "claim_language",
+   "section": "R4",
+   "text": "Claim 7 recites “The method of claim 1”",
+   "support": [
+    {
+     "source": "claims",
+     "locator": {
+      "scheme": "pinpoint",
+      "text": "7"
+     },
+     "quote": "The method of claim 1",
+     "verification": {
+      "status": "verified"
+     }
+    }
+   ]
+  },
+  {
+   "id": "s109",
+   "type": "claim_language",
+   "section": "R4",
+   "text": "Claim 8 recites “The method of claim 1”",
+   "support": [
+    {
+     "source": "claims",
+     "locator": {
+      "scheme": "pinpoint",
+      "text": "8"
+     },
+     "quote": "The method of claim 1",
+     "verification": {
+      "status": "verified"
+     }
+    }
+   ]
+  },
+  {
+   "id": "s110",
+   "type": "claim_language",
+   "section": "R4",
+   "text": "Claim 9 recites “The method of claim 1”",
+   "support": [
+    {
+     "source": "claims",
+     "locator": {
+      "scheme": "pinpoint",
+      "text": "9"
+     },
+     "quote": "The method of claim 1",
+     "verification": {
+      "status": "verified"
+     }
+    }
+   ]
+  },
+  {
+   "id": "s111",
+   "type": "claim_language",
+   "section": "R4",
+   "text": "Claim 10 recites “The method of claim 1”",
+   "support": [
+    {
+     "source": "claims",
+     "locator": {
+      "scheme": "pinpoint",
+      "text": "10"
+     },
+     "quote": "The method of claim 1",
+     "verification": {
+      "status": "verified"
+     }
+    }
+   ]
+  },
+  {
+   "id": "s112",
+   "type": "claim_language",
+   "section": "R4",
+   "text": "Claim 11 recites “The method of claim 1”",
+   "support": [
+    {
+     "source": "claims",
+     "locator": {
+      "scheme": "pinpoint",
+      "text": "11"
+     },
+     "quote": "The method of claim 1",
+     "verification": {
+      "status": "verified"
+     }
+    }
+   ]
+  },
+  {
    "id": "s113",
+   "type": "claim_language",
+   "section": "R4",
+   "text": "Claim 12 recites “The method of claim 1”",
+   "support": [
+    {
+     "source": "claims",
+     "locator": {
+      "scheme": "pinpoint",
+      "text": "12"
+     },
+     "quote": "The method of claim 1",
+     "verification": {
+      "status": "verified"
+     }
+    }
+   ]
+  },
+  {
+   "id": "s114",
+   "type": "claim_language",
+   "section": "R4",
+   "text": "Claim 13 recites “The method of claim 1”",
+   "support": [
+    {
+     "source": "claims",
+     "locator": {
+      "scheme": "pinpoint",
+      "text": "13"
+     },
+     "quote": "The method of claim 1",
+     "verification": {
+      "status": "verified"
+     }
+    }
+   ]
+  },
+  {
+   "id": "s115",
+   "type": "claim_language",
+   "section": "R4",
+   "text": "Claim 15 recites “The method of claim 1”",
+   "support": [
+    {
+     "source": "claims",
+     "locator": {
+      "scheme": "pinpoint",
+      "text": "15"
+     },
+     "quote": "The method of claim 1",
+     "verification": {
+      "status": "verified"
+     }
+    }
+   ]
+  },
+  {
+   "id": "s116",
+   "type": "claim_language",
+   "section": "R4",
+   "text": "Claim 16 recites “The method of claim 1”",
+   "support": [
+    {
+     "source": "claims",
+     "locator": {
+      "scheme": "pinpoint",
+      "text": "16"
+     },
+     "quote": "The method of claim 1",
+     "verification": {
+      "status": "verified"
+     }
+    }
+   ]
+  },
+  {
+   "id": "s117",
    "type": "conclusion",
    "section": "R4",
    "text": "Claims 2–13 and 15–16 depend from the claims addressed above and are patentable over Vladimirova for at least the same reasons",
@@ -2032,7 +2017,7 @@
    ]
   },
   {
-   "id": "s114",
+   "id": "s118",
    "type": "examiner_position",
    "section": "R5",
    "text": "The Office Action rejects claim 14 under 35 U.S.C. § 103 as unpatentable over Vladimirova in view of Denton",
@@ -2050,7 +2035,7 @@
    ]
   },
   {
-   "id": "s115",
+   "id": "s119",
    "type": "rule",
    "section": "R5",
    "text": "[R]ejections on obviousness grounds cannot be sustained by mere conclusory statements; instead, there must be some articulated reasoning with some rational underpinning to support the legal conclusion of obviousness",
@@ -2070,7 +2055,7 @@
    ]
   },
   {
-   "id": "s116",
+   "id": "s120",
    "type": "examiner_position",
    "section": "R5",
    "text": "The Office Action asserts that it would have been obvious to one of ordinary skill in the art of unimodal biological embeddings to modify the method, system and software of Vladimirova to include a trained denoising model, as taught by Vladimirova (sic), for accuracy, efficiency, and operational flexibility in implementing machine learning technologies (Vladimirova P0001)",
@@ -2088,7 +2073,7 @@
    ]
   },
   {
-   "id": "s117",
+   "id": "s121",
    "type": "fact",
    "section": "R5",
    "text": "Vladimirova states: “The present application claims benefit of priority to U.S. Provisional Patent Application No. 62/739,189, filed Sep. 29, 2018”",
@@ -2108,16 +2093,16 @@
    ]
   },
   {
-   "id": "s118",
+   "id": "s122",
    "type": "argument",
    "section": "R5",
    "text": "The stated reason does not support the §103 rejection",
    "challenges": [
-    "s116"
+    "s120"
    ]
   },
   {
-   "id": "s119",
+   "id": "s123",
    "type": "conclusion",
    "section": "R5",
    "text": "Claim 14 therefore would not have been obvious over Vladimirova in view of Denton",
@@ -2126,7 +2111,7 @@
    ]
   },
   {
-   "id": "s120",
+   "id": "s124",
    "type": "examiner_position",
    "section": "R6",
    "text": "The Office Action rejects claims 17–18 under 35 U.S.C. § 103 as unpatentable over Vladimirova in view of Shinde",
@@ -2144,10 +2129,10 @@
    ]
   },
   {
-   "id": "s121",
+   "id": "s125",
    "type": "examiner_position",
    "section": "R6",
-   "text": "The Office Action asserts that Shinde's vision transformer corresponds to the claimed “wherein the at least one trained adapter comprises a gated attention network”",
+   "text": "The Office Action asserts that Shinde discloses “wherein the at least one trained adapter comprises a gated attention network” at P0017, P0029-P0030, pointing to “vision transformer”, “Fi. 12”, “enhancing computational efficiency and improving signal-to-noise ratio for downstream predictive tasks” and “P0086-P0087”",
    "support": [
     {
      "source": "oa",
@@ -2162,7 +2147,7 @@
    ]
   },
   {
-   "id": "s122",
+   "id": "s126",
    "type": "rule",
    "section": "R6",
    "text": "All words in a claim must be considered in judging the patentability of that claim against the prior art",
@@ -2194,7 +2179,7 @@
    ]
   },
   {
-   "id": "s123",
+   "id": "s127",
    "type": "rule",
    "section": "R6",
    "text": "Office personnel must explain why the difference(s) between the prior art and the claimed invention would have been obvious to one of ordinary skill in the art",
@@ -2214,7 +2199,7 @@
    ]
   },
   {
-   "id": "s124",
+   "id": "s128",
    "type": "claim_language",
    "section": "R6",
    "text": "Claim 17 recites “wherein the at least one trained adapter comprises a gated attention network”",
@@ -2233,7 +2218,7 @@
    ]
   },
   {
-   "id": "s125",
+   "id": "s129",
    "type": "absence",
    "section": "R6",
    "text": "Shinde does not disclose a gated attention network",
@@ -2257,19 +2242,19 @@
    ]
   },
   {
-   "id": "s126",
+   "id": "s130",
    "type": "argument",
    "section": "R6",
    "text": "The Office Action does not establish the §103 rejection as to “wherein the at least one trained adapter comprises a gated attention network” in claim 17",
    "challenges": [
-    "s121"
+    "s125"
    ]
   },
   {
-   "id": "s127",
+   "id": "s131",
    "type": "examiner_position",
    "section": "R6",
-   "text": "The Office Action asserts that Shinde's vision transformer and extraction architecture corresponds to the claimed “a feature extraction network and a gated attention network”",
+   "text": "The Office Action asserts that Shinde discloses “a feature extraction network and a gated attention network” at P0017, P0029-P0030, P0038, pointing to “vision transformer and extraction architecture”, “Fi. 12”, “enhancing computational efficiency and improving signal-to-noise ratio for downstream predictive tasks” and “P0086-P0087”",
    "support": [
     {
      "source": "oa",
@@ -2284,7 +2269,7 @@
    ]
   },
   {
-   "id": "s128",
+   "id": "s132",
    "type": "claim_language",
    "section": "R6",
    "text": "Claim 18 recites “a feature extraction network and a gated attention network”",
@@ -2303,7 +2288,7 @@
    ]
   },
   {
-   "id": "s129",
+   "id": "s133",
    "type": "absence",
    "section": "R6",
    "text": "Vladimirova does not disclose a gated attention network",
@@ -2327,16 +2312,22 @@
    ]
   },
   {
-   "id": "s130",
+   "id": "s134",
+   "type": "procedural",
+   "section": "R6",
+   "text": "As to this position, Applicant also relies on Shinde, cited above"
+  },
+  {
+   "id": "s135",
    "type": "argument",
    "section": "R6",
    "text": "The Office Action does not establish the §103 rejection as to “a feature extraction network and a gated attention network” in claim 18",
    "challenges": [
-    "s127"
+    "s131"
    ]
   },
   {
-   "id": "s131",
+   "id": "s136",
    "type": "conclusion",
    "section": "R6",
    "text": "Claims 17–18 therefore would not have been obvious over Vladimirova in view of Shinde",
@@ -2345,37 +2336,37 @@
    ]
   },
   {
-   "id": "s132",
+   "id": "s137",
    "type": "request",
    "section": "closing",
    "text": "Applicant requests withdrawal of the rejection of claims 1–20 under 35 U.S.C. § 101"
   },
   {
-   "id": "s133",
+   "id": "s138",
    "type": "request",
    "section": "closing",
    "text": "Applicant requests withdrawal of the rejection of claims 1–20 under 35 U.S.C. § 112(a)"
   },
   {
-   "id": "s134",
+   "id": "s139",
    "type": "request",
    "section": "closing",
    "text": "Applicant requests withdrawal of the rejection of claims 1–20 under 35 U.S.C. § 112(b)"
   },
   {
-   "id": "s135",
+   "id": "s140",
    "type": "request",
    "section": "closing",
    "text": "Applicant requests withdrawal of the rejection of claims 1–13, 15–16 and 19–20 under 35 U.S.C. § 102(a)(1)"
   },
   {
-   "id": "s136",
+   "id": "s141",
    "type": "request",
    "section": "closing",
    "text": "Applicant requests withdrawal of the rejection of claim 14 under 35 U.S.C. § 103"
   },
   {
-   "id": "s137",
+   "id": "s142",
    "type": "request",
    "section": "closing",
    "text": "Applicant requests withdrawal of the rejection of claims 17–18 under 35 U.S.C. § 103"
@@ -2420,7 +2411,7 @@
   },
   {
    "id": "i4",
-   "conclusion": "s18",
+   "conclusion": "s19",
    "premises": [
     "s14",
     "s15",
@@ -2434,25 +2425,25 @@
   },
   {
    "id": "i5",
-   "conclusion": "s21",
+   "conclusion": "s23",
    "premises": [
     "s14",
-    "s19",
+    "s20",
     "s4",
     "s5",
     "s6",
     "s16",
-    "s20"
+    "s21"
    ],
    "scheme": "eligible-practical-application"
   },
   {
    "id": "i6",
-   "conclusion": "s26",
+   "conclusion": "s28",
    "premises": [
-    "s22",
-    "s23",
     "s24",
+    "s25",
+    "s26",
     "s4",
     "s5",
     "s6",
@@ -2462,460 +2453,366 @@
   },
   {
    "id": "i7",
-   "conclusion": "s27",
+   "conclusion": "s29",
    "premises": [
     "s7",
     "s10",
     "s13",
-    "s18",
-    "s21",
-    "s26"
+    "s19",
+    "s23",
+    "s28"
    ]
   },
   {
    "id": "i8",
-   "conclusion": "s28",
+   "conclusion": "s30",
    "premises": [
     "s7",
     "s10",
     "s13",
-    "s18",
-    "s21",
-    "s26",
-    "s27"
+    "s19",
+    "s23",
+    "s28",
+    "s29"
    ]
   },
   {
    "id": "i9",
-   "conclusion": "s46",
+   "conclusion": "s39",
    "premises": [
-    "s28",
-    "s7",
-    "s10",
-    "s13",
-    "s18",
-    "s21",
-    "s26",
-    "s27",
-    "s29",
-    "s30",
-    "s31",
     "s32",
     "s33",
     "s34",
     "s35",
     "s36",
     "s37",
-    "s38",
-    "s39",
-    "s40",
-    "s41",
-    "s42",
-    "s43",
-    "s44",
-    "s45"
+    "s38"
    ],
-   "scheme": "allowable-by-dependency"
+   "scheme": "written-description-shown"
   },
   {
    "id": "i10",
-   "conclusion": "s55",
+   "conclusion": "s44",
    "premises": [
-    "s48",
-    "s49",
-    "s50",
-    "s51",
-    "s52",
-    "s53",
-    "s54"
+    "s32",
+    "s33",
+    "s40",
+    "s35",
+    "s36",
+    "s41",
+    "s42"
    ],
    "scheme": "written-description-shown"
   },
   {
    "id": "i11",
-   "conclusion": "s59",
+   "conclusion": "s48",
    "premises": [
-    "s48",
-    "s49",
-    "s56",
-    "s51",
-    "s52",
-    "s57",
-    "s58"
+    "s32",
+    "s33",
+    "s45",
+    "s35",
+    "s36",
+    "s46"
    ],
    "scheme": "written-description-shown"
   },
   {
    "id": "i12",
-   "conclusion": "s62",
+   "conclusion": "s52",
    "premises": [
-    "s48",
+    "s32",
+    "s33",
     "s49",
-    "s60",
-    "s51",
-    "s52",
-    "s61"
+    "s35",
+    "s36",
+    "s50",
+    "s37",
+    "s38"
    ],
    "scheme": "written-description-shown"
   },
   {
    "id": "i13",
-   "conclusion": "s65",
+   "conclusion": "s53",
    "premises": [
+    "s39",
+    "s44",
     "s48",
-    "s49",
-    "s63",
-    "s51",
-    "s52",
-    "s64",
-    "s53",
-    "s54"
-   ],
-   "scheme": "written-description-shown"
+    "s52"
+   ]
   },
   {
    "id": "i14",
-   "conclusion": "s66",
+   "conclusion": "s54",
    "premises": [
-    "s55",
-    "s59",
-    "s62",
-    "s65"
+    "s39",
+    "s44",
+    "s48",
+    "s52",
+    "s53"
    ]
   },
   {
    "id": "i15",
-   "conclusion": "s67",
+   "conclusion": "s61",
    "premises": [
-    "s55",
+    "s56",
+    "s57",
+    "s58",
     "s59",
-    "s62",
-    "s65",
-    "s66"
-   ]
+    "s60"
+   ],
+   "scheme": "means-plus-function-supported"
   },
   {
    "id": "i16",
-   "conclusion": "s68",
+   "conclusion": "s66",
    "premises": [
-    "s67",
-    "s55",
-    "s59",
+    "s56",
     "s62",
-    "s65",
-    "s66",
-    "s29",
-    "s30",
-    "s31",
-    "s32",
-    "s33",
-    "s34",
-    "s35",
-    "s36",
-    "s37",
-    "s38",
-    "s39",
-    "s40",
-    "s41",
-    "s42",
-    "s43",
-    "s44",
-    "s45"
+    "s63",
+    "s64",
+    "s65"
    ],
-   "scheme": "allowable-by-dependency"
+   "scheme": "means-plus-function-supported"
   },
   {
    "id": "i17",
-   "conclusion": "s75",
+   "conclusion": "s70",
    "premises": [
-    "s70",
-    "s71",
-    "s72",
-    "s73",
-    "s74"
+    "s56",
+    "s67",
+    "s68",
+    "s69"
    ],
    "scheme": "means-plus-function-supported"
   },
   {
    "id": "i18",
-   "conclusion": "s80",
+   "conclusion": "s74",
    "premises": [
-    "s70",
-    "s76",
-    "s77",
-    "s78",
-    "s79"
+    "s56",
+    "s71",
+    "s72",
+    "s69"
    ],
    "scheme": "means-plus-function-supported"
   },
   {
    "id": "i19",
-   "conclusion": "s84",
+   "conclusion": "s78",
    "premises": [
-    "s70",
-    "s81",
-    "s82",
-    "s83"
+    "s56",
+    "s75",
+    "s72",
+    "s76",
+    "s64"
    ],
    "scheme": "means-plus-function-supported"
   },
   {
    "id": "i20",
-   "conclusion": "s87",
+   "conclusion": "s83",
    "premises": [
-    "s70",
-    "s85",
-    "s86",
-    "s83"
-   ],
-   "scheme": "means-plus-function-supported"
-  },
-  {
-   "id": "i21",
-   "conclusion": "s90",
-   "premises": [
-    "s70",
-    "s88",
-    "s86",
-    "s89",
-    "s78"
-   ],
-   "scheme": "means-plus-function-supported"
-  },
-  {
-   "id": "i22",
-   "conclusion": "s94",
-   "premises": [
-    "s91",
-    "s92",
-    "s72",
-    "s77",
-    "s93"
+    "s79",
+    "s80",
+    "s58",
+    "s63",
+    "s81"
    ],
    "scheme": "definite-as-written"
   },
   {
-   "id": "i23",
-   "conclusion": "s95",
+   "id": "i21",
+   "conclusion": "s84",
    "premises": [
-    "s75",
-    "s80",
-    "s84",
+    "s61",
+    "s66",
+    "s70",
+    "s74",
+    "s78",
+    "s83"
+   ]
+  },
+  {
+   "id": "i22",
+   "conclusion": "s85",
+   "premises": [
+    "s61",
+    "s66",
+    "s70",
+    "s74",
+    "s78",
+    "s83",
+    "s84"
+   ]
+  },
+  {
+   "id": "i23",
+   "conclusion": "s93",
+   "premises": [
+    "s88",
+    "s89",
     "s87",
     "s90",
-    "s94"
-   ]
+    "s91",
+    "s92"
+   ],
+   "scheme": "no-anticipation-mischaracterized"
   },
   {
    "id": "i24",
-   "conclusion": "s96",
+   "conclusion": "s97",
    "premises": [
-    "s75",
-    "s80",
-    "s84",
-    "s87",
-    "s90",
+    "s88",
+    "s95",
     "s94",
-    "s95"
-   ]
+    "s90",
+    "s91",
+    "s92"
+   ],
+   "scheme": "no-anticipation-mischaracterized"
   },
   {
    "id": "i25",
-   "conclusion": "s97",
+   "conclusion": "s101",
    "premises": [
-    "s96",
-    "s75",
-    "s80",
-    "s84",
-    "s87",
+    "s88",
+    "s99",
+    "s98",
     "s90",
-    "s94",
-    "s95",
-    "s29",
-    "s30",
-    "s31",
-    "s32",
-    "s33",
-    "s34",
-    "s35",
-    "s36",
-    "s37",
-    "s38",
-    "s39",
-    "s40",
-    "s41",
-    "s42",
-    "s43",
-    "s44",
-    "s45"
+    "s91",
+    "s92"
    ],
-   "scheme": "allowable-by-dependency"
+   "scheme": "no-anticipation-mischaracterized"
   },
   {
    "id": "i26",
-   "conclusion": "s105",
+   "conclusion": "s102",
    "premises": [
-    "s100",
-    "s101",
-    "s99",
-    "s102",
-    "s103",
-    "s104"
-   ],
-   "scheme": "no-anticipation-mischaracterized"
-  },
-  {
-   "id": "i27",
-   "conclusion": "s108",
-   "premises": [
-    "s100",
-    "s107",
-    "s106",
-    "s102",
-    "s103",
-    "s104"
-   ],
-   "scheme": "no-anticipation-mischaracterized"
-  },
-  {
-   "id": "i28",
-   "conclusion": "s111",
-   "premises": [
-    "s100",
-    "s110",
-    "s109",
-    "s102",
-    "s103",
-    "s104"
-   ],
-   "scheme": "no-anticipation-mischaracterized"
-  },
-  {
-   "id": "i29",
-   "conclusion": "s112",
-   "premises": [
-    "s105",
-    "s108",
-    "s111"
+    "s93",
+    "s97",
+    "s101"
    ]
   },
   {
-   "id": "i30",
-   "conclusion": "s113",
+   "id": "i27",
+   "conclusion": "s117",
    "premises": [
-    "s112",
+    "s102",
+    "s93",
+    "s97",
+    "s101",
+    "s103",
+    "s104",
     "s105",
+    "s106",
+    "s107",
     "s108",
+    "s109",
+    "s110",
     "s111",
-    "s29",
-    "s30",
-    "s31",
-    "s32",
-    "s33",
-    "s34",
-    "s35",
-    "s36",
-    "s37",
-    "s38",
-    "s39",
-    "s40",
-    "s42",
-    "s43"
+    "s112",
+    "s113",
+    "s114",
+    "s115",
+    "s116"
    ],
    "scheme": "allowable-by-dependency"
   },
   {
-   "id": "i31",
-   "conclusion": "s118",
+   "id": "i28",
+   "conclusion": "s122",
    "premises": [
-    "s115",
-    "s116",
-    "s117"
+    "s119",
+    "s120",
+    "s121"
    ],
    "scheme": "no-rationale-to-combine"
   },
   {
-   "id": "i32",
-   "conclusion": "s119",
+   "id": "i29",
+   "conclusion": "s123",
    "premises": [
-    "s118"
+    "s122"
    ]
   },
   {
-   "id": "i33",
-   "conclusion": "s126",
-   "premises": [
-    "s122",
-    "s123",
-    "s124"
-   ],
-   "side_premises": [
-    "s125"
-   ],
-   "scheme": "no-obviousness-missing-limitation"
-  },
-  {
-   "id": "i34",
+   "id": "i30",
    "conclusion": "s130",
    "premises": [
-    "s122",
-    "s123",
+    "s126",
+    "s127",
     "s128"
    ],
    "side_premises": [
-    "s125",
     "s129"
    ],
    "scheme": "no-obviousness-missing-limitation"
   },
   {
-   "id": "i35",
-   "conclusion": "s131",
+   "id": "i31",
+   "conclusion": "s135",
    "premises": [
     "s126",
-    "s130"
+    "s127",
+    "s132"
+   ],
+   "side_premises": [
+    "s129",
+    "s133"
+   ],
+   "scheme": "no-obviousness-missing-limitation"
+  },
+  {
+   "id": "i32",
+   "conclusion": "s136",
+   "premises": [
+    "s130",
+    "s135"
+   ]
+  },
+  {
+   "id": "i33",
+   "conclusion": "s137",
+   "premises": [
+    "s30"
+   ]
+  },
+  {
+   "id": "i34",
+   "conclusion": "s138",
+   "premises": [
+    "s54"
+   ]
+  },
+  {
+   "id": "i35",
+   "conclusion": "s139",
+   "premises": [
+    "s85"
    ]
   },
   {
    "id": "i36",
-   "conclusion": "s132",
+   "conclusion": "s140",
    "premises": [
-    "s46"
+    "s117"
    ]
   },
   {
    "id": "i37",
-   "conclusion": "s133",
+   "conclusion": "s141",
    "premises": [
-    "s68"
+    "s123"
    ]
   },
   {
    "id": "i38",
-   "conclusion": "s134",
+   "conclusion": "s142",
    "premises": [
-    "s97"
-   ]
-  },
-  {
-   "id": "i39",
-   "conclusion": "s135",
-   "premises": [
-    "s113"
-   ]
-  },
-  {
-   "id": "i40",
-   "conclusion": "s136",
-   "premises": [
-    "s119"
-   ]
-  },
-  {
-   "id": "i41",
-   "conclusion": "s137",
-   "premises": [
-    "s131"
+    "s136"
    ]
   }
  ],
@@ -2931,7 +2828,7 @@
   {
    "id": "R2",
    "raised_by": [
-    "s47"
+    "s31"
    ],
    "title": "Claims 1–20, §112(a)",
    "note": "ground: one of 112a-written-description, 112a-enablement (the basis is not recorded)"
@@ -2939,7 +2836,7 @@
   {
    "id": "R3",
    "raised_by": [
-    "s69"
+    "s55"
    ],
    "title": "Claims 1–20, §112(b)",
    "ground": "112b"
@@ -2947,7 +2844,7 @@
   {
    "id": "R4",
    "raised_by": [
-    "s98"
+    "s86"
    ],
    "title": "Claims 1–13, 15–16 and 19–20, §102(a)(1) over Vladimirova",
    "ground": "102"
@@ -2955,7 +2852,7 @@
   {
    "id": "R5",
    "raised_by": [
-    "s114"
+    "s118"
    ],
    "title": "Claim 14, §103 over Vladimirova in view of Denton",
    "ground": "103"
@@ -2963,7 +2860,7 @@
   {
    "id": "R6",
    "raised_by": [
-    "s120"
+    "s124"
    ],
    "title": "Claims 17–18, §103 over Vladimirova in view of Shinde",
    "ground": "103"
@@ -2973,7 +2870,7 @@
   {
    "target": {
     "kind": "support",
-    "id": "s129",
+    "id": "s133",
     "index": 0
    },
    "by": {
@@ -2988,7 +2885,7 @@
   {
    "target": {
     "kind": "support",
-    "id": "s125",
+    "id": "s129",
     "index": 0
    },
    "by": {
@@ -3003,7 +2900,7 @@
   {
    "target": {
     "kind": "support",
-    "id": "s125",
+    "id": "s129",
     "index": 0
    },
    "by": {
@@ -3018,7 +2915,7 @@
   {
    "target": {
     "kind": "support",
-    "id": "s125",
+    "id": "s129",
     "index": 0
    },
    "by": {
@@ -3033,7 +2930,7 @@
   {
    "target": {
     "kind": "support",
-    "id": "s125",
+    "id": "s129",
     "index": 0
    },
    "by": {
@@ -3048,7 +2945,7 @@
   {
    "target": {
     "kind": "inference",
-    "id": "i26"
+    "id": "i23"
    },
    "by": {
     "kind": "model",
@@ -3062,7 +2959,7 @@
   {
    "target": {
     "kind": "inference",
-    "id": "i26"
+    "id": "i23"
    },
    "by": {
     "kind": "model",
@@ -3076,7 +2973,7 @@
   {
    "target": {
     "kind": "inference",
-    "id": "i26"
+    "id": "i23"
    },
    "by": {
     "kind": "model",
@@ -3090,7 +2987,7 @@
   {
    "target": {
     "kind": "inference",
-    "id": "i26"
+    "id": "i23"
    },
    "by": {
     "kind": "model",
@@ -3104,7 +3001,7 @@
   {
    "target": {
     "kind": "inference",
-    "id": "i27"
+    "id": "i24"
    },
    "by": {
     "kind": "model",
@@ -3118,7 +3015,7 @@
   {
    "target": {
     "kind": "inference",
-    "id": "i27"
+    "id": "i24"
    },
    "by": {
     "kind": "model",
@@ -3132,7 +3029,7 @@
   {
    "target": {
     "kind": "inference",
-    "id": "i27"
+    "id": "i24"
    },
    "by": {
     "kind": "model",
@@ -3146,7 +3043,7 @@
   {
    "target": {
     "kind": "inference",
-    "id": "i27"
+    "id": "i24"
    },
    "by": {
     "kind": "model",
@@ -3160,7 +3057,7 @@
   {
    "target": {
     "kind": "inference",
-    "id": "i28"
+    "id": "i25"
    },
    "by": {
     "kind": "model",
@@ -3174,7 +3071,7 @@
   {
    "target": {
     "kind": "inference",
-    "id": "i28"
+    "id": "i25"
    },
    "by": {
     "kind": "model",
@@ -3188,7 +3085,7 @@
   {
    "target": {
     "kind": "inference",
-    "id": "i28"
+    "id": "i25"
    },
    "by": {
     "kind": "model",
@@ -3202,7 +3099,7 @@
   {
    "target": {
     "kind": "inference",
-    "id": "i28"
+    "id": "i25"
    },
    "by": {
     "kind": "model",
@@ -3216,7 +3113,7 @@
   {
    "target": {
     "kind": "inference",
-    "id": "i31"
+    "id": "i28"
    },
    "by": {
     "kind": "model",
@@ -3230,7 +3127,7 @@
   {
    "target": {
     "kind": "inference",
-    "id": "i31"
+    "id": "i28"
    },
    "by": {
     "kind": "model",
@@ -3244,7 +3141,7 @@
   {
    "target": {
     "kind": "inference",
-    "id": "i33"
+    "id": "i30"
    },
    "by": {
     "kind": "model",
@@ -3258,7 +3155,7 @@
   {
    "target": {
     "kind": "inference",
-    "id": "i34"
+    "id": "i31"
    },
    "by": {
     "kind": "model",
@@ -3426,7 +3323,7 @@
   {
    "target": {
     "kind": "inference",
-    "id": "i10"
+    "id": "i9"
    },
    "by": {
     "kind": "model",
@@ -3440,7 +3337,7 @@
   {
    "target": {
     "kind": "inference",
-    "id": "i10"
+    "id": "i9"
    },
    "by": {
     "kind": "model",
@@ -3454,7 +3351,7 @@
   {
    "target": {
     "kind": "inference",
-    "id": "i10"
+    "id": "i9"
    },
    "by": {
     "kind": "model",
@@ -3468,7 +3365,7 @@
   {
    "target": {
     "kind": "inference",
-    "id": "i11"
+    "id": "i10"
    },
    "by": {
     "kind": "model",
@@ -3482,7 +3379,7 @@
   {
    "target": {
     "kind": "inference",
-    "id": "i11"
+    "id": "i10"
    },
    "by": {
     "kind": "model",
@@ -3496,7 +3393,7 @@
   {
    "target": {
     "kind": "inference",
-    "id": "i11"
+    "id": "i10"
    },
    "by": {
     "kind": "model",
@@ -3510,7 +3407,7 @@
   {
    "target": {
     "kind": "inference",
-    "id": "i12"
+    "id": "i11"
    },
    "by": {
     "kind": "model",
@@ -3524,7 +3421,7 @@
   {
    "target": {
     "kind": "inference",
-    "id": "i12"
+    "id": "i11"
    },
    "by": {
     "kind": "model",
@@ -3538,7 +3435,7 @@
   {
    "target": {
     "kind": "inference",
-    "id": "i13"
+    "id": "i12"
    },
    "by": {
     "kind": "model",
@@ -3552,7 +3449,7 @@
   {
    "target": {
     "kind": "inference",
-    "id": "i13"
+    "id": "i12"
    },
    "by": {
     "kind": "model",
@@ -3566,7 +3463,7 @@
   {
    "target": {
     "kind": "inference",
-    "id": "i13"
+    "id": "i12"
    },
    "by": {
     "kind": "model",
@@ -3580,7 +3477,7 @@
   {
    "target": {
     "kind": "inference",
-    "id": "i13"
+    "id": "i12"
    },
    "by": {
     "kind": "model",
@@ -3594,7 +3491,7 @@
   {
    "target": {
     "kind": "inference",
-    "id": "i17"
+    "id": "i15"
    },
    "by": {
     "kind": "model",
@@ -3608,7 +3505,7 @@
   {
    "target": {
     "kind": "inference",
-    "id": "i18"
+    "id": "i16"
    },
    "by": {
     "kind": "model",
@@ -3622,7 +3519,7 @@
   {
    "target": {
     "kind": "inference",
-    "id": "i19"
+    "id": "i17"
    },
    "by": {
     "kind": "model",
@@ -3636,7 +3533,7 @@
   {
    "target": {
     "kind": "inference",
-    "id": "i20"
+    "id": "i18"
    },
    "by": {
     "kind": "model",
@@ -3650,7 +3547,7 @@
   {
    "target": {
     "kind": "inference",
-    "id": "i21"
+    "id": "i19"
    },
    "by": {
     "kind": "model",
@@ -3664,7 +3561,7 @@
   {
    "target": {
     "kind": "inference",
-    "id": "i22"
+    "id": "i20"
    },
    "by": {
     "kind": "model",
@@ -3678,7 +3575,7 @@
   {
    "target": {
     "kind": "inference",
-    "id": "i22"
+    "id": "i20"
    },
    "by": {
     "kind": "model",

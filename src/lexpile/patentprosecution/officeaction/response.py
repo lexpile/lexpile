@@ -1088,6 +1088,28 @@ class Response:
                 return rej.mapping(back[id(e.root)])
         return None
 
+    def positions(self, rej: Rejection, e: Element) -> list:
+        """The mappings print names when it states the examiner's position on an element (lane PRINTFIX): the ones the
+        examiner pointed to (``Rejection.positions``), reaching through a by-reference claim as ``mapping`` does."""
+        mp = self.mapping(rej, e)
+        if mp is None:
+            return []
+        return rej.positions(mp.element) or [mp]
+
+    def position_unsupported(self, rej: Rejection, e: Element) -> list[str]:
+        """Lane PRINTFIX: the references a statement of the examiner's position on ``e`` would name although the
+        record ties nothing to them for it: no pinpoint, no feature, and examiner's words that do not name the
+        reference. Code only (the reference's short name, folded, among the words)."""
+        out = []
+        for mp in self.positions(rej, e):
+            if mp.pointed:
+                continue
+            words = normalize(mp.examiner_words or "")
+            names = [normalize(x) for x in (mp.reference.short, mp.reference.citation) if x]
+            if not words or not any(n and n in words for n in names):
+                out.append(mp.reference.short)
+        return out
+
     # ---- coverage of a 103 combination (lane FRICTION2) -------------------------
     def _action_quote(self, es: ExaminerSays) -> tuple[str, object, str]:
         """Is an ExaminerSays the action's own words? Code only (model.normalize; no reading): ("verified", the
@@ -1133,6 +1155,25 @@ class Response:
                 if got is not None and got in ("", ALLOW_TRAILING):
                     return k[3:]
         return None
+
+    def in_action_text(self, words: str) -> bool:
+        """Are ``words`` verbatim in the text of an office action of the record (any page, or a text with no pages)?
+        The exact matcher print's quotation check uses (lane PRINTFIX)."""
+        from .model import ALLOW_TRAILING, quote_in
+        w = (words or "").strip().rstrip(".").strip()
+        if not w:
+            return False
+        for a in self.matter.references.values():
+            if getattr(a, "kind", "") == "office_action" and a.quoted_text:
+                got = quote_in(w, a.quoted_text)
+                if got is not None and got in ("", ALLOW_TRAILING):
+                    return True
+        return False
+
+    def action_has_pages(self) -> bool:
+        """Does an office action of the record carry page passages ("p. N")?"""
+        return any(re.fullmatch(r"p\. \d+", k) for a in self.matter.references.values()
+                   if getattr(a, "kind", "") == "office_action" for k in (a.passages or {}))
 
     @staticmethod
     def page_phrase(page: str) -> str:
@@ -2111,6 +2152,13 @@ class Response:
                 err("unclaimed-feature",
                     f"the argument relies on “{e.text}”, which is not a limitation of any claim under this rejection")
             mapping = self.mapping(rej, e)
+            bare = self.position_unsupported(rej, e) if mapping is not None else []
+            if bare:  # lane PRINTFIX: print would say "<reference> discloses" with nothing in the record behind it
+                err("position-not-in-record",
+                    f"the paper would state that the Office Action relies on {join_names(bare)} for “{e.text}”, but "
+                    f"the record's mapping cites no place or feature there and the examiner's words for it do not "
+                    f"name {join_names(bare)}; correct the record (which reference the examiner cited for this "
+                    f"limitation) before printing")
             # by scheme, not class: an Argue under one of these schemes gets the same checks (fixed 8 Dec 2026, REAL)
             if arg.scheme == "no-anticipation-missing-element":
                 for ab in [f for f in arg.facts() if isinstance(f, Absent)]:
@@ -3403,6 +3451,14 @@ class Response:
         if self.compile_error is not None:
             issues.append(Issue("does-not-compile", "error",
                                 f"{type(self.compile_error).__name__}: {self.compile_error}"))
+        # lane LOADFIX item 3: an art rejection loaded with no reference would print "unpatentable over ." (a record
+        # fault: the reading lost the references; the heading of the action names them)
+        for rej in m.rejections:
+            if rej.art and not rej.all_references:
+                issues.append(Issue("art-rejection-no-references", "error",
+                                    f"the §{rej.statute} rejection of {claims_phrase(rej.claims)} has no reference in "
+                                    f"the matter, so its heading would print with none; correct the record (the "
+                                    f"action's statement of rejection names them)", rej.id))
 
         # amendments
         base_deps: list[str] = []

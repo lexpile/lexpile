@@ -1,0 +1,653 @@
+{
+ "32e3254be861a836f9a3efc37c4952c25c37c5daad0e25ca4cd2abf72016ae46": {
+  "answer": {
+   "rejections": [
+    {
+     "id": "R1",
+     "ground": "103",
+     "statute": "103",
+     "claims": [
+      18,
+      19,
+      20
+     ],
+     "references": [
+      "Crouch",
+      "Krishnan"
+     ],
+     "quote": "Claims 18-20 are rejected under 35 U.S.C. 103 as being unpatentable over Crouch et al (US 20220099817 A1) in view of Krishnan et al (US 20210278511), hereinafter Krishnan"
+    },
+    {
+     "id": "R2",
+     "ground": "103",
+     "statute": null,
+     "claims": [
+      20
+     ],
+     "references": [],
+     "quote": "Claim 20 is rejected under the same analysis as claim 4."
+    }
+   ],
+   "tail": "References Cited But Not Relied Upon 07-96 AIA The prior art made of record"
+  },
+  "model": "claude-opus-5-5",
+  "attempts": 1,
+  "prompt_head": "List every statement of rejection in this office action: each sentence of the form \"Claim(s) ... is/are rejected under ."
+ },
+ "eeceedafde04603293d7f1dcfe9d54fe72d0decb0ccdfc3dfa724bf77980ab84": {
+  "answer": {
+   "text": "modifying Crouch with Krishnan would yield the predictable results of reduced angular misalignment, improved multi-radar registration accuracy, and improved three-dimensional localization",
+   "quote": "The modification would render the predictable results of reduction in angular misalignment, improved multi-radar registration accuracy, and improved three-dimensional localization."
+  },
+  "model": "claude-opus-5-5",
+  "attempts": 1,
+  "prompt_head": "What reason to combine or modify references does this rejection state? Return {\"text\": the reason, phrased to follow \"th"
+ },
+ "16c9a20ab26eb6d197df8456aeb39a5c7a4856e63172e9496ea8e507cb2a01a3": {
+  "answer": {
+   "builds_on_claims": [],
+   "builds_on_quote": null,
+   "by_reference": []
+  },
+  "model": "claude-opus-5-5",
+  "attempts": 1,
+  "prompt_head": "Does this rejection rely on findings made for other claims (\"as set forth in claim 1 above\"), or reject a claim \"on the "
+ },
+ "1d596747de3612549df2cc88acf057535b7e6eacc0f2baa68965cfc11d5eb45b": {
+  "answer": [],
+  "model": "claude-opus-5-5",
+  "attempts": 1,
+  "prompt_head": "Where does this rejection concede that a reference does not teach something? Return a list [{\"claim\": n, \"reference\": na"
+ },
+ "9ac69081a3ab4e9a235098bd3033bb81d58968f66bcaa4dad47f4cd097b09f62": {
+  "answer": [
+   {
+    "claim": 18,
+    "element": "A non-transitory computer readable storage medium storing instructions that, when executed by at least one processor of a computing system, causes the computing system to",
+    "reference": "Crouch",
+    "where": "para [0014]",
+    "features": [],
+    "quote": "A non-transitory computer readable storage medium storing instructions that, when executed by at least one processor of a computing system, causes the computing system to (Crouch, para [0014])"
+   },
+   {
+    "claim": 18,
+    "element": "receive first signals from a first radar",
+    "reference": "Crouch",
+    "where": "para [0004]",
+    "features": [],
+    "quote": "receive first signals from a first radar (Crouch, para [0004])"
+   },
+   {
+    "claim": 18,
+    "element": "the first signals reflecting objects within an environment",
+    "reference": "Crouch",
+    "where": "paras [0005] and [0059]",
+    "features": [],
+    "quote": "the first signals reflecting objects within an environment (Crouch, paras [0005] and [0059])"
+   },
+   {
+    "claim": 18,
+    "element": "the first radar being associated with a reference location",
+    "reference": "Crouch",
+    "where": "para [0005]",
+    "features": [],
+    "quote": "the first radar being associated with a reference location (Crouch, para [0005])"
+   },
+   {
+    "claim": 18,
+    "element": "the reference location corresponding to a set of coordinates",
+    "reference": "Crouch",
+    "where": "para [0004]",
+    "features": [],
+    "quote": "the reference location corresponding to a set of coordinates (Crouch, para [0004])"
+   },
+   {
+    "claim": 18,
+    "element": "perform preliminary beamforming on the first signals to obtain a first pre-detected target data",
+    "reference": "Crouch",
+    "where": "paras [0005] and [0035]",
+    "features": [],
+    "quote": "perform preliminary beamforming on the first signals to obtain a first pre-detected target data (Crouch, paras [0005] and [0035])"
+   },
+   {
+    "claim": 18,
+    "element": "the first pre-detected target data including a first location of a landmark",
+    "reference": "Crouch",
+    "where": "paras [0005] and [0035]",
+    "features": [
+     {
+      "feature": "static objects",
+      "where": "paras [0005] and [0035]",
+      "kind": "text"
+     }
+    ],
+    "quote": "the first pre-detected target data including a first location of a landmark (Crouch, paras [0005] and [0035]) Examiner interprets the static objects as landmarks and as pre-detected target;"
+   },
+   {
+    "claim": 18,
+    "element": "the landmark being one of the objects within the environment",
+    "reference": "Crouch",
+    "where": "para [0059]",
+    "features": [],
+    "quote": "the landmark being one of the objects within the environment (Crouch, para [0059])"
+   },
+   {
+    "claim": 18,
+    "element": "receive second signals from a second radar",
+    "reference": "Crouch",
+    "where": "paras [0059] and [0072]",
+    "features": [],
+    "quote": "receive second signals from a second radar (Crouch, paras [0059] and [0072])"
+   },
+   {
+    "claim": 18,
+    "element": "the second signals reflecting the objects within the environment",
+    "reference": "Crouch",
+    "where": "paras [0059] and [0072]",
+    "features": [],
+    "quote": "the second signals reflecting the objects within the environment (Crouch, paras [0059] and [0072])"
+   },
+   {
+    "claim": 18,
+    "element": "the second radar being associated with a location to be determined relative to the first radar",
+    "reference": "Crouch",
+    "where": "paras [0059] and [0072]",
+    "features": [],
+    "quote": "the second radar being associated with a location to be determined relative to the first radar (Crouch, paras [0059] and [0072])"
+   },
+   {
+    "claim": 18,
+    "element": "perform preliminary beamforming on the second signals to obtain a second pre- detected target data",
+    "reference": "Crouch",
+    "where": "paras [0004] and [0030]",
+    "features": [
+     {
+      "feature": "sensors 130 may include one or more Radio Detection and Ranging (RADAR) sensors, with which a number of the techniques described herein may be implemented",
+      "where": "para [0030]",
+      "kind": "text"
+     }
+    ],
+    "quote": "perform preliminary beamforming on the second signals to obtain a second pre- detected target data (Crouch, para [0004]) and (para [0030], Sensors 130 may include various sensors suitable for collecting information from a vehicle's surrounding environment for use in controlling the operation of the vehicle."
+   },
+   {
+    "claim": 18,
+    "element": "the second pre-detected target data including a second location of the landmark",
+    "reference": "Crouch",
+    "where": "paras [0005] and [0035]",
+    "features": [],
+    "quote": "the second pre-detected target data including a second location of the landmark (Crouch, paras [0005] and [0035])"
+   },
+   {
+    "claim": 18,
+    "element": "use the reference location as a reference point to calibrate the first radar and the second radar",
+    "reference": "Crouch",
+    "where": null,
+    "features": [],
+    "quote": "use the reference location as a reference point to calibrate the first radar and the second radar;"
+   },
+   {
+    "claim": 18,
+    "element": "use the reference location as a reference point to calibrate the first radar and the second radar",
+    "reference": "Krishnan",
+    "where": "paras [0011] and [0073]",
+    "features": [
+     {
+      "feature": "determining the radar calibration parameters using a first transformation matrix relative to a frame of reference of the first sensor and using a second transformation matrix relative to a frame of reference of the second sensor",
+      "where": "para [0011]",
+      "kind": "text"
+     }
+    ],
+    "quote": "use the reference location as a reference point to calibrate the first radar and the second radar (Krishnan, para [0011],"
+   },
+   {
+    "claim": 18,
+    "element": "calibrate the first radar and the second radar by setting the first radar's location as the reference location",
+    "reference": "Crouch",
+    "where": null,
+    "features": [],
+    "quote": "calibrate the first radar and the second radar by setting the first radar's location as the reference location, and expressing the first location of the landmark as a first range (Crouch, para [0064],"
+   },
+   {
+    "claim": 18,
+    "element": "calibrate the first radar and the second radar by setting the first radar's location as the reference location",
+    "reference": "Krishnan",
+    "where": "para [0033]",
+    "features": [],
+    "quote": "calibrate the first radar and the second radar by setting the first radar's location as the reference location (Krishnan, para [0033])"
+   },
+   {
+    "claim": 18,
+    "element": "expressing the first location of the landmark as a first range",
+    "reference": "Crouch",
+    "where": "para [0064]",
+    "features": [
+     {
+      "feature": "estimate an angle of arrival at each range-Doppler location (i.e., each combination of range frequency bin and Doppler frequency bin)",
+      "where": "para [0064]",
+      "kind": "text"
+     }
+    ],
+    "quote": "expressing the first location of the landmark as a first range (Crouch, para [0064],"
+   },
+   {
+    "claim": 18,
+    "element": "a first azimuth angle",
+    "reference": "Crouch",
+    "where": "paras [0064] and [0079]",
+    "features": [
+     {
+      "feature": "multiplied onto the beamvectors to generate azimuth and elevation angles for each target",
+      "where": "para [0064]",
+      "kind": "text"
+     }
+    ],
+    "quote": "a first azimuth angle (Crouch, paras [0064] and [0079])"
+   },
+   {
+    "claim": 18,
+    "element": "a first azimuth angle",
+    "reference": "Krishnan",
+    "where": "paras [0049] and [0053]",
+    "features": [
+     {
+      "feature": "an azimuth calibration parameter",
+      "where": "para [0049]",
+      "kind": "text"
+     },
+     {
+      "feature": "an azimuth parameter (ψ)",
+      "where": "para [0053]",
+      "kind": "text"
+     }
+    ],
+    "quote": "the first azimuth angle (Krishnan, para [0049]) and (further reference para [0053],"
+   },
+   {
+    "claim": 18,
+    "element": "a first elevation angle relative to the first radar",
+    "reference": "Crouch",
+    "where": "paras [0064] and [0079]",
+    "features": [
+     {
+      "feature": "multiplied onto the beamvectors to generate azimuth and elevation angles for each target",
+      "where": "para [0064]",
+      "kind": "text"
+     }
+    ],
+    "quote": "and a first elevation angle relative to the first radar (Crouch, paras [0064] and [0079])"
+   },
+   {
+    "claim": 18,
+    "element": "a first elevation angle relative to the first radar",
+    "reference": "Krishnan",
+    "where": "paras [0049] and [0053]",
+    "features": [
+     {
+      "feature": "an elevation calibration parameter",
+      "where": "para [0049]",
+      "kind": "text"
+     }
+    ],
+    "quote": "the first elevation angle (Krishnan, paras [0049] and [0053])"
+   },
+   {
+    "claim": 18,
+    "element": "expressing the second location of the landmark as a second range",
+    "reference": "Crouch",
+    "where": "paras [0064] and [0079]",
+    "features": [],
+    "quote": "expressing the second location of the landmark as a second range (Crouch, paras [0064] and [0079])"
+   },
+   {
+    "claim": 18,
+    "element": "expressing the second location of the landmark as a second range",
+    "reference": "Krishnan",
+    "where": "paras [0049] and [0053]",
+    "features": [
+     {
+      "feature": "a range calibration parameter",
+      "where": "para [0049]",
+      "kind": "text"
+     },
+     {
+      "feature": "a range parameter (range)",
+      "where": "para [0053]",
+      "kind": "text"
+     }
+    ],
+    "quote": "the second range (Krishnan, paras [0049] and [0053])"
+   },
+   {
+    "claim": 18,
+    "element": "a second azimuth angle",
+    "reference": "Crouch",
+    "where": "paras [0064] and [0079]",
+    "features": [],
+    "quote": "a second azimuth angle (Crouch, paras [0064] and [0079])"
+   },
+   {
+    "claim": 18,
+    "element": "a second azimuth angle",
+    "reference": "Krishnan",
+    "where": "paras [0049] and [0053]",
+    "features": [
+     {
+      "feature": "an azimuth calibration parameter",
+      "where": "para [0049]",
+      "kind": "text"
+     },
+     {
+      "feature": "an azimuth parameter (ψ)",
+      "where": "para [0053]",
+      "kind": "text"
+     }
+    ],
+    "quote": "the second azimuth angle (Krishnan, para [0049] and [0053])"
+   },
+   {
+    "claim": 18,
+    "element": "a second elevation angle relative to the second radar",
+    "reference": "Crouch",
+    "where": "paras [0064] and [0079]",
+    "features": [],
+    "quote": "and a second elevation angle relative to the second radar (Crouch, paras [0064] and [0079])"
+   },
+   {
+    "claim": 18,
+    "element": "a second elevation angle relative to the second radar",
+    "reference": "Krishnan",
+    "where": "paras [0049] and [0053]",
+    "features": [
+     {
+      "feature": "an elevation calibration parameter",
+      "where": "para [0049]",
+      "kind": "text"
+     }
+    ],
+    "quote": "and the second elevation angle (Krishnan, para [0049] and [0053])"
+   },
+   {
+    "claim": 18,
+    "element": "determining a relative Cartesian position of the second radar with respect to the first radar based on the first range, the first azimuth angle, the first elevation angle, the second range, the second azimuth angle, and the second elevation angle",
+    "reference": "Crouch",
+    "where": null,
+    "features": [],
+    "quote": "and determining a relative Cartesian position of the second radar with respect to the first radar based on the first range, the first azimuth angle, the first elevation angle, the second range, the second azimuth angle, and the second elevation angle. Krishnan discloses:"
+   },
+   {
+    "claim": 18,
+    "element": "determining a relative Cartesian position of the second radar with respect to the first radar based on the first range, the first azimuth angle, the first elevation angle, the second range, the second azimuth angle, and the second elevation angle",
+    "reference": "Krishnan",
+    "where": "para [0049]",
+    "features": [
+     {
+      "feature": "a first coordinate parameter (x), a second coordinate parameter (y), a third coordinate parameter (z)",
+      "where": "para [0049]",
+      "kind": "text"
+     }
+    ],
+    "quote": "determining a relative Cartesian position of the second radar with respect to the first radar based on the first range) (Krishnan, para [0049],"
+   },
+   {
+    "claim": 18,
+    "element": "calculate the second radar's location based on the reference location, the first location of the landmark, and the second location of the landmark.",
+    "reference": null,
+    "where": null,
+    "features": [],
+    "quote": ""
+   },
+   {
+    "claim": 19,
+    "element": "The non-transitory computer readable storage medium of claim 18, wherein the instructions, when executed by the at least one processor, further enables the computing system to",
+    "reference": "Crouch",
+    "where": "Abstract",
+    "features": [],
+    "quote": "The non-transitory computer readable storage medium of claim 18, wherein the instructions, when executed by the at least one processor, further enables the computing system to (Crouch, Abstract)"
+   },
+   {
+    "claim": 19,
+    "element": "calibrate the first radar and the second radar using an additional landmark to enhance calibration accuracy",
+    "reference": "Crouch",
+    "where": null,
+    "features": [],
+    "quote": "calibrate the first radar and the second radar using an additional landmark to enhance calibration accuracy Krishnan discloses:"
+   },
+   {
+    "claim": 19,
+    "element": "calibrate the first radar and the second radar using an additional landmark to enhance calibration accuracy",
+    "reference": "Krishnan",
+    "where": "para [0031]",
+    "features": [
+     {
+      "feature": "by taking multiple measurements using the radar sensor 12 and the calibration target 18",
+      "where": "para [0031]",
+      "kind": "text"
+     }
+    ],
+    "quote": "calibrate the first radar and the second radar using an additional landmark to enhance calibration accuracy (Krishnan, para [0031],"
+   },
+   {
+    "claim": 19,
+    "element": "by applying calibration parameters to align the first radar's location with the reference location",
+    "reference": null,
+    "where": null,
+    "features": [],
+    "quote": ""
+   },
+   {
+    "claim": 19,
+    "element": "and determining the second radar's location based on the first location of the landmar k and the second location of the landmar k",
+    "reference": null,
+    "where": null,
+    "features": [],
+    "quote": ""
+   },
+   {
+    "claim": 20,
+    "element": "The non-transitory computer readable storage medium of claim 18, wherein the instructions, when executed by the at least one processor, further enables the computing system to",
+    "reference": null,
+    "where": null,
+    "features": [],
+    "quote": ""
+   },
+   {
+    "claim": 20,
+    "element": "receive fine beamforming data based on the received first signals from a calibrated first radar",
+    "reference": null,
+    "where": null,
+    "features": [],
+    "quote": ""
+   },
+   {
+    "claim": 20,
+    "element": "process the fine beamforming data in conjunction with the received first signals to identify the first pre-detected target data",
+    "reference": null,
+    "where": null,
+    "features": [],
+    "quote": ""
+   },
+   {
+    "claim": 20,
+    "element": "combine the first pre-detected target data with the fine beamforming data to cancel out grating lobes",
+    "reference": null,
+    "where": null,
+    "features": [],
+    "quote": ""
+   }
+  ],
+  "model": "claude-opus-5-5",
+  "attempts": 1,
+  "prompt_head": "This rejection sets the CLAIMS against a reference without an element table. For each claim, cut it into limitations (ex"
+ },
+ "fed9ac709a65503f0596766b433b7ba6fef0482f20b80baaa7b6fed0fb8512e3": {
+  "answer": null,
+  "model": "claude-opus-5-5",
+  "attempts": 1,
+  "prompt_head": "What reason to combine or modify references does this rejection state? Return {\"text\": the reason, phrased to follow \"th"
+ },
+ "f971b3a1905658795db6f6d102620ccb4d6b41b4294b668e200a669c1fa6a37c": {
+  "answer": {
+   "builds_on_claims": [],
+   "builds_on_quote": null,
+   "by_reference": [
+    {
+     "claim": 20,
+     "to": 4,
+     "quote": "Claim 20 is rejected under the same analysis as claim 4."
+    }
+   ]
+  },
+  "model": "claude-opus-5-5",
+  "attempts": 1,
+  "prompt_head": "Does this rejection rely on findings made for other claims (\"as set forth in claim 1 above\"), or reject a claim \"on the "
+ },
+ "a464718da052ae4039cd4dc2c1d25462142140f2fc39b7ec5141f56039522633": {
+  "answer": [],
+  "model": "claude-opus-5-5",
+  "attempts": 1,
+  "prompt_head": "Where does this rejection concede that a reference does not teach something? Return a list [{\"claim\": n, \"reference\": na"
+ },
+ "eafeaf4f919aa5c9976a870068ddd4bb508750375c065c3005394d2b5a931ab4": {
+  "answer": [
+   {
+    "claim": 20,
+    "element": "receive fine beamforming data based on the received first signals from a calibrated first radar",
+    "reference": "",
+    "where": "claim 4",
+    "features": [],
+    "quote": "Claim 20 is rejected under the same analysis as claim 4."
+   },
+   {
+    "claim": 20,
+    "element": "process the fine beamforming data in conjunction with the received first signals to identify the first pre-detected target data",
+    "reference": "",
+    "where": "claim 4",
+    "features": [],
+    "quote": "Claim 20 is rejected under the same analysis as claim 4."
+   },
+   {
+    "claim": 20,
+    "element": "combine the first pre-detected target data with the fine beamforming data to cancel out grating lobes",
+    "reference": "",
+    "where": "claim 4",
+    "features": [],
+    "quote": "Claim 20 is rejected under the same analysis as claim 4."
+   }
+  ],
+  "model": "claude-opus-5-5",
+  "attempts": 1,
+  "prompt_head": "This rejection sets the CLAIMS against a reference without an element table. For each claim, cut it into limitations (ex"
+ },
+ "802f8de5ac9c92ef0f6ff3baa98d8a0ba214fa59b0f0abaa5257b74d01e5e508": {
+  "answer": {
+   "final": true,
+   "quote": "THIS ACTION IS MADE FINAL."
+  },
+  "model": "claude-opus-5-5",
+  "attempts": 1,
+  "prompt_head": "Is this action final? Return {\"final\": true|false, \"quote\": the words that say so, or null}.\nReturn JSON only. Every \"qu"
+ },
+ "23cda61091a62d7d596e586972360105155f2c7583d78f626a939c271ca743e5": {
+  "answer": [
+   {
+    "claims": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17
+    ],
+    "status": "allowed",
+    "note": "The action states that claims 1-17 are allowed, with claims 2-9 allowable through dependency on claim 1 and claims 11-17 through dependency on claim 10, even though the action is also marked final and refers to a new ground of rejection.",
+    "quote": "Claim 1-17 are allowed."
+   }
+  ],
+  "model": "claude-opus-5-5",
+  "attempts": 1,
+  "prompt_head": "Which claims does this part of the action allow, call allowable if rewritten, or treat as withdrawn or cancelled? Return"
+ },
+ "49cc29c8d63cfc470e1ba66290104a9fb8ba896e778e6df029f93d7018579013": {
+  "answer": [],
+  "model": "claude-opus-5-5",
+  "attempts": 1,
+  "prompt_head": "List each objection (to claims, specification, title, abstract or drawings) in this part of the action: [{\"claims\": [..."
+ },
+ "bdabec90aa0566d202ebf3409da59061a39157a124b165dc41b981a14c110a19": {
+  "answer": [
+   {
+    "kind": "other",
+    "claims": [
+     1
+    ],
+    "limitation": "reference location",
+    "quote": "Examiner interprets the position on the vehicle as the reference location"
+   },
+   {
+    "kind": "other",
+    "claims": [
+     1
+    ],
+    "limitation": "landmark",
+    "quote": "Examiner interprets the static objects as landmarks and as pre-detected targets"
+   },
+   {
+    "kind": "other",
+    "claims": [
+     1
+    ],
+    "limitation": "pre-detected target data",
+    "quote": "Examiner interprets the static objects as landmarks and as pre-detected targets"
+   }
+  ],
+  "model": "claude-opus-5-5",
+  "attempts": 1,
+  "prompt_head": "List each claim interpretation the action states (for example a limitation read under 35 U.S.C. 112(f)): [{\"kind\": \"112f"
+ },
+ "6154d3b3b9b529d9afdc5ed6427c6ea07d3243f4c59ab8b2af5dd715597a9c63": {
+  "answer": {
+   "arguments": [
+    {
+     "id": "A1",
+     "rejection_ground": "35 USC 102(a)(1), claims 1, 10-11",
+     "scheme": "not stated in the action",
+     "element_text": null,
+     "summary": "Applicant argued against the 35 USC 102(a)(1) rejection of claims 1 and 10-11, in remarks the action places at pages 11-17."
+    },
+    {
+     "id": "A2",
+     "rejection_ground": "prior rejection of claim 18 (statute not stated)",
+     "scheme": "not stated in the action",
+     "element_text": null,
+     "summary": "Applicant argued against the prior rejection of claim 18, challenging teachings of the references applied in that rejection."
+    }
+   ],
+   "examiner_reply": [
+    {
+     "answers": "A1",
+     "text": "The examiner found the arguments persuasive and said they overcome the rejection on record.",
+     "quote": "Applicant’s arguments with respect to claims 1, 10-11 under 35 USC 102(a)(1) have been considered persuasive and overcome rejection on record."
+    },
+    {
+     "answers": "A2",
+     "text": "The examiner treated the arguments as moot because the new ground of rejection does not rely on any reference applied in the prior rejection for the challenged matter.",
+     "quote": "Arguments with respect to claim 18 have been considered but are moot because the new ground of rejection does not rely on any reference applied in the prior rejection of record for any teaching or matter specifically challenged in the argument."
+    }
+   ]
+  },
+  "model": "claude-opus-5-5",
+  "attempts": 1,
+  "prompt_head": "If this part of the action answers arguments the applicant made earlier (Response to Arguments), list them: {\"arguments\""
+ }
+}

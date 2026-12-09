@@ -113,6 +113,12 @@ def _locked_spans(s: dict, text: str, sources: dict, conclusions: set) -> list[s
     return spans
 
 
+def heading_upper(heading: str) -> str:
+    """A heading in capitals, a statute's subsection letters kept as the statute writes them (lane PRINTFIX:
+    "§ 112(B)", "§ 102(A)(1)")."""
+    return re.sub(r"(§\s*\d+[A-Za-z]?)((?:\([A-Za-z0-9]+\))+)", lambda m: m[1] + m[2].lower(), heading.upper())
+
+
 def normalize_ws(t: str) -> str:
     return " ".join((t or "").split())
 
@@ -135,7 +141,9 @@ def units(doc: dict, conclusions=()) -> list[tuple[str, list[dict]]]:
                 cur, locked, sents = [], [], []
             links = s.get("support", [])
             quoted = s["type"] == "rule" and links and all(l.get("quote") == s["text"] for l in links)
-            text = _quoted(s["text"]) if quoted else s["text"].rstrip(".") + "."
+            # lane PRINTFIX: a sentence that ends in a quotation closed by its own period (“… P(a).”) takes no second one
+            text = (_quoted(s["text"]) if quoted else s["text"].rstrip() if re.search(r"[.?!][”’]$", s["text"].rstrip())
+                    else s["text"].rstrip(".") + ".")
             # lane OUTPUT: a summary of the action names its page in the sentence itself; no citation follows it
             in_text = s["type"] == "examiner_position" and bool(SUMMARY_LEAD.match(s["text"]))
             cites = [(l["signal"] + " " + c if l.get("signal") and not c.startswith("See") else c)
@@ -236,7 +244,7 @@ def render_doc(response, doc: dict, writer: Callable[..., str] | None = None, *,
     lines += ["REMARKS", ""]
     ids = internal_ids(response.matter)
     for heading, paras in units(doc, conclusions):
-        lines += [heading.upper(), ""]
+        lines += [heading_upper(heading), ""]
         for para in paras:
             text, written, lost = para["text"], None, []
             if writer is not None:
@@ -326,9 +334,12 @@ _EMPTY = [(re.compile(r"\S {2,}\S"), "two spaces where a word was to be printed"
 
 
 def _bad_ranges(text: str) -> list[str]:
-    """Page and line ranges printed backwards: "13-11", "pages 22-5", "ll. 25-3" (never "4:10-25")."""
+    """Page and line ranges printed backwards: "13-11", "pages 22-5", "ll. 25-3" (never "4:10-25"). A date is not a
+    range (lane LOADFIX: "Office Action mailed 2026-05-12" read as 2026-05): ISO dates, 05-12-2026 and 5/12/2026 are
+    blanked first, and a number joined to another by a further hyphen (a chain of three) is never a range."""
     out = []
-    for m in re.finditer(r"(?<![\d:\[\w.])(\d{1,4})\s*[-–]\s*(\d{1,4})(?![\d\]\w])", text):
+    text = re.sub(r"(?<!\d)(?:\d{4}[-–/.]\d{1,2}[-–/.]\d{1,2}|\d{1,2}[-–/.]\d{1,2}[-–/.]\d{2,4})(?!\d)", " ", text)
+    for m in re.finditer(r"(?<![\d:\[\w.\-–])(\d{1,4})\s*[-–]\s*(\d{1,4})(?![\d\]\w]|[-–]\d)", text):
         a, b = int(m[1]), int(m[2])
         if a > b:
             out.append(m.group(0))
@@ -364,6 +375,16 @@ def _source_texts(response, s: dict, link: dict, sources: dict):
         claims = {**{n: c.text for n, c in m.claims.items()}, **{n: c.text for n, c in response.all_claims.items()}}
         words = " ".join(a.words or "" for a in response.amendments)
         yield from [t for t in claims.values() if t] + ([words] if words.strip() else [])
+        # lane LOADFIX item 5: an amended element (a replacement or insertion spliced into the original words) is in
+        # neither the original claim nor the bare amendment words; the claim as amended and each amended element are
+        for n in dict.fromkeys(a.claim for a in response.amendments):
+            try:
+                t = response.claim_text(n)
+            except Exception:
+                t = ""
+            if t:
+                yield t
+        yield from [e.text for a in response.amendments for e in a.new_elements if e.text]
         return
     refs = {r.id: r for r in m.references.values()}
     if getattr(m, "spec", None) is not None:

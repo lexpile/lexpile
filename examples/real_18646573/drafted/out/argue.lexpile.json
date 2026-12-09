@@ -1,0 +1,1692 @@
+{
+ "lexpile": "0.3",
+ "id": "18646573-response_18646573",
+ "title": "Response to Office Action",
+ "pack": "us-patent-prosecution@0.3",
+ "metadata": {
+  "application": "18646573",
+  "strategy": "response_18646573",
+  "generator": "lexpile 0.3.0",
+  "compiled_with_errors": false,
+  "confidence": {
+   "note": "Two figures, never multiplied together. INTEGRITY estimates P(no bad item | every integrity check accepted): citations, quotations, absences, figure readings and amendment support good, the prose saying what the program says, and no sentence characterizing our own specification or claims. PERSUASION is the judge-only estimate that the persuasion points hold; whether the examiner agrees is decided by the examiner's next action, which judge rates alone do not give. Neither covers whether the office action was read into the record correctly.",
+   "gate": {
+    "compared": "integrity P(no bad item | all accepted)",
+    "threshold": 0.99,
+    "all_correct": 0.9912,
+    "floor": 0.9911,
+    "expected_undetected_defects": 0.0089,
+    "status": "integrity NOT MEASURED: figure computed from assumed rates",
+    "require_measured": false
+   },
+   "scores": {
+    "gate": "passed",
+    "persuasiveness": {
+     "score": 0.0452,
+     "status": "estimate",
+     "label": "judge only, per rejection; unmeasured (assumed rates); not combined with any base rate"
+    },
+    "robustness": {
+     "score": null,
+     "status": "not estimated (deferred)",
+     "label": null
+    },
+    "assertiveness": {
+     "score": null,
+     "status": "not estimated (deferred)",
+     "label": null
+    }
+   },
+   "integrity": {
+    "judgments": 8,
+    "measured": 0,
+    "assumed": 8,
+    "all_correct": 0.9912,
+    "floor": 0.9911,
+    "expected_undetected_defects": 0.0089,
+    "prior_bad": 0.05,
+    "prior_bad_status": "assumed",
+    "measured_status": "integrity NOT MEASURED: figure computed from assumed rates",
+    "allowance_classes": {},
+    "catch_all_if_all_bad": 0.8508,
+    "exact_checks": {
+     "exact": 11,
+     "allowance_classes": {},
+     "what": "exact (q = 0): verbatim quotation at a resolved pinpoint after normalization only, claim wording, authority words in a pinned copy; every other match is counted in its allowance class"
+    },
+    "extraction": {
+     "recall": 1.0,
+     "status": "program-built: every citation is in the program (recall 1 by construction)"
+    },
+    "errors": 0
+   },
+   "composition": {
+    "facts_quoted_only": 8,
+    "facts_paraphrased": 0,
+    "own_document_paraphrases": 0,
+    "absences": 0,
+    "claim_recitations": 0,
+    "figure_readings": 0,
+    "authorities": 0,
+    "filed": 0,
+    "examiner_statements": 2,
+    "unsourced_assertions": 0,
+    "arguments": 5,
+    "arguments_by_scheme": {
+     "indefiniteness-cured-by-amendment": 1,
+     "no-anticipation-mischaracterized": 4
+    },
+    "inferences": 3,
+    "inferences_backed": 0,
+    "inferences_unbacked": 3,
+    "inferences_implicit": 0
+   },
+   "persuasion_by_rejection": {
+    "label": "judge only, per rejection; unmeasured (assumed rates); not combined with any base rate",
+    "counts": {
+     "answered-and-carrying": [
+      "R1"
+     ],
+     "answered-doubtful": [
+      "R2"
+     ],
+     "unanswered": [],
+     "held in abeyance": [],
+     "no live claims": []
+    },
+    "weakest": {
+     "rejection": "R2",
+     "status": "answered-doubtful",
+     "estimate": 0.0452
+    }
+   },
+   "persuasion": {
+    "judgments": 20,
+    "measured": 0,
+    "assumed": 20,
+    "all_correct": 0.0,
+    "floor": 0.0,
+    "label": "judge only; no base rate set",
+    "prior": null,
+    "combined": null,
+    "truth_label": "the examiner's next action",
+    "errors": 0
+   }
+  },
+  "pack_file": {
+   "id": "us-patent-prosecution",
+   "version": "0.3.5",
+   "sha256": "ef0fe9b23a9bcab5ac5775e8aa341543f6ad3012b44414d1663aa068d1004b45"
+  }
+ },
+ "sections": [
+  {
+   "id": "amendments",
+   "heading": "Amendments to the Claims"
+  },
+  {
+   "id": "R1",
+   "heading": "Rejection of Claims 1 and 7 under 35 U.S.C. § 112(b)"
+  },
+  {
+   "id": "R2",
+   "heading": "Rejection of Claims 1–20 under 35 U.S.C. § 102(a)(1)"
+  },
+  {
+   "id": "closing",
+   "heading": "Conclusion"
+  }
+ ],
+ "sources": [
+  {
+   "id": "app",
+   "kind": "application",
+   "citation": "Specification of 18646573 as filed",
+   "short": "Spec."
+  },
+  {
+   "id": "oa",
+   "kind": "office_action",
+   "citation": "Office Action",
+   "short": "Office Action"
+  },
+  {
+   "id": "verdegaal",
+   "kind": "case",
+   "citation": "Verdegaal Bros. v. Union Oil Co. of Cal., 814 F.2d 628, {pin} (Fed. Cir. 1987)",
+   "short": "Verdegaal, 814 F.2d at {pin}"
+  },
+  {
+   "id": "mpep",
+   "kind": "mpep",
+   "citation": "MPEP",
+   "version": "Rev. 01.2024 (the latest on uspto.gov on 8 December 2026); each rule's section revision mark is in its verification record"
+  },
+  {
+   "id": "claims",
+   "kind": "claims",
+   "citation": "claim {pin}"
+  },
+  {
+   "id": "sarda",
+   "kind": "prior_art",
+   "citation": "SARDA (US 20230421345)",
+   "short": "SARDA"
+  }
+ ],
+ "sentences": [
+  {
+   "id": "s1",
+   "type": "amendment",
+   "section": "amendments",
+   "text": "Claim 1 is amended to replace “wherein the memory comprises a phase adjusting logic” with “wherein the memory stores a phase adjusting logic”",
+   "support": [
+    {
+     "source": "app",
+     "locator": {
+      "scheme": "paragraph",
+      "para": "[00126]"
+     },
+     "quote": "the phase adjusting logic 724 can be a set of instructions stored within a non-volatile memory that, when executed by the processor(s)/controller(s) 704 can carry out these steps",
+     "verification": {
+      "status": "verified"
+     }
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "type": "amendment",
+   "section": "amendments",
+   "text": "Claim 1 is amended to replace “that is configured to” with “that, when executed by the processor, is configured to”",
+   "support": [
+    {
+     "source": "app",
+     "locator": {
+      "scheme": "paragraph",
+      "para": "[00126]"
+     },
+     "quote": "the phase adjusting logic 724 can be a set of instructions stored within a non-volatile memory that, when executed by the processor(s)/controller(s) 704 can carry out these steps",
+     "verification": {
+      "status": "verified"
+     }
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "type": "amendment",
+   "section": "amendments",
+   "text": "Claim 7 is amended to replace “the memory further comprises a reference timer” with “the device further comprises a reference timer”",
+   "declaration": "needs_support"
+  },
+  {
+   "id": "s4",
+   "type": "amendment",
+   "section": "amendments",
+   "text": "New claim 21 is presented",
+   "support": [
+    {
+     "source": "app",
+     "locator": {
+      "scheme": "paragraph",
+      "para": "[0095]"
+     },
+     "quote": "one of the delay values can be selected as the reference for determining the delay skew associated with each of the plurality of components",
+     "verification": {
+      "status": "verified"
+     }
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "type": "examiner_position",
+   "section": "R1",
+   "text": "The Office Action rejects claims 1 and 7 under 35 U.S.C. § 112(b)",
+   "support": [
+    {
+     "source": "oa",
+     "locator": {
+      "scheme": "pinpoint",
+      "text": "passim"
+     },
+     "verification": {
+      "status": "unchecked"
+     }
+    }
+   ]
+  },
+  {
+   "id": "s6",
+   "type": "examiner_position",
+   "section": "R1",
+   "text": "The Office Action states: “The term ‘memory’ in claims 1, 7 is used by the claim to mean ‘processing or executing,’ while the accepted meaning is ‘storing instruction or logic for processing or executing.’ The term is indefinite because the specification does not clearly redefine the term”",
+   "support": [
+    {
+     "source": "oa",
+     "locator": {
+      "scheme": "pinpoint",
+      "text": "passim"
+     },
+     "verification": {
+      "status": "unchecked"
+     },
+     "quote": "The term “memory” in claims 1, 7 is used by the claim to mean “processing or executing,” while the accepted meaning is “storing instruction or logic for processing or executing.” The term is indefinite because the specification does not clearly redefine the term."
+    }
+   ]
+  },
+  {
+   "id": "s7",
+   "type": "conclusion",
+   "section": "R1",
+   "text": "The position stated above is answered by the amendments of claims 1 and 7",
+   "challenges": [
+    "s6"
+   ]
+  },
+  {
+   "id": "s8",
+   "type": "conclusion",
+   "section": "R1",
+   "text": "The §112(b) rejection of claims 1 and 7 is therefore answered",
+   "resolves": [
+    "R1"
+   ]
+  },
+  {
+   "id": "s9",
+   "type": "examiner_position",
+   "section": "R2",
+   "text": "The Office Action rejects claims 1–20 under 35 U.S.C. § 102(a)(1) as anticipated by SARDA",
+   "support": [
+    {
+     "source": "oa",
+     "locator": {
+      "scheme": "pinpoint",
+      "text": "passim"
+     },
+     "verification": {
+      "status": "unchecked"
+     }
+    }
+   ]
+  },
+  {
+   "id": "s10",
+   "type": "examiner_position",
+   "section": "R2",
+   "text": "The Office Action asserts that SARDA discloses “provide a corresponding output synchronization signal of the plurality of output synchronization signals to each of the plurality of components” at fig. 1, par. 25, pointing to “The SYNC output from the master timing card (TC) is the global SYNC used by all the line cards(LC) for their ToD rollover alignment”",
+   "support": [
+    {
+     "source": "oa",
+     "locator": {
+      "scheme": "pinpoint",
+      "text": "passim"
+     },
+     "verification": {
+      "status": "unchecked"
+     }
+    }
+   ],
+   "attrs": {
+    "mapping": "mischaracterized"
+   }
+  },
+  {
+   "id": "s11",
+   "type": "rule",
+   "section": "R2",
+   "text": "A claim is anticipated only if each and every element as set forth in the claim is found, either expressly or inherently described, in a single prior art reference",
+   "support": [
+    {
+     "source": "verdegaal",
+     "locator": {
+      "scheme": "page",
+      "page": "631"
+     },
+     "verification": {
+      "status": "verified",
+      "note": "checked against Verdegaal Bros. v. Union Oil Co. of Cal., 814 F.2d 628, 631 (Fed. Cir. 1987); MPEP 2131 by a model, not a person (2026-12-08); text sha256 085fa0964377"
+     },
+     "quote": "A claim is anticipated only if each and every element as set forth in the claim is found, either expressly or inherently described, in a single prior art reference"
+    },
+    {
+     "source": "mpep",
+     "locator": {
+      "scheme": "section",
+      "section": "2131"
+     },
+     "verification": {
+      "status": "verified",
+      "note": "checked against Verdegaal Bros. v. Union Oil Co. of Cal., 814 F.2d 628, 631 (Fed. Cir. 1987); MPEP 2131 by a model, not a person (2026-12-08); text sha256 085fa0964377"
+     },
+     "quote": "A claim is anticipated only if each and every element as set forth in the claim is found, either expressly or inherently described, in a single prior art reference"
+    }
+   ]
+  },
+  {
+   "id": "s12",
+   "type": "claim_language",
+   "section": "R2",
+   "text": "Claim 1 recites “provide a corresponding output synchronization signal of the plurality of output synchronization signals to each of the plurality of components”",
+   "support": [
+    {
+     "source": "claims",
+     "locator": {
+      "scheme": "pinpoint",
+      "text": "1"
+     },
+     "quote": "provide a corresponding output synchronization signal of the plurality of output synchronization signals to each of the plurality of components",
+     "verification": {
+      "status": "verified"
+     }
+    }
+   ]
+  },
+  {
+   "id": "s13",
+   "type": "examiner_position",
+   "section": "R2",
+   "text": "The Office Action states: “The master timing card 103 supplies a SYNC signal and system clock signal (SYSCLK) to the slave line card 101 generated using PLL 117 and dividers (not shown)”",
+   "support": [
+    {
+     "source": "oa",
+     "locator": {
+      "scheme": "pinpoint",
+      "text": "passim"
+     },
+     "verification": {
+      "status": "unchecked"
+     },
+     "quote": "The master timing card 103 supplies a SYNC signal and system clock signal (SYSCLK) to the slave line card 101 generated using PLL 117 and dividers (not shown)"
+    }
+   ]
+  },
+  {
+   "id": "s14",
+   "type": "examiner_position",
+   "section": "R2",
+   "text": "The Office Action states: “provide a corresponding output synchronization signal of the plurality of output synchronization signals to each of the plurality of components (fig. 1, par. 25, The SYNC output from the master timing card (TC) is the global SYNC used by all the line cards(LC) for their ToD rollover alignment)”",
+   "support": [
+    {
+     "source": "oa",
+     "locator": {
+      "scheme": "pinpoint",
+      "text": "passim"
+     },
+     "verification": {
+      "status": "unchecked"
+     },
+     "quote": "provide a corresponding output synchronization signal of the plurality of output synchronization signals to each of the plurality of components (fig. 1, par. 25, The SYNC output from the master timing card (TC) is the global SYNC used by all the line cards(LC) for their ToD rollover alignment)"
+    }
+   ]
+  },
+  {
+   "id": "s15",
+   "type": "fact",
+   "section": "R2",
+   "text": "SARDA states: “The SYNC output from the master timing card (TC) is the global SYNC used by all the line cards(LC) for their ToD rollover alignment”",
+   "support": [
+    {
+     "source": "sarda",
+     "locator": {
+      "scheme": "paragraph",
+      "para": "[0026]"
+     },
+     "quote": "The SYNC output from the master timing card (TC) is the global SYNC used by all the line cards(LC) for their ToD rollover alignment",
+     "verification": {
+      "status": "verified",
+      "note": "the fact is the quotation itself, found by code; no judge was asked; quote checked against the passage at [0026]"
+     }
+    }
+   ]
+  },
+  {
+   "id": "s16",
+   "type": "fact",
+   "section": "R2",
+   "text": "SARDA states: “The master timing card 103 supplies the SYSCLK and SYNC signal to all of the master line cards 105 over backplane 119”",
+   "support": [
+    {
+     "source": "sarda",
+     "locator": {
+      "scheme": "paragraph",
+      "para": "[0026]"
+     },
+     "quote": "The master timing card 103 supplies the SYSCLK and SYNC signal to all of the master line cards 105 over backplane 119",
+     "verification": {
+      "status": "verified",
+      "note": "the fact is the quotation itself, found by code; no judge was asked; quote checked against the passage at [0026]"
+     }
+    }
+   ]
+  },
+  {
+   "id": "s17",
+   "type": "argument",
+   "section": "R2",
+   "text": "The Office Action reads the claimed input synchronization signal on the SYNC signal that SARDA's master timing card supplies to the line cards, and reads the output synchronization signal provided to each component on the global SYNC output from that same master timing card; in SARDA that global SYNC is one signal, the same for every line card, so on the Office Action's own reading the signal provided to each component is the input signal itself.",
+   "declaration": "needs_support"
+  },
+  {
+   "id": "s18",
+   "type": "argument",
+   "section": "R2",
+   "text": "The cited passage of SARDA does not disclose “provide a corresponding output synchronization signal of the plurality of output synchronization signals to each of the plurality of components” as recited in claim 1",
+   "challenges": [
+    "s10"
+   ]
+  },
+  {
+   "id": "s19",
+   "type": "examiner_position",
+   "section": "R2",
+   "text": "The Office Action asserts that SARDA discloses “generate a plurality of output synchronization signals by applying a plurality of phase adjustments to the input synchronization signal” at par. 26, 28, pointing to “Each of the line cards 101 and 105 generate the SYNC signal by dividing the SYSCLK generated by PLL 121 in a divider” and “the line card PLLs generate a local SYSCLK and SYNC signal that is phase and frequency aligned with the distributed SYSCLK and SYNC signal”",
+   "support": [
+    {
+     "source": "oa",
+     "locator": {
+      "scheme": "pinpoint",
+      "text": "passim"
+     },
+     "verification": {
+      "status": "unchecked"
+     }
+    }
+   ],
+   "attrs": {
+    "mapping": "mischaracterized"
+   }
+  },
+  {
+   "id": "s20",
+   "type": "claim_language",
+   "section": "R2",
+   "text": "Claim 1 recites “generate a plurality of output synchronization signals by applying a plurality of phase adjustments to the input synchronization signal”",
+   "support": [
+    {
+     "source": "claims",
+     "locator": {
+      "scheme": "pinpoint",
+      "text": "1"
+     },
+     "quote": "generate a plurality of output synchronization signals by applying a plurality of phase adjustments to the input synchronization signal",
+     "verification": {
+      "status": "verified"
+     }
+    }
+   ]
+  },
+  {
+   "id": "s21",
+   "type": "fact",
+   "section": "R2",
+   "text": "SARDA states: “Each of the line cards 101 and 105 generate the SYNC signal by dividing the SYSCLK generated by PLL 121 in a divider”",
+   "support": [
+    {
+     "source": "sarda",
+     "locator": {
+      "scheme": "paragraph",
+      "para": "[0026]"
+     },
+     "quote": "Each of the line cards 101 and 105 generate the SYNC signal by dividing the SYSCLK generated by PLL 121 in a divider",
+     "verification": {
+      "status": "verified",
+      "note": "the fact is the quotation itself, found by code; no judge was asked; quote checked against the passage at [0026]"
+     }
+    }
+   ]
+  },
+  {
+   "id": "s22",
+   "type": "fact",
+   "section": "R2",
+   "text": "SARDA states: “SYNC is an integer divided down and edge aligned version of the system clock signal SYSCLK”",
+   "support": [
+    {
+     "source": "sarda",
+     "locator": {
+      "scheme": "paragraph",
+      "para": "[0026]"
+     },
+     "quote": "SYNC is an integer divided down and edge aligned version of the system clock signal SYSCLK",
+     "verification": {
+      "status": "verified",
+      "note": "the fact is the quotation itself, found by code; no judge was asked; quote checked against the passage at [0026]"
+     }
+    }
+   ]
+  },
+  {
+   "id": "s23",
+   "type": "fact",
+   "section": "R2",
+   "text": "SARDA states: “The distributed SYSCLK is supplied as a reference clock to the PLL 121 within each of the line cards and the line card PLLs generate a local SYSCLK and SYNC signal that is phase and frequency aligned with the distributed SYSCLK and SYNC signal”",
+   "support": [
+    {
+     "source": "sarda",
+     "locator": {
+      "scheme": "paragraph",
+      "para": "[0028]"
+     },
+     "quote": "The distributed SYSCLK is supplied as a reference clock to the PLL 121 within each of the line cards and the line card PLLs generate a local SYSCLK and SYNC signal that is phase and frequency aligned with the distributed SYSCLK and SYNC signal",
+     "verification": {
+      "status": "verified",
+      "note": "the fact is the quotation itself, found by code; no judge was asked; quote checked against the passage at [0028]"
+     }
+    }
+   ]
+  },
+  {
+   "id": "s24",
+   "type": "argument",
+   "section": "R2",
+   "text": "In the passages the Office Action cites, each SARDA line card makes its SYNC by dividing down a clock, the local SYSCLK of that card's own PLL, and that local SYNC is phase and frequency aligned with the distributed SYNC: the line card regenerates the SYNC it receives from its own clock rather than shifting the received SYNC.",
+   "declaration": "needs_support"
+  },
+  {
+   "id": "s25",
+   "type": "argument",
+   "section": "R2",
+   "text": "The cited passage of SARDA does not disclose “generate a plurality of output synchronization signals by applying a plurality of phase adjustments to the input synchronization signal” as recited in claim 1",
+   "challenges": [
+    "s19"
+   ]
+  },
+  {
+   "id": "s26",
+   "type": "examiner_position",
+   "section": "R2",
+   "text": "The Office Action asserts that SARDA discloses “generating a plurality of output synchronization signals by applying a plurality of phase adjustments on the input synchronization signal” at par. 26, 28, pointing to “Each of the line cards 101 and 105 generate the SYNC signal by dividing the SYSCLK generated by PLL 121 in a divider” and “the line card PLLs generate a local SYSCLK and SYNC signal that is phase and frequency aligned with the distributed SYSCLK and SYNC signal”",
+   "support": [
+    {
+     "source": "oa",
+     "locator": {
+      "scheme": "pinpoint",
+      "text": "passim"
+     },
+     "verification": {
+      "status": "unchecked"
+     }
+    }
+   ],
+   "attrs": {
+    "mapping": "mischaracterized"
+   }
+  },
+  {
+   "id": "s27",
+   "type": "claim_language",
+   "section": "R2",
+   "text": "Claim 19 recites “generating a plurality of output synchronization signals by applying a plurality of phase adjustments on the input synchronization signal”",
+   "support": [
+    {
+     "source": "claims",
+     "locator": {
+      "scheme": "pinpoint",
+      "text": "19"
+     },
+     "quote": "generating a plurality of output synchronization signals by applying a plurality of phase adjustments on the input synchronization signal",
+     "verification": {
+      "status": "verified"
+     }
+    }
+   ]
+  },
+  {
+   "id": "s28",
+   "type": "procedural",
+   "section": "R2",
+   "text": "As to this position, Applicant also relies on SARDA [0026] and SARDA [0028], quoted above"
+  },
+  {
+   "id": "s29",
+   "type": "argument",
+   "section": "R2",
+   "text": "The cited passage of SARDA does not disclose “generating a plurality of output synchronization signals by applying a plurality of phase adjustments on the input synchronization signal” as recited in claim 19",
+   "challenges": [
+    "s26"
+   ]
+  },
+  {
+   "id": "s30",
+   "type": "examiner_position",
+   "section": "R2",
+   "text": "The Office Action asserts that SARDA discloses “modify the input clock signal based on a delay skew associated with each of the plurality of components to obtain a plurality of output clock signals” at fig. 4A, par. 30, 31, pointing to “The Δt boxes shown in FIG. 4A represent the adjustments made to account for the delay in the SYNC and SYSCLK signals supplied from the master timing card 401” and “input delay adjustments in the line card realign the SYSCLK edges back to the original alignment reference line 421”",
+   "support": [
+    {
+     "source": "oa",
+     "locator": {
+      "scheme": "pinpoint",
+      "text": "passim"
+     },
+     "verification": {
+      "status": "unchecked"
+     }
+    }
+   ],
+   "attrs": {
+    "mapping": "mischaracterized"
+   }
+  },
+  {
+   "id": "s31",
+   "type": "claim_language",
+   "section": "R2",
+   "text": "Claim 13 recites “modify the input clock signal based on a delay skew associated with each of the plurality of components to obtain a plurality of output clock signals”",
+   "support": [
+    {
+     "source": "claims",
+     "locator": {
+      "scheme": "pinpoint",
+      "text": "13"
+     },
+     "quote": "modify the input clock signal based on a delay skew associated with each of the plurality of components to obtain a plurality of output clock signals",
+     "verification": {
+      "status": "verified"
+     }
+    }
+   ]
+  },
+  {
+   "id": "s32",
+   "type": "fact",
+   "section": "R2",
+   "text": "SARDA states: “FIG. 4A shows a master timing card 401 supplying a line card 403 with the SYSCLK signal 405 and the SYNC signal 407 through backplane drivers, receivers and PCB traces 409”",
+   "support": [
+    {
+     "source": "sarda",
+     "locator": {
+      "scheme": "paragraph",
+      "para": "[0031]"
+     },
+     "quote": "FIG. 4A shows a master timing card 401 supplying a line card 403 with the SYSCLK signal 405 and the SYNC signal 407 through backplane drivers, receivers and PCB traces 409",
+     "verification": {
+      "status": "verified",
+      "note": "the fact is the quotation itself, found by code; no judge was asked; quote checked against the passage at [0031]"
+     }
+    }
+   ]
+  },
+  {
+   "id": "s33",
+   "type": "fact",
+   "section": "R2",
+   "text": "SARDA states: “The Δt boxes shown in FIG. 4A represent the adjustments made to account for the delay in the SYNC and SYSCLK signals supplied from the master timing card 401”",
+   "support": [
+    {
+     "source": "sarda",
+     "locator": {
+      "scheme": "paragraph",
+      "para": "[0031]"
+     },
+     "quote": "The Δt boxes shown in FIG. 4A represent the adjustments made to account for the delay in the SYNC and SYSCLK signals supplied from the master timing card 401",
+     "verification": {
+      "status": "verified",
+      "note": "the fact is the quotation itself, found by code; no judge was asked; quote checked against the passage at [0031]"
+     }
+    }
+   ]
+  },
+  {
+   "id": "s34",
+   "type": "fact",
+   "section": "R2",
+   "text": "SARDA states: “At D, input delay adjustments in the line card realign the SYSCLK edges back to the original alignment reference line 421 but do not realign SYSCLK and SYNC”",
+   "support": [
+    {
+     "source": "sarda",
+     "locator": {
+      "scheme": "paragraph",
+      "para": "[0031]"
+     },
+     "quote": "At D, input delay adjustments in the line card realign the SYSCLK edges back to the original alignment reference line 421 but do not realign SYSCLK and SYNC",
+     "verification": {
+      "status": "verified",
+      "note": "the fact is the quotation itself, found by code; no judge was asked; quote checked against the passage at [0031]"
+     }
+    }
+   ]
+  },
+  {
+   "id": "s35",
+   "type": "argument",
+   "section": "R2",
+   "text": "In the passage the Office Action cites, the Fig. 4A adjustments are made in a line card to the SYSCLK and SYNC that this one card receives from the master timing card, to account for the delay of the signals supplied to it, and they bring that card's SYSCLK edges back to the original alignment reference line.",
+   "declaration": "needs_support"
+  },
+  {
+   "id": "s36",
+   "type": "argument",
+   "section": "R2",
+   "text": "The cited passage of SARDA does not disclose “modify the input clock signal based on a delay skew associated with each of the plurality of components to obtain a plurality of output clock signals” as recited in claim 13",
+   "challenges": [
+    "s30"
+   ]
+  },
+  {
+   "id": "s37",
+   "type": "conclusion",
+   "section": "R2",
+   "text": "SARDA therefore does not anticipate claims 1, 13 and 19"
+  },
+  {
+   "id": "s38",
+   "type": "claim_language",
+   "section": "R2",
+   "text": "Claim 2 recites “The device of claim 1”",
+   "support": [
+    {
+     "source": "claims",
+     "locator": {
+      "scheme": "pinpoint",
+      "text": "2"
+     },
+     "quote": "The device of claim 1",
+     "verification": {
+      "status": "verified"
+     }
+    }
+   ]
+  },
+  {
+   "id": "s39",
+   "type": "claim_language",
+   "section": "R2",
+   "text": "Claim 3 recites “The device of claim 1”",
+   "support": [
+    {
+     "source": "claims",
+     "locator": {
+      "scheme": "pinpoint",
+      "text": "3"
+     },
+     "quote": "The device of claim 1",
+     "verification": {
+      "status": "verified"
+     }
+    }
+   ]
+  },
+  {
+   "id": "s40",
+   "type": "claim_language",
+   "section": "R2",
+   "text": "Claim 4 recites “The device of claim 1”",
+   "support": [
+    {
+     "source": "claims",
+     "locator": {
+      "scheme": "pinpoint",
+      "text": "4"
+     },
+     "quote": "The device of claim 1",
+     "verification": {
+      "status": "verified"
+     }
+    }
+   ]
+  },
+  {
+   "id": "s41",
+   "type": "claim_language",
+   "section": "R2",
+   "text": "Claim 5 recites “The device of claim 4”",
+   "support": [
+    {
+     "source": "claims",
+     "locator": {
+      "scheme": "pinpoint",
+      "text": "5"
+     },
+     "quote": "The device of claim 4",
+     "verification": {
+      "status": "verified"
+     }
+    }
+   ]
+  },
+  {
+   "id": "s42",
+   "type": "claim_language",
+   "section": "R2",
+   "text": "Claim 6 recites “The device of claim 4”",
+   "support": [
+    {
+     "source": "claims",
+     "locator": {
+      "scheme": "pinpoint",
+      "text": "6"
+     },
+     "quote": "The device of claim 4",
+     "verification": {
+      "status": "verified"
+     }
+    }
+   ]
+  },
+  {
+   "id": "s43",
+   "type": "claim_language",
+   "section": "R2",
+   "text": "Claim 7 recites “The device of claim 1”",
+   "support": [
+    {
+     "source": "claims",
+     "locator": {
+      "scheme": "pinpoint",
+      "text": "7"
+     },
+     "quote": "The device of claim 1",
+     "verification": {
+      "status": "verified"
+     }
+    }
+   ]
+  },
+  {
+   "id": "s44",
+   "type": "claim_language",
+   "section": "R2",
+   "text": "Claim 8 recites “The device of claim 7”",
+   "support": [
+    {
+     "source": "claims",
+     "locator": {
+      "scheme": "pinpoint",
+      "text": "8"
+     },
+     "quote": "The device of claim 7",
+     "verification": {
+      "status": "verified"
+     }
+    }
+   ]
+  },
+  {
+   "id": "s45",
+   "type": "claim_language",
+   "section": "R2",
+   "text": "Claim 9 recites “The device of claim 1”",
+   "support": [
+    {
+     "source": "claims",
+     "locator": {
+      "scheme": "pinpoint",
+      "text": "9"
+     },
+     "quote": "The device of claim 1",
+     "verification": {
+      "status": "verified"
+     }
+    }
+   ]
+  },
+  {
+   "id": "s46",
+   "type": "claim_language",
+   "section": "R2",
+   "text": "Claim 10 recites “The device of claim 1”",
+   "support": [
+    {
+     "source": "claims",
+     "locator": {
+      "scheme": "pinpoint",
+      "text": "10"
+     },
+     "quote": "The device of claim 1",
+     "verification": {
+      "status": "verified"
+     }
+    }
+   ]
+  },
+  {
+   "id": "s47",
+   "type": "claim_language",
+   "section": "R2",
+   "text": "Claim 11 recites “The device of claim 10”",
+   "support": [
+    {
+     "source": "claims",
+     "locator": {
+      "scheme": "pinpoint",
+      "text": "11"
+     },
+     "quote": "The device of claim 10",
+     "verification": {
+      "status": "verified"
+     }
+    }
+   ]
+  },
+  {
+   "id": "s48",
+   "type": "claim_language",
+   "section": "R2",
+   "text": "Claim 12 recites “The device of claim 1”",
+   "support": [
+    {
+     "source": "claims",
+     "locator": {
+      "scheme": "pinpoint",
+      "text": "12"
+     },
+     "quote": "The device of claim 1",
+     "verification": {
+      "status": "verified"
+     }
+    }
+   ]
+  },
+  {
+   "id": "s49",
+   "type": "claim_language",
+   "section": "R2",
+   "text": "Claim 14 recites “The device of claim 13”",
+   "support": [
+    {
+     "source": "claims",
+     "locator": {
+      "scheme": "pinpoint",
+      "text": "14"
+     },
+     "quote": "The device of claim 13",
+     "verification": {
+      "status": "verified"
+     }
+    }
+   ]
+  },
+  {
+   "id": "s50",
+   "type": "claim_language",
+   "section": "R2",
+   "text": "Claim 15 recites “The device of claim 14”",
+   "support": [
+    {
+     "source": "claims",
+     "locator": {
+      "scheme": "pinpoint",
+      "text": "15"
+     },
+     "quote": "The device of claim 14",
+     "verification": {
+      "status": "verified"
+     }
+    }
+   ]
+  },
+  {
+   "id": "s51",
+   "type": "claim_language",
+   "section": "R2",
+   "text": "Claim 16 recites “The device of claim 15”",
+   "support": [
+    {
+     "source": "claims",
+     "locator": {
+      "scheme": "pinpoint",
+      "text": "16"
+     },
+     "quote": "The device of claim 15",
+     "verification": {
+      "status": "verified"
+     }
+    }
+   ]
+  },
+  {
+   "id": "s52",
+   "type": "claim_language",
+   "section": "R2",
+   "text": "Claim 17 recites “The device of claim 13”",
+   "support": [
+    {
+     "source": "claims",
+     "locator": {
+      "scheme": "pinpoint",
+      "text": "17"
+     },
+     "quote": "The device of claim 13",
+     "verification": {
+      "status": "verified"
+     }
+    }
+   ]
+  },
+  {
+   "id": "s53",
+   "type": "claim_language",
+   "section": "R2",
+   "text": "Claim 18 recites “The device of claim 17”",
+   "support": [
+    {
+     "source": "claims",
+     "locator": {
+      "scheme": "pinpoint",
+      "text": "18"
+     },
+     "quote": "The device of claim 17",
+     "verification": {
+      "status": "verified"
+     }
+    }
+   ]
+  },
+  {
+   "id": "s54",
+   "type": "claim_language",
+   "section": "R2",
+   "text": "Claim 20 recites “The method of claim 19”",
+   "support": [
+    {
+     "source": "claims",
+     "locator": {
+      "scheme": "pinpoint",
+      "text": "20"
+     },
+     "quote": "The method of claim 19",
+     "verification": {
+      "status": "verified"
+     }
+    }
+   ]
+  },
+  {
+   "id": "s55",
+   "type": "conclusion",
+   "section": "R2",
+   "text": "Claims 2–12, 14–18 and 20 depend from the claims addressed above and are patentable over SARDA for at least the same reasons",
+   "resolves": [
+    "R2"
+   ]
+  },
+  {
+   "id": "s56",
+   "type": "request",
+   "section": "closing",
+   "text": "Applicant requests withdrawal of the rejection of claims 1 and 7 under 35 U.S.C. § 112(b)"
+  },
+  {
+   "id": "s57",
+   "type": "request",
+   "section": "closing",
+   "text": "Applicant requests withdrawal of the rejection of claims 1–20 under 35 U.S.C. § 102(a)(1)"
+  }
+ ],
+ "inferences": [
+  {
+   "id": "i1",
+   "conclusion": "s7",
+   "premises": [
+    "s6",
+    "s1",
+    "s2",
+    "s3"
+   ],
+   "scheme": "indefiniteness-cured-by-amendment"
+  },
+  {
+   "id": "i2",
+   "conclusion": "s8",
+   "premises": [
+    "s7"
+   ]
+  },
+  {
+   "id": "i3",
+   "conclusion": "s17",
+   "premises": [
+    "s13",
+    "s14",
+    "s15",
+    "s16"
+   ]
+  },
+  {
+   "id": "i4",
+   "conclusion": "s18",
+   "premises": [
+    "s11",
+    "s12",
+    "s10",
+    "s13",
+    "s14",
+    "s15",
+    "s16",
+    "s17"
+   ],
+   "scheme": "no-anticipation-mischaracterized"
+  },
+  {
+   "id": "i5",
+   "conclusion": "s24",
+   "premises": [
+    "s21",
+    "s22",
+    "s23"
+   ]
+  },
+  {
+   "id": "i6",
+   "conclusion": "s25",
+   "premises": [
+    "s11",
+    "s20",
+    "s19",
+    "s21",
+    "s22",
+    "s23",
+    "s24"
+   ],
+   "scheme": "no-anticipation-mischaracterized"
+  },
+  {
+   "id": "i7",
+   "conclusion": "s29",
+   "premises": [
+    "s11",
+    "s27",
+    "s26",
+    "s21",
+    "s22",
+    "s23",
+    "s24"
+   ],
+   "scheme": "no-anticipation-mischaracterized"
+  },
+  {
+   "id": "i8",
+   "conclusion": "s35",
+   "premises": [
+    "s32",
+    "s33",
+    "s34"
+   ]
+  },
+  {
+   "id": "i9",
+   "conclusion": "s36",
+   "premises": [
+    "s11",
+    "s31",
+    "s30",
+    "s32",
+    "s33",
+    "s34",
+    "s35"
+   ],
+   "scheme": "no-anticipation-mischaracterized"
+  },
+  {
+   "id": "i10",
+   "conclusion": "s37",
+   "premises": [
+    "s18",
+    "s25",
+    "s29",
+    "s36"
+   ]
+  },
+  {
+   "id": "i11",
+   "conclusion": "s55",
+   "premises": [
+    "s37",
+    "s18",
+    "s25",
+    "s29",
+    "s36",
+    "s38",
+    "s39",
+    "s40",
+    "s41",
+    "s42",
+    "s43",
+    "s44",
+    "s45",
+    "s46",
+    "s47",
+    "s48",
+    "s49",
+    "s50",
+    "s51",
+    "s52",
+    "s53",
+    "s54"
+   ],
+   "scheme": "allowable-by-dependency"
+  },
+  {
+   "id": "i12",
+   "conclusion": "s56",
+   "premises": [
+    "s8"
+   ]
+  },
+  {
+   "id": "i13",
+   "conclusion": "s57",
+   "premises": [
+    "s55"
+   ]
+  }
+ ],
+ "issues": [
+  {
+   "id": "R1",
+   "raised_by": [
+    "s5"
+   ],
+   "title": "Claims 1 and 7, §112(b)",
+   "ground": "112b"
+  },
+  {
+   "id": "R2",
+   "raised_by": [
+    "s9"
+   ],
+   "title": "Claims 1–20, §102(a)(1) over SARDA",
+   "ground": "102"
+  }
+ ],
+ "judgments": [
+  {
+   "target": {
+    "kind": "support",
+    "id": "s1",
+    "index": 0
+   },
+   "by": {
+    "kind": "model",
+    "name": "claude-sonnet-5-5 adapt-judge/0.5"
+   },
+   "answer": "supported: The spec says the phase adjusting logic can be a set of instructions stored within a non-volatile memory, which supports the memory storing a phase adjusting logic.",
+   "shown": "ADDED WORDS (claim 1): wherein the memory stores a phase adjusting logic\n[Spec., [00126]] In many embodiments, the device 700 can include a phase adjusting logic 724 that can be configured to perform one or more of the various steps, processes, operations, and/or other methods that are described above. Often, the phase adjusting logic 724 can be a set of instructions stored within a non-volatile memory that, when executed by the processor(s)/controller(s) 704 can carry out these steps, etc. In some embodiments, the phase adjusting logic 724 may be a client application that resides on a network-connected device, such as, but not limited to, a server, switch, personal or mobile computing device, an access point (AP). In certain embodiments, the phase adjusting logic 724 can enable time synchronization of a plurality of components of the device 700 using phase-aligned output synchronization signals. Examples of the components that can be time synchronized using phase-aligned output synchronization signals may include, but are not limited to, communication ports, security modules, antenna arrays, radio frequency components, power management components, or the like.",
+   "flag": false,
+   "prompt_version": "patents-judge/0.2"
+  },
+  {
+   "target": {
+    "kind": "support",
+    "id": "s2",
+    "index": 0
+   },
+   "by": {
+    "kind": "model",
+    "name": "claude-sonnet-5-5 adapt-judge/0.5"
+   },
+   "answer": "supported: Paragraph [00126] describes the phase adjusting logic as a set of instructions stored in non-volatile memory that, when executed by the processor(s)/controller(s) 704, can carry out the steps, which supports 'that, when executed by the processor, is configured to'.",
+   "shown": "ADDED WORDS (claim 1): that, when executed by the processor, is configured to\n[Spec., [00126]] In many embodiments, the device 700 can include a phase adjusting logic 724 that can be configured to perform one or more of the various steps, processes, operations, and/or other methods that are described above. Often, the phase adjusting logic 724 can be a set of instructions stored within a non-volatile memory that, when executed by the processor(s)/controller(s) 704 can carry out these steps, etc. In some embodiments, the phase adjusting logic 724 may be a client application that resides on a network-connected device, such as, but not limited to, a server, switch, personal or mobile computing device, an access point (AP). In certain embodiments, the phase adjusting logic 724 can enable time synchronization of a plurality of components of the device 700 using phase-aligned output synchronization signals. Examples of the components that can be time synchronized using phase-aligned output synchronization signals may include, but are not limited to, communication ports, security modules, antenna arrays, radio frequency components, power management components, or the like.",
+   "flag": false,
+   "prompt_version": "patents-judge/0.2"
+  },
+  {
+   "target": {
+    "kind": "support",
+    "id": "s4",
+    "index": 0
+   },
+   "by": {
+    "kind": "model",
+    "name": "claude-sonnet-5-5 adapt-judge/0.5"
+   },
+   "answer": "supported: Spec [0095] describes delay skew indicating a difference between a component's delay and a reference delay, and selecting one of the delay values as the reference; 'delays associated with the plurality of components' is supported by the delay values being associated with the components.",
+   "shown": "ADDED WORDS (claim 21): The device of claim 4, wherein the delay skew associated with each component of the plurality of components indicates a difference between the delay associated with the component and a reference delay, and wherein one of the delays associated with the plurality of components is selected as the reference delay.\n[Spec., [0095]] In further embodiments, the process 500 may determine a delay skew associated with each of the plurality of components (block 530). The delay skew associated with each of the plurality of components may be determined based on the input setting. Delay skew associated with a component may indicate a difference between the delay associated with the component and a reference delay. In still more embodiments, one of the delay values can be selected as the reference for determining the delay skew associated with each of the plurality of components.",
+   "flag": false,
+   "prompt_version": "patents-judge/0.2"
+  },
+  {
+   "target": {
+    "kind": "inference",
+    "id": "i4"
+   },
+   "by": {
+    "kind": "model",
+    "name": "claude-sonnet-5-5 adapt-judge/0.5"
+   },
+   "answer": "supported: Both passages come from SARDA's same disclosure: the cited par. 25 describes the FIG. 1 architecture (master timing card 103, line cards, ToD counters), and par. 26 continues it, stating verbatim that the SYNC output from the master timing card is the global SYNC used by all line cards for ToD rollover alignment, which answers the examiner's feature.",
+   "shown": "THE EXAMINER'S FEATURE: The SYNC output from the master timing card (TC) is the global SYNC used by all the line cards(LC) for their ToD rollover alignment\nTHE EXAMINER'S WORDS: The SYNC output from the master timing card (TC) is the global SYNC used by all the line cards(LC) for their ToD rollover alignment\nEXAMINER CITED SARDA par. 25: [SARDA, [0025]] FIG. 1 shows a typical architecture of communication network box 100 with a slave line card (LC) 101, a master timing card (TC) 103, and multiple master line cards 105. The data_out 109 from each line card is time stamped using time stamps from local Time of Day (ToD) counters 111. One challenge is to keep the ToD on the slave line card in alignment with the network timestamps from the incoming data stream on data_in 116. Another challenge is to maintain the ToD counters across different line cards in alignment over process, voltage, and temperature (PVT) variations so that all data_out 109 with their time stamps are aligned with each other and the incoming network time supplied on data_in 116.\nTHE FACT READS [0026]: The master timing card 103 supplies a SYNC signal and system clock signal (SYSCLK) to the slave line card 101 generated using PLL 117 and dividers (not shown). The SYNC signal is also referred to as the FSYNC (frame sync) signal in certain contexts as the signal has different names (SYNC or FSYNC) at the system level or integrated circuit level inside the network box. The signal will be referred to as the SYNC signal herein for ease of reference. The master timing card 103 supplies the SYSCLK and SYNC signal to all of the master line cards 105 over backplane 119. The SYNC signal is a global signal inside the network system box 100 that signifies the right moment/edge for the Time of Day (ToD) counters 111 to rollover. The SYNC signal has a frequency range of 1 kHz to pp2s (pulse per 2 seconds). In many network systems the SYNC signal is 1 pulse per second (1PPS). SYNC is an integer divided down and edge aligned version of the system clock signal SYSCLK. The SYNC output from the master timing card (TC) is the global SYNC used by all the line cards(LC) for their ToD rollover alignment. The various ToD counters 111 contain the same value and turnover at the same time based on the SYNC signal. Each of the line cards 101 and 105 generate the SYNC signal by dividing the SYSCLK generated by PLL 121 in a divider (not shown in FIG. 1 ) to the desired frequency.",
+   "flag": false,
+   "prompt_version": "patents-judge/0.2"
+  },
+  {
+   "target": {
+    "kind": "inference",
+    "id": "i4"
+   },
+   "by": {
+    "kind": "model",
+    "name": "claude-sonnet-5-5 adapt-judge/0.5"
+   },
+   "answer": "supported: Both passages come from SARDA [0026], which is the cited disclosure of the master timing card's SYNC being the global signal for ToD rollover. The statement that the master timing card supplies SYSCLK and SYNC to all master line cards over the backplane is the same disclosure as the examiner's feature that its SYNC output is the global SYNC used by all the line cards for ToD rollover alignment, so the second answers the cited feature.",
+   "shown": "THE EXAMINER'S FEATURE: The SYNC output from the master timing card (TC) is the global SYNC used by all the line cards(LC) for their ToD rollover alignment\nTHE EXAMINER'S WORDS: The SYNC output from the master timing card (TC) is the global SYNC used by all the line cards(LC) for their ToD rollover alignment\nEXAMINER CITED SARDA par. 25: [SARDA, [0025]] FIG. 1 shows a typical architecture of communication network box 100 with a slave line card (LC) 101, a master timing card (TC) 103, and multiple master line cards 105. The data_out 109 from each line card is time stamped using time stamps from local Time of Day (ToD) counters 111. One challenge is to keep the ToD on the slave line card in alignment with the network timestamps from the incoming data stream on data_in 116. Another challenge is to maintain the ToD counters across different line cards in alignment over process, voltage, and temperature (PVT) variations so that all data_out 109 with their time stamps are aligned with each other and the incoming network time supplied on data_in 116.\nTHE FACT READS [0026]: The master timing card 103 supplies a SYNC signal and system clock signal (SYSCLK) to the slave line card 101 generated using PLL 117 and dividers (not shown). The SYNC signal is also referred to as the FSYNC (frame sync) signal in certain contexts as the signal has different names (SYNC or FSYNC) at the system level or integrated circuit level inside the network box. The signal will be referred to as the SYNC signal herein for ease of reference. The master timing card 103 supplies the SYSCLK and SYNC signal to all of the master line cards 105 over backplane 119. The SYNC signal is a global signal inside the network system box 100 that signifies the right moment/edge for the Time of Day (ToD) counters 111 to rollover. The SYNC signal has a frequency range of 1 kHz to pp2s (pulse per 2 seconds). In many network systems the SYNC signal is 1 pulse per second (1PPS). SYNC is an integer divided down and edge aligned version of the system clock signal SYSCLK. The SYNC output from the master timing card (TC) is the global SYNC used by all the line cards(LC) for their ToD rollover alignment. The various ToD counters 111 contain the same value and turnover at the same time based on the SYNC signal. Each of the line cards 101 and 105 generate the SYNC signal by dividing the SYSCLK generated by PLL 121 in a divider (not shown in FIG. 1 ) to the desired frequency.",
+   "flag": false,
+   "prompt_version": "patents-judge/0.2"
+  },
+  {
+   "target": {
+    "kind": "inference",
+    "id": "i4"
+   },
+   "by": {
+    "kind": "model",
+    "name": "claude-sonnet-5-5 adapt-judge/0.5"
+   },
+   "answer": "supported: The argument relies only on the recited output signals being generated from the input signal by phase adjustments (element h, which this element inherits), and shows that the examiner's single global SYNC is the input signal itself rather than a separate output signal.",
+   "shown": "LIMITATION (claim 1, element i): provide a corresponding output synchronization signal of the plurality of output synchronization signals to each of the plurality of components\nTHE EXAMINER'S MAPPING (Office Action): SARDA, The SYNC output from the master timing card (TC) is the global SYNC used by all the line cards(LC) for their ToD rollover alignment (par. 25); the examiner's words: The SYNC output from the master timing card (TC) is the global SYNC used by all the line cards(LC) for their ToD rollover alignment\nTHE EXAMINER'S MAPPING OF ANOTHER ELEMENT (claim 1, element b, “a plurality of components”): SARDA, SLAVE LINE CARD 101 (fig. 1, par. 35); MASTER LINE CARD 105 (fig. 1, par. 35); PHY (fig. 1, par. 35); the examiner's words: a plurality of components (fig. 1, par. 35, SLAVE LINE CARD 101, MASTER LINE CARD 105, PHY implemented)\nTHE EXAMINER'S MAPPING OF ANOTHER ELEMENT (claim 1, element h, “generate a plurality of output synchronization signals by applying a plurality of phase adjustments to the input synchro”): SARDA, Each of the line cards 101 and 105 generate the SYNC signal by dividing the SYSCLK generated by PLL 121 in a divider (par. 26); the line card PLLs generate a local SYSCLK and SYNC signal that is phase and frequency aligned with the distributed SYSCLK and SYNC signal (par. 28); the examiner's words: The distributed SYSCLK is supplied as a reference clock to the PLL 121 within each of the line cards and the line card PLLs generate a local SYSCLK and SYNC signal that is phase and frequency aligned with the distributed SYSCLK and SYNC signal\nARGUMENT: The cited passage of SARDA does not disclose “provide a corresponding output synchronization signal of the plurality of output synchronization signals to each of the plurality of components” as recited in claim 1\nFACTS:\n- The master timing card 103 supplies a SYNC signal and system clock signal (SYSCLK) to the slave line card 101 generated using PLL 117 and dividers (not shown)\n- provide a corresponding output synchronization signal of the plurality of output synchronization signals to each of the plurality of components (fig. 1, par. 25, The SYNC output from the master timing card (TC) is the global SYNC used by all the line cards(LC) for their ToD rollover alignment)\n- SARDA states: “The SYNC output from the master timing card (TC) is the global SYNC used by all the line cards(LC) for their ToD rollover alignment”\n- SARDA states: “The master timing card 103 supplies the SYSCLK and SYNC signal to all of the master line cards 105 over backplane 119”\n- The Office Action reads the claimed input synchronization signal on the SYNC signal that SARDA's master timing card supplies to the line cards, and reads the output synchronization signal provided to each component on the global SYNC output from that same master timing card; in SARDA that global SYNC is one signal, the same for every line card, so on the Office Action's own reading the signal provided to each component is the input signal itself.\n- The master timing card 103 supplies a SYNC signal and system clock signal (SYSCLK) to the slave line card 101 generated using PLL 117 and dividers (not shown)\n- provide a corresponding output synchronization signal of the plurality of output synchronization signals to each of the plurality of components (fig. 1, par. 25, The SYNC output from the master timing card (TC) is the global SYNC used by all the line cards(LC) for their ToD rollover alignment)\n- SARDA states: “The SYNC output from the master timing card (TC) is the global SYNC used by all the line cards(LC) for their ToD rollover alignment”\n- SARDA states: “The master timing card 103 supplies the SYSCLK and SYNC signal to all of the master line cards 105 over backplane 119”",
+   "flag": false,
+   "prompt_version": "patents-judge/0.2"
+  },
+  {
+   "target": {
+    "kind": "inference",
+    "id": "i4"
+   },
+   "by": {
+    "kind": "model",
+    "name": "claude-sonnet-5-5 adapt-judge/0.5"
+   },
+   "answer": "supported: The sentence only restates the Office Action's mapping and SARDA's single global SYNC signal; it does not characterize claim scope, suggest an interview, call anything conventional, or describe the applicant's own specification in its own words.",
+   "shown": "The Office Action reads the claimed input synchronization signal on the SYNC signal that SARDA's master timing card supplies to the line cards, and reads the output synchronization signal provided to each component on the global SYNC output from that same master timing card; in SARDA that global SYNC is one signal, the same for every line card, so on the Office Action's own reading the signal provided to each component is the input signal itself.\n\nTHE DOCUMENTS IT RESTS ON:\n- the Office Action (restating it is allowed)\n- the Office Action (restating it is allowed)\n- SARDA [0026]: a prior-art reference (restating it is allowed)\n- SARDA [0026]: a prior-art reference (restating it is allowed)",
+   "flag": false,
+   "prompt_version": "patents-judge/0.2"
+  },
+  {
+   "target": {
+    "kind": "inference",
+    "id": "i4"
+   },
+   "by": {
+    "kind": "model",
+    "name": "claude-sonnet-5-5 adapt-judge/0.5"
+   },
+   "answer": "supported: The premises show the Office Action relying on the SYNC supplied by the master timing card, and SARDA describes the global SYNC from that card as a single signal used by all line cards, so on that reading the 'corresponding output' signal is the same as the input signal. The premises do not state that the Office Action maps the claimed input synchronization signal to this SYNC, so that link is inferred.",
+   "shown": "PREMISES:\n- The Office Action states: The master timing card 103 supplies a SYNC signal and system clock signal (SYSCLK) to the slave line card 101 generated using PLL 117 and dividers (not shown)\n- The Office Action states: provide a corresponding output synchronization signal of the plurality of output synchronization signals to each of the plurality of components (fig. 1, par. 25, The SYNC output from the master timing card (TC) is the global SYNC used by all the line cards(LC) for their ToD rollover alignment)\n- SARDA states: “The SYNC output from the master timing card (TC) is the global SYNC used by all the line cards(LC) for their ToD rollover alignment” [SARDA, [0026]]\n- SARDA states: “The master timing card 103 supplies the SYSCLK and SYNC signal to all of the master line cards 105 over backplane 119” [SARDA, [0026]]",
+   "flag": false,
+   "prompt_version": "patents-judge/0.2"
+  },
+  {
+   "target": {
+    "kind": "inference",
+    "id": "i4"
+   },
+   "by": {
+    "kind": "model",
+    "name": "claude-sonnet-5-5 adapt-judge/0.5"
+   },
+   "answer": "not supported: SARDA's cited passage and its neighbouring text (par. 26, 28) state that the master timing card supplies SYNC to every line card and that each line card generates its own phase-aligned local SYNC, so the reference discloses providing a signal to each component. The applicant's point that the output signal is the same as the input signal is attorney argument about distinctness, not a showing that the passage lacks the element.",
+   "shown": "RULE:\n- A claim is anticipated only if each and every element as set forth in the claim is found, either expressly or inherently described, in a single prior art reference (Verdegaal Bros. v. Union Oil Co. of Cal., 814 F.2d 628, 631 (Fed. Cir. 1987); MPEP 2131)\nPREMISES:\n- Claim 1 recites “provide a corresponding output synchronization signal of the plurality of output synchronization signals to each of the plurality of components”\n- THE EXAMINER'S MAPPING (Office Action): SARDA, The SYNC output from the master timing card (TC) is the global SYNC used by all the line cards(LC) for their ToD rollover alignment (par. 25); the examiner's words: The SYNC output from the master timing card (TC) is the global SYNC used by all the line cards(LC) for their ToD rollover alignment\n-   [SARDA, [0025]] FIG. 1 shows a typical architecture of communication network box 100 with a slave line card (LC) 101, a master timing card (TC) 103, and multiple master line cards 105. The data_out 109 from each line card is time stamped using time stamps from local Time of Day (ToD) counters 111. One challenge is to keep the ToD on the slave line card in alignment with the network timestamps from the incoming data stream on data_in 116. Another challenge is to maintain the ToD counters across different line cards in alignment over process, voltage, and temperature (PVT) variations so that all data_out 109 wi\n- The master timing card 103 supplies a SYNC signal and system clock signal (SYSCLK) to the slave line card 101 generated using PLL 117 and dividers (not shown)\n- provide a corresponding output synchronization signal of the plurality of output synchronization signals to each of the plurality of components (fig. 1, par. 25, The SYNC output from the master timing card (TC) is the global SYNC used by all the line cards(LC) for their ToD rollover alignment)\n- SARDA states: “The SYNC output from the master timing card (TC) is the global SYNC used by all the line cards(LC) for their ToD rollover alignment”\n-   PASSAGE [SARDA, [0026], an excerpt] ... line cards 105 over backplane 119. The SYNC signal is a global signal inside the network system box 100 that signifies the right moment/edge for the Time of Day (ToD) counters 111 to rollover. The SYNC signal has a frequency range of 1 kHz to pp2s (pulse per 2 seconds). In many network systems the SYNC signal is 1 pulse per second (1PPS). SYNC is an integer divided down and edge aligned version of the system clock signal SYSCLK. The SYNC output from the master timing card (TC) is the global SYNC used by all the line cards(LC) for their ToD rollover alignment. The various ToD counters 111 contain the same value and turnover at the same time based on the SYNC signal. Each of the line cards 101 and 105 generate the SYNC signal by dividing the SYSCLK generated by PLL 121 in a divider (not shown in FIG. 1 ) to the desired frequency.\n- SARDA states: “The master timing card 103 supplies the SYSCLK and SYNC signal to all of the master line cards 105 over backplane 119”\n-   PASSAGE [SARDA, [0026], an excerpt] ... timing card 103 supplies a SYNC signal and system clock signal (SYSCLK) to the slave line card 101 generated using PLL 117 and dividers (not shown). The SYNC signal is also referred to as the FSYNC (frame sync) signal in certain contexts as the signal has different names (SYNC or FSYNC) at the system level or integrated circuit level inside the network box. The signal will be referred to as the SYNC signal herein for ease of reference. The master timing card 103 supplies the SYSCLK and SYNC signal to all of the master line cards 105 over backplane 119. The SYNC signal is a global signal inside the network system box 100 that signifies the right moment/edge for the Time of Day (ToD) counters 111 to rollover. The SYNC signal has a frequency range of 1 kHz to pp2s (pulse per 2 seconds). In many network systems the SYNC signal is 1 pulse per second (1PPS). SYNC is an integer divided down and edge aligned version of the system clock signal SYSCLK. The SYNC output from the master timing ca...\n- (the applicant's own inference, attorney argument, unbacked; it rests on the 4 line(s) that follow) The Office Action reads the claimed input synchronization signal on the SYNC signal that SARDA's master timing card supplies to the line cards, and reads the output synchronization signal provided to each component on the global SYNC output from that same master timing card; in SARDA that global SYNC is one signal, the same for every line card, so on the Office Action's own reading the signal provided to each component is the input signal itself.\n- The master timing card 103 supplies a SYNC signal and system clock signal (SYSCLK) to the slave line card 101 generated using PLL 117 and dividers (not shown)\n- provide a corresponding output synchronization signal of the plurality of output synchronization signals to each of the plurality of components (fig. 1, par. 25, The SYNC output from the master timing card (TC) is the global SYNC used by all the line cards(LC) for their ToD rollover alignment)\n- SARDA states: “The SYNC output from the master timing card (TC) is the global SYNC used by all the line cards(LC) for their ToD rollover alignment”\n-   PASSAGE [SARDA, [0026], an excerpt] ... line cards 105 over backplane 119. The SYNC signal is a global signal inside the network system box 100 that signifies the right moment/edge for the Time of Day (ToD) counters 111 to rollover. The SYNC signal has a frequency range of 1 kHz to pp2s (pulse per 2 seconds). In many network systems the SYNC signal is 1 pulse per second (1PPS). SYNC is an integer divided down and edge aligned version of the system clock signal SYSCLK. The SYNC output from the master timing card (TC) is the global SYNC used by all the line cards(LC) for their ToD rollover alignment. The various ToD counters 111 contain the same value and turnover at the same time based on the SYNC signal. Each of the line cards 101 and 105 generate the SYNC signal by dividing the SYSCLK generated by PLL 121 in a divider (not shown in FIG. 1 ) to the desired frequency.\n- SARDA states: “The master timing card 103 supplies the SYSCLK and SYNC signal to all of the master line cards 105 over backplane 119”\n-   PASSAGE [SARDA, [0026], an excerpt] ... timing card 103 supplies a SYNC signal and system clock signal (SYSCLK) to the slave line card 101 generated using PLL 117 and dividers (not shown). The SYNC signal is also referred to as the FSYNC (frame sync) signal in certain contexts as the signal has different names (SYNC or FSYNC) at the system level or integrated circuit level inside the network box. The signal will be referred to as the SYNC signal herein for ease of reference. The master timing card 103 supplies the SYSCLK and SYNC signal to all of the master line cards 105 over backplane 119. The SYNC signal is a global signal inside the network system box 100 that signifies the right moment/edge for the Time of Day (ToD) counters 111 to rollover. The SYNC signal has a frequency range of 1 kHz to pp2s (pulse per 2 seconds). In many network systems the SYNC signal is 1 pulse per second (1PPS). SYNC is an integer divided down and edge aligned version of the system clock signal SYSCLK. The SYNC output from the master timing ca...\n- THE EXAMINER'S MAPPING OF ANOTHER ELEMENT (claim 1, element b, “a plurality of components”): SARDA, SLAVE LINE CARD 101 (fig. 1, par. 35); MASTER LINE CARD 105 (fig. 1, par. 35); PHY (fig. 1, par. 35); the examiner's words: a plurality of components (fig. 1, par. 35, SLAVE LINE CARD 101, MASTER LINE CARD 105, PHY implemented)\n- THE EXAMINER'S MAPPING OF ANOTHER ELEMENT (claim 1, element h, “generate a plurality of output synchronization signals by applying a plurality of phase adjustments to the input synchro”): SARDA, Each of the line cards 101 and 105 generate the SYNC signal by dividing the SYSCLK generated by PLL 121 in a divider (par. 26); the line card PLLs generate a local SYSCLK and SYNC signal that is phase and frequency aligned with the distributed SYSCLK and SYNC signal (par. 28); the examiner's words: The distributed SYSCLK is supplied as a reference clock to the PLL 121 within each of the line cards and the line card PLLs generate a local SYSCLK and SYNC signal that is phase and frequency aligned with the distributed SYSCLK and SYNC signal",
+   "flag": true,
+   "prompt_version": "patents-judge/0.2"
+  },
+  {
+   "target": {
+    "kind": "inference",
+    "id": "i6"
+   },
+   "by": {
+    "kind": "model",
+    "name": "claude-sonnet-5-5 adapt-judge/0.5"
+   },
+   "answer": "supported: The argument turns on the recited requirement that the output signals be generated by applying phase adjustments to the input synchronization signal, and it says SARDA's line cards instead regenerate SYNC from their own PLL clock, so it adds no unrecited feature.",
+   "shown": "LIMITATION (claim 1, element h): generate a plurality of output synchronization signals by applying a plurality of phase adjustments to the input synchronization signal\nTHE EXAMINER'S MAPPING (Office Action): SARDA, Each of the line cards 101 and 105 generate the SYNC signal by dividing the SYSCLK generated by PLL 121 in a divider (par. 26); the line card PLLs generate a local SYSCLK and SYNC signal that is phase and frequency aligned with the distributed SYSCLK and SYNC signal (par. 28); the examiner's words: The distributed SYSCLK is supplied as a reference clock to the PLL 121 within each of the line cards and the line card PLLs generate a local SYSCLK and SYNC signal that is phase and frequency aligned with the distributed SYSCLK and SYNC signal\nTHE EXAMINER'S MAPPING OF ANOTHER ELEMENT (claim 1, element g, “receive an input synchronization signal”): SARDA, The master timing card 103 supplies a SYNC signal and system clock signal (SYSCLK) to the slave line card 101 (par. 26); The master timing card 103 supplies the SYSCLK and SYNC signal to all of the master line cards 105 over backplane 119 (par. 26); the examiner's words: The master timing card 103 supplies a SYNC signal and system clock signal (SYSCLK) to the slave line card 101 generated using PLL 117 and dividers (not shown)\nTHE EXAMINER'S MAPPING OF ANOTHER ELEMENT (claim 1, element i, “provide a corresponding output synchronization signal of the plurality of output synchronization signals to each of the ”): SARDA, The SYNC output from the master timing card (TC) is the global SYNC used by all the line cards(LC) for their ToD rollover alignment (par. 25); the examiner's words: The SYNC output from the master timing card (TC) is the global SYNC used by all the line cards(LC) for their ToD rollover alignment\nARGUMENT: The cited passage of SARDA does not disclose “generate a plurality of output synchronization signals by applying a plurality of phase adjustments to the input synchronization signal” as recited in claim 1\nFACTS:\n- SARDA states: “Each of the line cards 101 and 105 generate the SYNC signal by dividing the SYSCLK generated by PLL 121 in a divider”\n- SARDA states: “SYNC is an integer divided down and edge aligned version of the system clock signal SYSCLK”\n- SARDA states: “The distributed SYSCLK is supplied as a reference clock to the PLL 121 within each of the line cards and the line card PLLs generate a local SYSCLK and SYNC signal that is phase and frequency aligned with the distributed SYSCLK and SYNC signal”\n- In the passages the Office Action cites, each SARDA line card makes its SYNC by dividing down a clock, the local SYSCLK of that card's own PLL, and that local SYNC is phase and frequency aligned with the distributed SYNC: the line card regenerates the SYNC it receives from its own clock rather than shifting the received SYNC.\n- SARDA states: “Each of the line cards 101 and 105 generate the SYNC signal by dividing the SYSCLK generated by PLL 121 in a divider”\n- SARDA states: “SYNC is an integer divided down and edge aligned version of the system clock signal SYSCLK”\n- SARDA states: “The distributed SYSCLK is supplied as a reference clock to the PLL 121 within each of the line cards and the line card PLLs generate a local SYSCLK and SYNC signal that is phase and frequency aligned with the distributed SYSCLK and SYNC signal”",
+   "flag": false,
+   "prompt_version": "patents-judge/0.2"
+  },
+  {
+   "target": {
+    "kind": "inference",
+    "id": "i6"
+   },
+   "by": {
+    "kind": "model",
+    "name": "claude-sonnet-5-5 adapt-judge/0.5"
+   },
+   "answer": "supported: The fact is the very passage the examiner cites for how SARDA generates SYNC signals at the line cards (by dividing SYSCLK), which bears directly on whether SARDA discloses generating output synchronization signals as recited in element h and on the argument that it does not.",
+   "shown": "CLAIM LIMITATION (claim 1, element h): generate a plurality of output synchronization signals by applying a plurality of phase adjustments to the input synchronization signal\nTHE EXAMINER'S MAPPING (Office Action): SARDA, Each of the line cards 101 and 105 generate the SYNC signal by dividing the SYSCLK generated by PLL 121 in a divider (par. 26); the line card PLLs generate a local SYSCLK and SYNC signal that is phase and frequency aligned with the distributed SYSCLK and SYNC signal (par. 28); the examiner's words: The distributed SYSCLK is supplied as a reference clock to the PLL 121 within each of the line cards and the line card PLLs generate a local SYSCLK and SYNC signal that is phase and frequency aligned with the distributed SYSCLK and SYNC signal\n  [SARDA, [0026]] The master timing card 103 supplies a SYNC signal and system clock signal (SYSCLK) to the slave line card 101 generated using PLL 117 and dividers (not shown). The SYNC signal is also referred to as the FSYNC (frame sync) signal in certain contexts as the signal has different names (SYNC or FSYNC) at the system level or integrated circuit level inside the network box. The signal will be referred to as the SYNC signal herein for ease of reference. The master timing card 103 supplies the SYSCLK and SYNC signal to all of the master line cards 105 over backplane 119. The SYNC signal is a global si\n  [SARDA, [0028]] The slave line card and the master timing card also have a closed loop PTP servo system in accordance with the IEEE 1588 protocol that corrects the position of the SYNC signal over process, voltage, and temperature (PVT) and aligns the SYNC signals distributed by the master timing card 203 to the time stamps of the incoming packet stream to the slave line card. The servo loop ensures that the slave line card and the master timing card are synchronized. The slave line card 101 and the master timing card 103 exchange information in the closed loop system to adjust the CLK and SYNC pair on the ma\nTHE ARGUMENT: The cited passage of SARDA does not disclose “generate a plurality of output synchronization signals by applying a plurality of phase adjustments to the input synchronization signal” as recited in claim 1\nTHE FACT IS FROM: [SARDA, [0026]]",
+   "flag": false,
+   "prompt_version": "patents-judge/0.2"
+  },
+  {
+   "target": {
+    "kind": "inference",
+    "id": "i6"
+   },
+   "by": {
+    "kind": "model",
+    "name": "claude-sonnet-5-5 adapt-judge/0.5"
+   },
+   "answer": "supported: The statement describes how SARDA's SYNC signal is derived from SYSCLK (divided down and edge aligned), which is the very passage the examiner cites for generating synchronization signals and bears on whether SARDA discloses generating output sync signals via phase adjustments to an input sync signal.",
+   "shown": "CLAIM LIMITATION (claim 1, element h): generate a plurality of output synchronization signals by applying a plurality of phase adjustments to the input synchronization signal\nTHE EXAMINER'S MAPPING (Office Action): SARDA, Each of the line cards 101 and 105 generate the SYNC signal by dividing the SYSCLK generated by PLL 121 in a divider (par. 26); the line card PLLs generate a local SYSCLK and SYNC signal that is phase and frequency aligned with the distributed SYSCLK and SYNC signal (par. 28); the examiner's words: The distributed SYSCLK is supplied as a reference clock to the PLL 121 within each of the line cards and the line card PLLs generate a local SYSCLK and SYNC signal that is phase and frequency aligned with the distributed SYSCLK and SYNC signal\n  [SARDA, [0026]] The master timing card 103 supplies a SYNC signal and system clock signal (SYSCLK) to the slave line card 101 generated using PLL 117 and dividers (not shown). The SYNC signal is also referred to as the FSYNC (frame sync) signal in certain contexts as the signal has different names (SYNC or FSYNC) at the system level or integrated circuit level inside the network box. The signal will be referred to as the SYNC signal herein for ease of reference. The master timing card 103 supplies the SYSCLK and SYNC signal to all of the master line cards 105 over backplane 119. The SYNC signal is a global si\n  [SARDA, [0028]] The slave line card and the master timing card also have a closed loop PTP servo system in accordance with the IEEE 1588 protocol that corrects the position of the SYNC signal over process, voltage, and temperature (PVT) and aligns the SYNC signals distributed by the master timing card 203 to the time stamps of the incoming packet stream to the slave line card. The servo loop ensures that the slave line card and the master timing card are synchronized. The slave line card 101 and the master timing card 103 exchange information in the closed loop system to adjust the CLK and SYNC pair on the ma\nTHE ARGUMENT: The cited passage of SARDA does not disclose “generate a plurality of output synchronization signals by applying a plurality of phase adjustments to the input synchronization signal” as recited in claim 1\nTHE FACT IS FROM: [SARDA, [0026]]",
+   "flag": false,
+   "prompt_version": "patents-judge/0.2"
+  },
+  {
+   "target": {
+    "kind": "inference",
+    "id": "i6"
+   },
+   "by": {
+    "kind": "model",
+    "name": "claude-sonnet-5-5 adapt-judge/0.5"
+   },
+   "answer": "supported: The statement is the examiner's own mapping text for element h, asserting that the line card PLLs generate local SYSCLK and SYNC signals phase-aligned with the distributed signal, which bears directly on whether SARDA discloses generating output synchronization signals by applying phase adjustments to the input sync signal.",
+   "shown": "CLAIM LIMITATION (claim 1, element h): generate a plurality of output synchronization signals by applying a plurality of phase adjustments to the input synchronization signal\nTHE EXAMINER'S MAPPING (Office Action): SARDA, Each of the line cards 101 and 105 generate the SYNC signal by dividing the SYSCLK generated by PLL 121 in a divider (par. 26); the line card PLLs generate a local SYSCLK and SYNC signal that is phase and frequency aligned with the distributed SYSCLK and SYNC signal (par. 28); the examiner's words: The distributed SYSCLK is supplied as a reference clock to the PLL 121 within each of the line cards and the line card PLLs generate a local SYSCLK and SYNC signal that is phase and frequency aligned with the distributed SYSCLK and SYNC signal\n  [SARDA, [0026]] The master timing card 103 supplies a SYNC signal and system clock signal (SYSCLK) to the slave line card 101 generated using PLL 117 and dividers (not shown). The SYNC signal is also referred to as the FSYNC (frame sync) signal in certain contexts as the signal has different names (SYNC or FSYNC) at the system level or integrated circuit level inside the network box. The signal will be referred to as the SYNC signal herein for ease of reference. The master timing card 103 supplies the SYSCLK and SYNC signal to all of the master line cards 105 over backplane 119. The SYNC signal is a global si\n  [SARDA, [0028]] The slave line card and the master timing card also have a closed loop PTP servo system in accordance with the IEEE 1588 protocol that corrects the position of the SYNC signal over process, voltage, and temperature (PVT) and aligns the SYNC signals distributed by the master timing card 203 to the time stamps of the incoming packet stream to the slave line card. The servo loop ensures that the slave line card and the master timing card are synchronized. The slave line card 101 and the master timing card 103 exchange information in the closed loop system to adjust the CLK and SYNC pair on the ma\nTHE ARGUMENT: The cited passage of SARDA does not disclose “generate a plurality of output synchronization signals by applying a plurality of phase adjustments to the input synchronization signal” as recited in claim 1\nTHE FACT IS FROM: [SARDA, [0028]]",
+   "flag": false,
+   "prompt_version": "patents-judge/0.2"
+  },
+  {
+   "target": {
+    "kind": "inference",
+    "id": "i6"
+   },
+   "by": {
+    "kind": "model",
+    "name": "claude-sonnet-5-5 adapt-judge/0.5"
+   },
+   "answer": "supported: The sentence only restates what the cited SARDA passages ([0026], [0028]) teach about line cards regenerating SYNC from a local clock; it does not characterize claim scope, suggest an interview, call anything conventional, or describe the applicant's own specification in its own words.",
+   "shown": "In the passages the Office Action cites, each SARDA line card makes its SYNC by dividing down a clock, the local SYSCLK of that card's own PLL, and that local SYNC is phase and frequency aligned with the distributed SYNC: the line card regenerates the SYNC it receives from its own clock rather than shifting the received SYNC.\n\nTHE DOCUMENTS IT RESTS ON:\n- SARDA [0026]: a prior-art reference (restating it is allowed)\n- SARDA [0026]: a prior-art reference (restating it is allowed)\n- SARDA [0028]: a prior-art reference (restating it is allowed)",
+   "flag": false,
+   "prompt_version": "patents-judge/0.2"
+  },
+  {
+   "target": {
+    "kind": "inference",
+    "id": "i6"
+   },
+   "by": {
+    "kind": "model",
+    "name": "claude-sonnet-5-5 adapt-judge/0.5"
+   },
+   "answer": "supported: The premises say each line card makes SYNC by dividing the SYSCLK from its own PLL, and that the local SYSCLK and SYNC are phase and frequency aligned with the distributed ones. Combined, these imply the card regenerates SYNC locally rather than shifting the received SYNC, though the 'not shifting' part is inferred rather than stated.",
+   "shown": "PREMISES:\n- SARDA states: “Each of the line cards 101 and 105 generate the SYNC signal by dividing the SYSCLK generated by PLL 121 in a divider” [SARDA, [0026]]\n- SARDA states: “SYNC is an integer divided down and edge aligned version of the system clock signal SYSCLK” [SARDA, [0026]]\n- SARDA states: “The distributed SYSCLK is supplied as a reference clock to the PLL 121 within each of the line cards and the line card PLLs generate a local SYSCLK and SYNC signal that is phase and frequency aligned with the distributed SYSCLK and SYNC signal” [SARDA, [0028]]",
+   "flag": false,
+   "prompt_version": "patents-judge/0.2"
+  },
+  {
+   "target": {
+    "kind": "inference",
+    "id": "i6"
+   },
+   "by": {
+    "kind": "model",
+    "name": "claude-sonnet-5-5 adapt-judge/0.5"
+   },
+   "answer": "not supported: The shown text does not establish the statement: SARDA's line card PLLs produce a local SYNC that is 'phase and frequency aligned' with the distributed SYNC, and [0028] has the servo loop adjust SYNC timing by adjusting PLL 117. Whether that amounts to the claimed 'plurality of phase adjustments' only in different wording cannot be ruled out without the full reference and the claim's specifics, and the applicant's inference is unbacked argument.",
+   "shown": "RULE:\n- A claim is anticipated only if each and every element as set forth in the claim is found, either expressly or inherently described, in a single prior art reference (Verdegaal Bros. v. Union Oil Co. of Cal., 814 F.2d 628, 631 (Fed. Cir. 1987); MPEP 2131)\nPREMISES:\n- Claim 1 recites “generate a plurality of output synchronization signals by applying a plurality of phase adjustments to the input synchronization signal”\n- THE EXAMINER'S MAPPING (Office Action): SARDA, Each of the line cards 101 and 105 generate the SYNC signal by dividing the SYSCLK generated by PLL 121 in a divider (par. 26); the line card PLLs generate a local SYSCLK and SYNC signal that is phase and frequency aligned with the distributed SYSCLK and SYNC signal (par. 28); the examiner's words: The distributed SYSCLK is supplied as a reference clock to the PLL 121 within each of the line cards and the line card PLLs generate a local SYSCLK and SYNC signal that is phase and frequency aligned with the distributed SYSCLK and SYNC signal\n-   [SARDA, [0026]] The master timing card 103 supplies a SYNC signal and system clock signal (SYSCLK) to the slave line card 101 generated using PLL 117 and dividers (not shown). The SYNC signal is also referred to as the FSYNC (frame sync) signal in certain contexts as the signal has different names (SYNC or FSYNC) at the system level or integrated circuit level inside the network box. The signal will be referred to as the SYNC signal herein for ease of reference. The master timing card 103 supplies the SYSCLK and SYNC signal to all of the master line cards 105 over backplane 119. The SYNC signal is a global si\n-   [SARDA, [0028]] The slave line card and the master timing card also have a closed loop PTP servo system in accordance with the IEEE 1588 protocol that corrects the position of the SYNC signal over process, voltage, and temperature (PVT) and aligns the SYNC signals distributed by the master timing card 203 to the time stamps of the incoming packet stream to the slave line card. The servo loop ensures that the slave line card and the master timing card are synchronized. The slave line card 101 and the master timing card 103 exchange information in the closed loop system to adjust the CLK and SYNC pair on the ma\n- SARDA states: “Each of the line cards 101 and 105 generate the SYNC signal by dividing the SYSCLK generated by PLL 121 in a divider”\n-   PASSAGE [SARDA, [0026], an excerpt] ...f 1 kHz to pp2s (pulse per 2 seconds). In many network systems the SYNC signal is 1 pulse per second (1PPS). SYNC is an integer divided down and edge aligned version of the system clock signal SYSCLK. The SYNC output from the master timing card (TC) is the global SYNC used by all the line cards(LC) for their ToD rollover alignment. The various ToD counters 111 contain the same value and turnover at the same time based on the SYNC signal. Each of the line cards 101 and 105 generate the SYNC signal by dividing the SYSCLK generated by PLL 121 in a divider (not shown in FIG. 1 ) to the desired frequency.\n- SARDA states: “SYNC is an integer divided down and edge aligned version of the system clock signal SYSCLK”\n-   PASSAGE [SARDA, [0026], an excerpt] ...herein for ease of reference. The master timing card 103 supplies the SYSCLK and SYNC signal to all of the master line cards 105 over backplane 119. The SYNC signal is a global signal inside the network system box 100 that signifies the right moment/edge for the Time of Day (ToD) counters 111 to rollover. The SYNC signal has a frequency range of 1 kHz to pp2s (pulse per 2 seconds). In many network systems the SYNC signal is 1 pulse per second (1PPS). SYNC is an integer divided down and edge aligned version of the system clock signal SYSCLK. The SYNC output from the master timing card (TC) is the global SYNC used by all the line cards(LC) for their ToD rollover alignment. The various ToD counters 111 contain the same value and turnover at the same time based on the SYNC signal. Each of the line cards 101 and 105 generate the SYNC signal by dividing the SYSCLK generated by PLL 121 in a divider (not shown in FIG. 1 ) to the desired frequency.\n- SARDA states: “The distributed SYSCLK is supplied as a reference clock to the PLL 121 within each of the line cards and the line card PLLs generate a local SYSCLK and SYNC signal that is phase and frequency aligned with the distributed SYSCLK and SYNC signal”\n-   PASSAGE [SARDA, [0028], an excerpt] ...m to adjust the CLK and SYNC pair on the master timing card such that the slave line card ToD is aligned with the network ToD of the chosen incoming data stream on data_in 116. The PTP servo loop adjusts the timing of SYNC by adjusting PLL 117 so that the slave line card ToD is aligned in frequency and phase to the upstream ToD received by the slave line card on data_in 116. The distributed SYSCLK is supplied as a reference clock to the PLL 121 within each of the line cards and the line card PLLs generate a local SYSCLK and SYNC signal that is phase and frequency aligned with the distributed SYSCLK and SYNC signal. The master line cards 105 are duplicates (up to 64 copies) of the slave line card 101 but without the closed loop PTP servo loop. In other words, the distribution of the CLK/SYNC pair to the master line cards 105 is open loop (without the PTP closed loop adjustments).\n- (the applicant's own inference, attorney argument, unbacked; it rests on the 3 line(s) that follow) In the passages the Office Action cites, each SARDA line card makes its SYNC by dividing down a clock, the local SYSCLK of that card's own PLL, and that local SYNC is phase and frequency aligned with the distributed SYNC: the line card regenerates the SYNC it receives from its own clock rather than shifting the received SYNC.\n- SARDA states: “Each of the line cards 101 and 105 generate the SYNC signal by dividing the SYSCLK generated by PLL 121 in a divider”\n-   PASSAGE [SARDA, [0026], an excerpt] ...f 1 kHz to pp2s (pulse per 2 seconds). In many network systems the SYNC signal is 1 pulse per second (1PPS). SYNC is an integer divided down and edge aligned version of the system clock signal SYSCLK. The SYNC output from the master timing card (TC) is the global SYNC used by all the line cards(LC) for their ToD rollover alignment. The various ToD counters 111 contain the same value and turnover at the same time based on the SYNC signal. Each of the line cards 101 and 105 generate the SYNC signal by dividing the SYSCLK generated by PLL 121 in a divider (not shown in FIG. 1 ) to the desired frequency.\n- SARDA states: “SYNC is an integer divided down and edge aligned version of the system clock signal SYSCLK”\n-   PASSAGE [SARDA, [0026], an excerpt] ...herein for ease of reference. The master timing card 103 supplies the SYSCLK and SYNC signal to all of the master line cards 105 over backplane 119. The SYNC signal is a global signal inside the network system box 100 that signifies the right moment/edge for the Time of Day (ToD) counters 111 to rollover. The SYNC signal has a frequency range of 1 kHz to pp2s (pulse per 2 seconds). In many network systems the SYNC signal is 1 pulse per second (1PPS). SYNC is an integer divided down and edge aligned version of the system clock signal SYSCLK. The SYNC output from the master timing card (TC) is the global SYNC used by all the line cards(LC) for their ToD rollover alignment. The various ToD counters 111 contain the same value and turnover at the same time based on the SYNC signal. Each of the line cards 101 and 105 generate the SYNC signal by dividing the SYSCLK generated by PLL 121 in a divider (not shown in FIG. 1 ) to the desired frequency.\n- SARDA states: “The distributed SYSCLK is supplied as a reference clock to the PLL 121 within each of the line cards and the line card PLLs generate a local SYSCLK and SYNC signal that is phase and frequency aligned with the distributed SYSCLK and SYNC signal”\n-   PASSAGE [SARDA, [0028], an excerpt] ...m to adjust the CLK and SYNC pair on the master timing card such that the slave line card ToD is aligned with the network ToD of the chosen incoming data stream on data_in 116. The PTP servo loop adjusts the timing of SYNC by adjusting PLL 117 so that the slave line card ToD is aligned in frequency and phase to the upstream ToD received by the slave line card on data_in 116. The distributed SYSCLK is supplied as a reference clock to the PLL 121 within each of the line cards and the line card PLLs generate a local SYSCLK and SYNC signal that is phase and frequency aligned with the distributed SYSCLK and SYNC signal. The master line cards 105 are duplicates (up to 64 copies) of the slave line card 101 but without the closed loop PTP servo loop. In other words, the distribution of the CLK/SYNC pair to the master line cards 105 is open loop (without the PTP closed loop adjustments).\n- THE EXAMINER'S MAPPING OF ANOTHER ELEMENT (claim 1, element g, “receive an input synchronization signal”): SARDA, The master timing card 103 supplies a SYNC signal and system clock signal (SYSCLK) to the slave line card 101 (par. 26); The master timing card 103 supplies the SYSCLK and SYNC signal to all of the master line cards 105 over backplane 119 (par. 26); the examiner's words: The master timing card 103 supplies a SYNC signal and system clock signal (SYSCLK) to the slave line card 101 generated using PLL 117 and dividers (not shown)\n- THE EXAMINER'S MAPPING OF ANOTHER ELEMENT (claim 1, element i, “provide a corresponding output synchronization signal of the plurality of output synchronization signals to each of the ”): SARDA, The SYNC output from the master timing card (TC) is the global SYNC used by all the line cards(LC) for their ToD rollover alignment (par. 25); the examiner's words: The SYNC output from the master timing card (TC) is the global SYNC used by all the line cards(LC) for their ToD rollover alignment",
+   "flag": true,
+   "prompt_version": "patents-judge/0.2"
+  },
+  {
+   "target": {
+    "kind": "inference",
+    "id": "i7"
+   },
+   "by": {
+    "kind": "model",
+    "name": "claude-sonnet-5-5 adapt-judge/0.5"
+   },
+   "answer": "supported: The argument contrasts SARDA's line cards regenerating SYNC from their own PLL clock with the recited 'applying a plurality of phase adjustments on the input synchronization signal', and it needs no unrecited feature.",
+   "shown": "LIMITATION (claim 19, element c): generating a plurality of output synchronization signals by applying a plurality of phase adjustments on the input synchronization signal\nTHE EXAMINER'S MAPPING (Office Action): SARDA, Each of the line cards 101 and 105 generate the SYNC signal by dividing the SYSCLK generated by PLL 121 in a divider (par. 26); the line card PLLs generate a local SYSCLK and SYNC signal that is phase and frequency aligned with the distributed SYSCLK and SYNC signal (par. 28); the examiner's words: The distributed SYSCLK is supplied as a reference clock to the PLL 121 within each of the line cards and the line card PLLs generate a local SYSCLK and SYNC signal that is phase and frequency aligned with the distributed SYSCLK and SYNC signal\nTHE EXAMINER'S MAPPING OF ANOTHER ELEMENT (claim 19, element b, “receiving an input synchronization signal”): SARDA, The master timing card 103 supplies a SYNC signal and system clock signal (SYSCLK) to the slave line card 101 (par. 26); The master timing card 103 supplies the SYSCLK and SYNC signal to all of the master line cards 105 over backplane 119 (par. 26); the examiner's words: The master timing card 103 supplies a SYNC signal and system clock signal (SYSCLK) to the slave line card 101 generated using PLL 117 and dividers (not shown)\nTHE EXAMINER'S MAPPING OF ANOTHER ELEMENT (claim 19, element d, “synchronizing a plurality of components in a device with a reference timer based on the plurality of output synchronizat”): SARDA, the line card PLLs generate a local SYSCLK and SYNC signal that is phase and frequency aligned with the distributed SYSCLK and SYNC signal (par. 28); converts the transitions of the SYNC_FB signal and the input SYNC signal to digital values based on an available timing reference (par. 34); That difference 611 represents the input/output (IO) delay (par. 34); the examiner's words: The time stamp logic functions as a time to digital converter and converts the transitions of the SYNC_FB signal and the input SYNC signal to digital values based on an available timing reference\nARGUMENT: The cited passage of SARDA does not disclose “generating a plurality of output synchronization signals by applying a plurality of phase adjustments on the input synchronization signal” as recited in claim 19\nFACTS:\n- SARDA states: “Each of the line cards 101 and 105 generate the SYNC signal by dividing the SYSCLK generated by PLL 121 in a divider”\n- SARDA states: “SYNC is an integer divided down and edge aligned version of the system clock signal SYSCLK”\n- SARDA states: “The distributed SYSCLK is supplied as a reference clock to the PLL 121 within each of the line cards and the line card PLLs generate a local SYSCLK and SYNC signal that is phase and frequency aligned with the distributed SYSCLK and SYNC signal”\n- In the passages the Office Action cites, each SARDA line card makes its SYNC by dividing down a clock, the local SYSCLK of that card's own PLL, and that local SYNC is phase and frequency aligned with the distributed SYNC: the line card regenerates the SYNC it receives from its own clock rather than shifting the received SYNC.\n- SARDA states: “Each of the line cards 101 and 105 generate the SYNC signal by dividing the SYSCLK generated by PLL 121 in a divider”\n- SARDA states: “SYNC is an integer divided down and edge aligned version of the system clock signal SYSCLK”\n- SARDA states: “The distributed SYSCLK is supplied as a reference clock to the PLL 121 within each of the line cards and the line card PLLs generate a local SYSCLK and SYNC signal that is phase and frequency aligned with the distributed SYSCLK and SYNC signal”",
+   "flag": false,
+   "prompt_version": "patents-judge/0.2"
+  },
+  {
+   "target": {
+    "kind": "inference",
+    "id": "i7"
+   },
+   "by": {
+    "kind": "model",
+    "name": "claude-sonnet-5-5 adapt-judge/0.5"
+   },
+   "answer": "supported: The statement is the very passage the examiner cites for how SARDA generates the SYNC signal in the line cards (by dividing SYSCLK), so it bears on whether SARDA discloses generating output synchronization signals as claimed, and the argument disputes that mapping.",
+   "shown": "CLAIM LIMITATION (claim 19, element c): generating a plurality of output synchronization signals by applying a plurality of phase adjustments on the input synchronization signal\nTHE EXAMINER'S MAPPING (Office Action): SARDA, Each of the line cards 101 and 105 generate the SYNC signal by dividing the SYSCLK generated by PLL 121 in a divider (par. 26); the line card PLLs generate a local SYSCLK and SYNC signal that is phase and frequency aligned with the distributed SYSCLK and SYNC signal (par. 28); the examiner's words: The distributed SYSCLK is supplied as a reference clock to the PLL 121 within each of the line cards and the line card PLLs generate a local SYSCLK and SYNC signal that is phase and frequency aligned with the distributed SYSCLK and SYNC signal\n  [SARDA, [0026]] The master timing card 103 supplies a SYNC signal and system clock signal (SYSCLK) to the slave line card 101 generated using PLL 117 and dividers (not shown). The SYNC signal is also referred to as the FSYNC (frame sync) signal in certain contexts as the signal has different names (SYNC or FSYNC) at the system level or integrated circuit level inside the network box. The signal will be referred to as the SYNC signal herein for ease of reference. The master timing card 103 supplies the SYSCLK and SYNC signal to all of the master line cards 105 over backplane 119. The SYNC signal is a global si\n  [SARDA, [0028]] The slave line card and the master timing card also have a closed loop PTP servo system in accordance with the IEEE 1588 protocol that corrects the position of the SYNC signal over process, voltage, and temperature (PVT) and aligns the SYNC signals distributed by the master timing card 203 to the time stamps of the incoming packet stream to the slave line card. The servo loop ensures that the slave line card and the master timing card are synchronized. The slave line card 101 and the master timing card 103 exchange information in the closed loop system to adjust the CLK and SYNC pair on the ma\nTHE ARGUMENT: The cited passage of SARDA does not disclose “generating a plurality of output synchronization signals by applying a plurality of phase adjustments on the input synchronization signal” as recited in claim 19\nTHE FACT IS FROM: [SARDA, [0026]]",
+   "flag": false,
+   "prompt_version": "patents-judge/0.2"
+  },
+  {
+   "target": {
+    "kind": "inference",
+    "id": "i7"
+   },
+   "by": {
+    "kind": "model",
+    "name": "claude-sonnet-5-5 adapt-judge/0.5"
+   },
+   "answer": "supported: The statement describes how SARDA's SYNC signal is derived (divided down and edge aligned from SYSCLK), which is the basis of the examiner's mapping of generating synchronization signals via division and alignment, so it bears on whether SARDA discloses generating output sync signals with phase adjustments.",
+   "shown": "CLAIM LIMITATION (claim 19, element c): generating a plurality of output synchronization signals by applying a plurality of phase adjustments on the input synchronization signal\nTHE EXAMINER'S MAPPING (Office Action): SARDA, Each of the line cards 101 and 105 generate the SYNC signal by dividing the SYSCLK generated by PLL 121 in a divider (par. 26); the line card PLLs generate a local SYSCLK and SYNC signal that is phase and frequency aligned with the distributed SYSCLK and SYNC signal (par. 28); the examiner's words: The distributed SYSCLK is supplied as a reference clock to the PLL 121 within each of the line cards and the line card PLLs generate a local SYSCLK and SYNC signal that is phase and frequency aligned with the distributed SYSCLK and SYNC signal\n  [SARDA, [0026]] The master timing card 103 supplies a SYNC signal and system clock signal (SYSCLK) to the slave line card 101 generated using PLL 117 and dividers (not shown). The SYNC signal is also referred to as the FSYNC (frame sync) signal in certain contexts as the signal has different names (SYNC or FSYNC) at the system level or integrated circuit level inside the network box. The signal will be referred to as the SYNC signal herein for ease of reference. The master timing card 103 supplies the SYSCLK and SYNC signal to all of the master line cards 105 over backplane 119. The SYNC signal is a global si\n  [SARDA, [0028]] The slave line card and the master timing card also have a closed loop PTP servo system in accordance with the IEEE 1588 protocol that corrects the position of the SYNC signal over process, voltage, and temperature (PVT) and aligns the SYNC signals distributed by the master timing card 203 to the time stamps of the incoming packet stream to the slave line card. The servo loop ensures that the slave line card and the master timing card are synchronized. The slave line card 101 and the master timing card 103 exchange information in the closed loop system to adjust the CLK and SYNC pair on the ma\nTHE ARGUMENT: The cited passage of SARDA does not disclose “generating a plurality of output synchronization signals by applying a plurality of phase adjustments on the input synchronization signal” as recited in claim 19\nTHE FACT IS FROM: [SARDA, [0026]]",
+   "flag": false,
+   "prompt_version": "patents-judge/0.2"
+  },
+  {
+   "target": {
+    "kind": "inference",
+    "id": "i7"
+   },
+   "by": {
+    "kind": "model",
+    "name": "claude-sonnet-5-5 adapt-judge/0.5"
+   },
+   "answer": "supported: The statement from SARDA [0028] describes line card PLLs generating local SYSCLK and SYNC signals phase- and frequency-aligned with the distributed SYNC, which is the very passage the examiner relies on to map the claimed generation of output synchronization signals with phase adjustments from the input synchronization signal, and which the argument disputes.",
+   "shown": "CLAIM LIMITATION (claim 19, element c): generating a plurality of output synchronization signals by applying a plurality of phase adjustments on the input synchronization signal\nTHE EXAMINER'S MAPPING (Office Action): SARDA, Each of the line cards 101 and 105 generate the SYNC signal by dividing the SYSCLK generated by PLL 121 in a divider (par. 26); the line card PLLs generate a local SYSCLK and SYNC signal that is phase and frequency aligned with the distributed SYSCLK and SYNC signal (par. 28); the examiner's words: The distributed SYSCLK is supplied as a reference clock to the PLL 121 within each of the line cards and the line card PLLs generate a local SYSCLK and SYNC signal that is phase and frequency aligned with the distributed SYSCLK and SYNC signal\n  [SARDA, [0026]] The master timing card 103 supplies a SYNC signal and system clock signal (SYSCLK) to the slave line card 101 generated using PLL 117 and dividers (not shown). The SYNC signal is also referred to as the FSYNC (frame sync) signal in certain contexts as the signal has different names (SYNC or FSYNC) at the system level or integrated circuit level inside the network box. The signal will be referred to as the SYNC signal herein for ease of reference. The master timing card 103 supplies the SYSCLK and SYNC signal to all of the master line cards 105 over backplane 119. The SYNC signal is a global si\n  [SARDA, [0028]] The slave line card and the master timing card also have a closed loop PTP servo system in accordance with the IEEE 1588 protocol that corrects the position of the SYNC signal over process, voltage, and temperature (PVT) and aligns the SYNC signals distributed by the master timing card 203 to the time stamps of the incoming packet stream to the slave line card. The servo loop ensures that the slave line card and the master timing card are synchronized. The slave line card 101 and the master timing card 103 exchange information in the closed loop system to adjust the CLK and SYNC pair on the ma\nTHE ARGUMENT: The cited passage of SARDA does not disclose “generating a plurality of output synchronization signals by applying a plurality of phase adjustments on the input synchronization signal” as recited in claim 19\nTHE FACT IS FROM: [SARDA, [0028]]",
+   "flag": false,
+   "prompt_version": "patents-judge/0.2"
+  },
+  {
+   "target": {
+    "kind": "inference",
+    "id": "i7"
+   },
+   "by": {
+    "kind": "model",
+    "name": "claude-sonnet-5-5 adapt-judge/0.5"
+   },
+   "answer": "not supported: The statement does not follow: each line card's PLL generates a local SYNC phase-aligned to the distributed SYNC (par. 28), which may be a wording-only difference from per-output phase adjustments, and the applicant's contrary reading is unbacked attorney argument; the record shown does not establish that the element is missing, and other parts of SARDA (e.g., the par. 34 phase/delay handling) are not shown to rule it out.",
+   "shown": "RULE:\n- A claim is anticipated only if each and every element as set forth in the claim is found, either expressly or inherently described, in a single prior art reference (Verdegaal Bros. v. Union Oil Co. of Cal., 814 F.2d 628, 631 (Fed. Cir. 1987); MPEP 2131)\nPREMISES:\n- Claim 19 recites “generating a plurality of output synchronization signals by applying a plurality of phase adjustments on the input synchronization signal”\n- THE EXAMINER'S MAPPING (Office Action): SARDA, Each of the line cards 101 and 105 generate the SYNC signal by dividing the SYSCLK generated by PLL 121 in a divider (par. 26); the line card PLLs generate a local SYSCLK and SYNC signal that is phase and frequency aligned with the distributed SYSCLK and SYNC signal (par. 28); the examiner's words: The distributed SYSCLK is supplied as a reference clock to the PLL 121 within each of the line cards and the line card PLLs generate a local SYSCLK and SYNC signal that is phase and frequency aligned with the distributed SYSCLK and SYNC signal\n-   [SARDA, [0026]] The master timing card 103 supplies a SYNC signal and system clock signal (SYSCLK) to the slave line card 101 generated using PLL 117 and dividers (not shown). The SYNC signal is also referred to as the FSYNC (frame sync) signal in certain contexts as the signal has different names (SYNC or FSYNC) at the system level or integrated circuit level inside the network box. The signal will be referred to as the SYNC signal herein for ease of reference. The master timing card 103 supplies the SYSCLK and SYNC signal to all of the master line cards 105 over backplane 119. The SYNC signal is a global si\n-   [SARDA, [0028]] The slave line card and the master timing card also have a closed loop PTP servo system in accordance with the IEEE 1588 protocol that corrects the position of the SYNC signal over process, voltage, and temperature (PVT) and aligns the SYNC signals distributed by the master timing card 203 to the time stamps of the incoming packet stream to the slave line card. The servo loop ensures that the slave line card and the master timing card are synchronized. The slave line card 101 and the master timing card 103 exchange information in the closed loop system to adjust the CLK and SYNC pair on the ma\n- SARDA states: “Each of the line cards 101 and 105 generate the SYNC signal by dividing the SYSCLK generated by PLL 121 in a divider”\n-   PASSAGE [SARDA, [0026], an excerpt] ...f 1 kHz to pp2s (pulse per 2 seconds). In many network systems the SYNC signal is 1 pulse per second (1PPS). SYNC is an integer divided down and edge aligned version of the system clock signal SYSCLK. The SYNC output from the master timing card (TC) is the global SYNC used by all the line cards(LC) for their ToD rollover alignment. The various ToD counters 111 contain the same value and turnover at the same time based on the SYNC signal. Each of the line cards 101 and 105 generate the SYNC signal by dividing the SYSCLK generated by PLL 121 in a divider (not shown in FIG. 1 ) to the desired frequency.\n- SARDA states: “SYNC is an integer divided down and edge aligned version of the system clock signal SYSCLK”\n-   PASSAGE [SARDA, [0026], an excerpt] ...herein for ease of reference. The master timing card 103 supplies the SYSCLK and SYNC signal to all of the master line cards 105 over backplane 119. The SYNC signal is a global signal inside the network system box 100 that signifies the right moment/edge for the Time of Day (ToD) counters 111 to rollover. The SYNC signal has a frequency range of 1 kHz to pp2s (pulse per 2 seconds). In many network systems the SYNC signal is 1 pulse per second (1PPS). SYNC is an integer divided down and edge aligned version of the system clock signal SYSCLK. The SYNC output from the master timing card (TC) is the global SYNC used by all the line cards(LC) for their ToD rollover alignment. The various ToD counters 111 contain the same value and turnover at the same time based on the SYNC signal. Each of the line cards 101 and 105 generate the SYNC signal by dividing the SYSCLK generated by PLL 121 in a divider (not shown in FIG. 1 ) to the desired frequency.\n- SARDA states: “The distributed SYSCLK is supplied as a reference clock to the PLL 121 within each of the line cards and the line card PLLs generate a local SYSCLK and SYNC signal that is phase and frequency aligned with the distributed SYSCLK and SYNC signal”\n-   PASSAGE [SARDA, [0028], an excerpt] ...m to adjust the CLK and SYNC pair on the master timing card such that the slave line card ToD is aligned with the network ToD of the chosen incoming data stream on data_in 116. The PTP servo loop adjusts the timing of SYNC by adjusting PLL 117 so that the slave line card ToD is aligned in frequency and phase to the upstream ToD received by the slave line card on data_in 116. The distributed SYSCLK is supplied as a reference clock to the PLL 121 within each of the line cards and the line card PLLs generate a local SYSCLK and SYNC signal that is phase and frequency aligned with the distributed SYSCLK and SYNC signal. The master line cards 105 are duplicates (up to 64 copies) of the slave line card 101 but without the closed loop PTP servo loop. In other words, the distribution of the CLK/SYNC pair to the master line cards 105 is open loop (without the PTP closed loop adjustments).\n- (the applicant's own inference, attorney argument, unbacked; it rests on the 3 line(s) that follow) In the passages the Office Action cites, each SARDA line card makes its SYNC by dividing down a clock, the local SYSCLK of that card's own PLL, and that local SYNC is phase and frequency aligned with the distributed SYNC: the line card regenerates the SYNC it receives from its own clock rather than shifting the received SYNC.\n- SARDA states: “Each of the line cards 101 and 105 generate the SYNC signal by dividing the SYSCLK generated by PLL 121 in a divider”\n-   PASSAGE [SARDA, [0026], an excerpt] ...f 1 kHz to pp2s (pulse per 2 seconds). In many network systems the SYNC signal is 1 pulse per second (1PPS). SYNC is an integer divided down and edge aligned version of the system clock signal SYSCLK. The SYNC output from the master timing card (TC) is the global SYNC used by all the line cards(LC) for their ToD rollover alignment. The various ToD counters 111 contain the same value and turnover at the same time based on the SYNC signal. Each of the line cards 101 and 105 generate the SYNC signal by dividing the SYSCLK generated by PLL 121 in a divider (not shown in FIG. 1 ) to the desired frequency.\n- SARDA states: “SYNC is an integer divided down and edge aligned version of the system clock signal SYSCLK”\n-   PASSAGE [SARDA, [0026], an excerpt] ...herein for ease of reference. The master timing card 103 supplies the SYSCLK and SYNC signal to all of the master line cards 105 over backplane 119. The SYNC signal is a global signal inside the network system box 100 that signifies the right moment/edge for the Time of Day (ToD) counters 111 to rollover. The SYNC signal has a frequency range of 1 kHz to pp2s (pulse per 2 seconds). In many network systems the SYNC signal is 1 pulse per second (1PPS). SYNC is an integer divided down and edge aligned version of the system clock signal SYSCLK. The SYNC output from the master timing card (TC) is the global SYNC used by all the line cards(LC) for their ToD rollover alignment. The various ToD counters 111 contain the same value and turnover at the same time based on the SYNC signal. Each of the line cards 101 and 105 generate the SYNC signal by dividing the SYSCLK generated by PLL 121 in a divider (not shown in FIG. 1 ) to the desired frequency.\n- SARDA states: “The distributed SYSCLK is supplied as a reference clock to the PLL 121 within each of the line cards and the line card PLLs generate a local SYSCLK and SYNC signal that is phase and frequency aligned with the distributed SYSCLK and SYNC signal”\n-   PASSAGE [SARDA, [0028], an excerpt] ...m to adjust the CLK and SYNC pair on the master timing card such that the slave line card ToD is aligned with the network ToD of the chosen incoming data stream on data_in 116. The PTP servo loop adjusts the timing of SYNC by adjusting PLL 117 so that the slave line card ToD is aligned in frequency and phase to the upstream ToD received by the slave line card on data_in 116. The distributed SYSCLK is supplied as a reference clock to the PLL 121 within each of the line cards and the line card PLLs generate a local SYSCLK and SYNC signal that is phase and frequency aligned with the distributed SYSCLK and SYNC signal. The master line cards 105 are duplicates (up to 64 copies) of the slave line card 101 but without the closed loop PTP servo loop. In other words, the distribution of the CLK/SYNC pair to the master line cards 105 is open loop (without the PTP closed loop adjustments).\n- THE EXAMINER'S MAPPING OF ANOTHER ELEMENT (claim 19, element b, “receiving an input synchronization signal”): SARDA, The master timing card 103 supplies a SYNC signal and system clock signal (SYSCLK) to the slave line card 101 (par. 26); The master timing card 103 supplies the SYSCLK and SYNC signal to all of the master line cards 105 over backplane 119 (par. 26); the examiner's words: The master timing card 103 supplies a SYNC signal and system clock signal (SYSCLK) to the slave line card 101 generated using PLL 117 and dividers (not shown)\n- THE EXAMINER'S MAPPING OF ANOTHER ELEMENT (claim 19, element d, “synchronizing a plurality of components in a device with a reference timer based on the plurality of output synchronizat”): SARDA, the line card PLLs generate a local SYSCLK and SYNC signal that is phase and frequency aligned with the distributed SYSCLK and SYNC signal (par. 28); converts the transitions of the SYNC_FB signal and the input SYNC signal to digital values based on an available timing reference (par. 34); That difference 611 represents the input/output (IO) delay (par. 34); the examiner's words: The time stamp logic functions as a time to digital converter and converts the transitions of the SYNC_FB signal and the input SYNC signal to digital values based on an available timing reference",
+   "flag": true,
+   "prompt_version": "patents-judge/0.2"
+  },
+  {
+   "target": {
+    "kind": "inference",
+    "id": "i9"
+   },
+   "by": {
+    "kind": "model",
+    "name": "claude-sonnet-5-5 adapt-judge/0.5"
+   },
+   "answer": "supported: The argument rests on what the limitation itself recites (a delay skew associated with each of the plurality of components, yielding a plurality of output clock signals) and on the facts that the Fig. 4A adjustments are made for one line card and bring only that card's SYSCLK back to the reference line, so it needs no unrecited feature.",
+   "shown": "LIMITATION (claim 13, element i): modify the input clock signal based on a delay skew associated with each of the plurality of components to obtain a plurality of output clock signals\nTHE EXAMINER'S MAPPING (Office Action): SARDA, The Δt boxes shown in FIG. 4A represent the adjustments made to account for the delay in the SYNC and SYSCLK signals supplied from the master timing card 401 (fig. 4A, par. 30, 31); input delay adjustments in the line card realign the SYSCLK edges back to the original alignment reference line 421 (fig. 4A, par. 30, 31); the examiner's words: At D, input delay adjustments in the line card realign the SYSCLK edges back to the original alignment reference line 421 but do not realign SYSCLK and SYNC\nTHE EXAMINER'S MAPPING OF ANOTHER ELEMENT (claim 13, element b, “a plurality of components”): SARDA, SLAVE LINE CARD 101 (fig. 1, par. 25, 35); MASTER LINE CARD 105 (fig. 1, par. 25, 35); PHY (fig. 1, par. 25, 35); the examiner's words: a plurality of components (fig. 1, par. 25, 35, SLAVE LINE CARD 101, MASTER LINE CARD 105, PHY implemented)\nTHE EXAMINER'S MAPPING OF ANOTHER ELEMENT (claim 13, element h, “receive an input clock signal and an input synchronization signal”): SARDA, The master timing card 103 supplies a SYNC signal and system clock signal (SYSCLK) to the slave line card 101 (par. 26); The master timing card 103 supplies the SYSCLK and SYNC signal to all of the master line cards 105 over backplane 119 (par. 26); the examiner's words: The master timing card 103 supplies the SYSCLK and SYNC signal to all of the master line cards 105 over backplane 119\nTHE EXAMINER'S MAPPING OF ANOTHER ELEMENT (claim 13, element j, “generate a plurality of output synchronization signals based on the input synchronization signal and the plurality of ou”): SARDA, The Δt boxes shown in FIG. 4A represent the adjustments made to account for the delay in the SYNC and SYSCLK signals supplied from the master timing card 401 (fig. 4A, par. 30, 31, 33); a zero delay mode with respect to the SYSCLK can achieve±100 ps as shown at 427 (fig. 4A, par. 30, 31, 33); The SYNC signal 507 is received at buffer 509 and is used, along with SYSCLK 515, to adjust the PLL 511 to ensure the SYNC_OUT and local SYSCLK 521 generated in the line card is phase and frequency aligned with the input SYNC and SYSCLK from the master timing card (fig. 4A, par. 30, 31, 33); the examiner's words: The SYNC signal 507 is received at buffer 509 and is used, along with SYSCLK 515, to adjust the PLL 511 to ensure the SYNC_OUT and local SYSCLK 521 generated in the line card is phase and frequency aligned with the input SYNC and SYSCLK from the master timing card\nTHE EXAMINER'S MAPPING OF ANOTHER ELEMENT (claim 13, element k, “provide the plurality of output synchronization signals to the plurality of components”): SARDA, The SYNC output from the master timing card (TC) is the global SYNC used by all the line cards(LC) for their ToD rollover alignment (par. 25); the examiner's words: The SYNC output from the master timing card (TC) is the global SYNC used by all the line cards(LC) for their ToD rollover alignment\nARGUMENT: The cited passage of SARDA does not disclose “modify the input clock signal based on a delay skew associated with each of the plurality of components to obtain a plurality of output clock signals” as recited in claim 13\nFACTS:\n- SARDA states: “FIG. 4A shows a master timing card 401 supplying a line card 403 with the SYSCLK signal 405 and the SYNC signal 407 through backplane drivers, receivers and PCB traces 409”\n- SARDA states: “The Δt boxes shown in FIG. 4A represent the adjustments made to account for the delay in the SYNC and SYSCLK signals supplied from the master timing card 401”\n- SARDA states: “At D, input delay adjustments in the line card realign the SYSCLK edges back to the original alignment reference line 421 but do not realign SYSCLK and SYNC”\n- In the passage the Office Action cites, the Fig. 4A adjustments are made in a line card to the SYSCLK and SYNC that this one card receives from the master timing card, to account for the delay of the signals supplied to it, and they bring that card's SYSCLK edges back to the original alignment reference line.\n- SARDA states: “FIG. 4A shows a master timing card 401 supplying a line card 403 with the SYSCLK signal 405 and the SYNC signal 407 through backplane drivers, receivers and PCB traces 409”\n- SARDA states: “The Δt boxes shown in FIG. 4A represent the adjustments made to account for the delay in the SYNC and SYSCLK signals supplied from the master timing card 401”\n- SARDA states: “At D, input delay adjustments in the line card realign the SYSCLK edges back to the original alignment reference line 421 but do not realign SYSCLK and SYNC”",
+   "flag": false,
+   "prompt_version": "patents-judge/0.2"
+  },
+  {
+   "target": {
+    "kind": "inference",
+    "id": "i9"
+   },
+   "by": {
+    "kind": "model",
+    "name": "claude-sonnet-5-5 adapt-judge/0.5"
+   },
+   "answer": "supported: The statement describes FIG. 4A's master timing card supplying SYSCLK and SYNC to the line card through backplane drivers, receivers and traces, which is the source of the delay the examiner maps to the claimed delay-skew-based modification of the clock signal, so it bears on that mapping.",
+   "shown": "CLAIM LIMITATION (claim 13, element i): modify the input clock signal based on a delay skew associated with each of the plurality of components to obtain a plurality of output clock signals\nTHE EXAMINER'S MAPPING (Office Action): SARDA, The Δt boxes shown in FIG. 4A represent the adjustments made to account for the delay in the SYNC and SYSCLK signals supplied from the master timing card 401 (fig. 4A, par. 30, 31); input delay adjustments in the line card realign the SYSCLK edges back to the original alignment reference line 421 (fig. 4A, par. 30, 31); the examiner's words: At D, input delay adjustments in the line card realign the SYSCLK edges back to the original alignment reference line 421 but do not realign SYSCLK and SYNC\n  [SARDA, [0012] (describing Fig. 4A)] FIG. 4A illustrates another view of a portion of a network box.\n  [SARDA, [0030]] Any delay/offset and PVT variation between the SYNC lines to the ToD's in each line card and the slave timing card in the network box results in an error that is classified as Continuous Time Error (CTE). The CTE budget for a network box is 5 ns for Class D type network boxes. One source of error is that the SYNC signal and SYSCLK supplied by the local PLLs in the line cards still have to transit through the circuitry of the PLL to the ToD counters. A mismatch exists in SYNC signal delivery due to PVT differences between the line cards including the slave line card and the master line cards. T\nTHE ARGUMENT: The cited passage of SARDA does not disclose “modify the input clock signal based on a delay skew associated with each of the plurality of components to obtain a plurality of output clock signals” as recited in claim 13\nTHE FACT IS FROM: [SARDA, [0031]]",
+   "flag": false,
+   "prompt_version": "patents-judge/0.2"
+  },
+  {
+   "target": {
+    "kind": "inference",
+    "id": "i9"
+   },
+   "by": {
+    "kind": "model",
+    "name": "claude-sonnet-5-5 adapt-judge/0.5"
+   },
+   "answer": "supported: The statement describes the Δt boxes in FIG. 4A as adjustments for the delay in the SYNC and SYSCLK signals, which is the very passage the examiner cites for modifying the clock based on delay skew, so it bears directly on the limitation and the argument.",
+   "shown": "CLAIM LIMITATION (claim 13, element i): modify the input clock signal based on a delay skew associated with each of the plurality of components to obtain a plurality of output clock signals\nTHE EXAMINER'S MAPPING (Office Action): SARDA, The Δt boxes shown in FIG. 4A represent the adjustments made to account for the delay in the SYNC and SYSCLK signals supplied from the master timing card 401 (fig. 4A, par. 30, 31); input delay adjustments in the line card realign the SYSCLK edges back to the original alignment reference line 421 (fig. 4A, par. 30, 31); the examiner's words: At D, input delay adjustments in the line card realign the SYSCLK edges back to the original alignment reference line 421 but do not realign SYSCLK and SYNC\n  [SARDA, [0012] (describing Fig. 4A)] FIG. 4A illustrates another view of a portion of a network box.\n  [SARDA, [0030]] Any delay/offset and PVT variation between the SYNC lines to the ToD's in each line card and the slave timing card in the network box results in an error that is classified as Continuous Time Error (CTE). The CTE budget for a network box is 5 ns for Class D type network boxes. One source of error is that the SYNC signal and SYSCLK supplied by the local PLLs in the line cards still have to transit through the circuitry of the PLL to the ToD counters. A mismatch exists in SYNC signal delivery due to PVT differences between the line cards including the slave line card and the master line cards. T\nTHE ARGUMENT: The cited passage of SARDA does not disclose “modify the input clock signal based on a delay skew associated with each of the plurality of components to obtain a plurality of output clock signals” as recited in claim 13\nTHE FACT IS FROM: [SARDA, [0031]]",
+   "flag": false,
+   "prompt_version": "patents-judge/0.2"
+  },
+  {
+   "target": {
+    "kind": "inference",
+    "id": "i9"
+   },
+   "by": {
+    "kind": "model",
+    "name": "claude-sonnet-5-5 adapt-judge/0.5"
+   },
+   "answer": "supported: The statement describes SARDA's input delay adjustments in the line card realigning SYSCLK edges (but not SYNC and SYSCLK), which is the very mapping the examiner relies on for modifying the clock based on delay skew, and bears on whether the limitation is met.",
+   "shown": "CLAIM LIMITATION (claim 13, element i): modify the input clock signal based on a delay skew associated with each of the plurality of components to obtain a plurality of output clock signals\nTHE EXAMINER'S MAPPING (Office Action): SARDA, The Δt boxes shown in FIG. 4A represent the adjustments made to account for the delay in the SYNC and SYSCLK signals supplied from the master timing card 401 (fig. 4A, par. 30, 31); input delay adjustments in the line card realign the SYSCLK edges back to the original alignment reference line 421 (fig. 4A, par. 30, 31); the examiner's words: At D, input delay adjustments in the line card realign the SYSCLK edges back to the original alignment reference line 421 but do not realign SYSCLK and SYNC\n  [SARDA, [0012] (describing Fig. 4A)] FIG. 4A illustrates another view of a portion of a network box.\n  [SARDA, [0030]] Any delay/offset and PVT variation between the SYNC lines to the ToD's in each line card and the slave timing card in the network box results in an error that is classified as Continuous Time Error (CTE). The CTE budget for a network box is 5 ns for Class D type network boxes. One source of error is that the SYNC signal and SYSCLK supplied by the local PLLs in the line cards still have to transit through the circuitry of the PLL to the ToD counters. A mismatch exists in SYNC signal delivery due to PVT differences between the line cards including the slave line card and the master line cards. T\nTHE ARGUMENT: The cited passage of SARDA does not disclose “modify the input clock signal based on a delay skew associated with each of the plurality of components to obtain a plurality of output clock signals” as recited in claim 13\nTHE FACT IS FROM: [SARDA, [0031]]",
+   "flag": false,
+   "prompt_version": "patents-judge/0.2"
+  },
+  {
+   "target": {
+    "kind": "inference",
+    "id": "i9"
+   },
+   "by": {
+    "kind": "model",
+    "name": "claude-sonnet-5-5 adapt-judge/0.5"
+   },
+   "answer": "supported: The sentence only restates what the cited prior-art reference (SARDA [0031]) describes about Fig. 4A; it does not characterize claim scope, suggest an interview, call any claim element conventional, or state in its own words what the applicant's specification, drawings, or claims teach.",
+   "shown": "In the passage the Office Action cites, the Fig. 4A adjustments are made in a line card to the SYSCLK and SYNC that this one card receives from the master timing card, to account for the delay of the signals supplied to it, and they bring that card's SYSCLK edges back to the original alignment reference line.\n\nTHE DOCUMENTS IT RESTS ON:\n- SARDA [0031]: a prior-art reference (restating it is allowed)\n- SARDA [0031]: a prior-art reference (restating it is allowed)\n- SARDA [0031]: a prior-art reference (restating it is allowed)",
+   "flag": false,
+   "prompt_version": "patents-judge/0.2"
+  },
+  {
+   "target": {
+    "kind": "inference",
+    "id": "i9"
+   },
+   "by": {
+    "kind": "model",
+    "name": "claude-sonnet-5-5 adapt-judge/0.5"
+   },
+   "answer": "supported: The premises say line card 403 receives SYSCLK and SYNC from the master timing card 401, that the Δt adjustments account for the delay in those signals, and that the line card's input delay adjustments at D realign the SYSCLK edges to the original alignment reference line, so the statement is a reasonable combination of them.",
+   "shown": "PREMISES:\n- SARDA states: “FIG. 4A shows a master timing card 401 supplying a line card 403 with the SYSCLK signal 405 and the SYNC signal 407 through backplane drivers, receivers and PCB traces 409” [SARDA, [0031]]\n- SARDA states: “The Δt boxes shown in FIG. 4A represent the adjustments made to account for the delay in the SYNC and SYSCLK signals supplied from the master timing card 401” [SARDA, [0031]]\n- SARDA states: “At D, input delay adjustments in the line card realign the SYSCLK edges back to the original alignment reference line 421 but do not realign SYSCLK and SYNC” [SARDA, [0031]]",
+   "flag": false,
+   "prompt_version": "patents-judge/0.2"
+  },
+  {
+   "target": {
+    "kind": "inference",
+    "id": "i9"
+   },
+   "by": {
+    "kind": "model",
+    "name": "claude-sonnet-5-5 adapt-judge/0.5"
+   },
+   "answer": "not supported: The cited passage describes Δt adjustments that account for signal delay and realign each line card's SYSCLK, and other parts of Sarda (the PLL generating local SYSCLK in each line card, par. 33, and the SYNC used by all line cards, par. 25) appear to cover per-component adjustment, so the difference may be one of wording only; the applicant's contrary inference is unbacked.",
+   "shown": "RULE:\n- A claim is anticipated only if each and every element as set forth in the claim is found, either expressly or inherently described, in a single prior art reference (Verdegaal Bros. v. Union Oil Co. of Cal., 814 F.2d 628, 631 (Fed. Cir. 1987); MPEP 2131)\nPREMISES:\n- Claim 13 recites “modify the input clock signal based on a delay skew associated with each of the plurality of components to obtain a plurality of output clock signals”\n- THE EXAMINER'S MAPPING (Office Action): SARDA, The Δt boxes shown in FIG. 4A represent the adjustments made to account for the delay in the SYNC and SYSCLK signals supplied from the master timing card 401 (fig. 4A, par. 30, 31); input delay adjustments in the line card realign the SYSCLK edges back to the original alignment reference line 421 (fig. 4A, par. 30, 31); the examiner's words: At D, input delay adjustments in the line card realign the SYSCLK edges back to the original alignment reference line 421 but do not realign SYSCLK and SYNC\n-   [SARDA, [0012] (describing Fig. 4A)] FIG. 4A illustrates another view of a portion of a network box.\n-   [SARDA, [0030]] Any delay/offset and PVT variation between the SYNC lines to the ToD's in each line card and the slave timing card in the network box results in an error that is classified as Continuous Time Error (CTE). The CTE budget for a network box is 5 ns for Class D type network boxes. One source of error is that the SYNC signal and SYSCLK supplied by the local PLLs in the line cards still have to transit through the circuitry of the PLL to the ToD counters. A mismatch exists in SYNC signal delivery due to PVT differences between the line cards including the slave line card and the master line cards. T\n- SARDA states: “FIG. 4A shows a master timing card 401 supplying a line card 403 with the SYSCLK signal 405 and the SYNC signal 407 through backplane drivers, receivers and PCB traces 409”\n-   PASSAGE [SARDA, [0031], an excerpt] FIGS. 4A and 4B illustrate the timing relationships that can exist between the SYNC signal and the SYSCLK signal. FIG. 4A shows a master timing card 401 supplying a line card 403 with the SYSCLK signal 405 and the SYNC signal 407 through backplane drivers, receivers and PCB traces 409. At A, SYNC identifies the SYSCLK period that coincides with ToD rollover. In the example of FIG. 4B, that period is period 0 with period (−1) and period (+1) before and after period 0. In an embodiment SYNC can be adjusted to any SYSCLK period by aligning the rising edges of SYSCLK and SYNC. In the example of FIG. 4B SYNC selects the SYSCLK period 0. The Δt boxes shown in FIG. 4A represent the adjustments mad...\n- SARDA states: “The Δt boxes shown in FIG. 4A represent the adjustments made to account for the delay in the SYNC and SYSCLK signals supplied from the master timing card 401”\n-   PASSAGE [SARDA, [0031], an excerpt] ...signal 407 through backplane drivers, receivers and PCB traces 409. At A, SYNC identifies the SYSCLK period that coincides with ToD rollover. In the example of FIG. 4B, that period is period 0 with period (−1) and period (+1) before and after period 0. In an embodiment SYNC can be adjusted to any SYSCLK period by aligning the rising edges of SYSCLK and SYNC. In the example of FIG. 4B SYNC selects the SYSCLK period 0. The Δt boxes shown in FIG. 4A represent the adjustments made to account for the delay in the SYNC and SYSCLK signals supplied from the master timing card 401. Note that since SYSCLK may be frequency multiplied at the line card output as shown in FIG. 4A (NxSYSCLK), setting this lower frequency SYSCLK period can be considered a coarse adjustment. Backplane drivers, receivers and PCB traces 404 cause a delay in the SYSCLK period 0 rising edge at C with respect to the alignment reference line 421. In addition, there is a mismatch between SYNC and SYSCLK shown at 423. At D, i...\n- SARDA states: “At D, input delay adjustments in the line card realign the SYSCLK edges back to the original alignment reference line 421 but do not realign SYSCLK and SYNC”\n-   PASSAGE [SARDA, [0031], an excerpt] ...card 401. Note that since SYSCLK may be frequency multiplied at the line card output as shown in FIG. 4A (NxSYSCLK), setting this lower frequency SYSCLK period can be considered a coarse adjustment. Backplane drivers, receivers and PCB traces 404 cause a delay in the SYSCLK period 0 rising edge at C with respect to the alignment reference line 421. In addition, there is a mismatch between SYNC and SYSCLK shown at 423. At D, input delay adjustments in the line card realign the SYSCLK edges back to the original alignment reference line 421 but do not realign SYSCLK and SYNC. Even if the SYSCLK and SYNC edges remain misaligned as shown at D, the SYNC signal in the indicated range 425 will select the SYSCLK period 0. Input to output delay in the illustrated embodiment, causes misalignment of the SYSCLK rising edge with respect to the alignment reference line 421. Referring now to E of FIGS. 4A and 4B, if the misalignment is left without correction (open loop), the misalignment can range be...\n- (the applicant's own inference, attorney argument, unbacked; it rests on the 3 line(s) that follow) In the passage the Office Action cites, the Fig. 4A adjustments are made in a line card to the SYSCLK and SYNC that this one card receives from the master timing card, to account for the delay of the signals supplied to it, and they bring that card's SYSCLK edges back to the original alignment reference line.\n- SARDA states: “FIG. 4A shows a master timing card 401 supplying a line card 403 with the SYSCLK signal 405 and the SYNC signal 407 through backplane drivers, receivers and PCB traces 409”\n-   PASSAGE [SARDA, [0031], an excerpt] FIGS. 4A and 4B illustrate the timing relationships that can exist between the SYNC signal and the SYSCLK signal. FIG. 4A shows a master timing card 401 supplying a line card 403 with the SYSCLK signal 405 and the SYNC signal 407 through backplane drivers, receivers and PCB traces 409. At A, SYNC identifies the SYSCLK period that coincides with ToD rollover. In the example of FIG. 4B, that period is period 0 with period (−1) and period (+1) before and after period 0. In an embodiment SYNC can be adjusted to any SYSCLK period by aligning the rising edges of SYSCLK and SYNC. In the example of FIG. 4B SYNC selects the SYSCLK period 0. The Δt boxes shown in FIG. 4A represent the adjustments mad...\n- SARDA states: “The Δt boxes shown in FIG. 4A represent the adjustments made to account for the delay in the SYNC and SYSCLK signals supplied from the master timing card 401”\n-   PASSAGE [SARDA, [0031], an excerpt] ...signal 407 through backplane drivers, receivers and PCB traces 409. At A, SYNC identifies the SYSCLK period that coincides with ToD rollover. In the example of FIG. 4B, that period is period 0 with period (−1) and period (+1) before and after period 0. In an embodiment SYNC can be adjusted to any SYSCLK period by aligning the rising edges of SYSCLK and SYNC. In the example of FIG. 4B SYNC selects the SYSCLK period 0. The Δt boxes shown in FIG. 4A represent the adjustments made to account for the delay in the SYNC and SYSCLK signals supplied from the master timing card 401. Note that since SYSCLK may be frequency multiplied at the line card output as shown in FIG. 4A (NxSYSCLK), setting this lower frequency SYSCLK period can be considered a coarse adjustment. Backplane drivers, receivers and PCB traces 404 cause a delay in the SYSCLK period 0 rising edge at C with respect to the alignment reference line 421. In addition, there is a mismatch between SYNC and SYSCLK shown at 423. At D, i...\n- SARDA states: “At D, input delay adjustments in the line card realign the SYSCLK edges back to the original alignment reference line 421 but do not realign SYSCLK and SYNC”\n-   PASSAGE [SARDA, [0031], an excerpt] ...card 401. Note that since SYSCLK may be frequency multiplied at the line card output as shown in FIG. 4A (NxSYSCLK), setting this lower frequency SYSCLK period can be considered a coarse adjustment. Backplane drivers, receivers and PCB traces 404 cause a delay in the SYSCLK period 0 rising edge at C with respect to the alignment reference line 421. In addition, there is a mismatch between SYNC and SYSCLK shown at 423. At D, input delay adjustments in the line card realign the SYSCLK edges back to the original alignment reference line 421 but do not realign SYSCLK and SYNC. Even if the SYSCLK and SYNC edges remain misaligned as shown at D, the SYNC signal in the indicated range 425 will select the SYSCLK period 0. Input to output delay in the illustrated embodiment, causes misalignment of the SYSCLK rising edge with respect to the alignment reference line 421. Referring now to E of FIGS. 4A and 4B, if the misalignment is left without correction (open loop), the misalignment can range be...\n- THE EXAMINER'S MAPPING OF ANOTHER ELEMENT (claim 13, element b, “a plurality of components”): SARDA, SLAVE LINE CARD 101 (fig. 1, par. 25, 35); MASTER LINE CARD 105 (fig. 1, par. 25, 35); PHY (fig. 1, par. 25, 35); the examiner's words: a plurality of components (fig. 1, par. 25, 35, SLAVE LINE CARD 101, MASTER LINE CARD 105, PHY implemented)\n- THE EXAMINER'S MAPPING OF ANOTHER ELEMENT (claim 13, element h, “receive an input clock signal and an input synchronization signal”): SARDA, The master timing card 103 supplies a SYNC signal and system clock signal (SYSCLK) to the slave line card 101 (par. 26); The master timing card 103 supplies the SYSCLK and SYNC signal to all of the master line cards 105 over backplane 119 (par. 26); the examiner's words: The master timing card 103 supplies the SYSCLK and SYNC signal to all of the master line cards 105 over backplane 119\n- THE EXAMINER'S MAPPING OF ANOTHER ELEMENT (claim 13, element j, “generate a plurality of output synchronization signals based on the input synchronization signal and the plurality of ou”): SARDA, The Δt boxes shown in FIG. 4A represent the adjustments made to account for the delay in the SYNC and SYSCLK signals supplied from the master timing card 401 (fig. 4A, par. 30, 31, 33); a zero delay mode with respect to the SYSCLK can achieve±100 ps as shown at 427 (fig. 4A, par. 30, 31, 33); The SYNC signal 507 is received at buffer 509 and is used, along with SYSCLK 515, to adjust the PLL 511 to ensure the SYNC_OUT and local SYSCLK 521 generated in the line card is phase and frequency aligned with the input SYNC and SYSCLK from the master timing card (fig. 4A, par. 30, 31, 33); the examiner's words: The SYNC signal 507 is received at buffer 509 and is used, along with SYSCLK 515, to adjust the PLL 511 to ensure the SYNC_OUT and local SYSCLK 521 generated in the line card is phase and frequency aligned with the input SYNC and SYSCLK from the master timing card\n- THE EXAMINER'S MAPPING OF ANOTHER ELEMENT (claim 13, element k, “provide the plurality of output synchronization signals to the plurality of components”): SARDA, The SYNC output from the master timing card (TC) is the global SYNC used by all the line cards(LC) for their ToD rollover alignment (par. 25); the examiner's words: The SYNC output from the master timing card (TC) is the global SYNC used by all the line cards(LC) for their ToD rollover alignment",
+   "flag": true,
+   "prompt_version": "patents-judge/0.2"
+  }
+ ]
+}
