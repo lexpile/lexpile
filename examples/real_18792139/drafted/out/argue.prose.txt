@@ -1,0 +1,104 @@
+Response to Office Action
+Application No. 18792139
+
+AMENDMENTS TO THE CLAIMS
+
+This listing of claims replaces all prior versions and listings of claims in the application. Added text is marked <u>underlined</u>; deleted text <s>struck through</s> or in [[double brackets]].
+
+1. (Currently Amended) A refuse collection vehicle, comprising: a chassis; a refuse collecting body supported by the chassis; a tailgate coupled to the refuse collecting body; and at least one battery compartment configured to receive one or more batteries, the at least one battery compartment positioned within an interior volume of the refuse collecting body <u>; the interior volume comprises a refuse collection area; the at least one battery compartment is separated from refuse collection area</u> <u>; the at least one battery compartment is separated from refuse collection area by a portion of a floor of the refuse collecting body</u>.
+
+2. (Original) The refuse collection vehicle of claim 1, wherein a longitudinal axis of the at least one battery compartment is aligned with a longitudinal axis of the refuse collecting body.
+
+3. (Canceled)
+
+4. (Canceled)
+
+5. (Currently Amended) The refuse collection vehicle of claim [[4]] <u>1</u>, wherein a portion of the floor is curved inward to define a space corresponding to the at least one battery compartment.
+
+6. (Currently Amended) The refuse collection vehicle of claim [[3]] <u>1</u>, wherein the at least one battery compartment is separated from refuse collection area by at least one panel that covers the battery compartment.
+
+7. (Original) The refuse collection vehicle of claim 6, wherein the at least one panel is curved inward to define a space corresponding to the at least one battery compartment.
+
+8. (Currently Amended) The refuse collection vehicle of claim [[3]] <u>1</u>, further comprising an ejector configured to eject refuse from the refuse collection area.
+
+9. (Original) The refuse collection vehicle of claim 1, further comprising one or more body components powered by the one or more batteries.
+
+10. (Original) The refuse collection vehicle of claim 1, wherein the at least one battery compartment is positioned above a frame rail of the chassis.
+
+11. (Original) The refuse collection vehicle of claim 1, further comprising a panel configured to cover the at least one battery compartment.
+
+12. (Currently Amended) The refuse collection vehicle of claim 11, wherein the panel <s>can be moved</s> <u>is movable</u> between an open position and a closed position.
+
+13. (Currently Amended) The refuse collection vehicle of claim 12, wherein the one or more batteries <s>can be accessed</s> <u>are accessible</u> from outside the refuse collecting vehicle when the panel is in an open position.
+
+14. (Currently Amended) The refuse collection vehicle of claim 12, wherein the one or more batteries <s>cannot be accessed</s> <u>are not accessible</u> from outside the refuse collecting vehicle when the panel is in a closed position.
+
+15. (Original) The refuse collection vehicle of claim 11, wherein the panel comprises an upper portion configured to cover the one or more batteries and a lower portion configured to cover cabling attached to the one or more batteries.
+
+16. (Original) The refuse collection vehicle of claim 1, wherein the at least one battery compartment comprises at least one support structure configured to support the one or more batteries.
+
+17. (Original) The refuse collection vehicle of claim 16, wherein the at least one support structure is angled downwards towards a center line of the interior volume.
+
+18. (Original) The refuse collection vehicle of claim 1, further comprising a plurality of cables configured to electrically couple the one or more batteries to a battery management system.
+
+19. (Original) The refuse collection vehicle of claim 1, wherein the at least one battery compartment comprises: a first battery compartment positioned proximate a first side of the interior volume; and a second battery compartment positioned proximate a second side of the interior volume opposite the first side of the interior volume.
+
+20. (Original) The refuse collection vehicle of claim 19, further comprising cabling that electrically couples one or more batteries in the first battery compartment and one or more batteries in the second battery compartment to a battery management system.
+
+21. (Original) The refuse collection vehicle of claim 20, further comprising a channel extending between the first battery compartment and the second battery compartment, wherein the cabling is positioned within the channel.
+
+22. (Original) The refuse collection vehicle of claim 19, wherein the at least one battery compartment further comprises: a third battery compartment positioned proximate the first side of the interior volume; and a fourth battery compartment positioned proximate the second side of the interior volume.
+
+23. (Original) The refuse collection vehicle of claim 1, wherein the one or more batteries comprises 20 batteries.
+
+24. (Original) The refuse collection vehicle of claim 1, further comprising a charging port for charging the one or more batteries.
+
+25. (Original) The refuse collection vehicle of claim 1, further comprising one or more sensors to detect at least one of a voltage, a temperature, or a charging level of each battery of the one or more batteries.
+
+REMARKS
+
+AMENDMENTS TO THE CLAIMS
+
+Claim 1 is amended to incorporate the limitations of claim 3, and claim 3 is cancelled. Claim 1 is amended to incorporate the limitations of claim 4, and claim 4 is cancelled. Claim 12 is amended to replace “can be moved” with “is movable”. Specification of 18792139 as filed ¶ [0072]. Claim 13 is amended to replace “can be accessed” with “are accessible”. Spec. ¶ [0072]. Claim 14 is amended to replace “cannot be accessed” with “are not accessible”. Spec. ¶ [0017].
+
+REJECTION OF CLAIMS 12–14 UNDER 35 U.S.C. § 112(b)
+
+The Office Action rejects claims 12–14 under 35 U.S.C. § 112(b). Office Action, passim. The Office Action states: “is indirect, suggests optionally, and passive”. Office Action, passim. The position stated above is answered by the amendment of claim 12. The position stated above is answered by the amendment of claim 13. The position stated above is answered by the amendment of claim 14. The position the Office Action takes as to claims 12–14 rests on the positions answered above and falls with them. The §112(b) rejection of claims 12–14 is therefore answered.
+
+REJECTION OF CLAIMS 1–4, 6, 9–16, 18 AND 24–25 UNDER 35 U.S.C. § 102
+
+The Office Action rejects claims 1–4, 6, 9–16, 18 and 24–25 under 35 U.S.C. § 102 as anticipated by Koga. Office Action, passim. The Office Action asserts that Koga discloses “the at least one battery compartment is separated from refuse collection area by a portion of a floor of the refuse collecting body” at item 20. Office Action, passim.
+
+“A claim is anticipated only if each and every element as set forth in the claim is found, either expressly or inherently described, in a single prior art reference.” Verdegaal Bros. v. Union Oil Co. of Cal., 814 F.2d 628, 631 (Fed. Cir. 1987); MPEP § 2131. Claim 1, as amended, recites “the at least one battery compartment is separated from refuse collection area by a portion of a floor of the refuse collecting body”. Koga does not disclose at least one battery compartment positioned within an interior volume of the refuse collecting body and separated from a refuse collection area of that interior volume by a portion of a floor of the refuse collecting body. See generally Koga et al. (US 20220097633, VIBRATION DAMPING MOUNTS FOR BATTERIES IN ELECTRIC REFUSE VEHICLE). Because Koga does not disclose at least one battery compartment positioned within an interior volume of the refuse collecting body and separated from a refuse collection area of that interior volume by a portion of a floor of the refuse collecting body, Koga does not describe every element of claim 1 as amended.
+
+Koga states: “Locating the energy storage and/or generation system 20 on top of the body 14 facilitates easy access to the energy storage and/or generation system 20. For example, a user may readily inspect and service the energy storage and/or generation system 20 because it is located on an external surface of the refuse vehicle 10”. Koga ¶ [0037]. As to this position, Applicant also relies on the language of claim 1, quoted above. The cited passage of Koga does not disclose “the at least one battery compartment is separated from refuse collection area by a portion of a floor of the refuse collecting body” as recited in claim 1 as amended.
+
+Koga therefore does not anticipate claim 1. Claim 2 recites “The refuse collection vehicle of claim 1”. Claim 6 recites “The refuse collection vehicle of claim 1”. Claim 9 recites “The refuse collection vehicle of claim 1”. Claim 10 recites “The refuse collection vehicle of claim 1”. Claim 11 recites “The refuse collection vehicle of claim 1”. Claim 12 recites “The refuse collection vehicle of claim 11”. Claim 13 recites “The refuse collection vehicle of claim 12”. Claim 14 recites “The refuse collection vehicle of claim 12”. Claim 15 recites “The refuse collection vehicle of claim 11”. Claim 16 recites “The refuse collection vehicle of claim 1”. Claim 18 recites “The refuse collection vehicle of claim 1”. Claim 24 recites “The refuse collection vehicle of claim 1”. Claim 25 recites “The refuse collection vehicle of claim 1”. Claims 2, 6, 9–16, 18 and 24–25 depend from claim 1 and are patentable over Koga for at least the same reasons.
+
+REJECTION OF CLAIMS 5, 7 AND 17 UNDER 35 U.S.C. § 103
+
+The Office Action rejects claims 5, 7 and 17 under 35 U.S.C. § 103 as unpatentable over Koga. Office Action, passim.
+
+“The applicant or patent owner must also show how the amendments avoid such references or objections.” 37 C.F.R. § 1.111(c). Koga does not disclose at least one battery compartment positioned within an interior volume of the refuse collecting body and separated from a refuse collection area of that interior volume by a portion of a floor of the refuse collecting body. See generally Koga. As amended, claim 1 recites a feature that Koga does not disclose or suggest.
+
+“In formulating any rejection invoking legal precedent, the examiner must take care to ensure that the rationale is explained and shown to apply to the facts at hand.” MPEP § 2144.04. Claim 5 recites “wherein a portion of the floor is curved inward to define a space corresponding to the at least one battery compartment.” The Office Action states: “it would have been an obvious matter of design choice to make the different portions of a portion of the floor is curved inward to define a space corresponding to the at least one battery compartment to provide more space in the refuse collection body of whatever form or shape was desired or expedient”. Office Action, passim. Spec. states: “The curved portions 352, 354 of the floor panel 304 that curve inwards towards a center of the refuse storage compartment 111 to define a space within the interior volume 109 of the body 110 corresponding to the respective battery compartments 104, 105, 114, 115”. Spec. ¶ [0069]. Spec. states: “The curved portions 352, 354 of the floor panel 304 are configured to support the weight of refuse that is positioned within the body over the battery compartments 104, ,105, 114, 115 and to distribute the load of the refuse to the side walls 306, 310 and frame rails 117a, 117b of the vehicle 100”. Spec. ¶ [0070]. The Office Action does not establish the §103 rejection as to “wherein a portion of the floor is curved inward to define a space corresponding to the at least one battery compartment.” in claim 5.
+
+Claim 17 recites “wherein the at least one support structure is angled downwards towards a center line of the interior volume.” The Office Action states: “It would have been an obvious matter of design choice to make the different portions of the at least one support structure is angled downwards towards a center line of the interior volume to reduce the occupied volume, of whatever form or shape was desired or expedient”. Office Action, passim. Spec. states: “By angling the battery cells 106 downwards towards center line 436 of the interior volume 109, part of the weight of the battery cells 106 is directed inwards towards the center of the interior volume 109 and towards a rear surface 412 of the support structures 402 when the refuse collection vehicle 100 turns, which serves to reduce or prevent movement and/or disconnection of the battery cells 106 while the vehicle 100 is in motion”. Spec. ¶ [0077]. The Office Action does not establish the §103 rejection as to “wherein the at least one support structure is angled downwards towards a center line of the interior volume.” in claim 17.
+
+Claims 5, 7 and 17 therefore would not have been obvious over Koga.
+
+REJECTION OF CLAIM 8 UNDER 35 U.S.C. § 103
+
+The Office Action rejects claim 8 under 35 U.S.C. § 103 as unpatentable over Koga in view of Boivin. Office Action, passim.
+
+“The applicant or patent owner must also show how the amendments avoid such references or objections.” 37 C.F.R. § 1.111(c). Koga does not disclose at least one battery compartment positioned within an interior volume of the refuse collecting body and separated from a refuse collection area of that interior volume by a portion of a floor of the refuse collecting body. See generally Koga. Boivin does not disclose any battery, battery cell or battery compartment. See generally Boivin et al. (US 20230016127, Pack through eject panel). As amended, claim 1 recites a feature that Koga and Boivin do not disclose or suggest.
+
+Claim 8 therefore would not have been obvious over Koga in view of Boivin.
+
+REJECTION OF CLAIMS 19–23 UNDER 35 U.S.C. § 103
+
+The Office Action rejects claims 19–23 under 35 U.S.C. § 103 as unpatentable over Koga in view of Murphy. Office Action, passim. Claim 19 recites “The refuse collection vehicle of claim 1”. Claim 20 recites “The refuse collection vehicle of claim 19”. Claim 21 recites “The refuse collection vehicle of claim 20”. Claim 22 recites “The refuse collection vehicle of claim 19”. Claim 23 recites “The refuse collection vehicle of claim 1”. Claims 19–23 depend from claim 1 and are patentable over Koga in view of Murphy for at least the same reasons, because the rejection relies on the finding answered above for claim 1 and cites nothing further for it.
+
+CONCLUSION
+
+Applicant requests withdrawal of the rejection of claims 12–14 under 35 U.S.C. § 112(b). Applicant requests withdrawal of the rejection of claims 1–2, 6, 9–16, 18 and 24–25 under 35 U.S.C. § 102. Applicant requests withdrawal of the rejection of claims 5, 7 and 17 under 35 U.S.C. § 103. Applicant requests withdrawal of the rejection of claim 8 under 35 U.S.C. § 103. Applicant requests withdrawal of the rejection of claims 19–23 under 35 U.S.C. § 103.

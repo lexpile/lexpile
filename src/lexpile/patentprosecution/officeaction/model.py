@@ -48,6 +48,17 @@ def foldings_in(text: str) -> list[str]:
     return [n for n in list(FOLDINGS) + ["hyphen at a line break"] if n in got]
 
 
+_NO_PINPOINT = re.compile(r"(?:not\s+(?:specified|stated|given|cited|identified|indicated|provided)|unspecified|none|"
+                          r"n/?a|nil|-+|—|–|\?)\.?", re.I)
+
+
+def no_pinpoint(where: str | None) -> bool:
+    """Lane SAYFIX: the examiner's pinpoint names no place: empty, or a placeholder the reader wrote for "the action cites
+    nothing here" ("not specified", "not stated", "none", "n/a", "-"). Code only."""
+    w = (where or "").strip()
+    return not w or bool(_NO_PINPOINT.fullmatch(w))
+
+
 def normalize(text: str) -> str:
     """Fold typographic differences so a quote can be matched against a source."""
     text = text.translate(_FOLD)
@@ -395,14 +406,51 @@ def locator(where: str) -> dict:
     return {"scheme": "pinpoint", "text": re.sub(r"\s+", " ", w)}
 
 
+_FIG_LEAD = r"(?:fig(?:ure)?s?\.?|fi\.)\s*"
+_FIG_ONE = r"(\d{1,3})([A-Za-z]?)"
+
+
+def _figure_span(p: str, carried: bool = False) -> list[str]:
+    """Lane SAYFIX: the figure numbers one part of a citation names: "Fig. 4C" -> ["4C"]; a range "Fig. 1-2", "Figs. 1
+    to 3", "FIGS. 2A-2C" (or "2A-C") -> every figure in it; with ``carried`` (a figure marker opened the list, "Figs. 1
+    and 2"), a bare "2" or "3-4" as well. [] when the part is not of these forms. A range runs forwards, within one
+    figure number for lettered figures, and spans at most 40 figures; anything else is left to the caller (unresolved,
+    never guessed)."""
+    p = p.strip()
+    lead = rf"(?:{_FIG_LEAD})" + ("?" if carried else "")
+    m = re.fullmatch(rf"{lead}{_FIG_ONE}(?:\s*(?:[-–]|to|through)\s*(\d{{1,3}})?([A-Za-z]?))?", p, re.I)
+    if not m or (not re.match(_FIG_LEAD, p, re.I) and len(m[1]) > 2):  # a carried bare number: a figure's, not a ¶
+        return []
+    a, la, b, lb = m[1], m[2], m[3], m[4] or ""
+    if b is None and not lb:  # one figure, as written
+        return [f"{a}{la}"]
+    a, b = int(a), int(b) if b is not None else int(a)
+    if la or lb:  # lettered: "2A-2C", "2A-C"
+        if b != a or not (la and lb) or lb.lower() < la.lower():
+            return []
+        return [f"{a}{chr(c)}" for c in range(ord(la), ord(la) + ord(lb.lower()) - ord(la.lower()) + 1)]
+    if b < a or b - a > 40:
+        return []
+    return [str(n) for n in range(a, b + 1)]
+
+
 def cited_parts(where: str) -> list[tuple]:
     """Split an examiner's citation into parts: ("para", first, last), ("fig", "4C") or ("other", text)."""
     out: list[tuple] = []
     in_paras = False  # a paragraph marker carries over the list it opens: "par. 35, 41", "¶43-45, 50 and 55"
+    in_figs = False  # lane SAYFIX: so does a figure marker: "Figs. 1 and 2", "Figs. 3, 4A"
     for raw in re.split(r"[,;]\s*|\s+and\s+", where.strip()):
         p = raw.strip().strip("()")
         if not p:
             continue
+        figs = _figure_span(p, in_figs)  # lane SAYFIX: "Fig. 1-2", "Figs. 1 to 3", "Figs. 2A-2C", "... and 2"
+        if figs:
+            out += [("fig", x) for x in figs]
+            # only a plural marker carries over ("Figs. 1 and 2"); after "Fig. 1, 45" the 45 is not read as a figure
+            in_figs = in_figs or bool(re.match(r"fig(?:ure)?s", p, re.I))
+            in_paras = False
+            continue
+        in_figs = False
         nums = re.findall(r"\d{3,5}", p)
         num = r"\[?\s*(\d{1,5})\s*\]?"
         mk = re.fullmatch(rf"(?:¶+|pars?\.?|paras?\.?|paragraphs?)\s*{num}(?:\s*[-–]\s*{num})?", p, re.I)
@@ -534,6 +582,37 @@ def names_other_reference(text: str, cited, refs) -> list:
     return [r for r in named if r not in cited]
 
 
+_ITEM = re.compile(r"\bitems?\s+((?:\d{1,4}[a-zA-Z]?)(?:\s*(?:,|and|&|arranged in|in)\s*\d{1,4}[a-zA-Z]?)*)", re.I)
+
+
+def item_numerals(where: str) -> list[str]:
+    """Lane RECFIX: the reference numerals an "item N" / "items 60, 3060" / "items 60 arranged in 3060" pinpoint names
+    (structure only), in order; [] for any other pinpoint."""
+    out: list[str] = []
+    for mm in _ITEM.finditer(where or ""):
+        out += [n for n in re.findall(r"\d{1,4}[a-zA-Z]?", mm[1]) if n not in out]
+    return out
+
+
+_EVENT_HEADING = re.compile(r"^=== (?:ABSTRACT|ABST|SPEC|CLM)\b[^\n]*===[ \t]*$", re.M)
+
+
+def document_text(text: str | None) -> str | None:
+    """Lane RECFIX: a reference text file in the event layout may open with lines the loader wrote before its first
+    "=== ABST/SPEC/CLM ===" heading: a label (in real_18792139 the action's citation, which carried Koga's title for
+    Boivin), a source note, "TITLE: …", "INVENTORS: …". They are not the document's text, so they are never searched,
+    quoted or shown to a judge as the reference. The title is the publication's own words and is kept (without its
+    "TITLE:" tag); everything else before the first heading is dropped. A text with no such heading, or one that starts
+    with it, is returned as it is. Code only: the layout is the loader's own."""
+    if not text:
+        return text
+    m = _EVENT_HEADING.search(text)
+    if m is None or not text[:m.start()].strip():
+        return text
+    title = [ln[len("TITLE:"):].strip() for ln in text[:m.start()].splitlines() if ln.startswith("TITLE:")]
+    return ("\n".join(t for t in title if t) + "\n\n" if any(title) else "") + text[m.start():]
+
+
 @dataclass(eq=False)
 class Reference:
     """A document of record: a prior-art reference, the specification, the office action."""
@@ -549,6 +628,7 @@ class Reference:
     translation: Translation | None = None
     figures: list | dict = field(default_factory=list)  # sheet list, or a figure index {"Fig. 12": entry}
     names: tuple = ()  # lane EXEG: other names the record holds for it (number, inventor, "names" in matter.json)
+    source_kind: str = ""  # lane RECFIX: "publication", "patent", "foreign" (the loader's source_kind), else ""
 
     def __post_init__(self):
         self.short = self.short or self.citation
@@ -642,6 +722,8 @@ class Reference:
         w = (where or "").strip()
         if not keyed or not w:
             return None
+        if item_numerals(w):  # lane RECFIX D2: a reference numeral is not a passage form ("items 60, 3060" is no
+            return None  # paragraph past the index); check() says what it is
         nums = [int(x) for x in re.findall(r"\d+", w)]
         if re.match(r"(?:col(?:umn|s?\.)?\s*\d+|\d+\s*:\s*\d+)", w, re.I):
             form, top = "column and line", None
@@ -657,8 +739,15 @@ class Reference:
         forms = ", ".join(f"{f} ({self._FORM_EXAMPLE[f]}{', to ' + str(n) if f != 'column and line' else ''})"
                           for f, n in keyed.items())
         if form not in keyed:
+            need = ""
+            if form == "column and line" and self.source_kind == "patent":
+                # lane RECFIX D1 (real_18792139 Murphy, US 12,502,942): say what is missing, in one message
+                need = (f". The text held for {self.short} is a granted patent's application as filed, keyed by its own "
+                        f"paragraph numbers; a column:line place can only be read in the granted patent's printed text "
+                        f"(its columns and line numbers), which is not in the record, so a quotation cited there is "
+                        f"never verified at its place")
             return (f"pinpoint-form-unresolvable: {self.short} is keyed by {forms}; a {form} pinpoint ({w!r}) cannot "
-                    f"name one of its passages")
+                    f"name one of its passages{need}")
         if top and form != "column and line" and max(top) > keyed[form]:
             return (f"pinpoint-form-unresolvable: {w!r} is past {self.short}'s index ({form}s run to {keyed[form]}); "
                     f"it is keyed by {forms}")
@@ -784,6 +873,23 @@ class Reference:
             return []
         pat = re.compile(rf"[A-Za-z][A-Za-z-]*\s+{re.escape(n)}(?![\d.]\d)\b")
         return [(k, v) for k, v in self.passages.items() if pat.search(v)][:limit]
+
+    def item_passages(self, where: str, limit: int = 4) -> list[tuple[str, str]]:
+        """Lane RECFIX D2: for an "item N" / "items 60, 3060" pinpoint, the indexed passages that name the numeral(s)
+        beside a word ("batteries 60"), those naming every numeral first. A numeral names a part, not a passage, so
+        these are CANDIDATES for the place the examiner meant (shown to a same-passage question), never the place:
+        ``resolve`` and ``pinpoint_runs`` do not read an item pinpoint, and a quotation cited to one is never verified
+        there. Code only."""
+        nums = item_numerals(where)
+        if not nums:
+            return []
+        hits: dict[str, int] = {}
+        for n in nums:
+            for k, _ in self.mentions(n, limit=10 ** 6):
+                hits[k] = hits.get(k, 0) + 1
+        order = {k: i for i, k in enumerate(self.passages)}
+        keys = sorted(hits, key=lambda k: (-hits[k], order.get(k, 0)))[:limit]
+        return [(k, self.passages[k]) for k in sorted(keys, key=lambda k: order.get(k, 0))]
 
     def figure_description(self, where: str) -> tuple[str, str] | None:
         """The passage that describes a figure ("FIG. 5 is a left side elevation ..."), when the
@@ -1713,12 +1819,15 @@ class Matter:
             tr = r.get("translation")
             return Reference(
                 r["id"], r["citation"], r.get("short", ""), r.get("kind", "prior_art"),
-                _date(r.get("date")), _text(r), dict(r.get("passages", {})),
+                # lane RECFIX: a loader's header lines are not the reference's text
+                _date(r.get("date")), document_text(_text(r)) if r.get("kind", "prior_art") == "prior_art" else _text(r),
+                dict(r.get("passages", {})),
                 language=r.get("language", ""),
                 translation=Translation(_text(tr), tr.get("source", ""), dict(tr.get("passages", {})))
                 if tr else None,
                 figures=_figures(r.get("figures")),
                 names=tuple(x for x in ([r.get("number"), r.get("inventor")] + list(r.get("names") or [])) if x),
+                source_kind=r.get("source_kind") or "",
             )
 
         refs = {r["id"]: _ref(r) for r in data.get("references", [])}

@@ -12,7 +12,7 @@ from .facts import (AcknowledgeAllowable, Absent, Argument, Asserted, Authority,
                     Mischaracterized, Rebuts, Recites, Teaches)
 from .facts import Definition  # lane FIXES
 from .facts import Inference  # lane INFER
-from .model import Element, ExaminerSays, Rejection, locator, normalize
+from .model import Element, ExaminerSays, Rejection, locator, no_pinpoint, normalize
 from .rules import PACK, RULES, SCHEMES, SOURCES, pack_grounds, verified
 from .response import Report, Response, claims_phrase, ground_phrase, join_names, refs_phrase
 
@@ -146,13 +146,17 @@ class _Doc:
     def claim_language(self, e: Element, section: str, amended: bool = False) -> str:
         def make():
             self.source("claims", kind="claims", citation="claim {pin}")
-            lead = f"Claim {e.claim}, as amended, recites" if amended else f"Claim {e.claim} recites"
-            claim = self.resp.all_claims.get(e.claim)
-            words = (claim.text if claim else "") + " " + " ".join(
-                a.add or "" for a in self.resp.amendments if a.claim == e.claim)
+            # lane RECFIX: a limitation of a claim cancelled into another (amend(1, incorporate=4)) is printed as the
+            # limitation of the claim that now carries it; a cancelled claim is never said to recite anything
+            host = self.resp.host_claim(e.claim)
+            amended_ = amended or host != e.claim
+            lead = f"Claim {host}, as amended, recites" if amended_ else f"Claim {host} recites"
+            claim = self.resp.all_claims.get(host)
+            words = (claim.text if claim else "") + " " + self.resp.claim_text(host) + " " + " ".join(
+                a.add or "" for a in self.resp.amendments if a.claim == host)
             ok = normalize(e.text) in normalize(words)
             return self.add("claim_language", f"{lead} “{e.text}”", section, support=[{
-                "source": "claims", "locator": {"scheme": "pinpoint", "text": str(e.claim)},
+                "source": "claims", "locator": {"scheme": "pinpoint", "text": str(host)},
                 "quote": e.text, "verification": {"status": "verified" if ok else "unchecked"}}])
         return self.once(("claim", id(e), amended, section), make)
 
@@ -186,7 +190,8 @@ class _Doc:
 
         def clause(mp, first: bool) -> str:
             what = f"“{e.text}”" if first else "it"
-            at = f" at {mp.where.strip()}" if (mp.where or "").strip() else ""  # never an empty pinpoint
+            # never an empty pinpoint, nor the reader's placeholder for none ("at not specified", lane SAYFIX)
+            at = f" at {mp.where.strip()}" if not no_pinpoint(mp.where) else ""
             feats = [f.feature for f in mp.features if (f.feature or "").strip()] or (
                 [mp.feature] if (mp.feature or "").strip() else [])
             # the examiner's feature is the action's words: quoted as such, never pasted into the sentence (lane
@@ -383,9 +388,11 @@ class _Doc:
                 "examiner_position", "The Office Action is made final", section, support=[self.oa("")]))
         if p.tag == "ack":
             ack = p.obj
+            # lane SAYFIX: cited at the page the words are on, when code finds them on one (as `examiner` does)
             return self.once(("ack", id(ack)), lambda: self.add(
                 "examiner_position", f"The Office Action acknowledges that {ack.text}", section,
-                support=[self.oa(ack.oa_page or (rej.oa_page if rej else ""))]))
+                support=[self.oa(resp.action_page_of(ack.text, ack.oa_page) or ack.oa_page
+                                 or (rej.oa_page if rej else ""))]))
         if p.tag == "amendment":
             return self.amendment(p.obj, "amendments" if self.has_section("amendments") else section)
         if p.tag == "change":
@@ -604,13 +611,13 @@ def compile_response(resp: Response, report: Report | None = None) -> dict:
                 bases = sorted({a for c in won for a in resp.ancestors(c) if a in last_by_rej[via.id][1]})
                 dep_lang = []
                 for c in won:
-                    opening = resp.all_claims[c].text.split(",")[0].strip()
+                    opening = resp.claim_text(c).split(",")[0].strip()  # lane RECFIX: the claim as amended (its new parent)
                     dep_lang.append(d.once(("dep", c), lambda c=c, opening=opening: d.add(
                         "claim_language", f"Claim {c} recites “{opening}”", section, support=[{
                             "source": d.source("claims", kind="claims", citation="claim {pin}"),
                             "locator": {"scheme": "pinpoint", "text": str(c)}, "quote": opening,
                             "verification": {"status": "verified" if normalize(opening) in normalize(
-                                resp.all_claims[c].text) else "unchecked"}}])))
+                                resp.claim_text(c)) else "unchecked"}}])))
                 all_won = all(s.overcome for s in mine)
                 last = d.add("conclusion",
                              f"{claims_phrase(won).capitalize()} {'depends' if len(won) == 1 else 'depend'} from "
@@ -639,6 +646,10 @@ def compile_response(resp: Response, report: Report | None = None) -> dict:
                     continue
                 it = resp._item(rej, a_)
                 own |= set(getattr(it, "claims", None) or [])
+                if a_.scheme == "terminal-disclaimer-filed":
+                    # lane SAYFIX: a terminal disclaimer obviates the rejection for every claim it names alike; no
+                    # claim "depends from the claims addressed above and is patentable over" the reference
+                    own |= set((getattr(it, "claims", None) or rej.claims) or [])
                 own |= {x.claim for x in getattr(a_, "premises", []) if type(x).__name__ == "Amendment"}
                 if getattr(a_, "amendment", None) is not None:
                     own.add(a_.amendment.claim)
@@ -658,13 +669,13 @@ def compile_response(resp: Response, report: Report | None = None) -> dict:
             verb2 = "is" if len(deps) == 1 else "are"
             dep_lang = []
             for c in deps:
-                opening = m.claims[c].text.split(",")[0].strip()
+                opening = resp.claim_text(c).split(",")[0].strip()  # lane RECFIX: the claim as amended (its new parent)
                 dep_lang.append(d.once(("dep", c), lambda c=c, opening=opening: d.add(
                     "claim_language", f"Claim {c} recites “{opening}”", section, support=[{
                         "source": d.source("claims", kind="claims", citation="claim {pin}"),
                         "locator": {"scheme": "pinpoint", "text": str(c)}, "quote": opening,
                         "verification": {"status": "verified" if normalize(opening) in normalize(
-                            resp.all_claims[c].text) else "unchecked"}}])))
+                            resp.claim_text(c)) else "unchecked"}}])))
             last = d.add("conclusion",
                          f"{claims_phrase(deps).capitalize()} {verb} from {base} and {verb2} patentable over "
                          f"{refs_phrase(rej)} for at least the same reasons" if refs_phrase(rej) else

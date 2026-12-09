@@ -1,0 +1,394 @@
+IN THE UNITED STATES PATENT AND TRADEMARK OFFICE 
+First Named Inventor:  
+Leland D. Falde 
+Serial No.: 
+ 
+ 
+18/746,849 
+Filing Date: 
+ 
+ 
+June 18, 2024 
+Confirmation No.: 
+ 
+3863 
+Examiner Name: 
+ 
+KASENGE, Charles R 
+Group Art Unit: 
+ 
+2116 
+Attorney Docket No.:  
+64083US03 (68232-US-A) 
+Title: 
+Weld Monitoring Systems with Unknown Downtime Disabling 
+ 
+Mail Stop Amendment 
+Commissioner for Patents 
+P.O. Box 1450 
+Alexandria, VA  22313-1450 
+ 
+ 
+RESPONSE TO NON-FINAL OFFICE ACTION 
+Dear Examiner Kasenge: 
+In response to the non-final Office Action dated February 11, 2025 in the above-
+identified application, please consider the following: 
+ 
+A Listing of the Claims begin on page 2. 
+ 
+Remarks begin on page 8. 
+ 
+
+U.S. Application Serial No. 18/746,849 
+ 
+Attorney Docket No. 64083US03 (68232-US-A) 
+Response to non-final Office Action dated February 11, 2025 
+ 
+-2-  
+LISTING OF THE CLAIMS 
+ 
+This listing of claims replaces all prior versions and listings of claims in the application:  
+ 
+1. 
+(Original) A weld monitoring station, comprising:  
+communication circuitry configured for communication with a welding device, the welding 
+device comprising a gas supply, a wire feeder, a welding torch, or a welding-type power supply 
+configured to receive input power and convert the input power to welding-type output power for 
+use by the welding torch in a welding-type operation; 
+processing circuitry; and  
+memory circuitry comprising computer readable instructions which, when executed, cause 
+the processing circuitry to: 
+receive welding data from the welding device during a first time period, via 
+the communication circuitry,  
+determine whether a threshold amount of time has passed since an end of 
+the first time period with no further welding data being received, and 
+in response to determining the threshold amount of time has passed, send a 
+disable command to the welding device, via the communication circuitry. 
+ 
+2. 
+(Original) The weld monitoring station of claim 1, wherein the disable command is 
+indicative of a command to disable the welding device from conducting further welding-type 
+operations. 
+ 
+3. 
+(Original) The weld monitoring station of claim 1, wherein the welding device comprises 
+the gas supply, the wire feeder, or the welding torch. 
+ 
+ 
+ 
+
+U.S. Application Serial No. 18/746,849 
+ 
+Attorney Docket No. 64083US03 (68232-US-A) 
+Response to non-final Office Action dated February 11, 2025 
+ 
+-3-  
+4. 
+(Original) The weld monitoring station of claim 1, wherein the welding data relates to an 
+input voltage or an input current of the input power received by the welding-type power supply, 
+an output voltage or an output current of the welding-type output power output by the welding-
+type power supply or received by the welding torch, a wire feed velocity or a type of wire fed by 
+the wire feeder, a gas type or a gas flow rate of the gas supply, activation of the welding torch, or 
+clamping of a clamp. 
+ 
+5. 
+(Original) The weld monitoring station of claim 1, wherein the memory circuitry comprises 
+computer readable instructions which, when executed, further cause the processing circuitry to 
+record the welding data in a data repository, and associate the welding data with the first time 
+period in the data repository. 
+ 
+6. 
+(Original) The weld monitoring station of claim 1, wherein the memory circuitry comprises 
+computer readable instructions which, when executed, further cause the processing circuitry to: 
+in response to receiving a downtime activity: 
+define a second time period beginning at the end of the first time period, 
+record the downtime activity in a data repository, and 
+associate the downtime activity with the second time period in the data 
+repository. 
+ 
+7. 
+(Original) The weld monitoring station of claim 1, wherein the memory circuitry comprises 
+computer readable instructions which, when executed, further cause the processing circuitry to: 
+in response to determining the threshold amount of time has passed, determine a downtime 
+exists, and 
+in response to receiving a downtime activity, send an enable command to the welding 
+device, via the communication circuitry. 
+ 
+ 
+ 
+
+U.S. Application Serial No. 18/746,849 
+ 
+Attorney Docket No. 64083US03 (68232-US-A) 
+Response to non-final Office Action dated February 11, 2025 
+ 
+-4-  
+8. (Original) A weld monitoring method, comprising: 
+receiving welding data from a welding device during a first time period, via communication 
+circuitry, the welding data relating to a welding-type operation, and the welding device comprising 
+a gas supply, a wire feeder, a welding torch, or a welding-type power supply configured to receive 
+input power and convert the input power to welding-type output power for use by the welding 
+torch in a welding-type operation; 
+determining, via processing circuitry, whether a threshold amount of time has passed since 
+an end of the first time period with no further welding data being received;  
+in response to determining the threshold amount of time has passed, sending a disable 
+command to the welding device, via the communication circuitry. 
+ 
+9. 
+(Original) The method of claim 8, wherein the disable command is indicative of a 
+command to disable the welding device from conducting further welding-type operations.  
+ 
+10. 
+(Original) The method of claim 8, wherein the welding device comprises the gas supply, 
+the wire feeder, or the welding torch. 
+ 
+11. 
+(Original) The method of claim 8, wherein the welding data relates to an input voltage or 
+an input current of the input power received by the welding-type power supply, an output voltage 
+or an output current of the welding-type output power output by the welding-type power supply or 
+received by the welding torch, a wire feed velocity or a type of wire fed by the wire feeder, a gas 
+type or a gas flow rate of the gas supply, activation of the welding torch, or clamping of a clamp. 
+ 
+12. 
+(Original) The method of claim 8, further comprising recording the welding data in a data 
+repository; and associating the welding data with the first time period in the data repository. 
+ 
+ 
+ 
+
+U.S. Application Serial No. 18/746,849 
+ 
+Attorney Docket No. 64083US03 (68232-US-A) 
+Response to non-final Office Action dated February 11, 2025 
+ 
+-5-  
+13. 
+(Original) The method of claim 8, further comprising:  
+in response to receiving a downtime activity: 
+defining a second time period beginning at the end of the first time period, 
+recording the downtime activity in a data repository, and 
+associating the downtime activity with the second time period in the data 
+repository. 
+ 
+14. 
+(Original) The method of claim 8, further comprising: 
+in response to determining the threshold amount of time has passed, determining a 
+downtime exists; and 
+in response to receiving a downtime activity, sending an enable command to the welding 
+device, via the communication circuitry. 
+ 
+15. 
+(Original) A weld monitoring system, comprising:  
+a welding device having one or more sensors configured to detect welding data relating to 
+a welding-type operation of the welding device, the welding device comprising a gas supply, a 
+wire feeder, a welding torch, or a welding-type power supply configured to receive input power 
+and convert the input power to welding-type output power for use by the welding torch in a 
+welding-type operation; and 
+a weld monitoring station in communication with the welding device, the weld monitoring 
+station comprising communication circuitry configured for communication with the welding 
+device, processing circuitry, and memory circuitry comprising computer readable instructions 
+which, when executed, cause the processing circuitry to: 
+receive the welding data from the welding device during a first time period, 
+via the communication circuitry, 
+determine whether a threshold amount of time has passed since an end of 
+the first time period with no further welding data being received, and 
+in response to determining the threshold amount of time has passed, send a 
+disable command to the welding device, via the communication circuitry. 
+ 
+
+U.S. Application Serial No. 18/746,849 
+ 
+Attorney Docket No. 64083US03 (68232-US-A) 
+Response to non-final Office Action dated February 11, 2025 
+ 
+-6-  
+16. 
+(Currently Amended) The system something of claim 15, wherein the disable command is 
+indicative of a command to disable the welding device from conducting further welding-type 
+operations. 
+ 
+17. 
+(Currently Amended) The system something of claim 15, wherein the welding device 
+comprises the gas supply, the wire feeder, or the welding torch. 
+ 
+18. 
+(Currently Amended) The system something of claim 15, wherein the welding data relates 
+to an input voltage or an input current of the input power received by the welding-type power 
+supply, an output voltage or an output current of the welding-type output power output by the 
+welding-type power supply or received by the welding torch, a wire feed velocity or a type of wire 
+fed by the wire feeder, a gas type or a gas flow rate of the gas supply, activation of the welding 
+torch, or clamping of a clamp. 
+ 
+19. 
+(Currently Amended) The system something of claim 15, wherein the memory circuitry 
+comprises computer readable instructions which, when executed, further cause the processing 
+circuitry to: 
+record the welding data in a data repository, 
+associating the welding data with the first time period in the data repository, and 
+in response to receiving a downtime activity: 
+define a second time period beginning at the end of the first time period, 
+record the downtime activity in the data repository, and 
+associate the downtime activity with the second time period in the data 
+repository. 
+ 
+
+U.S. Application Serial No. 18/746,849 
+ 
+Attorney Docket No. 64083US03 (68232-US-A) 
+Response to non-final Office Action dated February 11, 2025 
+ 
+-7-  
+20. 
+(Currently Amended) The system something of claim 15, wherein the memory circuitry 
+comprises computer readable instructions which, when executed, further cause the processing 
+circuitry to: 
+in response to determining the threshold amount of time has passed, determine a downtime 
+exists, and 
+in response to receiving a downtime activity, send an enable command to the welding 
+device, via the communication circuitry. 
+ 
+
+U.S. Application Serial No. 18/746,849 
+ 
+Attorney Docket No. 64083US03 (68232-US-A) 
+Response to non-final Office Action dated February 11, 2025 
+ 
+-8-  
+REMARKS 
+Claims 1-20 are pending in the application. Claims 1, 8, and 15 are independent. 
+By this response, claims 16-20 have been amended. No new matter has been added.  
+Applicant respectfully requests reconsideration and allowance of the claims in view of the 
+following remarks. 
+ 
+The Rejections under 35 U.S.C. § 102 
+ 
+The Office Action rejected claims 1-20 under 35 U.S.C. § 102(a)(1) as anticipated by 
+Starzengruber (US20150183043). 
+ 
+Applicant respectfully traverses.  
+Claims 1-7 
+ 
+Claim 1 sets forth a “weld monitoring station, comprising … memory circuitry comprising 
+computer readable instructions which, when executed, cause … processing circuitry to: receive 
+welding data from [a] welding device during a first time period, … determine whether a threshold 
+amount of time has passed since an end of the first time period with no further welding data being 
+received, and in response to determining the threshold amount of time has passed, send a disable 
+command to the welding device…”, “the welding device comprising a gas supply, a wire feeder, 
+a welding torch, or a welding-type power supply….” Claims 2-7 are similarly directed due to their 
+dependence upon claim 1.  
+ 
+Starzengruber does not disclose or suggest a weld monitoring station, comprising memory 
+circuitry comprising computer readable instructions which, when executed, cause processing 
+circuitry to receive welding data from a welding device during a first time period, determine 
+whether a threshold amount of time has passed since an end of the first time period with no further 
+welding data being received, and in response to determining the threshold amount of time has 
+passed, send a disable command to the welding device, the welding device comprising a gas 
+supply, a wire feeder, a welding torch, or a welding-type power supply, as set forth in claims 2-7 
+ 
+While Starzengruber does discuss a deactivation device 24 that turns off a welding 
+apparatus 2 after the welding apparatus 2 has been in standby mode for more than a 
+specified/predetermined period of time (Starzengruber at [0013], [0033]), Starzengruber does not 
+disclose or suggest that the deactivation device 24 turns the welding apparatus 2 off in response to 
+not receiving welding data (or any other information) for more than the specified/predetermined 
+
+U.S. Application Serial No. 18/746,849 
+ 
+Attorney Docket No. 64083US03 (68232-US-A) 
+Response to non-final Office Action dated February 11, 2025 
+ 
+-9-  
+period of time. Nor does Starzengruber disclose or suggest that the deactivation device 24 would 
+not turn off the welding apparatus 2 if the welding apparatus remained in standby mode for the 
+specified/predetermined period of time, but some welding data (or any other information) was 
+received during the specified/predetermined period of time.  
+ 
+Furthermore, to the extent the Office Action (e.g., at 11) is alleging that the claimed 
+reception of welding data is taught by Starzengruber’s discussion in paragraph [0032] of charging 
+characteristics and/or parameters, Applicant notes that the charging characteristics and/or 
+parameters discussed by Starzengruber are discussed as being stored in a charging apparatus, 
+which is neither a gas supply, a wire feeder, a welding torch, nor a welding-type power supply. As 
+the charging characteristics and/or parameters are discussed as being stored in a charging 
+apparatus, and the charging apparatus is neither a gas supply, a wire feeder, a welding torch, nor a 
+welding-type power supply, Starzengruber’s discussion of such charging characteristics and/or 
+parameters is not a teaching of welding data received from a welding device, the welding device 
+comprising a gas supply, a wire feeder, a welding torch, or a welding-type power supply, as set 
+forth in claims 1-7.     
+ 
+For at least the reasons set forth above, Starzengruber fails to teach, suggest, and/or 
+anticipate a weld monitoring station, comprising memory circuitry comprising computer readable 
+instructions which, when executed, cause processing circuitry to receive welding data from a 
+welding device during a first time period, determine whether a threshold amount of time has passed 
+since an end of the first time period with no further welding data being received, and in response 
+to determining the threshold amount of time has passed, send a disable command to the welding 
+device, the welding device comprising a gas supply, a wire feeder, a welding torch, or a welding-
+type power supply, as set forth in claims 2-7 
+ 
+Applicant therefore requests withdrawal of the rejections, and reconsideration of the 
+claims.  
+Claims 8-20 
+ 
+Applicant submits that Starzengruber fails to teach, suggest, and/or anticipate claims 8-20 
+for at least the same reasons as set forth above with respect to claims 1-7. 
+Applicant therefore requests withdrawal of the rejections, and reconsideration of the 
+claims.  
+  
+
+U.S. Application Serial No. 18/746,849 
+ 
+Attorney Docket No. 64083US03 (68232-US-A) 
+Response to non-final Office Action dated February 11, 2025 
+ 
+-10-  
+ 
+The Double Patenting Rejections 
+ 
+The Office Action rejected claims 1-3, 5-10, 12-17, and 19-20 on the ground of alleged 
+non-statutory double patenting over various claims of the parent patent US12042887.  
+ 
+Applicant respectfully requests the double patenting rejections be held in abeyance until a 
+scope of allowable subject matter is identified, at which point the double patenting rejections may 
+be better evaluated.  
+ 
+
+U.S. Application Serial No. 18/746,849 
+ 
+Attorney Docket No. 64083US03 (68232-US-A) 
+Response to non-final Office Action dated February 11, 2025 
+ 
+-11-  
+CONCLUSION 
+In view of the above, Applicant hereby respectfully requests reconsideration of the claims 
+and submits that the application is in condition for allowance. 
+In general, the Office Action makes various assertions and/or implies certain facts 
+regarding the claims at issue, the law, and/or the cited prior art references. Applicant expressly 
+reserves the right to challenge all such assertions and/or implied facts, and /or to argue additional 
+reasons supporting allowability of the claims at issue in the future should the need arise. 
+The Examiner is encouraged to contact the undersigned attorney to expedite prosecution 
+of this application. 
+The Commissioner is hereby authorized to charge any additional fees and/or to charge any 
+fee deficiencies, or to credit any overpayments, to the deposit account of McAndrews, Held & 
+Malloy, Account No. 13-0017. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Respectfully submitted, 
+ 
+ 
+Dated:  August 11, 2025 
+ 
+ 
+   /Matthew S. Rudd/  
+ 
+Matthew S. Rudd 
+Reg. No. 67,152 
+ 
+McAndrews, Held & Malloy, Ltd. 
+500 West Madison Street, 34th Floor 
+Chicago, Illinois  60661 
+(T) 312 775 8000 
+(F) 312 775 8100 
+ 

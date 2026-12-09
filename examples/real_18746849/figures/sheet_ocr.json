@@ -1,0 +1,78 @@
+{
+ "1ea20bc0ec580634b98eca9760a482358de8d6b49037695309cfbe196f9a4e74": {
+  "labels": [],
+  "rotation": null
+ },
+ "1eaf972f04b5753c0f000ea3aa602f45e61e7be5b25e16b6c4562db3b697551b": {
+  "labels": [
+   "Fig. 2"
+  ],
+  "rotation": 90
+ },
+ "88629cadc8f519f085142900ce8a1dc564ba631c826177f3abac15523eb84329": {
+  "labels": [
+   "Fig. 3"
+  ],
+  "rotation": 90
+ },
+ "f33e8bf66dfe40742251507f3ddebf45d02f8f2d72692da6e838fc46bc7ffbce": {
+  "labels": [
+   "Fig. 4"
+  ],
+  "rotation": 90
+ },
+ "62c1237396a24b6885ccd7f8932c3bcd8605532b0c0dd9b733384d52f4e21aa8": {
+  "labels": [
+   "Fig. 5"
+  ],
+  "rotation": 90
+ },
+ "a3d93d390204a5eb2d1e7eaff75a86995b0c485a0d41485c50a18e8edae6af7b": {
+  "labels": [
+   "Fig. 6A"
+  ],
+  "rotation": 90
+ },
+ "142ed36a2be084b2f07e08e8d2fcd328542a02436d9e2b659ed0a6862094b771": {
+  "labels": [
+   "Fig. 6B"
+  ],
+  "rotation": 90
+ },
+ "b62fb4ae6d25c1843d002790d9881f4e1c6875dc8de47c704427be8f058ce1b4": {
+  "labels": [
+   "Fig. 6C"
+  ],
+  "rotation": 90
+ },
+ "96acb1a98a591d4560a3bf4bc3a55a48ee6dd5b7337cd0e9ccf4a67ad374b1a4": {
+  "labels": [
+   "Fig. 6D"
+  ],
+  "rotation": 90
+ },
+ "89456541d8d6b7e0982b1641b9337d11bbfb2643ba619102994ba686cf6c3f11": {
+  "labels": [
+   "Fig. 7A"
+  ],
+  "rotation": 90
+ },
+ "a1f717588039c5dfb7bf075b3f55d732e5cbc9b2555765ddd4f62ae68e9bef0c": {
+  "labels": [
+   "Fig. 7B"
+  ],
+  "rotation": 90
+ },
+ "d7254c29a0068608f8b6be76eaa67604d3ae37abb4844710bd638921326a2dee": {
+  "labels": [
+   "Fig. 8A"
+  ],
+  "rotation": 90
+ },
+ "7f2bbc681a49cbe7e99722a46f33d1fec088b9f751084fd57aba6ed03bd480d2": {
+  "labels": [
+   "Fig. 8B"
+  ],
+  "rotation": 90
+ }
+}

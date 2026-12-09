@@ -1,7 +1,9 @@
-Kimura et al (US PUB. 20140219235) (full text; [NNNN] = the publication's own paragraph numbers)
+US20140219235A1 (Communication control device, communication control method, and communication control system) (full text; [NNNN] = the publication's own paragraph numbers)
 Source: Google Patents page https://patents.google.com/patent/US20140219235A1/en, fetched 2026-12-09 by patent_fetch.py (raw page kept in examples/_fetch_cache/cache/raw/google_patents/). Replaces the as-filed application text (kept as the .as_filed.txt file beside this one), whose paragraph numbers need not be the publication's.
 
 TITLE: Communication control device, communication control method, and communication control system
+
+INVENTORS: Ryota Kimura; Ryo Sawai
 
 === ABST (publication US20140219235A1, published 2014-08-07) ===
 There is provided a communication control device including a power distribution unit configured to distribute, to one or more secondary systems, a transmission power accepted for a secondary usage of a frequency channel which is protected for a primary system, and a notification unit configured to notify each secondary system of a value of a second transmission power which is decided depending on a value of a first transmission power distributed by the power distribution unit. Upon updating the transmission power, only in a case where a value of the second transmission power which is previously notified and a value of the first transmission power which is newly distributed by the power distribution unit satisfy a predetermined condition with respect to a certain secondary system, the notification unit notifies the secondary system of a new value of the second transmission power.

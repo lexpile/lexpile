@@ -11,7 +11,7 @@ import shutil
 from pathlib import Path
 from typing import Callable
 
-from ..model import normalize
+from ..model import item_numerals, no_pinpoint, normalize
 from ..parse import NotClaimWording, coverage, parse
 from . import reading as rd
 from .pack import Pack, pack_rejections, read_pack, sha256
@@ -44,6 +44,105 @@ def _concedes(ack: dict, row: dict) -> bool:
         return False
     head = " ".join(normalize(row["element"]).split()[:6])
     return bool(head) and head in normalize(ack.get("quote", ""))
+
+
+_DEPENDENCY_ONLY = re.compile(r"^\s*(?:the|a|an)\b[^,;]*\b(?:of|in|according to|as claimed in|as recited in)\s+claims?\s+\d+"
+                              r"[\s,;:]*$", re.I)
+
+
+def _express_negative(words: str, name: str, element: str) -> str:
+    """Lane RECFIX C1: the words of the examiner's that say ``name`` does NOT have ``element``, or "". The negative must
+    name the reference ("Koga discloses the claimed invention except for …", "Koga does not disclose …", "Koga fails
+    to teach …") and the element's opening words (4 of its first 6) must follow it. An element that is only a claim's
+    dependency ("The vehicle of claim 3") is never read as conceded. Code only: the forms are a closed list."""
+    if not words or not name or _DEPENDENCY_ONLY.match(element or ""):
+        return ""
+    nm = re.escape(name.split(",")[0].strip())
+    rx = re.compile(rf"\b{nm}\b(?:\s+et\s+al\.?)?(?:\s*,\s*as\s+modified(?:\s+above)?\s*,)?\s+(?:"
+                    rf"(?:discloses|teaches|shows)\s+(?:the\s+claimed\s+invention|all\s+of\s+the\s+limitations|"
+                    rf"the\s+limitations)[^.;]{{0,60}}?\bexcept\s+(?:for|that)\b"
+                    rf"|(?:does|do|did)\s+not\s+(?:expressly\s+|explicitly\s+|specifically\s+)?"
+                    rf"(?:disclose|teach|show|describe|mention)\b"
+                    rf"|fail(?:s|ed)?\s+to\s+(?:expressly\s+|explicitly\s+)?(?:disclose|teach|show|describe)\b"
+                    rf"|is\s+silent\s+(?:as\s+to|on|regarding|about)\b)", re.I)
+    head = normalize(element).split()[:6]
+    for mm in rx.finditer(words):
+        tail = normalize(words[mm.end():]).split()
+        if head and sum(w in tail for w in head) >= min(4, len(head)):
+            return words[mm.start():mm.end()].strip()
+    return ""
+
+
+def _names_numeral(text: str, n: str) -> bool:
+    """A reference numeral beside a word ("batteries 60", "columns 3060"), as ``Reference.mentions`` reads it."""
+    return bool(re.search(rf"[A-Za-z][A-Za-z-]*\s+{re.escape(n)}(?![\d.]\d)\b", text or ""))
+
+
+def _numerals_name_another_reference(rej_out: list[dict], ref_text: dict, ref_short: dict) -> list[str]:
+    """Lane RECFIX C4 (real_18792139 22.a, 22.b: "Koga, as modified above … (items 60 arranged in 3060 left top
+    side)", entered as Koga): a mapping whose item numerals are not all reference numerals of its reference's text, but
+    are all reference numerals of exactly one other reference of the same rejection, is that other reference's. The
+    mapping is re-pointed and a note says so. Code only; nothing is changed when the texts do not settle it."""
+    notes = []
+    for r in rej_out:
+        for mp in r.get("mappings", []):
+            if mp.get("acknowledged_missing"):
+                continue
+            nums = []
+            for w in [mp.get("where") or ""] + [f.get("where") or "" for f in mp.get("features") or []]:
+                nums += [n for n in item_numerals(w) if n not in nums]
+            if not nums or mp["reference"] not in ref_text:
+                continue
+            if all(_names_numeral(ref_text[mp["reference"]], n) for n in nums):
+                continue
+            fits = [x for x in r.get("references", []) if x != mp["reference"] and x in ref_text
+                    and all(_names_numeral(ref_text[x], n) for n in nums)]
+            if len(fits) == 1:
+                old = mp["reference"]
+                mp["reference"] = fits[0]
+                notes.append(f"{r['id']}: element {mp['element']}: the examiner's numerals ({', '.join(nums)}) are not "
+                             f"all reference numerals of {ref_short.get(old, old)}, but all are of "
+                             f"{ref_short.get(fits[0], fits[0])}; the mapping is entered as "
+                             f"{ref_short.get(fits[0], fits[0])}'s (repaired by code; the reading said "
+                             f"{ref_short.get(old, old)})")
+    return notes
+
+
+def _builds_on_by_rule(rej_out: list[dict], by_num: dict) -> list[str]:
+    """Lane RECFIX C2 (real_18792139 R3, R4, R5): a §103 rejection with no ``builds_on`` builds on an earlier §102/§103
+    rejection when (1) every claim it rejects reaches, through its parents, a claim outside it, and every such claim is
+    rejected by that earlier rejection; (2) the two share their first (primary) reference; (3) its mappings are all of
+    elements of its own claims (it addresses only the added limitations); and (4) exactly one earlier rejection fits.
+    Set by rule, with a note; never when any of these fails."""
+    notes = []
+    for i, r in enumerate(rej_out):
+        if r.get("ground") != "103" or r.get("builds_on") or not r.get("references"):
+            continue
+        own = set(r.get("claims", []))
+        bases = set()
+        for c in own:
+            cur, seen = by_num.get(c, {}).get("depends_on"), {c}
+            while cur in own and cur not in seen:
+                seen.add(cur)
+                cur = by_num.get(cur, {}).get("depends_on")
+            if cur is None or cur in seen:
+                bases = set()
+                break
+            bases.add(cur)
+        if not bases:
+            continue
+        if not r.get("mappings") or any(int(str(mp["element"]).split(".")[0]) not in own for mp in r["mappings"]):
+            continue  # nothing shows what it addresses, or it maps the base claims itself
+        fits = [p for p in rej_out[:i] if p.get("ground") in ("102", "103") and p.get("references")
+                and p["references"][0] == r["references"][0] and bases <= set(p.get("claims", []))
+                and not own & set(p.get("claims", []))]  # a parallel ground on the same claims does not build on it
+        if len(fits) == 1:
+            r["builds_on"] = fits[0]["id"]
+            notes.append(f"{r['id']}: builds_on set to {fits[0]['id']} by rule: its claims depend from claims "
+                         f"{sorted(bases)}, which {fits[0]['id']} rejects over the same primary reference "
+                         f"({r['references'][0]}), and it maps only its own claims' added limitations (the reading "
+                         f"recorded none; a person must confirm)")
+    return notes
 
 
 class Built:
@@ -98,7 +197,7 @@ def load_pack(p: Pack, out_dir: str | Path | None = None, *,
     left_out: list[str] = []
 
     # ------------------------------------------------------------ references
-    refs_out, ref_id = [], {}
+    refs_out, ref_id, ref_text = [], {}, {}
     for r in p.refs:
         rid = _slug(r["name"])
         ref_id[r["name"]] = rid
@@ -114,6 +213,7 @@ def load_pack(p: Pack, out_dir: str | Path | None = None, *,
                 (out / "refs").mkdir(exist_ok=True)
                 shutil.copyfile(tf, out / entry["text_file"])
             entry["passages"] = reference_passages(text, cache)
+            ref_text[rid] = text
         else:
             left_out.append(f"reference {r['name']}: no text in the pack; nothing about it can be checked")
         country = (cache or {}).get("country") or r["number"][:2]
@@ -134,6 +234,8 @@ def load_pack(p: Pack, out_dir: str | Path | None = None, *,
                            split_pages(p.files["action_pages"].read_text(encoding="utf-8")).items()
                            if not k.startswith("form")}
     refs_out.append(act)
+
+    ref_short = {v: k for k, v in ref_id.items()}
 
     def rid_of(name):
         if name in ref_id:
@@ -369,8 +471,34 @@ def load_pack(p: Pack, out_dir: str | Path | None = None, *,
             m = {"element": eid, "reference": ref, "where": mp.get("where", ""),
                  "feature": feats[0]["feature"] if feats else "", "features": feats,
                  "oa_page": pages.find(mp["quote"]), "examiner_words": mp["quote"]}
-            if not feats:
+            # lane RECFIX C5 (real_18792139 8.b: where "claim 8", the feature's "item 34"): a main pinpoint the
+            # examiner's words for this row do not hold, beside a feature pinpoint they do hold, is the reader's slip
+            own_words = normalize(mp.get("quote") or "")
+            in_words = [f["where"] for f in feats if (f.get("where") or "").strip()
+                        and normalize(f["where"]) in own_words]
+            nums_of = (lambda t: {int(x) for x in re.findall(r"\d+", t or "")})
+            if (m["where"] or "").strip() and normalize(m["where"]) not in own_words and in_words \
+                    and nums_of(m["where"]) and not nums_of(m["where"]) & nums_of(mp.get("quote")):
+                # (none of its numbers is in the examiner's words: "paras [0004] and [0030]" written as two cites
+                # is not a slip)
+                left_out.append(f"{rid}: claim {mp['claim']} element {eid}: the mapping's pinpoint "
+                                f"{m['where']!r} is not in the examiner's words for it, its feature's {in_words[0]!r} "
+                                f"is; the pinpoint is set to {in_words[0]!r} (repaired by code)")
+                m["where"] = in_words[0]
+            # lane RECFIX C6: the whole element is "unmapped" only when the examiner points to nothing for it; a row
+            # with a pinpoint and no named feature maps the whole element to that place (real_18792139 R2: every row
+            # was reported partly mapped)
+            if not feats and no_pinpoint(m["where"] or ""):
                 m["unmapped_part"] = by_num[mp["claim"]]["elements"][eid.split(".", 1)[1]]
+            # lane RECFIX C1 (real_18792139 R3 5.b, 7.b, 17.b): the examiner's words for this row are an express
+            # negative about this reference ("Koga discloses the claimed invention except for <element>"): a
+            # concession, not a mapping
+            neg = _express_negative(mp.get("quote") or "", ref_short.get(ref, ref), mp["element"])
+            if neg:
+                m["acknowledged_missing"] = True
+                left_out.append(f"{rid}: claim {mp['claim']} element {eid}: the examiner's words for this mapping are "
+                                f"an express negative about {ref_short.get(ref, ref)} (“{neg}”); entered as "
+                                f"acknowledged missing, not as a {ref_short.get(ref, ref)} mapping (repaired by code)")
             mappings.append(m)
         if mappings:
             rec["mappings"] = mappings
@@ -401,6 +529,8 @@ def load_pack(p: Pack, out_dir: str | Path | None = None, *,
             left_out.append(f"{r['id']}: builds_on {r['builds_on']} is not an earlier rejection; dropped")
             r.pop("builds_on")
         seen.add(r["id"])
+    left_out += _numerals_name_another_reference(rej_out, ref_text, ref_short)
+    left_out += _builds_on_by_rule(rej_out, by_num)
 
     # ------------------------------------------------------------ spec
     spec_text = p.files["spec"].read_text(encoding="utf-8")

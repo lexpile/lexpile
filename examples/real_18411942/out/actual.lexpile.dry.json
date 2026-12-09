@@ -154,11 +154,6 @@
       "kind": "mpep",
       "citation": "MPEP",
       "version": "Rev. 01.2024 (the latest on uspto.gov on 8 December 2026); each rule's section revision mark is in its verification record"
-    },
-    {
-      "id": "claims",
-      "kind": "claims",
-      "citation": "claim {pin}"
     }
   ],
   "sentences": [
@@ -217,7 +212,7 @@
       "id": "s5",
       "type": "argument",
       "section": "R1",
-      "text": "A terminal disclaimer is filed with this reply to obviate the double patenting rejection",
+      "text": "The terminal disclaimer obviates the double patenting rejection of claims 1–19",
       "challenges": [
         "s2"
       ]
@@ -226,361 +221,13 @@
       "id": "s6",
       "type": "conclusion",
       "section": "R1",
-      "text": "The double patenting rejection of claim 1 is therefore answered"
-    },
-    {
-      "id": "s7",
-      "type": "claim_language",
-      "section": "R1",
-      "text": "Claim 2 recites “The aperture unit as claimed in claim 1”",
-      "support": [
-        {
-          "source": "claims",
-          "locator": {
-            "scheme": "pinpoint",
-            "text": "2"
-          },
-          "quote": "The aperture unit as claimed in claim 1",
-          "verification": {
-            "status": "verified"
-          }
-        }
-      ]
-    },
-    {
-      "id": "s8",
-      "type": "claim_language",
-      "section": "R1",
-      "text": "Claim 3 recites “The aperture unit as claimed in claim 2”",
-      "support": [
-        {
-          "source": "claims",
-          "locator": {
-            "scheme": "pinpoint",
-            "text": "3"
-          },
-          "quote": "The aperture unit as claimed in claim 2",
-          "verification": {
-            "status": "verified"
-          }
-        }
-      ]
-    },
-    {
-      "id": "s9",
-      "type": "claim_language",
-      "section": "R1",
-      "text": "Claim 4 recites “The aperture unit as claimed in claim 3”",
-      "support": [
-        {
-          "source": "claims",
-          "locator": {
-            "scheme": "pinpoint",
-            "text": "4"
-          },
-          "quote": "The aperture unit as claimed in claim 3",
-          "verification": {
-            "status": "verified"
-          }
-        }
-      ]
-    },
-    {
-      "id": "s10",
-      "type": "claim_language",
-      "section": "R1",
-      "text": "Claim 5 recites “The aperture unit as claimed in claim 4”",
-      "support": [
-        {
-          "source": "claims",
-          "locator": {
-            "scheme": "pinpoint",
-            "text": "5"
-          },
-          "quote": "The aperture unit as claimed in claim 4",
-          "verification": {
-            "status": "verified"
-          }
-        }
-      ]
-    },
-    {
-      "id": "s11",
-      "type": "claim_language",
-      "section": "R1",
-      "text": "Claim 6 recites “The aperture unit as claimed in claim 4”",
-      "support": [
-        {
-          "source": "claims",
-          "locator": {
-            "scheme": "pinpoint",
-            "text": "6"
-          },
-          "quote": "The aperture unit as claimed in claim 4",
-          "verification": {
-            "status": "verified"
-          }
-        }
-      ]
-    },
-    {
-      "id": "s12",
-      "type": "claim_language",
-      "section": "R1",
-      "text": "Claim 7 recites “The aperture unit as claimed in claim 1”",
-      "support": [
-        {
-          "source": "claims",
-          "locator": {
-            "scheme": "pinpoint",
-            "text": "7"
-          },
-          "quote": "The aperture unit as claimed in claim 1",
-          "verification": {
-            "status": "verified"
-          }
-        }
-      ]
-    },
-    {
-      "id": "s13",
-      "type": "claim_language",
-      "section": "R1",
-      "text": "Claim 8 recites “The aperture unit as claimed in claim 7”",
-      "support": [
-        {
-          "source": "claims",
-          "locator": {
-            "scheme": "pinpoint",
-            "text": "8"
-          },
-          "quote": "The aperture unit as claimed in claim 7",
-          "verification": {
-            "status": "verified"
-          }
-        }
-      ]
-    },
-    {
-      "id": "s14",
-      "type": "claim_language",
-      "section": "R1",
-      "text": "Claim 9 recites “The aperture unit as claimed in claim 8”",
-      "support": [
-        {
-          "source": "claims",
-          "locator": {
-            "scheme": "pinpoint",
-            "text": "9"
-          },
-          "quote": "The aperture unit as claimed in claim 8",
-          "verification": {
-            "status": "verified"
-          }
-        }
-      ]
-    },
-    {
-      "id": "s15",
-      "type": "claim_language",
-      "section": "R1",
-      "text": "Claim 10 recites “The aperture unit as claimed in claim 1”",
-      "support": [
-        {
-          "source": "claims",
-          "locator": {
-            "scheme": "pinpoint",
-            "text": "10"
-          },
-          "quote": "The aperture unit as claimed in claim 1",
-          "verification": {
-            "status": "verified"
-          }
-        }
-      ]
-    },
-    {
-      "id": "s16",
-      "type": "claim_language",
-      "section": "R1",
-      "text": "Claim 11 recites “The aperture unit as claimed in claim 10”",
-      "support": [
-        {
-          "source": "claims",
-          "locator": {
-            "scheme": "pinpoint",
-            "text": "11"
-          },
-          "quote": "The aperture unit as claimed in claim 10",
-          "verification": {
-            "status": "verified"
-          }
-        }
-      ]
-    },
-    {
-      "id": "s17",
-      "type": "claim_language",
-      "section": "R1",
-      "text": "Claim 12 recites “The aperture unit as claimed in claim 11”",
-      "support": [
-        {
-          "source": "claims",
-          "locator": {
-            "scheme": "pinpoint",
-            "text": "12"
-          },
-          "quote": "The aperture unit as claimed in claim 11",
-          "verification": {
-            "status": "verified"
-          }
-        }
-      ]
-    },
-    {
-      "id": "s18",
-      "type": "claim_language",
-      "section": "R1",
-      "text": "Claim 13 recites “The aperture unit as claimed in claim 12”",
-      "support": [
-        {
-          "source": "claims",
-          "locator": {
-            "scheme": "pinpoint",
-            "text": "13"
-          },
-          "quote": "The aperture unit as claimed in claim 12",
-          "verification": {
-            "status": "verified"
-          }
-        }
-      ]
-    },
-    {
-      "id": "s19",
-      "type": "claim_language",
-      "section": "R1",
-      "text": "Claim 14 recites “The aperture unit as claimed in claim 1”",
-      "support": [
-        {
-          "source": "claims",
-          "locator": {
-            "scheme": "pinpoint",
-            "text": "14"
-          },
-          "quote": "The aperture unit as claimed in claim 1",
-          "verification": {
-            "status": "verified"
-          }
-        }
-      ]
-    },
-    {
-      "id": "s20",
-      "type": "claim_language",
-      "section": "R1",
-      "text": "Claim 15 recites “The aperture unit as claimed in claim 1”",
-      "support": [
-        {
-          "source": "claims",
-          "locator": {
-            "scheme": "pinpoint",
-            "text": "15"
-          },
-          "quote": "The aperture unit as claimed in claim 1",
-          "verification": {
-            "status": "verified"
-          }
-        }
-      ]
-    },
-    {
-      "id": "s21",
-      "type": "claim_language",
-      "section": "R1",
-      "text": "Claim 16 recites “The aperture unit as claimed in claim 15”",
-      "support": [
-        {
-          "source": "claims",
-          "locator": {
-            "scheme": "pinpoint",
-            "text": "16"
-          },
-          "quote": "The aperture unit as claimed in claim 15",
-          "verification": {
-            "status": "verified"
-          }
-        }
-      ]
-    },
-    {
-      "id": "s22",
-      "type": "claim_language",
-      "section": "R1",
-      "text": "Claim 17 recites “The aperture unit as claimed in claim 1”",
-      "support": [
-        {
-          "source": "claims",
-          "locator": {
-            "scheme": "pinpoint",
-            "text": "17"
-          },
-          "quote": "The aperture unit as claimed in claim 1",
-          "verification": {
-            "status": "verified"
-          }
-        }
-      ]
-    },
-    {
-      "id": "s23",
-      "type": "claim_language",
-      "section": "R1",
-      "text": "Claim 18 recites “The aperture unit as claimed in claim 17”",
-      "support": [
-        {
-          "source": "claims",
-          "locator": {
-            "scheme": "pinpoint",
-            "text": "18"
-          },
-          "quote": "The aperture unit as claimed in claim 17",
-          "verification": {
-            "status": "verified"
-          }
-        }
-      ]
-    },
-    {
-      "id": "s24",
-      "type": "claim_language",
-      "section": "R1",
-      "text": "Claim 19 recites “The aperture unit as claimed in claim 1”",
-      "support": [
-        {
-          "source": "claims",
-          "locator": {
-            "scheme": "pinpoint",
-            "text": "19"
-          },
-          "quote": "The aperture unit as claimed in claim 1",
-          "verification": {
-            "status": "verified"
-          }
-        }
-      ]
-    },
-    {
-      "id": "s25",
-      "type": "conclusion",
-      "section": "R1",
-      "text": "Claims 2–19 depend from claim 1 and are patentable over Wang for at least the same reasons",
+      "text": "The double patenting rejection of claims 1–19 is therefore answered",
       "resolves": [
         "R1"
       ]
     },
     {
-      "id": "s26",
+      "id": "s7",
       "type": "examiner_position",
       "section": "X1",
       "text": "The Office Action objects to claim 10",
@@ -598,7 +245,7 @@
       ]
     },
     {
-      "id": "s27",
+      "id": "s8",
       "type": "examiner_position",
       "section": "X1",
       "text": "The Office Action, at page 2, takes the position that claim 10 is objected to for typographic and grammatical errors in lines 2 and 3, which read \"wherein , and when\"",
@@ -616,16 +263,16 @@
       ]
     },
     {
-      "id": "s28",
+      "id": "s9",
       "type": "conclusion",
       "section": "X1",
       "text": "The position the Office Action takes at page 2 is answered by the amendment of claim 10",
       "challenges": [
-        "s27"
+        "s8"
       ]
     },
     {
-      "id": "s29",
+      "id": "s10",
       "type": "conclusion",
       "section": "X1",
       "text": "The objection objection of claim 10 is therefore answered",
@@ -634,7 +281,7 @@
       ]
     },
     {
-      "id": "s30",
+      "id": "s11",
       "type": "examiner_position",
       "section": "X2",
       "text": "The Office Action objects to claim 20",
@@ -652,19 +299,19 @@
       ]
     },
     {
-      "id": "s31",
+      "id": "s12",
       "type": "procedural",
       "section": "X2",
       "text": "Applicant acknowledges the indication that claim 20 would be allowable if rewritten in independent form including all of the limitations of the base claim and any intervening claims, and keeps claim 20 in dependent form while the rejection of the base claim is answered"
     },
     {
-      "id": "s32",
+      "id": "s13",
       "type": "conclusion",
       "section": "X2",
       "text": "The objection to claim 20 falls away once the claims it depends from are allowed"
     },
     {
-      "id": "s33",
+      "id": "s14",
       "type": "conclusion",
       "section": "X2",
       "text": "The objection objection of claim 20 is therefore answered",
@@ -673,19 +320,19 @@
       ]
     },
     {
-      "id": "s34",
+      "id": "s15",
       "type": "request",
       "section": "closing",
       "text": "Applicant requests withdrawal of the double patenting rejection of claims 1–19"
     },
     {
-      "id": "s35",
+      "id": "s16",
       "type": "request",
       "section": "closing",
       "text": "Applicant requests withdrawal of the objection objection to claim 10"
     },
     {
-      "id": "s36",
+      "id": "s17",
       "type": "request",
       "section": "closing",
       "text": "Applicant requests withdrawal of the objection objection to claim 20"
@@ -711,80 +358,53 @@
     },
     {
       "id": "i3",
-      "conclusion": "s25",
+      "conclusion": "s9",
       "premises": [
-        "s6",
-        "s5",
-        "s7",
         "s8",
-        "s9",
-        "s10",
-        "s11",
-        "s12",
-        "s13",
-        "s14",
-        "s15",
-        "s16",
-        "s17",
-        "s18",
-        "s19",
-        "s20",
-        "s21",
-        "s22",
-        "s23",
-        "s24"
-      ],
-      "scheme": "allowable-by-dependency"
-    },
-    {
-      "id": "i4",
-      "conclusion": "s28",
-      "premises": [
-        "s27",
         "s1"
       ],
       "scheme": "objection-cured-by-amendment"
     },
     {
-      "id": "i5",
-      "conclusion": "s29",
+      "id": "i4",
+      "conclusion": "s10",
       "premises": [
-        "s28"
+        "s9"
+      ]
+    },
+    {
+      "id": "i5",
+      "conclusion": "s13",
+      "premises": [
+        "s12"
       ]
     },
     {
       "id": "i6",
-      "conclusion": "s32",
+      "conclusion": "s14",
       "premises": [
-        "s31"
+        "s13"
       ]
     },
     {
       "id": "i7",
-      "conclusion": "s33",
+      "conclusion": "s15",
       "premises": [
-        "s32"
+        "s6"
       ]
     },
     {
       "id": "i8",
-      "conclusion": "s34",
+      "conclusion": "s16",
       "premises": [
-        "s25"
+        "s10"
       ]
     },
     {
       "id": "i9",
-      "conclusion": "s35",
+      "conclusion": "s17",
       "premises": [
-        "s29"
-      ]
-    },
-    {
-      "id": "i10",
-      "conclusion": "s36",
-      "premises": [
-        "s33"
+        "s14"
       ]
     }
   ],
@@ -800,7 +420,7 @@
     {
       "id": "X1",
       "raised_by": [
-        "s26"
+        "s7"
       ],
       "title": "Claim 10, objection",
       "ground": "objection"
@@ -808,7 +428,7 @@
     {
       "id": "X2",
       "raised_by": [
-        "s30"
+        "s11"
       ],
       "title": "Claim 20, objection",
       "ground": "objection"

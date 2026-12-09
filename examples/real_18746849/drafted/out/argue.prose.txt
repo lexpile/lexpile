@@ -1,0 +1,78 @@
+Response to Office Action
+Application No. 18746849
+
+AMENDMENTS TO THE CLAIMS
+
+This listing of claims replaces all prior versions and listings of claims in the application. Added text is marked <u>underlined</u>; deleted text <s>struck through</s> or in [[double brackets]].
+
+1. (Currently Amended) A weld monitoring station, comprising: communication circuitry configured for communication with a welding device, the welding device comprising a gas supply, a wire feeder, a welding torch, or a welding-type power supply configured to receive input power and convert the input power to welding-type output power for use by the welding torch in a welding-type operation; processing circuitry; and memory circuitry comprising computer readable instructions which, when executed, cause the processing circuitry to: receive welding data from the welding device during a first time period, via the communication circuitry, determine whether a threshold amount of time has passed since an end of the first time period with no further welding data being received, and in response to determining the threshold amount of time has passed, send a disable command to the welding device, via the communication circuitry <u>; in response to determining the threshold amount of time has passed, determine a downtime exists; in response to receiving a downtime activity, send an enable command to the welding device, via the communication circuitry</u>.
+
+2. (Original) The weld monitoring station of claim 1, wherein the disable command is indicative of a command to disable the welding device from conducting further welding-type operations.
+
+3. (Previously Presented) The weld monitoring station of claim 1, wherein the welding device comprises the gas supply, the wire feeder, or the weldin g -type power supply welding torch .
+
+4. (Previously Presented) The weld monitoring station of claim 1, wherein the welding data relates to is representative of an input voltage or an input current of the input power received by the welding-type power supply, an output voltage or an output current of the welding-type output power output by the welding-type power supply or received by the welding torch, a wire feed velocity or a type of wire fed by the wire feeder, a gas type or a gas flow rate of the gas supply, activation of the welding torch, or clamping of a clamp.
+
+5. (Original) The weld monitoring station of claim 1, wherein the memory circuitry comprises computer readable instructions which, when executed, further cause the processing circuitry to record the welding data in a data repository, and associate the welding data with the first time period in the data repository.
+
+6. (Currently Amended) The weld monitoring station of claim 1, wherein the memory circuitry comprises computer readable instructions which, when executed, further cause the processing circuitry to: <s>in response to receiving a downtime activity</s> <u>in response to receiving the downtime activity</u>: define a second time period beginning at the end of the first time period, record the downtime activity in a data repository, and associate the downtime activity with the second time period in the data repository.
+
+7. (Canceled)
+
+8. (Currently Amended) A weld monitoring method, comprising: receiving welding data from a welding device during a first time period, via communication circuitry, the welding data relating to a welding-type operation, and the welding device comprising a gas supply, a wire feeder, a welding torch, or a welding-type power supply configured to receive input power and convert the input power to welding-type output power for use by the welding torch in a welding-type operation; determining, via processing circuitry, whether a threshold amount of time has passed since an end of the first time period with no further welding data being received; and in response to determining the threshold amount of time has passed, sending a disable command to the welding device, via the communication circuitry <u>; in response to determining the threshold amount of time has passed, determining a downtime exists; in response to receiving a downtime activity, sending an enable command to the welding device, via the communication circuitry</u>.
+
+9. (Original) The method of claim 8, wherein the disable command is indicative of a command to disable the welding device from conducting further welding-type operations.
+
+10. (Original) The method of claim 8, wherein the welding device comprises the gas supply, the wire feeder, or the welding torch.
+
+11. (Previously Presented) The method of claim 8, wherein the welding data is representative of relates to an input voltage or an input current of the input power received by the welding-type power supply, an output voltage or an output current of the welding-type output power output by the welding-type power supply or received by the welding torch, a wire feed velocity or a type of wire fed by the wire feeder, a gas type or a gas flow rate of the gas supply, activation of the welding torch, or clamping of a clamp.
+
+12. (Original) The method of claim 8, further comprising recording the welding data in a data repository; and associating the welding data with the first time period in the data repository.
+
+13. (Currently Amended) The method of claim 8, further comprising: <s>in response to receiving a downtime activity</s> <u>in response to receiving the downtime activity</u>: defining a second time period beginning at the end of the first time period, recording the downtime activity in a data repository, and associating the downtime activity with the second time period in the data repository.
+
+14. (Canceled)
+
+15. (Currently Amended) A weld monitoring system, comprising: a welding device having one or more sensors configured to detect welding data relating to a welding-type operation of the welding device, the welding device comprising a gas supply, a wire feeder, a welding torch, or a welding-type power supply configured to receive input power and convert the input power to welding-type output power for use by the welding torch in a welding-type operation; and a weld monitoring station in communication with the welding device, the weld monitoring station comprising communication circuitry configured for communication with the welding device, processing circuitry, and memory circuitry comprising computer readable instructions which, when executed, cause the processing circuitry to: receive the welding data from the welding device during a first time period, via the communication circuitry, determine whether a threshold amount of time has passed since an end of the first time period with no further welding data being received, and in response to determining the threshold amount of time has passed, send a disable command to the welding device, via the communication circuitry <u>; in response to determining the threshold amount of time has passed, determine a downtime exists; in response to receiving a downtime activity, send an enable command to the welding device, via the communication circuitry</u>.
+
+16. (Previously Presented) The system of claim 15, wherein the disable command is indicative of a command to disable the welding device from conducting further welding-type operations.
+
+17. (Previously Presented) The system of claim 15, wherein the welding device comprises the gas supply, the wire feeder, or the welding torch.
+
+18. (Previously Presented) The system of claim 15, wherein the welding data relates to is representative of an input voltage or an input current of the input power received by the welding- type power supply, an output voltage or an output current of the welding-type output power output by the welding-type power supply or received by the welding torch, a wire feed velocity or a type of wire fed by the wire feeder, a gas type or a gas flow rate of the gas supply, activation of the welding torch, or clamping of a clamp.
+
+19. (Currently Amended) The system of claim 15, wherein the memory circuitry comprises computer readable instructions which, when executed, further cause the processing circuitry to: record the welding data in a data repository, associating the welding data with the first time period in the data repository, and <s>in response to receiving a downtime activity</s> <u>in response to receiving the downtime activity</u>: define a second time period beginning at the end of the first time period, record the downtime activity in the data repository, and associate the downtime activity with the second time period in the data repository.
+
+20. (Canceled)
+
+REMARKS
+
+AMENDMENTS TO THE CLAIMS
+
+Claim 1 is amended to incorporate the limitations of claim 7, and claim 7 is cancelled. Claim 8 is amended to incorporate the limitations of claim 14, and claim 14 is cancelled. Claim 15 is amended to incorporate the limitations of claim 20, and claim 20 is cancelled. Claim 6 is amended to replace “in response to receiving a downtime activity” with “in response to receiving the downtime activity”. Claim 13 is amended to replace “in response to receiving a downtime activity” with “in response to receiving the downtime activity”. Claim 19 is amended to replace “in response to receiving a downtime activity” with “in response to receiving the downtime activity”.
+
+REJECTION OF CLAIMS 1–3, 5–10, 12–17 AND 19–20 FOR DOUBLE PATENTING
+
+The Office Action rejects claims 1–3, 5–10, 12–17 and 19–20 on the ground of double patenting over US12042887. Office Action, passim.
+
+“A rejection based on a nonstatutory type of double patenting can be avoided by filing a terminal disclaimer in the application or proceeding in which the rejection is made.” MPEP § 804.02, subsection II. Without conceding the merits of the rejection, Applicant files with this reply a terminal disclaimer over U.S. Patent No. 12,042,887. Applicant states that this application and U.S. Patent No. 12,042,887 are commonly owned. The terminal disclaimer obviates the double patenting rejection of claims 1–3, 5–6, 8–10, 12–13, 15–17 and 19.
+
+The double patenting rejection of claims 1–3, 5–6, 8–10, 12–13, 15–17 and 19 is therefore answered.
+
+REJECTION OF CLAIMS 1–20 UNDER 35 U.S.C. § 102(a)(1)
+
+The Office Action rejects claims 1–20 under 35 U.S.C. § 102(a)(1) as anticipated by Wiryadinata. Office Action, passim. The Office Action asserts that Wiryadinata discloses “in response to receiving a downtime activity, send an enable command to the welding device, via the communication circuitry” at ¶36 and 45, pointing to “turning on power supply”. Office Action, passim.
+
+“A claim is anticipated only if each and every element as set forth in the claim is found, either expressly or inherently described, in a single prior art reference.” Verdegaal Bros. v. Union Oil Co. of Cal., 814 F.2d 628, 631 (Fed. Cir. 1987); MPEP § 2131. Claim 1, as amended, recites “in response to receiving a downtime activity, send an enable command to the welding device, via the communication circuitry”. The Office Action states: “in response to receiving a downtime activity, send an enable command (e.g. turning on power supply) to the welding device, via the communication circuitry (e.g. ¶36 and 45)”. Office Action, passim. The Office Action states: “receive welding data (e.g. weld signal) from the welding device during a first time period (e.g. idle delay period or monitoring delay period)”. Office Action, passim. The Office Action states: “in response to receiving a downtime activity (e.g. shut down welding power source)”. Office Action, passim. Wiryadinata states: “Upon receiving the high value weld signal 176 at time t6, the supervising circuitry transitions from the first monitoring mode 198 to the second welding mode 200”. Wiryadinata et al. U.S. PGPub 2014/0251965 ¶ [0045]. Wiryadinata states: “the supervising circuitry in the second welding mode 200 distributes input power to turn on the power conversion circuitry, the welding accessory (e.g., wire feeder), the fan (e.g., conversion fan), and the tool (e.g., grinder) at t7”. Wiryadinata ¶ [0045]. Wiryadinata states: “the supervising circuitry 14 may close the weld switch 74 and re-enter the welding mode upon receipt of the weld signal”. Wiryadinata ¶ [0036]. Wiryadinata turns its power supplies on upon receipt of the weld signal, which the Office Action maps to the claimed welding data, and the cited passages do not describe turning them on in response to the shut down of the welding power source, which the Office Action maps to the claimed downtime activity.
+
+The cited passage of Wiryadinata does not disclose “in response to receiving a downtime activity, send an enable command to the welding device, via the communication circuitry” as recited in claim 1 as amended.
+
+The Office Action asserts that Wiryadinata discloses “in response to receiving a downtime activity, sending an enable command to the welding device, via the communication circuitry” at ¶36 and 45, pointing to “turning on power supply”. Office Action, passim. Claim 8, as amended, recites “in response to receiving a downtime activity, sending an enable command to the welding device, via the communication circuitry”. As to this position, Applicant also relies on Wiryadinata [0045] and Wiryadinata [0036], quoted above. The cited passage of Wiryadinata does not disclose “in response to receiving a downtime activity, sending an enable command to the welding device, via the communication circuitry” as recited in claim 8 as amended.
+
+The Office Action asserts that Wiryadinata discloses “in response to receiving a downtime activity, send an enable command to the welding device, via the communication circuitry” at ¶36 and 45, pointing to “turning on power supply”. Office Action, passim. Claim 15, as amended, recites “in response to receiving a downtime activity, send an enable command to the welding device, via the communication circuitry”. As to this position, Applicant also relies on Wiryadinata [0045] and Wiryadinata [0036], quoted above. The cited passage of Wiryadinata does not disclose “in response to receiving a downtime activity, send an enable command to the welding device, via the communication circuitry” as recited in claim 15 as amended.
+
+Wiryadinata therefore does not anticipate claims 1, 8 and 15. Claim 2 recites “The weld monitoring station of claim 1”. Claim 3 recites “The weld monitoring station of claim 1”. Claim 4 recites “The weld monitoring station of claim 1”. Claim 5 recites “The weld monitoring station of claim 1”. Claim 6 recites “The weld monitoring station of claim 1”. Claim 9 recites “The method of claim 8”. Claim 10 recites “The method of claim 8”. Claim 11 recites “The method of claim 8”. Claim 12 recites “The method of claim 8”. Claim 13 recites “The method of claim 8”. Claim 16 recites “The system of claim 15”. Claim 17 recites “The system of claim 15”. Claim 18 recites “The system of claim 15”. Claim 19 recites “The system of claim 15”. Claims 2–6, 9–13 and 16–19 depend from the claims addressed above and are patentable over Wiryadinata for at least the same reasons.
+
+CONCLUSION
+
+Applicant requests withdrawal of the double patenting rejection of claims 1–3, 5–6, 8–10, 12–13, 15–17 and 19. Applicant requests withdrawal of the rejection of claims 1–6, 8–13 and 15–19 under 35 U.S.C. § 102(a)(1).

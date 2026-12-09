@@ -2,7 +2,7 @@
 
     python examples/drafted_run.py 19082775
     python examples/drafted_run.py 19658292
-    python examples/drafted_run.py 18449618      (also 18695072, 18646573)
+    python examples/drafted_run.py 18449618      (also 18695072, 18646573, 18746849, 18792139)
 
 The programs (examples/drafted_<case>_response.py) were written by a fresh drafting session: a language
 model given the package, its README and the file wrapper, with no access to earlier work on the case. The
@@ -32,7 +32,7 @@ from lexpile.patentprosecution.officeaction import lenient, prose, use_judge, us
 from lexpile.patentprosecution.officeaction import adapters as ad  # noqa: E402
 from lexpile.patentprosecution.officeaction import judge as J  # noqa: E402
 
-CASES = ("19082775", "19658292", "18449618", "18695072", "18646573")
+CASES = ("19082775", "19658292", "18449618", "18695072", "18646573", "18746849", "18792139")
 SONNET, OPUS = "claude-sonnet-5-5", "claude-opus-5-5"
 MISSES: list = []
 

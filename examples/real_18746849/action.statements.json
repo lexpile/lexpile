@@ -1,0 +1,68 @@
+{
+ "answer": {
+  "rejections": [
+   {
+    "id": "R1",
+    "ground": "odp",
+    "statute": "nonstatutory double patenting",
+    "claims": [
+     1,
+     2,
+     3,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     19,
+     20
+    ],
+    "references": [
+     "US12042887"
+    ],
+    "quote": "Claims 1-3, 5-10, 12-17, 19 and 20 are rejected on the ground of nonstatutory double patenting as being unpatentable over claims 1-4, 7-10, 14, 16 and 17 of U.S. Patent No. 12,042,887."
+   },
+   {
+    "id": "R2",
+    "ground": "102",
+    "statute": "102(a)(1)",
+    "claims": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20
+    ],
+    "references": [
+     "Wiryadinata"
+    ],
+    "quote": "Claim(s) 1-20 is/are rejected under 35 U.S.C. 102(a)(1) as being anticipated by Wiryadinata et al. U.S. PGPub 2014/0251965 (hereinafter “Wiryadinata”)."
+   }
+  ],
+  "tail": "Conclusion 07-39 AIA THIS ACTION IS MADE FINAL. Applicant is reminded"
+ },
+ "read_by": "claude-opus-5-5 via claude -p (lane REALSET reader, patents/action-reading@1, realset-statements/0.1)",
+ "question": "realset-statements/0.1"
+}

@@ -1103,8 +1103,7 @@
      "feature": "",
      "features": [],
      "oa_page": "",
-     "examiner_words": "Fujiwara teaches further comprising a model generation unit that generates the relational model based on the overall indicator and the individual indicators or the operating parameters (0008).",
-     "unmapped_part": "a model generation unit that generates the relational model based on the overall indicator and the individual indicators or the operating parameters"
+     "examiner_words": "Fujiwara teaches further comprising a model generation unit that generates the relational model based on the overall indicator and the individual indicators or the operating parameters (0008)."
     },
     {
      "element": "3.a",
@@ -1113,8 +1112,7 @@
      "feature": "",
      "features": [],
      "oa_page": "",
-     "examiner_words": "Fujiwara teaches further comprising a selection unit that selects the individual indicators or the operating parameters which are capable of controlling the overall indicator (0008).",
-     "unmapped_part": "a selection unit that selects the individual indicators or the operating parameters which are capable of controlling the overall indicator"
+     "examiner_words": "Fujiwara teaches further comprising a selection unit that selects the individual indicators or the operating parameters which are capable of controlling the overall indicator (0008)."
     },
     {
      "element": "4.a",
@@ -1173,8 +1171,7 @@
      "feature": "",
      "features": [],
      "oa_page": "",
-     "examiner_words": "Fujiwara teaches wherein the overall indicator is provided in plurality; and wherein the search unit decides the conditions of the individual indicators or the operating parameters so as to improve the plurality of overall indicators (0035).",
-     "unmapped_part": "wherein the overall indicator is provided in plurality"
+     "examiner_words": "Fujiwara teaches wherein the overall indicator is provided in plurality; and wherein the search unit decides the conditions of the individual indicators or the operating parameters so as to improve the plurality of overall indicators (0035)."
     },
     {
      "element": "8.b",
@@ -1183,8 +1180,7 @@
      "feature": "",
      "features": [],
      "oa_page": "",
-     "examiner_words": "Fujiwara teaches wherein the overall indicator is provided in plurality; and wherein the search unit decides the conditions of the individual indicators or the operating parameters so as to improve the plurality of overall indicators (0035).",
-     "unmapped_part": "wherein the search unit decides the conditions of the individual indicators or the operating parameters so as to improve the plurality of overall indicators"
+     "examiner_words": "Fujiwara teaches wherein the overall indicator is provided in plurality; and wherein the search unit decides the conditions of the individual indicators or the operating parameters so as to improve the plurality of overall indicators (0035)."
     },
     {
      "element": "9.a",
@@ -1213,8 +1209,7 @@
      "feature": "",
      "features": [],
      "oa_page": "",
-     "examiner_words": "Fujiwara teaches wherein the conditions of the individual indicators or the operating parameters which are decided by the search unit are displayed on a display screen (0008 0035).",
-     "unmapped_part": "wherein the conditions of the individual indicators or the operating parameters which are decided by the search unit are displayed on a display screen"
+     "examiner_words": "Fujiwara teaches wherein the conditions of the individual indicators or the operating parameters which are decided by the search unit are displayed on a display screen (0008 0035)."
     }
    ],
    "acknowledged": [
@@ -1919,11 +1914,11 @@
    },
    "ref:Fujiwara:publication": {
     "path": "refs/US20230073260.publication.txt",
-    "sha256": "c70d3c0ff415d5ad8d506a855404078939dfa2b82337a4f9906ff353ae25139a"
+    "sha256": "d2442e3a14d2c309f62b75ff3a91220f95a710f70db706b4422000697b84cee2"
    },
    "ref:Kimura:publication": {
     "path": "refs/US20140219235.publication.txt",
-    "sha256": "62c3a7c54f86ff87ad5795588bddebcefdd3f5cebb4e7fb4192f8788b459aebb"
+    "sha256": "832383709112cd47f959d877d7f262aa5f6b46caaef38ccd45c33c9bfa66aaa0"
    },
    "next_action": {
     "path": "C:\\dev\\vigillabs7\\_oa3_work\\lanes\\nx_expred\\data\\TUNING_keys\\T-031\\next_action.txt",

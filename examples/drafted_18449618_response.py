@@ -53,8 +53,6 @@ k_each_similarly = Teaches(krishnan.cite("when multiple radar sensors 12 are loc
 # The repeated measurements are of one target, from vehicle positions moved around it.
 k_one_target = Teaches(krishnan.cite("by taking multiple measurements using the radar sensor 12 and the calibration "
                                      "target 18", "[0031]"))
-k_relocated = Teaches(krishnan.cite("For each iteration of this loop, vehicle 14 is relocated to a unique position "
-                                    "P(a).", "[0055]"))
 
 k_no_radar_pair = Absent(krishnan, "determining the position of one radar relative to another radar from the range, "
                                    "azimuth angle and elevation angle that each of the two radars measures to the same "
@@ -86,8 +84,10 @@ c_no_relpos = Absent(crouch, "determining the position of one radar sensor relat
                              "object", terms=("calibrat", "landmark"))
 c_no_calibration = Absent(crouch, "calibrating its radar sensors by setting the location of one radar sensor as a "
                                   "reference location", terms=("calibrat", "reference location"))
-c_no_extra_landmark = Absent(crouch, "calibrating its radar sensors using an additional landmark to enhance "
-                                     "calibration accuracy", terms=("calibrat", "landmark"))
+# (Withdrawn in round 4: "Crouch does not disclose calibrating its radar sensors using an additional landmark to
+#  enhance calibration accuracy". Crouch [0078]-[0081] derives its phase correction for spatial sub-array mismatch from
+#  a set of correlated points, real-world objects seen by both sensors, and averages over each associated return. That
+#  reads on an additional landmark used to improve calibration accuracy; the earlier passes were false accepts.)
 
 # ======================================================================== the action's own words
 # The reasons for allowance of claim 1 (the combination lacks the landmark-geometry step).
@@ -154,8 +154,8 @@ r.attack(R1, MissingLimitation(c18.element("o"), [c_no_calibration, k_no_radar_r
                                                   k_each_similarly]))
 # The stated reason to combine.
 r.attack(R1, NoRationale(why_not))
-# Claim 19: the additional landmark (Krishnan answered by the passage the examiner cited, [0031]).
-r.attack(R1, MissingLimitation(c19.element("b"), [c_no_extra_landmark, k_one_target, k_relocated]))
+# Claim 19: no separate argument (round 4). Crouch's correlated points ([0078]-[0081]) and Krishnan's multiple
+# reflectors ([0043]) leave no honest absence for "an additional landmark"; claim 19 stands on claim 18.
 # Claim 20 (R2): rejected "under the same analysis as claim 4", which the action allows by dependency only.
 r.attack(R2, MissingLimitation(c20.element("c"), [c_no_grating, k_no_grating, claim_20]))
 # Claim 20 (R2): no part of either reference is designated for the grating-lobe limitation (37 CFR 1.104(c)(2)).
@@ -171,6 +171,10 @@ GAPS = [
     "parameters ... landmar k'). The program quotes claim 11 only through Element.part() on the live words, and argues "
     "no element built from deleted words (18.w, 19.c). The printed LISTING OF CLAIMS still carries these words and "
     "must be corrected by hand before filing.",
+    "Round 4: the separate claim 19 argument is withdrawn. The live judge refused 'Crouch does not disclose calibrating "
+    "its radar sensors using an additional landmark' on re-ask, and on reading Crouch [0078]-[0081] it is right: Crouch "
+    "derives a correction for spatial mismatch between its sensors from a set of correlated real-world points seen by "
+    "both sensors, averaged over the associated returns. Claim 19 is argued only through claim 18.",
     "Left out: an absence over Krishnan for claim 19 ('no additional landmark'). A live judge refused it in round 1 "
     "(Krishnan: target 18 may comprise several corner reflectors; a lidar first sensor may localize with landmarks). "
     "Krishnan is answered for claim 19 by the passage the examiner cited ([0031]). Expect the examiner to read "

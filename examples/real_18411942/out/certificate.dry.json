@@ -1,10 +1,10 @@
 {
   "package": "lexpile 0.3.0",
-  "built": "2026-12-09T19:46:42+00:00",
+  "built": "2026-12-09T21:20:03+00:00",
   "strategy": "argue-distinct",
   "level": "file",
   "compiles": false,
-  "record_sha256": "a18884c661828fc594713e7c24a0bcca3df02979319836bbafc24c4ab7c42e56",
+  "record_sha256": "fd9025a8bad8c81fb6ec43203c9a6c6b50db2259eaaec046bd46927189fe17b1",
   "structural_checks": [
     {
       "check": "rejection-unanswered",

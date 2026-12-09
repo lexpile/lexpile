@@ -865,8 +865,7 @@
      "feature": "",
      "features": [],
      "oa_page": "",
-     "examiner_words": "A non-transitory computer readable storage medium storing instructions that, when executed by at least one processor of a computing system, causes the computing system to (Crouch, para [0014])",
-     "unmapped_part": "A non-transitory computer readable storage medium storing instructions that, when executed by at least one processor of a computing system, causes the computing system to"
+     "examiner_words": "A non-transitory computer readable storage medium storing instructions that, when executed by at least one processor of a computing system, causes the computing system to (Crouch, para [0014])"
     },
     {
      "element": "18.b",
@@ -875,8 +874,7 @@
      "feature": "",
      "features": [],
      "oa_page": "",
-     "examiner_words": "receive first signals from a first radar (Crouch, para [0004])",
-     "unmapped_part": "receive first signals from a first radar"
+     "examiner_words": "receive first signals from a first radar (Crouch, para [0004])"
     },
     {
      "element": "18.c",
@@ -885,8 +883,7 @@
      "feature": "",
      "features": [],
      "oa_page": "",
-     "examiner_words": "the first signals reflecting objects within an environment (Crouch, paras [0005] and [0059])",
-     "unmapped_part": "the first signals reflecting objects within an environment"
+     "examiner_words": "the first signals reflecting objects within an environment (Crouch, paras [0005] and [0059])"
     },
     {
      "element": "18.d",
@@ -895,8 +892,7 @@
      "feature": "",
      "features": [],
      "oa_page": "",
-     "examiner_words": "the first radar being associated with a reference location (Crouch, para [0005])",
-     "unmapped_part": "the first radar being associated with a reference location"
+     "examiner_words": "the first radar being associated with a reference location (Crouch, para [0005])"
     },
     {
      "element": "18.e",
@@ -905,8 +901,7 @@
      "feature": "",
      "features": [],
      "oa_page": "",
-     "examiner_words": "the reference location corresponding to a set of coordinates (Crouch, para [0004])",
-     "unmapped_part": "the reference location corresponding to a set of coordinates"
+     "examiner_words": "the reference location corresponding to a set of coordinates (Crouch, para [0004])"
     },
     {
      "element": "18.f",
@@ -915,8 +910,7 @@
      "feature": "",
      "features": [],
      "oa_page": "",
-     "examiner_words": "perform preliminary beamforming on the first signals to obtain a first pre-detected target data (Crouch, paras [0005] and [0035])",
-     "unmapped_part": "perform preliminary beamforming on the first signals to obtain a first pre-detected target data"
+     "examiner_words": "perform preliminary beamforming on the first signals to obtain a first pre-detected target data (Crouch, paras [0005] and [0035])"
     },
     {
      "element": "18.g",
@@ -940,8 +934,7 @@
      "feature": "",
      "features": [],
      "oa_page": "",
-     "examiner_words": "the landmark being one of the objects within the environment (Crouch, para [0059])",
-     "unmapped_part": "the landmark being one of the objects within the environment"
+     "examiner_words": "the landmark being one of the objects within the environment (Crouch, para [0059])"
     },
     {
      "element": "18.i",
@@ -950,8 +943,7 @@
      "feature": "",
      "features": [],
      "oa_page": "",
-     "examiner_words": "receive second signals from a second radar (Crouch, paras [0059] and [0072])",
-     "unmapped_part": "receive second signals from a second radar"
+     "examiner_words": "receive second signals from a second radar (Crouch, paras [0059] and [0072])"
     },
     {
      "element": "18.j",
@@ -960,8 +952,7 @@
      "feature": "",
      "features": [],
      "oa_page": "",
-     "examiner_words": "the second signals reflecting the objects within the environment (Crouch, paras [0059] and [0072])",
-     "unmapped_part": "the second signals reflecting the objects within the environment"
+     "examiner_words": "the second signals reflecting the objects within the environment (Crouch, paras [0059] and [0072])"
     },
     {
      "element": "18.k",
@@ -970,8 +961,7 @@
      "feature": "",
      "features": [],
      "oa_page": "",
-     "examiner_words": "the second radar being associated with a location to be determined relative to the first radar (Crouch, paras [0059] and [0072])",
-     "unmapped_part": "the second radar being associated with a location to be determined relative to the first radar"
+     "examiner_words": "the second radar being associated with a location to be determined relative to the first radar (Crouch, paras [0059] and [0072])"
     },
     {
      "element": "18.l",
@@ -995,8 +985,7 @@
      "feature": "",
      "features": [],
      "oa_page": "",
-     "examiner_words": "the second pre-detected target data including a second location of the landmark (Crouch, paras [0005] and [0035])",
-     "unmapped_part": "the second pre-detected target data including a second location of the landmark"
+     "examiner_words": "the second pre-detected target data including a second location of the landmark (Crouch, paras [0005] and [0035])"
     },
     {
      "element": "18.n",
@@ -1020,8 +1009,7 @@
      "feature": "",
      "features": [],
      "oa_page": "",
-     "examiner_words": "calibrate the first radar and the second radar by setting the first radar's location as the reference location (Krishnan, para [0033])",
-     "unmapped_part": "calibrate the first radar and the second radar by setting the first radar's location as the reference location"
+     "examiner_words": "calibrate the first radar and the second radar by setting the first radar's location as the reference location (Krishnan, para [0033])"
     },
     {
      "element": "18.p",
@@ -1110,8 +1098,7 @@
      "feature": "",
      "features": [],
      "oa_page": "",
-     "examiner_words": "expressing the second location of the landmark as a second range (Crouch, paras [0064] and [0079])",
-     "unmapped_part": "expressing the second location of the landmark as a second range"
+     "examiner_words": "expressing the second location of the landmark as a second range (Crouch, paras [0064] and [0079])"
     },
     {
      "element": "18.s",
@@ -1140,8 +1127,7 @@
      "feature": "",
      "features": [],
      "oa_page": "",
-     "examiner_words": "a second azimuth angle (Crouch, paras [0064] and [0079])",
-     "unmapped_part": "a second azimuth angle"
+     "examiner_words": "a second azimuth angle (Crouch, paras [0064] and [0079])"
     },
     {
      "element": "18.t",
@@ -1170,8 +1156,7 @@
      "feature": "",
      "features": [],
      "oa_page": "",
-     "examiner_words": "and a second elevation angle relative to the second radar (Crouch, paras [0064] and [0079])",
-     "unmapped_part": "a second elevation angle relative to the second radar"
+     "examiner_words": "and a second elevation angle relative to the second radar (Crouch, paras [0064] and [0079])"
     },
     {
      "element": "18.u",
@@ -1210,8 +1195,7 @@
      "feature": "",
      "features": [],
      "oa_page": "",
-     "examiner_words": "The non-transitory computer readable storage medium of claim 18, wherein the instructions, when executed by the at least one processor, further enables the computing system to (Crouch, Abstract)",
-     "unmapped_part": "The non-transitory computer readable storage medium of claim 18, wherein the instructions, when executed by the at least one processor, further enables the computing system to"
+     "examiner_words": "The non-transitory computer readable storage medium of claim 18, wherein the instructions, when executed by the at least one processor, further enables the computing system to (Crouch, Abstract)"
     },
     {
      "element": "19.b",
@@ -1924,11 +1908,11 @@
    },
    "ref:Crouch:publication": {
     "path": "refs/US20220099817.publication.txt",
-    "sha256": "cf16f1b21a295874636b694ec94a5ca087af3d2326c04ae61eadcdf80d43ec9a"
+    "sha256": "8efc6ce464588a51bb3c9e2c52826ce4dceb6c0d1bc57fbf3780cd3fd59f016a"
    },
    "ref:Krishnan:publication": {
     "path": "refs/US20210278511.publication.txt",
-    "sha256": "49621897433c45890b384b3aa897cadd406608e9e54961928416f6dc1372378f"
+    "sha256": "b4277781aa1b263cbb3132482722cb0de0c45359cebcb9cd4e858d9096390c37"
    },
    "next_action": {
     "path": "C:\\dev\\vigillabs7\\_oa3_work\\lanes\\nx_expred\\data\\TUNING4_keys\\TU4-021\\next_action.txt",

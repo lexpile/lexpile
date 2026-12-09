@@ -284,13 +284,13 @@
    "id": "s5",
    "type": "claim_language",
    "section": "R1",
-   "text": "Claim 6 recites “the connector is connected to the body via the connecting recess, and the two limiting faces are respectively abutted against the two positioning faces of the body”",
+   "text": "Claim 1, as amended, recites “the connector is connected to the body via the connecting recess, and the two limiting faces are respectively abutted against the two positioning faces of the body”",
    "support": [
     {
      "source": "claims",
      "locator": {
       "scheme": "pinpoint",
-      "text": "6"
+      "text": "1"
      },
      "quote": "the connector is connected to the body via the connecting recess, and the two limiting faces are respectively abutted against the two positioning faces of the body",
      "verification": {
@@ -329,7 +329,7 @@
    "id": "s7",
    "type": "argument",
    "section": "R1",
-   "text": "Because Strempke does not disclose two limiting faces of the opening 106 respectively abutted against two positioning faces inclinedly formed on two edges of the measuring bar 20, Strempke does not describe every element of claim 6",
+   "text": "Because Strempke does not disclose two limiting faces of the opening 106 respectively abutted against two positioning faces inclinedly formed on two edges of the measuring bar 20, Strempke does not describe every element of claim 1 as amended",
    "challenges": [
     "s3"
    ]

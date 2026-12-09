@@ -12,6 +12,8 @@ as-filed-2025-03-13 [draft]: compiles (estimated; no model judgments were made) 
   R1 (double patenting, Wang): claims 1–19 overcome
   X1 (objection): claim 10 overcome
   X2 (objection): claim 20 overcome
+  integrity (citations, quotations, support, no characterization of our own specification or claims; gates compiling): 0 error(s), 0 advice
+    info    ownership-taken-as-given: R1: ownership (common) of the application and Wang is the applicant's own statement: taken as given, not checked against the record
   persuasion (do the arguments carry; the examiner decides; a refusal is scored advice, an unanswered ground is still an error): 0 error(s), 0 advice
     info    author-note: objection-cured-by-amendment: for the author to weigh (not a test): Should the objection be held in abeyance until allowable subject matter is indicated?
     info    not-judged: no judge answered the 'sufficient' question (R1 terminal-disclaimer-filed)
@@ -45,6 +47,7 @@ as-filed-2025-03-13 [file]: DOES NOT COMPILE (integrity errors 2: unsound or bel
   integrity (citations, quotations, support, no characterization of our own specification or claims; gates compiling): 2 error(s), 0 advice
     error   no-judge: no judge is installed, so no passage was read against its statement and no argument was tested
     error   action-parse-unconfirmed: nobody has confirmed that the office action was read into rejections and mappings correctly
+    info    ownership-taken-as-given: R1: ownership (common) of the application and Wang is the applicant's own statement: taken as given, not checked against the record
     info    rules-checked-by-model: rule sentences were checked against their authority by a model, not a person (lane RULES, 8 December 2026); accepted for now under the same accepted-risk decision as the judge
   persuasion (do the arguments carry; the examiner decides; a refusal is scored advice, an unanswered ground is still an error): 2 error(s), 0 advice
     error   not-judged: no judge answered the 'sufficient' question (R1 terminal-disclaimer-filed)

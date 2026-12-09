@@ -1,0 +1,92 @@
+{
+ "answer": {
+  "rejections": [
+   {
+    "id": "R1",
+    "ground": "112b",
+    "statute": "112(b)",
+    "claims": [
+     12,
+     13,
+     14
+    ],
+    "references": [],
+    "quote": "Claims 12-14 rejected under 35 U.S.C. 112(b) or 35 U.S.C. 112 (pre-AIA), second paragraph, as being indefinite for failing to particularly point out and distinctly claim the subject matter which the inventor or a joint inventor, or for pre-AIA the applicant regards as the invention."
+   },
+   {
+    "id": "R2",
+    "ground": "102",
+    "statute": "102 (a)(1), (a)(2)",
+    "claims": [
+     1,
+     2,
+     3,
+     4,
+     6,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     18,
+     24,
+     25
+    ],
+    "references": [
+     "Koga"
+    ],
+    "quote": "Claims 1-4, 6, 9-16, 18, 24 and 25 are rejected under 35 U.S.C. 102 (a)(1), (a)(2) as being anticipated by Koga."
+   },
+   {
+    "id": "R3",
+    "ground": "103",
+    "statute": "103",
+    "claims": [
+     5,
+     7,
+     17
+    ],
+    "references": [
+     "Koga"
+    ],
+    "quote": "Claim(s) 5, 7 and 17 is/are rejected under 35 U.S.C. 103 as being unpatentable over Koga."
+   },
+   {
+    "id": "R4",
+    "ground": "103",
+    "statute": "103",
+    "claims": [
+     8
+    ],
+    "references": [
+     "Koga",
+     "Boivin"
+    ],
+    "quote": "Claim(s) 8 is/are rejected under 35 U.S.C. 103 as being unpatentable over Koga in view of Boivin."
+   },
+   {
+    "id": "R5",
+    "ground": "103",
+    "statute": "103",
+    "claims": [
+     19,
+     20,
+     21,
+     22,
+     23
+    ],
+    "references": [
+     "Koga",
+     "Murphy"
+    ],
+    "quote": "Claim(s) 19-23 is/are rejected under 35 U.S.C. 103 as being unpatentable over Koga in view of Murphy."
+   }
+  ],
+  "tail": "Conclusion Any inquiry concerning this communication or earlier communications from the examiner should be directed"
+ },
+ "read_by": "claude-opus-5-5 via claude -p (lane REALSET reader, patents/action-reading@1, realset-statements/0.1)",
+ "question": "realset-statements/0.1"
+}

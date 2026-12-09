@@ -292,7 +292,10 @@ def prose(response, writer: Callable[..., str] | None = None, *, level: str = "d
 #   empty-slot                 a template slot printed empty ("patentable over  for", “”, "( )")
 #   internal-label             an id of the matter (rejection, item, finding, element) in printed text
 #   bad-page-range             a page or line range printed backwards ("Office Action, 13-11")
-OUTPUT_CODES = ("printed-quotation-altered", "empty-slot", "internal-label", "bad-page-range")
+#   claim-recites-not-in-claim "Claim N recites “…”" with words not in claim N as amended, or N cancelled (lane RECFIX)
+OUTPUT_CODES = ("printed-quotation-altered", "empty-slot", "internal-label", "bad-page-range",
+                "claim-recites-not-in-claim")
+_RECITES = re.compile(r"\bClaim (\d+)(?:, as amended,)? recites “([^“”]*)”")
 
 
 def _printed_quote(words: str) -> str:
@@ -470,6 +473,19 @@ def output_issues(response, doc: dict, rendering: "Rendering") -> list:
                     err("printed-quotation-altered", f"rule sentence {key}: the printed words are not in the pinned "
                                                      f"extract ({ext.get('source', '')})")
                 continue
+            for cm in _RECITES.finditer(body):
+                # lane RECFIX: "Claim N recites “…”" is true only of claim N as it stands after this response's
+                # amendments (a re-pointed dependency, a cancellation); any claim's text is not enough
+                n, inner = int(cm.group(1)), cm.group(2).strip()
+                if n in response.cancelled:
+                    err("claim-recites-not-in-claim", f"“Claim {n} recites …” is printed, but claim {n} is cancelled "
+                                                      f"by this response")
+                    continue
+                own = [response.claim_text(n)] + [e.text for a in response.amendments if a.claim == n
+                                                  for e in a.new_elements if e.text]
+                if not any(t and _matches(inner, t) for t in own):
+                    err("claim-recites-not-in-claim", f"“Claim {n} recites “{inner[:90]}”” is printed, but those words "
+                                                      f"are not in claim {n} as it stands after the amendments")
             for qm in re.finditer(r"“([^“”]*)”", body):
                 inner = qm.group(1).strip()
                 if not inner:

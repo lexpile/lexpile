@@ -1,7 +1,9 @@
-SARDA (US 20230421345) (full text; [NNNN] = the publication's own paragraph numbers)
+US20230421345A1 (Secondary phase compensation assist for pll io delay aligning sync signal to system clock signal) (full text; [NNNN] = the publication's own paragraph numbers)
 Source: Google Patents page https://patents.google.com/patent/US20230421345A1/en, fetched 2026-12-09 by patent_fetch.py (raw page kept in examples/_fetch_cache/cache/raw/google_patents/). Replaces the as-filed application text (kept as the .as_filed.txt file beside this one), whose paragraph numbers need not be the publication's.
 
 TITLE: Secondary phase compensation assist for pll io delay aligning sync signal to system clock signal
+
+INVENTORS: Vivek Sarda
 
 === ABST (publication US20230421345A1, published 2023-12-28) ===
 A line card receives a SYNC input signal and a first system clock signal. The line card generates a second system clock signal in a PLL and generates a SYNC output signal by dividing the second system clock signal in a divider circuit. The SYNC output signal is fed back as a SYNC feedback signal. The line card determines determining a closest edge of the first system clock signal to a transition of the SYNC input signal and determines a time difference between the closest edge of the first system clock signal and a transition of the SYNC feedback. The SYNC output signal is adjusted based on the time difference using a coarse adjustment by adjusting a divide ratio of the divider circuit and using a fine adjustment in the PLL based on a residue of a remainder of the time difference not accounted for by the coarse time adjustment.

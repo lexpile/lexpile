@@ -109,10 +109,14 @@ def write_case(case: Path, cache: Path) -> list[dict]:
             continue
         claims = [(c["num"], c["text"]) for c in rec.get("claims") or []]  # canceled ones too (numbering)
         text = publication_text(
-            label=e["citation"], number=rec["number"], published=rec.get("publication_date"),
+            # lane RECFIX: the header names the publication by its own data, not by the action's citation (which may be
+            # wrong: real_18792139 cites Boivin under Koga's title); the loader compares the two
+            label=f"{rec['number']} ({rec.get('title') or 'title not on the page'})", number=rec["number"],
+            published=rec.get("publication_date"),
             source=(f"Google Patents page {rec.get('url')}, fetched {str(rec.get('fetched', ''))[:10]} by "
                     f"patent_fetch.py (raw page kept in examples/_fetch_cache/cache/raw/google_patents/)"),
-            abstract=rec.get("abstract"), paragraphs=paras, claims=claims, title=rec.get("title"))
+            abstract=rec.get("abstract"), paragraphs=paras, claims=claims, title=rec.get("title"),
+            inventors=list(rec.get("inventors") or []))
         (case / "refs" / f"{number}{PUBLICATION_SUFFIX}").write_text(text, encoding="utf-8")
         out.append(row | {"status": "written", "claims": len(claims)})
     return out

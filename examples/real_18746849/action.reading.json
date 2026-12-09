@@ -1,0 +1,1688 @@
+{
+ "schema": "patents/action-reading@1",
+ "rejections": [
+  {
+   "id": "R1",
+   "ground": "odp",
+   "statute": "nonstatutory double patenting",
+   "claims": [
+    1,
+    2,
+    3,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    19,
+    20
+   ],
+   "references": [
+    "US12042887"
+   ],
+   "quote": "Claims 1-3, 5-10, 12-17, 19 and 20 are rejected on the ground of nonstatutory double patenting as being unpatentable over claims 1-4, 7-10, 14, 16 and 17 of U.S.",
+   "rationale": null,
+   "builds_on": null,
+   "by_reference": [],
+   "acknowledged_missing": [],
+   "mappings": [
+    {
+     "claim": 1,
+     "element": "A weld monitoring station",
+     "reference": "U.S. Patent No. 12,042,887",
+     "where": "claim 1",
+     "features": [
+      {
+       "feature": "A weld monitoring station",
+       "where": "claim 1",
+       "kind": "text"
+      }
+     ],
+     "quote": "1. A weld monitoring station, comprising: communication circuitry configured for communication with a welding device; processing circuitry;"
+    },
+    {
+     "claim": 1,
+     "element": "communication circuitry configured for communication with a welding device",
+     "reference": "U.S. Patent No. 12,042,887",
+     "where": "claim 1",
+     "features": [
+      {
+       "feature": "communication circuitry configured for communication with a welding device",
+       "where": "claim 1",
+       "kind": "text"
+      }
+     ],
+     "quote": "1. A weld monitoring station, comprising: communication circuitry configured for communication with a welding device; processing circuitry;"
+    },
+    {
+     "claim": 1,
+     "element": "the welding device comprising a gas supply, a wire feeder, a welding torch, or a welding-type power supply configured to receive input power and convert the input power to welding-type output power for use by the welding torch in a welding-type operation",
+     "reference": "U.S. Patent No. 12,042,887",
+     "where": "claim 3",
+     "features": [
+      {
+       "feature": "wherein the welding device comprises the gas supply, the wire feeder, or the welding torch",
+       "where": "claim 3",
+       "kind": "text"
+      }
+     ],
+     "quote": "3. The weld monitoring station of claim 1, wherein the welding device comprises the gas supply, the wire feeder, or the welding torch."
+    },
+    {
+     "claim": 1,
+     "element": "processing circuitry",
+     "reference": "U.S. Patent No. 12,042,887",
+     "where": "claim 1",
+     "features": [
+      {
+       "feature": "processing circuitry",
+       "where": "claim 1",
+       "kind": "text"
+      }
+     ],
+     "quote": "1. A weld monitoring station, comprising: communication circuitry configured for communication with a welding device; processing circuitry;"
+    },
+    {
+     "claim": 1,
+     "element": "memory circuitry comprising computer readable instructions which, when executed, cause the processing circuitry to:",
+     "reference": "U.S. Patent No. 12,042,887",
+     "where": "claim 1",
+     "features": [
+      {
+       "feature": "memory circuitry comprising computer readable instructions which, when executed, cause the processing circuitry to",
+       "where": "claim 1",
+       "kind": "text"
+      }
+     ],
+     "quote": "processing circuitry; and memory circuitry comprising computer readable instructions which, when executed, cause the processing circuitry to: receive welding data from the welding device during a first time period, via the communication circuitry…"
+    },
+    {
+     "claim": 1,
+     "element": "receive welding data from the welding device during a first time period, via the communication circuitry",
+     "reference": "U.S. Patent No. 12,042,887",
+     "where": "claim 1",
+     "features": [
+      {
+       "feature": "receive welding data from the welding device during a first time period, via the communication circuitry",
+       "where": "claim 1",
+       "kind": "text"
+      }
+     ],
+     "quote": "receive welding data from the welding device during a first time period, via the communication circuitry…"
+    },
+    {
+     "claim": 1,
+     "element": "determine whether a threshold amount of time has passed since an end of the first time period with no further welding data being received",
+     "reference": "U.S. Patent No. 12,042,887",
+     "where": "claim 1",
+     "features": [
+      {
+       "feature": "determine whether a threshold amount of time has passed since an end of the first time period with no further welding data being received",
+       "where": "claim 1",
+       "kind": "text"
+      }
+     ],
+     "quote": "determine whether a threshold amount of time has passed since an end of the first time period with no further welding data being received, in response to determining the threshold amount of time has passed… send a disable command to the welding device, via the communication circuitry…"
+    },
+    {
+     "claim": 1,
+     "element": "in response to determining the threshold amount of time has passed, send a disable command to the welding device, via the communication circuitry",
+     "reference": "U.S. Patent No. 12,042,887",
+     "where": "claim 1",
+     "features": [
+      {
+       "feature": "in response to determining the threshold amount of time has passed… send a disable command to the welding device, via the communication circuitry",
+       "where": "claim 1",
+       "kind": "text"
+      }
+     ],
+     "quote": "in response to determining the threshold amount of time has passed… send a disable command to the welding device, via the communication circuitry…"
+    },
+    {
+     "claim": 2,
+     "element": "wherein the disable command is indicative of a command to disable the welding device from conducting further welding-type operations",
+     "reference": "U.S. Patent No. 12,042,887",
+     "where": "claim 2",
+     "features": [
+      {
+       "feature": "record the welding data in a data repository, and associate the welding data with the first time period in the data repository",
+       "where": "claim 2",
+       "kind": "text"
+      }
+     ],
+     "quote": "2. The weld monitoring station of claim 1, wherein the memory circuitry comprises computer readable instructions which, when executed, further cause the processing circuitry to record the welding data in a data repository, and associate the welding data with the first time period in the data repository."
+    },
+    {
+     "claim": 3,
+     "element": "wherein the welding device comprises the gas supply, the wire feeder, or the weldin g -type power supply welding torch .",
+     "reference": "U.S. Patent No. 12,042,887",
+     "where": "claim 3",
+     "features": [
+      {
+       "feature": "wherein the welding device comprises the gas supply, the wire feeder, or the welding torch",
+       "where": "claim 3",
+       "kind": "text"
+      }
+     ],
+     "quote": "3. The weld monitoring station of claim 1, wherein the welding device comprises the gas supply, the wire feeder, or the welding torch."
+    },
+    {
+     "claim": 5,
+     "element": "record the welding data in a data repository",
+     "reference": "U.S. Patent No. 12,042,887",
+     "where": "claim 2",
+     "features": [
+      {
+       "feature": "record the welding data in a data repository",
+       "where": "claim 2",
+       "kind": "text"
+      }
+     ],
+     "quote": "2. The weld monitoring station of claim 1, wherein the memory circuitry comprises computer readable instructions which, when executed, further cause the processing circuitry to record the welding data in a data repository, and associate the welding data with the first time period in the data repository."
+    },
+    {
+     "claim": 5,
+     "element": "associate the welding data with the first time period in the data repository",
+     "reference": "U.S. Patent No. 12,042,887",
+     "where": "claim 2",
+     "features": [
+      {
+       "feature": "associate the welding data with the first time period in the data repository",
+       "where": "claim 2",
+       "kind": "text"
+      }
+     ],
+     "quote": "2. The weld monitoring station of claim 1, wherein the memory circuitry comprises computer readable instructions which, when executed, further cause the processing circuitry to record the welding data in a data repository, and associate the welding data with the first time period in the data repository."
+    },
+    {
+     "claim": 6,
+     "element": "in response to receiving a downtime activity:",
+     "reference": "U.S. Patent No. 12,042,887",
+     "where": "claim 3",
+     "features": [
+      {
+       "feature": "receive a downtime activity, and in response to receiving the downtime activity",
+       "where": "claim 3",
+       "kind": "text"
+      }
+     ],
+     "quote": "3. The weld monitoring station of claim 1, wherein the memory circuitry comprises computer readable instructions which, when executed, further cause the processing circuitry to: receive a downtime activity, and in response to receiving the downtime activity: define a second time period beginning at the end of the first time period, record the downtime activity in a data repository, associate the downtime activity with the second time period in the data repository…"
+    },
+    {
+     "claim": 6,
+     "element": "define a second time period beginning at the end of the first time period",
+     "reference": "U.S. Patent No. 12,042,887",
+     "where": "claim 3",
+     "features": [
+      {
+       "feature": "define a second time period beginning at the end of the first time period",
+       "where": "claim 3",
+       "kind": "text"
+      }
+     ],
+     "quote": "receive a downtime activity, and in response to receiving the downtime activity: define a second time period beginning at the end of the first time period, record the downtime activity in a data repository, associate the downtime activity with the second time period in the data repository…"
+    },
+    {
+     "claim": 6,
+     "element": "record the downtime activity in a data repository",
+     "reference": "U.S. Patent No. 12,042,887",
+     "where": "claim 3",
+     "features": [
+      {
+       "feature": "record the downtime activity in a data repository",
+       "where": "claim 3",
+       "kind": "text"
+      }
+     ],
+     "quote": "receive a downtime activity, and in response to receiving the downtime activity: define a second time period beginning at the end of the first time period, record the downtime activity in a data repository, associate the downtime activity with the second time period in the data repository…"
+    },
+    {
+     "claim": 6,
+     "element": "associate the downtime activity with the second time period in the data repository",
+     "reference": "U.S. Patent No. 12,042,887",
+     "where": "claim 3",
+     "features": [
+      {
+       "feature": "associate the downtime activity with the second time period in the data repository",
+       "where": "claim 3",
+       "kind": "text"
+      }
+     ],
+     "quote": "receive a downtime activity, and in response to receiving the downtime activity: define a second time period beginning at the end of the first time period, record the downtime activity in a data repository, associate the downtime activity with the second time period in the data repository…"
+    },
+    {
+     "claim": 7,
+     "element": "in response to determining the threshold amount of time has passed, determine a downtime exists",
+     "reference": "U.S. Patent No. 12,042,887",
+     "where": "claim 1",
+     "features": [
+      {
+       "feature": "in response to determining the threshold amount of time has passed, determine a downtime exists",
+       "where": "claim 1",
+       "kind": "text"
+      }
+     ],
+     "quote": "1. …in response to determining the threshold amount of time has passed, determine a downtime exists…"
+    },
+    {
+     "claim": 7,
+     "element": "in response to receiving a downtime activity, send an enable command to the welding device, via the communication circuitry",
+     "reference": "U.S. Patent No. 12,042,887",
+     "where": "claim 3",
+     "features": [
+      {
+       "feature": "send an enable command to the welding device, via the communication circuitry",
+       "where": "claim 3",
+       "kind": "text"
+      }
+     ],
+     "quote": "3. …and send an enable command to the welding device, via the communication circuitry…"
+    },
+    {
+     "claim": 8,
+     "element": "A weld monitoring method",
+     "reference": "U.S. Patent No. 12,042,887",
+     "where": "claim 7",
+     "features": [
+      {
+       "feature": "A method of tracking activity during a welding session",
+       "where": "claim 7",
+       "kind": "text"
+      }
+     ],
+     "quote": "7. A method of tracking activity during a welding session, comprising:"
+    },
+    {
+     "claim": 8,
+     "element": "receiving welding data from a welding device during a first time period, via communication circuitry",
+     "reference": "U.S. Patent No. 12,042,887",
+     "where": "claim 7",
+     "features": [
+      {
+       "feature": "receiving welding data from a welding device during a first time period, via communication circuitry",
+       "where": "claim 7",
+       "kind": "text"
+      }
+     ],
+     "quote": "7. A method of tracking activity during a welding session, comprising: receiving welding data from a welding device during a first time period, via communication circuitry, the welding data relating to a welding-type operation;"
+    },
+    {
+     "claim": 8,
+     "element": "the welding data relating to a welding-type operation",
+     "reference": "U.S. Patent No. 12,042,887",
+     "where": "claim 7",
+     "features": [
+      {
+       "feature": "the welding data relating to a welding-type operation",
+       "where": "claim 7",
+       "kind": "text"
+      }
+     ],
+     "quote": "7. A method of tracking activity during a welding session, comprising: receiving welding data from a welding device during a first time period, via communication circuitry, the welding data relating to a welding-type operation;"
+    },
+    {
+     "claim": 8,
+     "element": "the welding device comprising a gas supply, a wire feeder, a welding torch, or a welding-type power supply configured to receive input power and convert the input power to welding-type output power for use by the welding torch in a welding-type operation",
+     "reference": "U.S. Patent No. 12,042,887",
+     "where": "claim 10",
+     "features": [
+      {
+       "feature": "the welding data comprises data pertaining to operation of a welding-type power supply, a gas supply, a wire feeder, or a welding torch",
+       "where": "claim 10",
+       "kind": "text"
+      }
+     ],
+     "quote": "10. The method of claim 7, wherein the welding data comprises data pertaining to operation of a welding-type power supply, a gas supply, a wire feeder, or a welding torch."
+    },
+    {
+     "claim": 8,
+     "element": "determining, via processing circuitry, whether a threshold amount of time has passed since an end of the first time period with no further welding data being received",
+     "reference": "U.S. Patent No. 12,042,887",
+     "where": "claim 7",
+     "features": [
+      {
+       "feature": "determining, via processing circuitry, whether a threshold amount of time has passed since an end of the first time period with no further welding data being received",
+       "where": "claim 7",
+       "kind": "text"
+      }
+     ],
+     "quote": "determining, via processing circuitry, whether a threshold amount of time has passed since an end of the first time period with no further welding data being received; in response to determining the threshold amount of time has passed… sending a disable command to the welding device, via the communication circuitry…"
+    },
+    {
+     "claim": 8,
+     "element": "in response to determining the threshold amount of time has passed, sending a disable command to the welding device, via the communication circuitry",
+     "reference": "U.S. Patent No. 12,042,887",
+     "where": "claim 7",
+     "features": [
+      {
+       "feature": "in response to determining the threshold amount of time has passed… sending a disable command to the welding device, via the communication circuitry",
+       "where": "claim 7",
+       "kind": "text"
+      }
+     ],
+     "quote": "in response to determining the threshold amount of time has passed… sending a disable command to the welding device, via the communication circuitry…"
+    },
+    {
+     "claim": 9,
+     "element": "wherein the disable command is indicative of a command to disable the welding device from conducting further welding-type operations",
+     "reference": "U.S. Patent No. 12,042,887",
+     "where": "not stated",
+     "features": [
+      {
+       "feature": "the disable command being indicative of a command to disable the welding device from conducting further welding-type operation",
+       "where": "not stated",
+       "kind": "text"
+      }
+     ],
+     "quote": "…sending a disable command to the welding device, via the communication circuitry, the disable command being indicative of a command to disable the welding device from conducting further welding-type operation…"
+    },
+    {
+     "claim": 10,
+     "element": "wherein the welding device comprises the gas supply, the wire feeder, or the welding torch",
+     "reference": "U.S. Patent No. 12,042,887",
+     "where": "claim 10",
+     "features": [
+      {
+       "feature": "the welding data comprises data pertaining to operation of a welding-type power supply, a gas supply, a wire feeder, or a welding torch",
+       "where": "claim 10",
+       "kind": "text"
+      }
+     ],
+     "quote": "10. The method of claim 7, wherein the welding data comprises data pertaining to operation of a welding-type power supply, a gas supply, a wire feeder, or a welding torch."
+    },
+    {
+     "claim": 12,
+     "element": "recording the welding data in a data repository",
+     "reference": "U.S. Patent No. 12,042,887",
+     "where": "claim 8",
+     "features": [
+      {
+       "feature": "recording the welding data in a data repository",
+       "where": "claim 8",
+       "kind": "text"
+      }
+     ],
+     "quote": "8. The method of claim 7, further comprising recording the welding data in a data repository and associating the welding data with the first time period in the data repository."
+    },
+    {
+     "claim": 12,
+     "element": "associating the welding data with the first time period in the data repository",
+     "reference": "U.S. Patent No. 12,042,887",
+     "where": "claim 8",
+     "features": [
+      {
+       "feature": "associating the welding data with the first time period in the data repository",
+       "where": "claim 8",
+       "kind": "text"
+      }
+     ],
+     "quote": "8. The method of claim 7, further comprising recording the welding data in a data repository and associating the welding data with the first time period in the data repository."
+    },
+    {
+     "claim": 13,
+     "element": "in response to receiving a downtime activity:",
+     "reference": "U.S. Patent No. 12,042,887",
+     "where": "claim 9",
+     "features": [
+      {
+       "feature": "receiving the downtime activity; and in response to receiving the downtime activity",
+       "where": "claim 9",
+       "kind": "text"
+      }
+     ],
+     "quote": "9. The method of claim 7, further comprising: receiving the downtime activity; and in response to receiving the downtime activity: defining a second time period beginning at the end of the first time period, recording the downtime activity in a data repository, associating the downtime activity with the second time period in the data repository…"
+    },
+    {
+     "claim": 13,
+     "element": "defining a second time period beginning at the end of the first time period",
+     "reference": "U.S. Patent No. 12,042,887",
+     "where": "claim 9",
+     "features": [
+      {
+       "feature": "defining a second time period beginning at the end of the first time period",
+       "where": "claim 9",
+       "kind": "text"
+      }
+     ],
+     "quote": "9. The method of claim 7, further comprising: receiving the downtime activity; and in response to receiving the downtime activity: defining a second time period beginning at the end of the first time period, recording the downtime activity in a data repository, associating the downtime activity with the second time period in the data repository…"
+    },
+    {
+     "claim": 13,
+     "element": "recording the downtime activity in a data repository",
+     "reference": "U.S. Patent No. 12,042,887",
+     "where": "claim 9",
+     "features": [
+      {
+       "feature": "recording the downtime activity in a data repository",
+       "where": "claim 9",
+       "kind": "text"
+      }
+     ],
+     "quote": "9. The method of claim 7, further comprising: receiving the downtime activity; and in response to receiving the downtime activity: defining a second time period beginning at the end of the first time period, recording the downtime activity in a data repository, associating the downtime activity with the second time period in the data repository…"
+    },
+    {
+     "claim": 13,
+     "element": "associating the downtime activity with the second time period in the data repository",
+     "reference": "U.S. Patent No. 12,042,887",
+     "where": "claim 9",
+     "features": [
+      {
+       "feature": "associating the downtime activity with the second time period in the data repository",
+       "where": "claim 9",
+       "kind": "text"
+      }
+     ],
+     "quote": "9. The method of claim 7, further comprising: receiving the downtime activity; and in response to receiving the downtime activity: defining a second time period beginning at the end of the first time period, recording the downtime activity in a data repository, associating the downtime activity with the second time period in the data repository…"
+    },
+    {
+     "claim": 14,
+     "element": "in response to determining the threshold amount of time has passed, determining a downtime exists",
+     "reference": "U.S. Patent No. 12,042,887",
+     "where": "claim 7",
+     "features": [
+      {
+       "feature": "in response to determining the threshold amount of time has passed, determining a downtime exists",
+       "where": "claim 7",
+       "kind": "text"
+      }
+     ],
+     "quote": "7. …in response to determining the threshold amount of time has passed, determining a downtime exists…"
+    },
+    {
+     "claim": 14,
+     "element": "in response to receiving a downtime activity, sending an enable command to the welding device, via the communication circuitry",
+     "reference": "U.S. Patent No. 12,042,887",
+     "where": "claim 9",
+     "features": [
+      {
+       "feature": "sending an enable command to the welding device, via the communication circuitry",
+       "where": "claim 9",
+       "kind": "text"
+      }
+     ],
+     "quote": "9. …and sending an enable command to the welding device, via the communication circuitry…"
+    },
+    {
+     "claim": 15,
+     "element": "A weld monitoring system",
+     "reference": "U.S. Patent No. 12,042,887",
+     "where": "claim 14",
+     "features": [
+      {
+       "feature": "A weld monitoring system",
+       "where": "claim 14",
+       "kind": "text"
+      }
+     ],
+     "quote": "14. A weld monitoring system, comprising: a welding device having one or more sensors configured to detect welding data relating to a welding-type operation of the welding device;"
+    },
+    {
+     "claim": 15,
+     "element": "a welding device having one or more sensors configured to detect welding data relating to a welding-type operation of the welding device",
+     "reference": "U.S. Patent No. 12,042,887",
+     "where": "claim 14",
+     "features": [
+      {
+       "feature": "a welding device having one or more sensors configured to detect welding data relating to a welding-type operation of the welding device",
+       "where": "claim 14",
+       "kind": "text"
+      }
+     ],
+     "quote": "14. A weld monitoring system, comprising: a welding device having one or more sensors configured to detect welding data relating to a welding-type operation of the welding device;"
+    },
+    {
+     "claim": 15,
+     "element": "the welding device comprising a gas supply, a wire feeder, a welding torch, or a welding-type power supply configured to receive input power and convert the input power to welding-type output power for use by the welding torch in a welding-type operation",
+     "reference": "U.S. Patent No. 12,042,887",
+     "where": "claim 17",
+     "features": [
+      {
+       "feature": "the welding data comprises data pertaining to operation of a welding-type power supply, a gas supply, a wire feeder, or a welding torch",
+       "where": "claim 17",
+       "kind": "text"
+      }
+     ],
+     "quote": "17. The weld monitoring system of claim 14, wherein the welding data comprises data pertaining to operation of a welding-type power supply, a gas supply, a wire feeder, or a welding torch."
+    },
+    {
+     "claim": 15,
+     "element": "a weld monitoring station in communication with the welding device",
+     "reference": "U.S. Patent No. 12,042,887",
+     "where": "claim 14",
+     "features": [
+      {
+       "feature": "a weld monitoring station in communication with the welding device",
+       "where": "claim 14",
+       "kind": "text"
+      }
+     ],
+     "quote": "and a weld monitoring station in communication with the welding device, the weld monitoring station comprising communication circuitry configured for communication with the welding device, processing circuitry, and memory circuitry comprising computer readable instructions which, when executed, cause the processing circuitry to:"
+    },
+    {
+     "claim": 15,
+     "element": "the weld monitoring station comprising communication circuitry configured for communication with the welding device",
+     "reference": "U.S. Patent No. 12,042,887",
+     "where": "claim 14",
+     "features": [
+      {
+       "feature": "the weld monitoring station comprising communication circuitry configured for communication with the welding device",
+       "where": "claim 14",
+       "kind": "text"
+      }
+     ],
+     "quote": "and a weld monitoring station in communication with the welding device, the weld monitoring station comprising communication circuitry configured for communication with the welding device, processing circuitry, and memory circuitry comprising computer readable instructions which, when executed, cause the processing circuitry to:"
+    },
+    {
+     "claim": 15,
+     "element": "processing circuitry",
+     "reference": "U.S. Patent No. 12,042,887",
+     "where": "claim 14",
+     "features": [
+      {
+       "feature": "processing circuitry",
+       "where": "claim 14",
+       "kind": "text"
+      }
+     ],
+     "quote": "and a weld monitoring station in communication with the welding device, the weld monitoring station comprising communication circuitry configured for communication with the welding device, processing circuitry, and memory circuitry comprising computer readable instructions which, when executed, cause the processing circuitry to:"
+    },
+    {
+     "claim": 15,
+     "element": "memory circuitry comprising computer readable instructions which, when executed, cause the processing circuitry to:",
+     "reference": "U.S. Patent No. 12,042,887",
+     "where": "claim 14",
+     "features": [
+      {
+       "feature": "memory circuitry comprising computer readable instructions which, when executed, cause the processing circuitry to",
+       "where": "claim 14",
+       "kind": "text"
+      }
+     ],
+     "quote": "and a weld monitoring station in communication with the welding device, the weld monitoring station comprising communication circuitry configured for communication with the welding device, processing circuitry, and memory circuitry comprising computer readable instructions which, when executed, cause the processing circuitry to:"
+    },
+    {
+     "claim": 15,
+     "element": "receive the welding data from the welding device during a first time period, via the communication circuitry",
+     "reference": "U.S. Patent No. 12,042,887",
+     "where": "claim 14",
+     "features": [
+      {
+       "feature": "receive the welding data from the welding device during a first time period, via the communication circuitry",
+       "where": "claim 14",
+       "kind": "text"
+      }
+     ],
+     "quote": "receive the welding data from the welding device during a first time period, via the communication circuitry, determine whether a threshold amount of time has passed since an end of the first time period with no further welding data being received, in response to determining the threshold amount of time has passed, determine a downtime exists, and send a disable command to the welding device, via the communication circuitry…"
+    },
+    {
+     "claim": 15,
+     "element": "determine whether a threshold amount of time has passed since an end of the first time period with no further welding data being received",
+     "reference": "U.S. Patent No. 12,042,887",
+     "where": "claim 14",
+     "features": [
+      {
+       "feature": "determine whether a threshold amount of time has passed since an end of the first time period with no further welding data being received",
+       "where": "claim 14",
+       "kind": "text"
+      }
+     ],
+     "quote": "receive the welding data from the welding device during a first time period, via the communication circuitry, determine whether a threshold amount of time has passed since an end of the first time period with no further welding data being received, in response to determining the threshold amount of time has passed, determine a downtime exists, and send a disable command to the welding device, via the communication circuitry…"
+    },
+    {
+     "claim": 15,
+     "element": "in response to determining the threshold amount of time has passed, send a disable command to the welding device, via the communication circuitry",
+     "reference": "U.S. Patent No. 12,042,887",
+     "where": "claim 14",
+     "features": [
+      {
+       "feature": "in response to determining the threshold amount of time has passed, determine a downtime exists, and send a disable command to the welding device, via the communication circuitry",
+       "where": "claim 14",
+       "kind": "text"
+      }
+     ],
+     "quote": "receive the welding data from the welding device during a first time period, via the communication circuitry, determine whether a threshold amount of time has passed since an end of the first time period with no further welding data being received, in response to determining the threshold amount of time has passed, determine a downtime exists, and send a disable command to the welding device, via the communication circuitry…"
+    },
+    {
+     "claim": 16,
+     "element": "wherein the disable command is indicative of a command to disable the welding device from conducting further welding-type operations",
+     "reference": "U.S. Patent No. 12,042,887",
+     "where": "claim 14",
+     "features": [
+      {
+       "feature": "the disable command being indicative of a command to disable the welding device from conducting further welding-type operations",
+       "where": "claim 14",
+       "kind": "text"
+      }
+     ],
+     "quote": "14. … send a disable command to the welding device, via the communication circuitry, the disable command being indicative of a command to disable the welding device from conducting further welding-type operations…"
+    },
+    {
+     "claim": 17,
+     "element": "wherein the welding device comprises the gas supply, the wire feeder, or the welding torch",
+     "reference": "U.S. Patent No. 12,042,887",
+     "where": "claim 17",
+     "features": [
+      {
+       "feature": "the welding data comprises data pertaining to operation of a welding-type power supply, a gas supply, a wire feeder, or a welding torch",
+       "where": "claim 17",
+       "kind": "text"
+      }
+     ],
+     "quote": "17. The weld monitoring system of claim 14, wherein the welding data comprises data pertaining to operation of a welding-type power supply, a gas supply, a wire feeder, or a welding torch."
+    },
+    {
+     "claim": 19,
+     "element": "record the welding data in a data repository",
+     "reference": "U.S. Patent No. 12,042,887",
+     "where": "claim 16",
+     "features": [],
+     "quote": "record the welding data in a data repository, associating the welding data with the first time period in the data repository"
+    },
+    {
+     "claim": 19,
+     "element": "associating the welding data with the first time period in the data repository",
+     "reference": "U.S. Patent No. 12,042,887",
+     "where": "claim 16",
+     "features": [],
+     "quote": "record the welding data in a data repository, associating the welding data with the first time period in the data repository"
+    },
+    {
+     "claim": 19,
+     "element": "in response to receiving a downtime activity:",
+     "reference": "U.S. Patent No. 12,042,887",
+     "where": "claim 16",
+     "features": [
+      {
+       "feature": "receive the downtime activity, and in response to receiving the downtime activity",
+       "where": "claim 16",
+       "kind": "text"
+      }
+     ],
+     "quote": "16. The weld monitoring system of claim 14, wherein the memory circuitry comprises computer readable instructions which, when executed, further cause the processing circuitry to: receive the downtime activity, and in response to receiving the downtime activity: define a second time period beginning at the end of the first time period, record the downtime activity in a data repository, associate the downtime activity with the second time period in the data repository…"
+    },
+    {
+     "claim": 19,
+     "element": "define a second time period beginning at the end of the first time period",
+     "reference": "U.S. Patent No. 12,042,887",
+     "where": "claim 16",
+     "features": [
+      {
+       "feature": "define a second time period beginning at the end of the first time period",
+       "where": "claim 16",
+       "kind": "text"
+      }
+     ],
+     "quote": "16. The weld monitoring system of claim 14, wherein the memory circuitry comprises computer readable instructions which, when executed, further cause the processing circuitry to: receive the downtime activity, and in response to receiving the downtime activity: define a second time period beginning at the end of the first time period, record the downtime activity in a data repository, associate the downtime activity with the second time period in the data repository…"
+    },
+    {
+     "claim": 19,
+     "element": "record the downtime activity in the data repository",
+     "reference": "U.S. Patent No. 12,042,887",
+     "where": "claim 16",
+     "features": [
+      {
+       "feature": "record the downtime activity in a data repository",
+       "where": "claim 16",
+       "kind": "text"
+      }
+     ],
+     "quote": "16. The weld monitoring system of claim 14, wherein the memory circuitry comprises computer readable instructions which, when executed, further cause the processing circuitry to: receive the downtime activity, and in response to receiving the downtime activity: define a second time period beginning at the end of the first time period, record the downtime activity in a data repository, associate the downtime activity with the second time period in the data repository…"
+    },
+    {
+     "claim": 19,
+     "element": "associate the downtime activity with the second time period in the data repository",
+     "reference": "U.S. Patent No. 12,042,887",
+     "where": "claim 16",
+     "features": [
+      {
+       "feature": "associate the downtime activity with the second time period in the data repository",
+       "where": "claim 16",
+       "kind": "text"
+      }
+     ],
+     "quote": "16. The weld monitoring system of claim 14, wherein the memory circuitry comprises computer readable instructions which, when executed, further cause the processing circuitry to: receive the downtime activity, and in response to receiving the downtime activity: define a second time period beginning at the end of the first time period, record the downtime activity in a data repository, associate the downtime activity with the second time period in the data repository…"
+    },
+    {
+     "claim": 20,
+     "element": "in response to determining the threshold amount of time has passed, determine a downtime exists",
+     "reference": "U.S. Patent No. 12,042,887",
+     "where": "claim 14",
+     "features": [
+      {
+       "feature": "in response to determining the threshold amount of time has passed, determine a downtime exists",
+       "where": "claim 14",
+       "kind": "text"
+      }
+     ],
+     "quote": "14. …in response to determining the threshold amount of time has passed, determine a downtime exists, and send a disable command to the welding device, via the communication circuitry,"
+    },
+    {
+     "claim": 20,
+     "element": "in response to receiving a downtime activity, send an enable command to the welding device, via the communication circuitry",
+     "reference": "U.S. Patent No. 12,042,887",
+     "where": "claim 16",
+     "features": [
+      {
+       "feature": "send an enable command to the welding device, via the communication circuitry",
+       "where": "claim 16",
+       "kind": "text"
+      }
+     ],
+     "quote": "16. …and send an enable command to the welding device, via the communication circuitry…"
+    }
+   ]
+  },
+  {
+   "id": "R2",
+   "ground": "102",
+   "statute": "102(a)(1)",
+   "claims": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20
+   ],
+   "references": [
+    "Wiryadinata"
+   ],
+   "quote": "Claim(s) 1-20 is/are rejected under 35 U.S.C.",
+   "builds_on": null,
+   "by_reference": [],
+   "acknowledged_missing": [],
+   "mappings": [
+    {
+     "claim": 1,
+     "element": "communication circuitry configured for communication with a welding device",
+     "reference": "Wiryadinata",
+     "where": "Fig. 1-2",
+     "features": [],
+     "quote": "communication circuitry configured for communication with a welding device (e.g. Fig. 1-2)"
+    },
+    {
+     "claim": 1,
+     "element": "the welding device comprising a gas supply",
+     "reference": "Wiryadinata",
+     "where": "Fig. 1, #46",
+     "features": [],
+     "quote": "the welding device comprising a gas supply (e.g. Fig. 1, #46)"
+    },
+    {
+     "claim": 1,
+     "element": "a wire feeder",
+     "reference": "Wiryadinata",
+     "where": "¶26",
+     "features": [],
+     "quote": "a wire feeder (e.g. ¶26)"
+    },
+    {
+     "claim": 1,
+     "element": "a welding torch",
+     "reference": "Wiryadinata",
+     "where": "Fig. 1-2, #16",
+     "features": [],
+     "quote": "a welding torch (e.g. Fig. 1-2, #16))"
+    },
+    {
+     "claim": 1,
+     "element": "or a welding-type power supply",
+     "reference": "Wiryadinata",
+     "where": "Fig. 1-2, #24, 26, 34 and 38",
+     "features": [],
+     "quote": "or a welding-type power supply (e.g. Fig. 1-2, #24, 26, 34 and 38)"
+    },
+    {
+     "claim": 1,
+     "element": "configured to receive input power and convert the input power to welding-type output power for use by the welding torch in a welding-type operation",
+     "reference": "Wiryadinata",
+     "where": "¶11-12, 14-17 and 34-35; Fig. 1-2",
+     "features": [],
+     "quote": "configured to receive input power and convert the input power to welding-type output power for use by the welding torch in a welding-type operation (e.g. ¶11-12, 14-17 and 34-35; Fig. 1-2)"
+    },
+    {
+     "claim": 1,
+     "element": "processing circuitry",
+     "reference": "Wiryadinata",
+     "where": "¶11-12, 14-17 and 34-35; Fig. 1-2",
+     "features": [
+      {
+       "feature": "supervisory circuitry",
+       "where": "¶11-12, 14-17 and 34-35; Fig. 1-2",
+       "kind": "text"
+      }
+     ],
+     "quote": "processing circuitry (e.g. supervisory circuitry) (e.g. ¶11-12, 14-17 and 34-35; Fig. 1-2)"
+    },
+    {
+     "claim": 1,
+     "element": "memory circuitry comprising computer readable instructions which, when executed, cause the processing circuitry to:",
+     "reference": "Wiryadinata",
+     "where": "¶11-12, 14-17 and 34-35; Fig. 1-2",
+     "features": [],
+     "quote": "memory circuitry comprising computer readable instructions which (e.g. ¶11-12, 14-17 and 34-35; Fig. 1-2)"
+    },
+    {
+     "claim": 1,
+     "element": "receive welding data from the welding device during a first time period, via the communication circuitry",
+     "reference": "Wiryadinata",
+     "where": "¶36, 39, 40 and 47; Fig. 1-2",
+     "features": [
+      {
+       "feature": "weld signal",
+       "where": "¶36, 39, 40 and 47; Fig. 1-2",
+       "kind": "text"
+      },
+      {
+       "feature": "idle delay period or monitoring delay period",
+       "where": "¶36, 39, 40 and 47; Fig. 1-2",
+       "kind": "text"
+      }
+     ],
+     "quote": "receive welding data (e.g. weld signal) from the welding device during a first time period (e.g. idle delay period or monitoring delay period), via the communication circuitry (e.g. ¶36, 39, 40 and 47; Fig. 1-2)"
+    },
+    {
+     "claim": 1,
+     "element": "determine whether a threshold amount of time has passed since an end of the first time period with no further welding data being received",
+     "reference": "Wiryadinata",
+     "where": "¶36, 39, 40 and 47; Fig. 1-2",
+     "features": [
+      {
+       "feature": "idle delay period or monitoring delay period of time exceeded",
+       "where": "¶36, 39, 40 and 47; Fig. 1-2",
+       "kind": "text"
+      }
+     ],
+     "quote": "determine whether a threshold amount of time has passed since an end of the first time period (e.g. idle delay period or monitoring delay period of time exceeded) with no further welding data being received (e.g. ¶36, 39, 40 and 47; Fig. 1-2)"
+    },
+    {
+     "claim": 1,
+     "element": "in response to determining the threshold amount of time has passed, send a disable command to the welding device, via the communication circuitry",
+     "reference": "Wiryadinata",
+     "where": "¶36, 39, 40 and 47; Fig. 1-2",
+     "features": [
+      {
+       "feature": "shut down command",
+       "where": "¶36, 39, 40 and 47; Fig. 1-2",
+       "kind": "text"
+      }
+     ],
+     "quote": "in response to determining the threshold amount of time has passed, send a disable command (e.g. shut down command) to the welding device, via the communication circuitry (e.g. ¶36, 39, 40 and 47; Fig. 1-2)"
+    },
+    {
+     "claim": 2,
+     "element": "wherein the disable command is indicative of a command to disable the welding device from conducting further welding-type operations",
+     "reference": "Wiryadinata",
+     "where": "¶36, 39, 40 and 47; Fig. 1-2",
+     "features": [],
+     "quote": "wherein the disable command is indicative of a command to disable the welding device from conducting further welding-type operations (e.g. ¶36, 39, 40 and 47; Fig. 1-2)"
+    },
+    {
+     "claim": 3,
+     "element": "wherein the welding device comprises the gas supply, the wire feeder, or the weldin g -type power supply welding torch",
+     "reference": "Wiryadinata",
+     "where": "¶11-12, 14-17 and 34-35; Fig. 1-2",
+     "features": [],
+     "quote": "wherein the welding device comprises the gas supply, the wire feeder, or the welding-type power supply (e.g. ¶11-12, 14-17 and 34-35; Fig. 1-2)"
+    },
+    {
+     "claim": 4,
+     "element": "wherein the welding data relates to is representative of an input voltage or an input current of the input power received by the welding-type power supply",
+     "reference": "Wiryadinata",
+     "where": "not specified",
+     "features": [],
+     "quote": "wherein the welding data is representative of an input voltage or an input current of the input power received by the welding-type power supply"
+    },
+    {
+     "claim": 4,
+     "element": "an output voltage or an output current of the welding-type output power output by the welding-type power supply or received by the welding torch",
+     "reference": "Wiryadinata",
+     "where": "¶11-13 and 15; Fig. 1-2",
+     "features": [],
+     "quote": "an output voltage or an output current of the welding-type output power output by the welding-type power supply or received by the welding torch (e.g. ¶11-13 and 15; Fig. 1-2)"
+    },
+    {
+     "claim": 4,
+     "element": "a wire feed velocity or a type of wire fed by the wire feeder",
+     "reference": "Wiryadinata",
+     "where": "not specified",
+     "features": [],
+     "quote": "a wire feed velocity or a type of wire fed by the wire feeder"
+    },
+    {
+     "claim": 4,
+     "element": "a gas type or a gas flow rate of the gas supply",
+     "reference": "Wiryadinata",
+     "where": "not specified",
+     "features": [],
+     "quote": "a gas type or a gas flow rate of the gas supply"
+    },
+    {
+     "claim": 4,
+     "element": "activation of the welding torch",
+     "reference": "Wiryadinata",
+     "where": "¶11-13 and 15; Fig. 1-2",
+     "features": [],
+     "quote": "activation of the welding torch (e.g. ¶11-13 and 15; Fig. 1-2)"
+    },
+    {
+     "claim": 4,
+     "element": "or clamping of a clamp",
+     "reference": "Wiryadinata",
+     "where": "not specified",
+     "features": [],
+     "quote": "or clamping of a clamp"
+    },
+    {
+     "claim": 5,
+     "element": "record the welding data in a data repository",
+     "reference": "Wiryadinata",
+     "where": "¶11-12, 14-17 and 34-35; Fig. 1-2",
+     "features": [],
+     "quote": "record the welding data in a data repository"
+    },
+    {
+     "claim": 5,
+     "element": "associate the welding data with the first time period in the data repository",
+     "reference": "Wiryadinata",
+     "where": "¶11-12, 14-17 and 34-35; Fig. 1-2",
+     "features": [],
+     "quote": "associate the welding data with the first time period in the data repository (e.g. ¶11-12, 14-17 and 34-35; Fig. 1-2)"
+    },
+    {
+     "claim": 6,
+     "element": "in response to receiving a downtime activity",
+     "reference": "Wiryadinata",
+     "where": "not specified",
+     "features": [
+      {
+       "feature": "shut down welding power source",
+       "where": "not specified",
+       "kind": "text"
+      }
+     ],
+     "quote": "in response to receiving a downtime activity (e.g. shut down welding power source)"
+    },
+    {
+     "claim": 6,
+     "element": "define a second time period beginning at the end of the first time period",
+     "reference": "Wiryadinata",
+     "where": "¶36, 39, 40 and 47; Fig. 1-2",
+     "features": [
+      {
+       "feature": "idle delay period or monitoring delay period",
+       "where": "¶36, 39, 40 and 47; Fig. 1-2",
+       "kind": "text"
+      }
+     ],
+     "quote": "define a second time period (e.g. idle delay period or monitoring delay period) beginning at the end of the first time period (e.g. ¶36, 39, 40 and 47; Fig. 1-2)"
+    },
+    {
+     "claim": 6,
+     "element": "record the downtime activity in a data repository",
+     "reference": "Wiryadinata",
+     "where": "¶15, 34",
+     "features": [
+      {
+       "feature": "storing control parameters/settings",
+       "where": "¶15, 34",
+       "kind": "text"
+      }
+     ],
+     "quote": "record the downtime activity (e.g. storing control parameters/settings) in a data repository (e.g. ¶15, 34)"
+    },
+    {
+     "claim": 6,
+     "element": "associate the downtime activity with the second time period in the data repository",
+     "reference": "Wiryadinata",
+     "where": "¶15, 34",
+     "features": [],
+     "quote": "associate the downtime activity with the second time period in the data repository (e.g. ¶15, 34)"
+    },
+    {
+     "claim": 7,
+     "element": "in response to determining the threshold amount of time has passed, determine a downtime exists",
+     "reference": "Wiryadinata",
+     "where": "¶11-12, 14-17 and 34-35; Fig. 1-2",
+     "features": [
+      {
+       "feature": "shut down command",
+       "where": "¶11-12, 14-17 and 34-35; Fig. 1-2",
+       "kind": "text"
+      }
+     ],
+     "quote": "in response to determining the threshold amount of time has passed, determine a downtime exists (e.g. shut down command) (e.g. ¶11-12, 14-17 and 34-35; Fig. 1-2)"
+    },
+    {
+     "claim": 7,
+     "element": "in response to receiving a downtime activity, send an enable command to the welding device, via the communication circuitry",
+     "reference": "Wiryadinata",
+     "where": "¶36 and 45",
+     "features": [
+      {
+       "feature": "turning on power supply",
+       "where": "¶36 and 45",
+       "kind": "text"
+      }
+     ],
+     "quote": "in response to receiving a downtime activity, send an enable command (e.g. turning on power supply) to the welding device, via the communication circuitry (e.g. ¶36 and 45)"
+    },
+    {
+     "claim": 8,
+     "element": "receiving welding data from a welding device during a first time period, via communication circuitry",
+     "reference": "Wiryadinata",
+     "where": "¶36, 39, 40 and 47; Fig. 1-2",
+     "features": [
+      {
+       "feature": "weld signal",
+       "where": "¶36, 39, 40 and 47; Fig. 1-2",
+       "kind": "text"
+      },
+      {
+       "feature": "idle delay period or monitoring delay period",
+       "where": "¶36, 39, 40 and 47; Fig. 1-2",
+       "kind": "text"
+      }
+     ],
+     "quote": "receive welding data (e.g. weld signal) from the welding device during a first time period (e.g. idle delay period or monitoring delay period), via the communication circuitry (e.g. ¶36, 39, 40 and 47; Fig. 1-2)"
+    },
+    {
+     "claim": 8,
+     "element": "the welding data relating to a welding-type operation",
+     "reference": "Wiryadinata",
+     "where": "not specified",
+     "features": [],
+     "quote": "Regarding claims 1, 8 and 15, Wiryadinata discloses a weld monitoring station"
+    },
+    {
+     "claim": 8,
+     "element": "the welding device comprising a gas supply",
+     "reference": "Wiryadinata",
+     "where": "Fig. 1, #46",
+     "features": [],
+     "quote": "the welding device comprising a gas supply (e.g. Fig. 1, #46)"
+    },
+    {
+     "claim": 8,
+     "element": "a wire feeder",
+     "reference": "Wiryadinata",
+     "where": "¶26",
+     "features": [],
+     "quote": "a wire feeder (e.g. ¶26)"
+    },
+    {
+     "claim": 8,
+     "element": "a welding torch",
+     "reference": "Wiryadinata",
+     "where": "Fig. 1-2, #16",
+     "features": [],
+     "quote": "a welding torch (e.g. Fig. 1-2, #16))"
+    },
+    {
+     "claim": 8,
+     "element": "or a welding-type power supply",
+     "reference": "Wiryadinata",
+     "where": "Fig. 1-2, #24, 26, 34 and 38",
+     "features": [],
+     "quote": "or a welding-type power supply (e.g. Fig. 1-2, #24, 26, 34 and 38)"
+    },
+    {
+     "claim": 8,
+     "element": "configured to receive input power and convert the input power to welding-type output power for use by the welding torch in a welding-type operation",
+     "reference": "Wiryadinata",
+     "where": "¶11-12, 14-17 and 34-35; Fig. 1-2",
+     "features": [],
+     "quote": "configured to receive input power and convert the input power to welding-type output power for use by the welding torch in a welding-type operation (e.g. ¶11-12, 14-17 and 34-35; Fig. 1-2)"
+    },
+    {
+     "claim": 8,
+     "element": "determining, via processing circuitry, whether a threshold amount of time has passed since an end of the first time period with no further welding data being received",
+     "reference": "Wiryadinata",
+     "where": "¶36, 39, 40 and 47; Fig. 1-2",
+     "features": [
+      {
+       "feature": "supervisory circuitry",
+       "where": "¶11-12, 14-17 and 34-35; Fig. 1-2",
+       "kind": "text"
+      },
+      {
+       "feature": "idle delay period or monitoring delay period of time exceeded",
+       "where": "¶36, 39, 40 and 47; Fig. 1-2",
+       "kind": "text"
+      }
+     ],
+     "quote": "determine whether a threshold amount of time has passed since an end of the first time period (e.g. idle delay period or monitoring delay period of time exceeded) with no further welding data being received (e.g. ¶36, 39, 40 and 47; Fig. 1-2)"
+    },
+    {
+     "claim": 8,
+     "element": "in response to determining the threshold amount of time has passed, sending a disable command to the welding device, via the communication circuitry",
+     "reference": "Wiryadinata",
+     "where": "¶36, 39, 40 and 47; Fig. 1-2",
+     "features": [
+      {
+       "feature": "shut down command",
+       "where": "¶36, 39, 40 and 47; Fig. 1-2",
+       "kind": "text"
+      }
+     ],
+     "quote": "in response to determining the threshold amount of time has passed, send a disable command (e.g. shut down command) to the welding device, via the communication circuitry (e.g. ¶36, 39, 40 and 47; Fig. 1-2)"
+    },
+    {
+     "claim": 9,
+     "element": "wherein the disable command is indicative of a command to disable the welding device from conducting further welding-type operations",
+     "reference": "Wiryadinata",
+     "where": "¶36, 39, 40 and 47; Fig. 1-2",
+     "features": [],
+     "quote": "wherein the disable command is indicative of a command to disable the welding device from conducting further welding-type operations (e.g. ¶36, 39, 40 and 47; Fig. 1-2)"
+    },
+    {
+     "claim": 10,
+     "element": "wherein the welding device comprises the gas supply, the wire feeder, or the welding torch",
+     "reference": "Wiryadinata",
+     "where": "¶11-12, 14-17 and 34-35; Fig. 1-2",
+     "features": [],
+     "quote": "wherein the welding device comprises the gas supply, the wire feeder, or the welding-type power supply (e.g. ¶11-12, 14-17 and 34-35; Fig. 1-2)"
+    },
+    {
+     "claim": 11,
+     "element": "wherein the welding data is representative of relates to an input voltage or an input current of the input power received by the welding-type power supply",
+     "reference": "Wiryadinata",
+     "where": "not specified",
+     "features": [],
+     "quote": "wherein the welding data is representative of an input voltage or an input current of the input power received by the welding-type power supply"
+    },
+    {
+     "claim": 11,
+     "element": "an output voltage or an output current of the welding-type output power output by the welding-type power supply or received by the welding torch",
+     "reference": "Wiryadinata",
+     "where": "¶11-13 and 15; Fig. 1-2",
+     "features": [],
+     "quote": "an output voltage or an output current of the welding-type output power output by the welding-type power supply or received by the welding torch (e.g. ¶11-13 and 15; Fig. 1-2)"
+    },
+    {
+     "claim": 11,
+     "element": "a wire feed velocity or a type of wire fed by the wire feeder",
+     "reference": "Wiryadinata",
+     "where": "not specified",
+     "features": [],
+     "quote": "a wire feed velocity or a type of wire fed by the wire feeder"
+    },
+    {
+     "claim": 11,
+     "element": "a gas type or a gas flow rate of the gas supply",
+     "reference": "Wiryadinata",
+     "where": "not specified",
+     "features": [],
+     "quote": "a gas type or a gas flow rate of the gas supply"
+    },
+    {
+     "claim": 11,
+     "element": "activation of the welding torch",
+     "reference": "Wiryadinata",
+     "where": "¶11-13 and 15; Fig. 1-2",
+     "features": [],
+     "quote": "activation of the welding torch (e.g. ¶11-13 and 15; Fig. 1-2)"
+    },
+    {
+     "claim": 11,
+     "element": "or clamping of a clamp",
+     "reference": "Wiryadinata",
+     "where": "not specified",
+     "features": [],
+     "quote": "or clamping of a clamp"
+    },
+    {
+     "claim": 12,
+     "element": "recording the welding data in a data repository",
+     "reference": "Wiryadinata",
+     "where": "¶11-12, 14-17 and 34-35; Fig. 1-2",
+     "features": [],
+     "quote": "record the welding data in a data repository"
+    },
+    {
+     "claim": 12,
+     "element": "associating the welding data with the first time period in the data repository",
+     "reference": "Wiryadinata",
+     "where": "¶11-12, 14-17 and 34-35; Fig. 1-2",
+     "features": [],
+     "quote": "associate the welding data with the first time period in the data repository (e.g. ¶11-12, 14-17 and 34-35; Fig. 1-2)"
+    },
+    {
+     "claim": 13,
+     "element": "in response to receiving a downtime activity",
+     "reference": "Wiryadinata",
+     "where": "not specified",
+     "features": [
+      {
+       "feature": "shut down welding power source",
+       "where": "not specified",
+       "kind": "text"
+      }
+     ],
+     "quote": "in response to receiving a downtime activity (e.g. shut down welding power source)"
+    },
+    {
+     "claim": 13,
+     "element": "defining a second time period beginning at the end of the first time period",
+     "reference": "Wiryadinata",
+     "where": "¶36, 39, 40 and 47; Fig. 1-2",
+     "features": [
+      {
+       "feature": "idle delay period or monitoring delay period",
+       "where": "¶36, 39, 40 and 47; Fig. 1-2",
+       "kind": "text"
+      }
+     ],
+     "quote": "define a second time period (e.g. idle delay period or monitoring delay period) beginning at the end of the first time period (e.g. ¶36, 39, 40 and 47; Fig. 1-2)"
+    },
+    {
+     "claim": 13,
+     "element": "recording the downtime activity in a data repository",
+     "reference": "Wiryadinata",
+     "where": "¶15, 34",
+     "features": [
+      {
+       "feature": "storing control parameters/settings",
+       "where": "¶15, 34",
+       "kind": "text"
+      }
+     ],
+     "quote": "record the downtime activity (e.g. storing control parameters/settings) in a data repository (e.g. ¶15, 34)"
+    },
+    {
+     "claim": 13,
+     "element": "associating the downtime activity with the second time period in the data repository",
+     "reference": "Wiryadinata",
+     "where": "¶15, 34",
+     "features": [],
+     "quote": "associate the downtime activity with the second time period in the data repository (e.g. ¶15, 34)"
+    },
+    {
+     "claim": 14,
+     "element": "in response to determining the threshold amount of time has passed, determining a downtime exists",
+     "reference": "Wiryadinata",
+     "where": "¶11-12, 14-17 and 34-35; Fig. 1-2",
+     "features": [
+      {
+       "feature": "shut down command",
+       "where": "¶11-12, 14-17 and 34-35; Fig. 1-2",
+       "kind": "text"
+      }
+     ],
+     "quote": "in response to determining the threshold amount of time has passed, determine a downtime exists (e.g. shut down command) (e.g. ¶11-12, 14-17 and 34-35; Fig. 1-2)"
+    },
+    {
+     "claim": 14,
+     "element": "in response to receiving a downtime activity, sending an enable command to the welding device, via the communication circuitry",
+     "reference": "Wiryadinata",
+     "where": "¶36 and 45",
+     "features": [
+      {
+       "feature": "turning on power supply",
+       "where": "¶36 and 45",
+       "kind": "text"
+      }
+     ],
+     "quote": "in response to receiving a downtime activity, send an enable command (e.g. turning on power supply) to the welding device, via the communication circuitry (e.g. ¶36 and 45)"
+    },
+    {
+     "claim": 15,
+     "element": "a welding device having one or more sensors configured to detect welding data relating to a welding-type operation of the welding device",
+     "reference": "Wiryadinata",
+     "where": "not specified",
+     "features": [],
+     "quote": "Regarding claims 1, 8 and 15, Wiryadinata discloses a weld monitoring station"
+    },
+    {
+     "claim": 15,
+     "element": "the welding device comprising a gas supply",
+     "reference": "Wiryadinata",
+     "where": "Fig. 1, #46",
+     "features": [],
+     "quote": "the welding device comprising a gas supply (e.g. Fig. 1, #46)"
+    },
+    {
+     "claim": 15,
+     "element": "a wire feeder",
+     "reference": "Wiryadinata",
+     "where": "¶26",
+     "features": [],
+     "quote": "a wire feeder (e.g. ¶26)"
+    },
+    {
+     "claim": 15,
+     "element": "a welding torch",
+     "reference": "Wiryadinata",
+     "where": "Fig. 1-2, #16",
+     "features": [],
+     "quote": "a welding torch (e.g. Fig. 1-2, #16))"
+    },
+    {
+     "claim": 15,
+     "element": "or a welding-type power supply",
+     "reference": "Wiryadinata",
+     "where": "Fig. 1-2, #24, 26, 34 and 38",
+     "features": [],
+     "quote": "or a welding-type power supply (e.g. Fig. 1-2, #24, 26, 34 and 38)"
+    },
+    {
+     "claim": 15,
+     "element": "configured to receive input power and convert the input power to welding-type output power for use by the welding torch in a welding-type operation",
+     "reference": "Wiryadinata",
+     "where": "¶11-12, 14-17 and 34-35; Fig. 1-2",
+     "features": [],
+     "quote": "configured to receive input power and convert the input power to welding-type output power for use by the welding torch in a welding-type operation (e.g. ¶11-12, 14-17 and 34-35; Fig. 1-2)"
+    },
+    {
+     "claim": 15,
+     "element": "a weld monitoring station in communication with the welding device",
+     "reference": "Wiryadinata",
+     "where": "not specified",
+     "features": [],
+     "quote": "Wiryadinata discloses a weld monitoring station"
+    },
+    {
+     "claim": 15,
+     "element": "the weld monitoring station comprising communication circuitry configured for communication with the welding device",
+     "reference": "Wiryadinata",
+     "where": "Fig. 1-2",
+     "features": [],
+     "quote": "communication circuitry configured for communication with a welding device (e.g. Fig. 1-2)"
+    },
+    {
+     "claim": 15,
+     "element": "processing circuitry",
+     "reference": "Wiryadinata",
+     "where": "¶11-12, 14-17 and 34-35; Fig. 1-2",
+     "features": [
+      {
+       "feature": "supervisory circuitry",
+       "where": "¶11-12, 14-17 and 34-35; Fig. 1-2",
+       "kind": "text"
+      }
+     ],
+     "quote": "processing circuitry (e.g. supervisory circuitry) (e.g. ¶11-12, 14-17 and 34-35; Fig. 1-2)"
+    },
+    {
+     "claim": 15,
+     "element": "memory circuitry comprising computer readable instructions which, when executed, cause the processing circuitry to:",
+     "reference": "Wiryadinata",
+     "where": "¶11-12, 14-17 and 34-35; Fig. 1-2",
+     "features": [],
+     "quote": "memory circuitry comprising computer readable instructions which (e.g. ¶11-12, 14-17 and 34-35; Fig. 1-2)"
+    },
+    {
+     "claim": 15,
+     "element": "receive the welding data from the welding device during a first time period, via the communication circuitry",
+     "reference": "Wiryadinata",
+     "where": "¶36, 39, 40 and 47; Fig. 1-2",
+     "features": [
+      {
+       "feature": "weld signal",
+       "where": "¶36, 39, 40 and 47; Fig. 1-2",
+       "kind": "text"
+      },
+      {
+       "feature": "idle delay period or monitoring delay period",
+       "where": "¶36, 39, 40 and 47; Fig. 1-2",
+       "kind": "text"
+      }
+     ],
+     "quote": "receive welding data (e.g. weld signal) from the welding device during a first time period (e.g. idle delay period or monitoring delay period), via the communication circuitry (e.g. ¶36, 39, 40 and 47; Fig. 1-2)"
+    },
+    {
+     "claim": 15,
+     "element": "determine whether a threshold amount of time has passed since an end of the first time period with no further welding data being received",
+     "reference": "Wiryadinata",
+     "where": "¶36, 39, 40 and 47; Fig. 1-2",
+     "features": [
+      {
+       "feature": "idle delay period or monitoring delay period of time exceeded",
+       "where": "¶36, 39, 40 and 47; Fig. 1-2",
+       "kind": "text"
+      }
+     ],
+     "quote": "determine whether a threshold amount of time has passed since an end of the first time period (e.g. idle delay period or monitoring delay period of time exceeded) with no further welding data being received (e.g. ¶36, 39, 40 and 47; Fig. 1-2)"
+    },
+    {
+     "claim": 15,
+     "element": "in response to determining the threshold amount of time has passed, send a disable command to the welding device, via the communication circuitry",
+     "reference": "Wiryadinata",
+     "where": "¶36, 39, 40 and 47; Fig. 1-2",
+     "features": [
+      {
+       "feature": "shut down command",
+       "where": "¶36, 39, 40 and 47; Fig. 1-2",
+       "kind": "text"
+      }
+     ],
+     "quote": "in response to determining the threshold amount of time has passed, send a disable command (e.g. shut down command) to the welding device, via the communication circuitry (e.g. ¶36, 39, 40 and 47; Fig. 1-2)"
+    },
+    {
+     "claim": 16,
+     "element": "wherein the disable command is indicative of a command to disable the welding device from conducting further welding-type operations",
+     "reference": "Wiryadinata",
+     "where": "¶36, 39, 40 and 47; Fig. 1-2",
+     "features": [],
+     "quote": "wherein the disable command is indicative of a command to disable the welding device from conducting further welding-type operations (e.g. ¶36, 39, 40 and 47; Fig. 1-2)"
+    },
+    {
+     "claim": 17,
+     "element": "wherein the welding device comprises the gas supply, the wire feeder, or the welding torch",
+     "reference": "Wiryadinata",
+     "where": "¶11-12, 14-17 and 34-35; Fig. 1-2",
+     "features": [],
+     "quote": "wherein the welding device comprises the gas supply, the wire feeder, or the welding-type power supply (e.g. ¶11-12, 14-17 and 34-35; Fig. 1-2)"
+    },
+    {
+     "claim": 18,
+     "element": "wherein the welding data relates to is representative of an input voltage or an input current of the input power received by the welding- type power supply",
+     "reference": "Wiryadinata",
+     "where": "not specified",
+     "features": [],
+     "quote": "wherein the welding data is representative of an input voltage or an input current of the input power received by the welding-type power supply"
+    },
+    {
+     "claim": 18,
+     "element": "an output voltage or an output current of the welding-type output power output by the welding-type power supply or received by the welding torch",
+     "reference": "Wiryadinata",
+     "where": "¶11-13 and 15; Fig. 1-2",
+     "features": [],
+     "quote": "an output voltage or an output current of the welding-type output power output by the welding-type power supply or received by the welding torch (e.g. ¶11-13 and 15; Fig. 1-2)"
+    },
+    {
+     "claim": 18,
+     "element": "a wire feed velocity or a type of wire fed by the wire feeder",
+     "reference": "Wiryadinata",
+     "where": "not specified",
+     "features": [],
+     "quote": "a wire feed velocity or a type of wire fed by the wire feeder"
+    },
+    {
+     "claim": 18,
+     "element": "a gas type or a gas flow rate of the gas supply",
+     "reference": "Wiryadinata",
+     "where": "not specified",
+     "features": [],
+     "quote": "a gas type or a gas flow rate of the gas supply"
+    },
+    {
+     "claim": 18,
+     "element": "activation of the welding torch",
+     "reference": "Wiryadinata",
+     "where": "¶11-13 and 15; Fig. 1-2",
+     "features": [],
+     "quote": "activation of the welding torch (e.g. ¶11-13 and 15; Fig. 1-2)"
+    },
+    {
+     "claim": 18,
+     "element": "or clamping of a clamp",
+     "reference": "Wiryadinata",
+     "where": "not specified",
+     "features": [],
+     "quote": "or clamping of a clamp"
+    },
+    {
+     "claim": 19,
+     "element": "record the welding data in a data repository",
+     "reference": "Wiryadinata",
+     "where": "not specified",
+     "features": [],
+     "quote": "Regarding claims 6, 13 and 19, Wiryadinata discloses the weld monitoring station of claim 1"
+    },
+    {
+     "claim": 19,
+     "element": "associating the welding data with the first time period in the data repository",
+     "reference": "Wiryadinata",
+     "where": "not specified",
+     "features": [],
+     "quote": "Regarding claims 6, 13 and 19, Wiryadinata discloses the weld monitoring station of claim 1"
+    },
+    {
+     "claim": 19,
+     "element": "in response to receiving a downtime activity",
+     "reference": "Wiryadinata",
+     "where": "not specified",
+     "features": [
+      {
+       "feature": "shut down welding power source",
+       "where": "not specified",
+       "kind": "text"
+      }
+     ],
+     "quote": "in response to receiving a downtime activity (e.g. shut down welding power source)"
+    },
+    {
+     "claim": 19,
+     "element": "define a second time period beginning at the end of the first time period",
+     "reference": "Wiryadinata",
+     "where": "¶36, 39, 40 and 47; Fig. 1-2",
+     "features": [
+      {
+       "feature": "idle delay period or monitoring delay period",
+       "where": "¶36, 39, 40 and 47; Fig. 1-2",
+       "kind": "text"
+      }
+     ],
+     "quote": "define a second time period (e.g. idle delay period or monitoring delay period) beginning at the end of the first time period (e.g. ¶36, 39, 40 and 47; Fig. 1-2)"
+    },
+    {
+     "claim": 19,
+     "element": "record the downtime activity in the data repository",
+     "reference": "Wiryadinata",
+     "where": "¶15, 34",
+     "features": [
+      {
+       "feature": "storing control parameters/settings",
+       "where": "¶15, 34",
+       "kind": "text"
+      }
+     ],
+     "quote": "record the downtime activity (e.g. storing control parameters/settings) in a data repository (e.g. ¶15, 34)"
+    },
+    {
+     "claim": 19,
+     "element": "associate the downtime activity with the second time period in the data repository",
+     "reference": "Wiryadinata",
+     "where": "¶15, 34",
+     "features": [],
+     "quote": "associate the downtime activity with the second time period in the data repository (e.g. ¶15, 34)"
+    },
+    {
+     "claim": 20,
+     "element": "in response to determining the threshold amount of time has passed, determine a downtime exists",
+     "reference": "Wiryadinata",
+     "where": "¶11-12, 14-17 and 34-35; Fig. 1-2",
+     "features": [
+      {
+       "feature": "shut down command",
+       "where": "¶11-12, 14-17 and 34-35; Fig. 1-2",
+       "kind": "text"
+      }
+     ],
+     "quote": "in response to determining the threshold amount of time has passed, determine a downtime exists (e.g. shut down command) (e.g. ¶11-12, 14-17 and 34-35; Fig. 1-2)"
+    },
+    {
+     "claim": 20,
+     "element": "in response to receiving a downtime activity, send an enable command to the welding device, via the communication circuitry",
+     "reference": "Wiryadinata",
+     "where": "¶36 and 45",
+     "features": [
+      {
+       "feature": "turning on power supply",
+       "where": "¶36 and 45",
+       "kind": "text"
+      }
+     ],
+     "quote": "in response to receiving a downtime activity, send an enable command (e.g. turning on power supply) to the welding device, via the communication circuitry (e.g. ¶36 and 45)"
+    }
+   ]
+  }
+ ],
+ "row_notes": {},
+ "final": true,
+ "final_quote": "THIS ACTION IS MADE FINAL.",
+ "claim_status": [],
+ "interpretations": [
+  {
+   "kind": "other",
+   "claims": [],
+   "limitation": "a welding device comprising a gas supply, a wire feeder, a welding torch, or a welding-type power supply",
+   "quote": "the Examiner notes that a torch does not have to be part of the \"welding device\" since the independent claims state a welding device \"comprising a gas supply, a wire feeder, a welding torch, or a welding-type power supply\""
+  }
+ ],
+ "prior_rounds": [
+  {
+   "round": 1,
+   "arguments": [
+    {
+     "id": "A1",
+     "rejection_ground": "Rejection over Wiryadinata et al. U.S. PGPub 2014/0251965 (statutory basis not stated in this section)",
+     "scheme": "reference fails to disclose a claim element",
+     "element_text": "weld monitoring station... [that] receive[s] welding data from [a] welding device ..., determine[s] whether a threshold amount of time has passed... with no further welding data being received, and in response to determining the threshold amount of time has passed, send[s] a disable command to the welding device....",
+     "summary": "The applicant argues that Wiryadinata does not disclose its supervising circuitry 14 sending a disable command to the torch 16 after the delay period passes with no further actuation of the torch trigger."
+    }
+   ],
+   "examiner_reply": [
+    {
+     "answers": "A1",
+     "text": "The examiner states that a torch does not have to be part of the claimed welding device, because the independent claims recite the welding device as comprising a gas supply, a wire feeder, a welding torch, or a welding-type power supply.",
+     "quote": "the Examiner notes that a torch does not have to be part of the \"welding device\" since the independent claims state a welding device \"comprising a gas supply, a wire feeder, a welding torch, or a welding-type power supply\""
+    },
+    {
+     "answers": "A1",
+     "text": "Citing paragraphs 39-40 of Wiryadinata, the examiner asserts that it discloses determining whether a threshold amount of time, such as time t10, has passed since the end of the first time period, such as the monitoring delay, with no weld signal received.",
+     "quote": "determine whether a threshold amount of time (e.g. time t₁₀) has passed since an end of the first time period (e.g. monitoring delay) with no further welding data being received (i.e. no weld signal received) (e.g. ¶39-40)"
+    },
+    {
+     "answers": "A1",
+     "text": "Citing paragraph 47 of Wiryadinata, the examiner asserts that its shut down mode, which turns off each component of the welding power source, is sending a disable command to the welding device, and maintains the rejection.",
+     "quote": "send a disable command (e.g. shutdown mode, turning off each component of the welding power source) to the welding device (e.g. ¶47)"
+    }
+   ]
+  }
+ ],
+ "not_expressible": [],
+ "read_by": "claude-opus-5-5 via claude -p (lane REALSET reader, patents/action-reading@1, realset-statements/0.1), not confirmed by a person"
+}

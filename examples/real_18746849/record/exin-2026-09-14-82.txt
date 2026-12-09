@@ -1,0 +1,65 @@
+ZR UNITED STATES PATENT AND TRADEMARK OFFICE
+ky UNITED STATES DEPARTMENT OF COMMERCE
+SEN E United States Patent and Trademark Office
+E SR SS a Address: COMMISSIONER FOR PATENTS
+a STS P.O. Box 1450
+ee exandria, Virginia 22313-1450
+a = wy, www usptogor
+
+18/746,849 06/18/2024 Leland D. Falde 64083US03 (68232-US-A) 3863
+
+ITW c/o MCANDREWS HELD & MALLOY
+
+500 WEST MADISON STREET KASENGE, CHARLES R
+
+SUITE 3400
+
+CHICAGO, IL 60661
+
+2116
+09/14/2026 ELECTRONIC
+
+Please find below and/or attached an Office communication concerning this application or proceeding.
+The time period for reply, if any, is set in the attached communication.
+Notice of the Office communication was sent electronically on above-indicated "Notification Date" to the
+following e-mail address(es):
+mhmpto@mcandrews-ip.com
+PTOL-90A (Rev. 04/07)
+
+Application No. Applicant(s)
+18/746,849 Falde et al.
+, er. . Examiner Art AIA (First Inventor Page
+Applicant-Initiated Interview Summary CHARLES R Unit _| to File) Status 9
+KASENGE 2116 | Yes tof
+CHARLES R KASENGE
+Matthew Rudd (Reg. No. 67,152) Attorney of Record Ps
+Date of Interview: 08 September 2026
+Issues Discussed:
+35 U.S.C. 102
+In response to the Agenda provided by the Applicant, the Examiner noted that the Office Action cited
+Wiryadinata's (U.S. PGPub 2014/0251965) "welding power source" as receiving welding data from a
+welding device and also the welding device that receives a disable command from a separate
+processing circuitry. This doesn't work since both functions can't be performed by the same device.
+Therefore the current rejection is overcome. Further consideration and search is needed to determine
+allowability.
+Attachment
+/CHARLES R KASENGE/
+Primary Examiner, Art Unit 2116
+Applicant is reminded that a complete written statement as to the substance of the interview must be made of record in
+the application file. It is the applicants responsibility to provide the written statement, unless the interview was initiated
+by the Examiner and the Examiner has indicated that a written summary will be provided. See MPEP 713.04
+Please further see:
+MPEP 713.04
+Title 37 Code of Federal Regulations (CFR) § 1.133 Interviews, paragraph (b)
+37 CFR § 1.2 Business to be transacted in writing
+Applicant recordation instructions: The formal written reply to the last Office action must include the substance of the
+interview. (See MPEP section 713.04). If a reply to the last Office action has already been filed, applicant is given a
+non-extendable period of the longer of one month or thirty days from this interview date, or the mailing date of this
+interview summary form, whichever is later, to file a statement of the substance of the interview.
+Examiner recordation instructions: Examiners must summarize the substance of any interview of record. A complete
+and proper recordation of the substance of an interview should include the items listed in MPEP 713.04 for complete
+and proper recordation including the identification of the general thrust of each argument or issue discussed, a general
+indication of any other pertinent matters discussed regarding patentability and the general results or outcome of the
+interview, to include an indication as to whether or not agreement was reached on the issues raised.
+U.S. Patent and Trademark Office
+PTOL-413/413b (Rev. Oct. 2019) Interview Summary Paper No. 20260908

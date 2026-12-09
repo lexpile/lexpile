@@ -1,7 +1,9 @@
-Crouch et al (US 20220099817 A1) (full text; [NNNN] = the publication's own paragraph numbers)
+US20220099817A1 (Distributed Radar Antenna Array Aperture) (full text; [NNNN] = the publication's own paragraph numbers)
 Source: Google Patents page https://patents.google.com/patent/US20220099817A1/en, fetched 2026-12-09 by patent_fetch.py (raw page kept in examples/_fetch_cache/cache/raw/google_patents/). Replaces the as-filed application text (kept as the .as_filed.txt file beside this one), whose paragraph numbers need not be the publication's.
 
 TITLE: Distributed Radar Antenna Array Aperture
+
+INVENTORS: Stephen CROUCH; Chunshu LI
 
 === ABST (publication US20220099817A1, published 2022-03-31) ===
 A vehicle radar system utilizes multiple radar sensors having overlapping fields of view to effectively synthesize a distributed radar antenna array aperture from the outputs of the multiple radar sensors and effectively enhance one or more of angular resolution, detection range and signal to noise ratio beyond that supported by any of the radar sensors individually.

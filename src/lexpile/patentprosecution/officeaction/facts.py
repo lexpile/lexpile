@@ -196,6 +196,51 @@ def bare_figure_mapping(rejection, element) -> tuple[list[str], str] | None:
     return list(dict.fromkeys(figs)), " | ".join(w for w in words if w)
 
 
+# Lane SAYFIX: a citation in the action's words, by its form (a paragraph, a figure, column and line, a page or line,
+# a numeral "#46" or "(22)", the abstract). "claim N" is left out: in an art rejection it is the applicant's own claim.
+_CITATION = re.compile(r"¶|\bpar(?:a(?:graph)?)?s?\.?\s*\[?\s*\d|\[\s*\d{3,5}\s*\]|\bfig(?:ure)?s?\.?\s*\d|"
+                       r"\bcol(?:umn)?s?\.?\s*\d|\b\d{1,3}\s*:\s*\d{1,3}\b|\bp(?:age|g)?s?\.\s*\d|\bpages?\s+\d|"
+                       r"\bl(?:ine)?s?\.\s*\d|\blines?\s+\d|#\s*\d|\babstract\b|\(\s*\d{1,4}[A-Za-z]?'{0,2}\s*\)", re.I)
+
+
+def uncited_mapping(rejection, element) -> tuple[list, str] | None:
+    """Lane SAYFIX: when every mapping of ``element`` in ``rejection`` (other than one the examiner concedes) names no
+    place and no feature (its pinpoint empty, or a placeholder such as "not specified": ``model.no_pinpoint``):
+    (the references, the examiner's words for it); else None. Code only: the record's fields."""
+    from .model import no_pinpoint
+    mps = [mp for mp in rejection.mappings_for(element) if not mp.acknowledged_missing]
+    if not mps:
+        return None
+    for mp in mps:
+        if not no_pinpoint(mp.where) or (mp.feature or "").strip() or any(
+                (f.feature or "").strip() or not no_pinpoint(f.where) or f.keys for f in mp.features):
+            return None
+    refs = list(dict.fromkeys(mp.reference for mp in mps))
+    return refs, " | ".join(dict.fromkeys(mp.examiner_words for mp in mps if (mp.examiner_words or "").strip()))
+
+
+_ABBREV = re.compile(r"\b(?:e\.g|i\.e|al|no|nos|pat|pub|publ|fig|figs|para|paras|col|cols|ex|cf|vs|etc|inc|corp|co|"
+                     r"ser|appl|u\.s|p|pp|l|ll|[A-Z])$", re.I)
+
+
+def _sentence_ends(body: str) -> list[int]:
+    """Where the action's sentences end: a period followed by a capital or an opening mark, or a blank line (code; the
+    period of an abbreviation, "e.g.", "Fig.", "et al.", "U.S.", "No.", does not end one)."""
+    out = []
+    for m in re.finditer(r"\.\s+(?=[A-Z“\"(\[])|\n[ \t]*\n", body):
+        if m.group(0).startswith(".") and _ABBREV.search(body[:m.start()]):
+            continue
+        out.append(m.start() + 1)
+    return out
+
+
+def _sentence_of(body: str, a: int, b: int, ends: list[int]) -> str:
+    """The whole sentence (or sentences) of the action holding body[a:b]."""
+    lo = max([e for e in ends if e <= a], default=0)
+    hi = min([e for e in ends if e >= b], default=len(body))
+    return body[lo:hi]
+
+
 class NoPartDesignated(Absent):
     """Lane FIG2: the Office Action's mapping of a limitation cites a figure, or a direction in a figure, and names no
     reference numeral of it: ``NoPartDesignated(action, rejection, element)``. A fact about the action established
@@ -210,21 +255,47 @@ class NoPartDesignated(Absent):
         self.code = ""
         got = bare_figure_mapping(rejection, element)
         self.figures, self.words = (got if got else ([], ""))
-        self.what = (f"any reference numeral or other designation of the part of "
-                     f"{', '.join(k.replace('Fig.', 'Figure') for k in self.figures) or 'the cited figure'} relied on "
-                     f"for “{element.text}”")
-        self.method = ("code: the examiner's words for this limitation, quoted from the action, searched for a "
-                       "reference numeral after figure labels and claim numbers were set aside")
+        # lane SAYFIX: the same move when the record's mapping names no place at all ("not specified", empty)
+        un = None if got else uncited_mapping(rejection, element)
+        self.uncited = un is not None
+        self.cited_refs = un[0] if un else []
+        if un:
+            self.words = un[1]
+            self.what = f"any passage of {self._refs()} for “{element.text}”"
+            self.method = ("code: the record's mapping of this limitation names no place and no feature, and the "
+                           "action's sentence holding the examiner's words for it was searched for a citation")
+        else:
+            self.what = (f"any reference numeral or other designation of the part of "
+                         f"{', '.join(k.replace('Fig.', 'Figure') for k in self.figures) or 'the cited figure'} relied "
+                         f"on for “{element.text}”")
+            self.method = ("code: the examiner's words for this limitation, quoted from the action, searched for a "
+                           "reference numeral after figure labels and claim numbers were set aside")
         if getattr(action, "kind", "") != "office_action":
             self.status, self.code = "failed", "wrong-reference"
             self.reason = f"{action.short} is not the office action"
             return
-        if not got:
+        if not got and not un:
             self.status, self.code = "failed", "part-designated"
-            self.reason = (f"the examiner's mapping of {element.id} cites more than a figure, or names a reference "
-                           f"numeral, so the action does designate a part")
+            mps = [mp for mp in rejection.mappings_for(element) if not mp.acknowledged_missing]
+            from .model import no_pinpoint
+            feats = [x for mp in mps for x in [mp.feature] + [f.feature for f in mp.features] if (x or "").strip()]
+            if not mps:
+                self.reason = f"the record holds no mapping of {element.id} under this rejection"
+            elif feats:
+                self.reason = (f"the examiner's mapping of {element.id} names a feature (“{feats[0][:80]}”), so the "
+                               f"action does point to something for it")
+            elif any(not no_pinpoint(u) for mp in mps for f in mp.features for u in f.unresolved):
+                self.reason = (f"the examiner's citation for {element.id} "
+                               f"({'; '.join(dict.fromkeys(u for mp in mps for f in mp.features for u in f.unresolved))}) "
+                               f"was not resolved by code, so it is not known to cite a figure only")
+            else:
+                self.reason = (f"the examiner's mapping of {element.id} cites more than a figure, or names a reference "
+                               f"numeral or a feature, so the action does designate a part")
             return
         body = action.quoted_text
+        if un:
+            self._check_uncited(body, element)
+            return
         if body is None:
             self.status, self.reason = "unchecked", "the action's text is not loaded, so its words were not checked"
             return
@@ -238,8 +309,59 @@ class NoPartDesignated(Absent):
         self.reason = (f"code: the examiner's words “{self.words[:200]}” are in the action and name no reference "
                        f"numeral of {', '.join(self.figures)}")
 
+    def _refs(self) -> str:
+        names = [r.short for r in self.cited_refs]
+        return names[0] if len(names) == 1 else ", ".join(names[:-1]) + f" or {names[-1]}" if names else "the reference"
+
+    def _check_uncited(self, body, element) -> None:
+        """Lane SAYFIX: the record names no place for the limitation; the action itself must cite none near the
+        examiner's words for it. Code: the words are found in the action (every occurrence), and the sentence that
+        holds them, before and after the words, holds no citation (``_CITATION``): a citation anywhere in it may be the
+        examiner's for a list that includes this limitation. Anything else refuses: the printed sentence "The Office
+        Action does not identify any passage of X for ..." must be true as the action reads."""
+        from .model import find_span
+        if body is None:
+            self.status, self.reason = "unchecked", "the action's text is not loaded, so its words were not checked"
+            return
+        parts = [w.strip() for w in self.words.split(" | ") if w.strip()]
+        if not parts:
+            self.status, self.code = "failed", "quote-not-found"
+            self.reason = (f"the record holds no examiner's words for {element.id}, so code cannot show where the "
+                           f"action speaks to it or that it cites nothing there")
+            return
+        ends = _sentence_ends(body)
+        for w in parts:
+            spans = []
+            start = 0
+            while start < len(body):
+                sp = find_span(body[start:], w)
+                if sp is None:
+                    break
+                spans.append((start + sp[0], start + sp[1]))
+                start += sp[1]
+            if not spans:
+                self.status, self.code = "failed", "quote-not-found"
+                self.reason = f"the examiner's words “{w[:80]}” are not in the action's text"
+                return
+            for a, b in spans:
+                stretch = _sentence_of(body, a, b, ends)
+                hit = _CITATION.search(stretch)
+                if hit:
+                    self.status, self.code = "failed", "passage-cited"
+                    near = stretch[max(0, hit.start() - 40):hit.end() + 30].replace("\n", " ")
+                    self.reason = (f"the action's sentence holding the examiner's words for {element.id} cites "
+                                   f"something (…{near}…); it may be the place relied on, so code cannot say the "
+                                   f"action identifies no passage for it")
+                    return
+        self.status = "verified"
+        self.reason = (f"code: the record's mapping of {element.id} names no place or feature, and the action's "
+                       f"sentence holding its words “{self.words[:200]}” cites nothing")
+
     @property
     def text(self) -> str:
+        if getattr(self, "uncited", False):
+            return (f"For “{self.element.text}” the Office Action states “{self.words}”, citing no passage of "
+                    f"{self._refs()}")
         return (f"For “{self.element.text}” the Office Action states “{self.words}”, naming no reference numeral of "
                 f"{', '.join(k.replace('Fig.', 'Figure') for k in self.figures) or 'the cited figure'}")
 

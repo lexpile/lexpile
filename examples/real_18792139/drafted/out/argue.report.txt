@@ -1,0 +1,48 @@
+amend-1-with-3-and-4 [draft]: compiles on assumed rates (estimated) (0 errors, 0 warnings, 8 persuasion advice)
+  GATE: integrity P(no bad item | all accepted) 0.9912 (floor 0.9912) against 0.99: met [integrity partly measured: absent measured; 3 kinds assumed (described, absence-hit, same-passage); prior pi assumed]
+  LOOK-UPS: off: no record installed; 0 look-up(s) used in 0 judgment(s)
+  INTEGRITY: 0.9912 (floor 0.9912) = P(no bad item | all accepted) over 9 judgments, expected undetected defects 0.0088; pi 0.05 (assumed); integrity partly measured: absent measured; 3 kinds assumed (described, absence-hit, same-passage); prior pi assumed; 7 exact code checks, allowance classes none; diagnostic catch_all_if_all_bad 0.8681
+    facts: 4 quoted only (exact), 0 paraphrased and judged, 0 own-document paraphrase(s); integrity 0.9912 as is, 0.9912 if every paraphrase were its quotation
+    q upper by kind: described 3 x 0.00111, absence-hit 3 x 0.00111, absent 2 x 0.00055, same-passage 1 x 0.00111
+    rates by kind: described assumed (a 0.02, b 0.05); absence-hit assumed (a 0.02, b 0.05); absent MEASURED (a 0.0000, upper 0.0099 of 300 bad; b 0.0000, upper 0.0487 of 60 sound; shipped: claude-sonnet-5-5 main (read 1); figure uses the upper bounds); same-passage assumed (a 0.02, b 0.05); on point estimates the figure would be 0.9923
+  PERSUASION (judge only; no base rate set; truth label: the examiner's next action): 18 judgments (0 measured, 18 on assumed rates); all-correct estimate 0.00, floor 0.00
+  SCORES (estimates, never multiplied together): persuasiveness 0.05 = the weakest answered rejection, R1 (answered-doubtful; judge only, per rejection; unmeasured (assumed rates); not combined with any base rate); robustness not estimated (deferred); assertiveness not estimated (deferred)
+  PERSUASION BY REJECTION (judge only, per rejection; unmeasured (assumed rates); not combined with any base rate): answered-and-carrying 4, answered-doubtful 1, unanswered 0; weakest: R1 0.05 (answered-doubtful)
+    R1 (§112(b)): answered-doubtful, estimate 0.05 over 2 persuasion judgment(s); refused: sufficient (1f1a3c222b4195ea)
+    R2 (§102): answered-and-carrying, estimate 0.96 over 3 persuasion judgment(s); refused: sufficient (6f6f4bd78fd3b2f1)
+    R3 (§103): answered-and-carrying, estimate 0.96 over 10 persuasion judgment(s); refused: sufficient (3819588f246da621), sufficient (6f6f4bd78fd3b2f1), claimed (0b8cb1362302d153), sufficient (2139f2037f27d05d)
+    R4 (§103): answered-and-carrying, estimate 0.96 over 3 persuasion judgment(s); refused: sufficient (6f6f4bd78fd3b2f1)
+    R5 (§103): answered-and-carrying, estimate 0.96 over 3 persuasion judgment(s); refused: sufficient (6f6f4bd78fd3b2f1)
+  COMPOSITION: facts quoted only 4, paraphrased 0, absences 2, claim recitations 0, figure readings 0, authorities 0, filed 0; arguments 12 (distinguished-by-amendment 2, falls-with 3, indefiniteness-cured-by-amendment 3, no-anticipation-mischaracterized 1, no-anticipation-missing-element 1, not-mere-design-choice 2); INFERENCES (the author's own sentences) 0: backed 0, unbacked 0
+    R1: quoted only 0, paraphrased 0, absences 0, arguments 6, inferences 0 (backed 0, unbacked 0)
+    R2: quoted only 1, paraphrased 0, absences 1, arguments 2, inferences 0 (backed 0, unbacked 0)
+    R3: quoted only 3, paraphrased 0, absences 1, arguments 3, inferences 0 (backed 0, unbacked 0)
+    R4: quoted only 0, paraphrased 0, absences 2, arguments 1, inferences 0 (backed 0, unbacked 0)
+  R1 (§112(b)): claims 12–14 overcome
+  R2 (§102, Koga): claims 1–2, 6, 9–16, 18 and 24–25 overcome
+  R3 (§103, Koga): claims 5, 7 and 17 overcome
+  R4 (§103, Koga in view of Boivin): claim 8 overcome
+  R5 (§103, Koga in view of Murphy): claims 19–23 overcome
+  integrity (citations, quotations, support, no characterization of our own specification or claims; gates compiling): 0 error(s), 0 advice
+    info    absence-term-found-cleared: "Koga does not disclose at least one battery compartment positioned within an interior volume of the refuse collecting body and separated from a refuse collection area of that interior volume by a portion of a floor of the refuse collecting body", but Koga's text contains: bottom, within the body, beneath the body; the judge found the text does not disclose it: The TEXT only says that positional terms like 'top' and 'bottom' describe orientation in the figures and may vary; it says nothing about a battery compartment in the interior volume separated from the refuse collection area by a floor portion, so the statement still stands.
+  persuasion (do the arguments carry; the examiner decides; a refusal is scored advice, an unanswered ground is still an error): 0 error(s), 8 advice
+    advice  insufficient-argument: R1: CureByAmendment: The text shows only the Office Action's rejection of the 'can be/cannot be' wording and no amendment or claim text, so it cannot be told whether the amendment removed or clarified that language.
+    advice  insufficient-argument: R1: CureByAmendment: The text shows only the Office Action's rejection of the 'can be/cannot be' wording and no amendment or claim text, so it cannot be told whether the amendment removed or clarified that language.
+    advice  insufficient-argument: R1: CureByAmendment: The text shows only the Office Action's rejection of the 'can be/cannot be' wording and no amendment or claim text, so it cannot be told whether the amendment removed or clarified that language.
+    advice  insufficient-argument: R2: MissingElement: The premises state Koga does not disclose the battery compartment being separated from the refuse area by a floor portion, but nothing shown rules out inherency (the examiner maps item 20's top panel as a floor portion and also maps item 20 as the battery compartment within the body), so it cannot be told that the element is absent rather than inherent.
+    advice  insufficient-argument: R3: ByAmendment: The only premise says Koga does not disclose the battery compartment feature, but it does not address any other applied reference or show how the amendment avoids each applied reference, so it cannot be told that the statement follows.
+    advice  insufficient-argument: R3: Argue: The spec describes the curved floor portions as defining battery space, keeping liquids and solids out, and distributing load, but it never says the shape is critical or gives an unexpected result, and claim 5 requires only a curved-inward floor portion defining a space, not the sealing or load-bearing functions.
+    advice  unclaimed-feature: R3: the argument relies on something “wherein the at least one support structure is angled downwards towards a center line of the interior volume.” does not recite: The argument relies on the spec's stated purpose (shifting battery weight inward to prevent movement and disconnection during turns), which is not a feature recited in the limitation or the inherited limitations; the claim only recites the support structure angled downwards towards a center line, so the argument needs unrecited functional or purpose detail.
+    advice  insufficient-argument: R3: Argue: The spec ties the downward angle to keeping battery cells from moving or disconnecting during turns, but nothing shown says the angle is critical or gives a new or unexpected result, and claim 17 does not itself require that function, so the statement does not follow.
+    info    author-note: indefiniteness-cured-by-amendment: for the author to weigh (not a test): Does the clarification narrow the claim more than needed?
+    info    author-note: no-anticipation-missing-element: for the author to weigh (not a test): Would the examiner simply switch to an obviousness rejection over the same reference?
+    info    author-note: distinguished-by-amendment: for the author to weigh (not a test): Is this the narrowest amendment that works? Narrowing amendments limit later equivalents. | If the action is final, will the amendment be entered?
+  refusals by the judge, most likely wrong first (false-reject rate):
+    0.05 [persuasion] insufficient-argument (sufficient): CureByAmendment: The text shows only the Office Action's rejection of the 'can be/cannot b
+    0.05 [persuasion] insufficient-argument (sufficient): CureByAmendment: The text shows only the Office Action's rejection of the 'can be/cannot b
+    0.05 [persuasion] insufficient-argument (sufficient): CureByAmendment: The text shows only the Office Action's rejection of the 'can be/cannot b
+    0.05 [persuasion] insufficient-argument (sufficient): MissingElement: The premises state Koga does not disclose the battery compartment being se
+    0.05 [persuasion] insufficient-argument (sufficient): ByAmendment: The only premise says Koga does not disclose the battery compartment feature,
+    0.05 [persuasion] insufficient-argument (sufficient): Argue: The spec describes the curved floor portions as defining battery space, keeping liq
+    0.05 [persuasion] unclaimed-feature (claimed): the argument relies on something “wherein the at least one support structure is angled dow
+    0.05 [persuasion] insufficient-argument (sufficient): Argue: The spec ties the downward angle to keeping battery cells from moving or disconnect

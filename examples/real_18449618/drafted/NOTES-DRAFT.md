@@ -172,3 +172,47 @@ New:
 
 - **Re-keying the record re-asked 23 persuasion questions** although the program did not change: the premise lines are part of every key.
 - **The library's own checks did not catch the two overstatements above**, which come from my own inferences. The guard looks for scope characterization, interviews and "conventional", not for accuracy against the reference, and `follows` judges only whether the conclusion follows from the premises as quoted. An inference sentence can therefore say more about a reference than any premise shows and still compile.
+
+## Round 4 (the claim 19 absence over Crouch refused on re-ask)
+
+### Decision: the judge is right, so the statement is withdrawn
+
+I read Crouch [0078]-[0082] in the publication text.
+- [0078]: Crouch "identifies a set of one or more correlated points, i.e., points identified by at least two of the different radar sensors that with at least some confidence are considered to be associated with the same real world object".
+- [0079]-[0080]: it uses them to derive "a phase correction ... that compensates for one or both of temporal and spatial sub-array mismatches".
+- [0081]: it computes the disparity "for each return associated between the two radar sensors" and averages over the set.
+- [0082]: the result "improves the positional accuracy".
+
+Crouch never uses the word "calibrate". But a correction for spatial mismatch between two radars, derived from several real-world objects that both radars see and averaged to make it more accurate, reads fairly on "calibrate the first radar and the second radar using an additional landmark to enhance calibration accuracy". My statement that Crouch "does not disclose calibrating its radar sensors using an additional landmark to enhance calibration accuracy" was therefore not true. The passes in rounds 1-3 were false accepts.
+
+I did not narrow the statement. The only narrower true version I can find is "Crouch never uses the word calibrate", and that does not answer the limitation. Krishnan also offers no honest absence: target 18 may comprise several corner reflectors ([0043]), and that absence was already refused in round 1. So the separate claim 19 argument is withdrawn. I removed the absence, the 19.b attack and the now unused Krishnan [0055] quotation. Claim 19 is argued only through claim 18 (dependency), and GAPS says so.
+
+### What I ran
+
+- Dry run: compiles, 0 errors.
+- `--count`: would ask 0.
+- `--live`: 0 new questions, 0 calls. Status line:
+
+```
+traverse [draft]: compiles on assumed rates (estimated) (0 errors, 0 warnings, 12 persuasion advice)
+GATE: integrity P(no bad item | all accepted) 0.9918 (floor 0.9917) against 0.99: met [integrity partly measured: absent measured; 1 kinds assumed (guard); prior pi assumed]
+```
+
+- R1: claims 18-20 overcome (answered-doubtful). R2: claim 20 overcome (answered-and-carrying, 0.94).
+
+### Calls
+
+136 of 160 in all; this round used 0.
+
+### Printed text re-read
+
+- **No false sentence found.** The claim 19 paragraph is gone. The rationale paragraph still quotes Krishnan [0031].
+- **The two overstatements from round 3 remain**, in my inference sentences: "against a satellite-navigation location sensor" (Krishnan [0038] allows a lidar), and "Krishnan's single radar" (Krishnan [0033] has several radars, each calibrated on its own). These need a hand fix.
+- **New exposure, not a false sentence:** the rationale sentence "neither reference gives a reason to derive the position of Crouch's second radar from landmark measurements made by both radars" is still literally true. Crouch derives a phase correction, not a position, from such measurements, and takes the position as known ([0079]). But Crouch's correlated points are measurements of the same object by both radars. That is now the examiner's obvious reply on claim 18 too, and a practitioner should meet it head on.
+- **At risk:** the 18.o absence "Crouch does not disclose calibrating its radar sensors by setting the location of one radar sensor as a reference location". It passed, but Crouch [0079] builds its ideal beamvectors on "an ideal array geometry for one of the radar sensors". An examiner could read that as one sensor serving as the reference, and a re-ask could refuse it as this one was refused. I believe the statement is still true, because Crouch's reference is one sensor's antenna geometry with the sensors' relative positions already known, not one radar's location set as the reference location. I flag it rather than withdraw it.
+- **The claim listing still shows the deleted words** in claims 10, 11, 18 and 19 ("…first radar calculating…", "relati ve", "…elevation angle. calculate…", "landmar k" twice), although the coordinator reported that claims now print as amended.
+- **Other remaining hand fixes are unchanged from round 3:** front matter and signature, "Office Action, passim", the concession's grammar and attribution, the date written as numbers, claim 20 in two sections with a double Conclusion, citation style, mechanical sentences, and "Applicant also relies on … quoted above".
+
+### Friction
+
+- **The same statement and the same judge gave a different answer once the input text changed.** The absence passed three times on the as-filed text with loader headers, and was refused on the cleaned publication text. A pass on an `absent` question depends on the exact text shown, and "measured" rates do not cover that variance. The integrity figure counted the false accept as sound for three rounds.

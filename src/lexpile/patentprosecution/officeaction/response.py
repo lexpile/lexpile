@@ -28,6 +28,7 @@ from .facts import Inference, flat_facts  # lane INFER: the author's own reasoni
 from .facts import NoPartDesignated, PrimaFacieNotMade, bare_figure_mapping  # lane FIG2: the designation argument
 from .model import figure_key  # lane FIG2
 from .model import names_other_reference  # lane EXEG
+from .model import item_numerals  # lane RECFIX
 from .model import (covers, CLAIM_STATUSES, FEATURE_KINDS, GROUNDS, Claim, Element, ExaminerSays, Finding, Item, Matter,
                     Pincite, Rationale, Rejection, normalize, same_place)
 
@@ -904,9 +905,30 @@ class Response:
                 extra.append("the limitations of claim " + str(a.incorporate) + ": "
                              + "; ".join(e.text for e in self.all_claims[a.incorporate].elements))
         t = re.sub(r"\s+", " ", t).strip()
+        # lane RECFIX: a dependency this response changes (``depend``, or a parent cancelled into another claim by
+        # incorporation) is read as changed: real_18792139 printed "Claim 8 recites “… of claim 3”" after claim 8
+        # was made to depend from claim 1
+        new_parent = self.redepend.get(n)
+        if new_parent is not None and c.depends_on is not None and new_parent != c.depends_on:
+            ons = self.multi.get(n, [new_parent])
+            ref = f"claim {ons[0]}" if len(ons) == 1 else "any one of claims " + ", ".join(map(str, ons))
+            t = re.sub(rf"\bclaim\s+{c.depends_on}\b", lambda _m: ref, t, count=1)
         if extra:
             t = t.rstrip(".") + "; " + "; ".join(extra) + "."
         return t
+
+    def host_claim(self, n: int) -> int:
+        """Lane RECFIX: the claim that carries claim n's own limitations after this response: n itself, or, when n
+        was cancelled into another claim by ``amend(…, incorporate=n)``, that claim (followed through a chain). A
+        cancelled claim is never said to recite anything; its limitation is printed as the amended claim's."""
+        seen: set[int] = set()
+        while n in self.cancelled and n not in seen:
+            seen.add(n)
+            a = next((a for a in self.amendments if a.incorporate == n), None)
+            if a is None:
+                break
+            n = a.claim
+        return n
 
     def amends_claims(self) -> bool:
         return bool(self.amendments or self.cancelled or self.redepend or self.new_claims)
@@ -1124,7 +1146,8 @@ class Response:
         for a in loaded:
             if words not in normalize(a.quoted_text):
                 continue
-            page = (es.oa_page or "").strip()
+            page = es.oa_page if isinstance(es.oa_page, str) else getattr(es.oa_page, "where", "")  # a Pincite given
+            page = (page or "").strip()
             if not page:
                 return "verified", a, ""
             for where in dict.fromkeys([page, page if page.lower().startswith("p") else f"p. {page}"]):
@@ -1133,6 +1156,78 @@ class Response:
                     return "verified", a, where
             return "found", a, page
         return "failed", loaded[0], es.oa_page or ""
+
+    # ---- every statement attributed to the examiner is the action's own words (lane SAYFIX) -------------------------
+    @staticmethod
+    def examiner_statements(arg) -> list:
+        """Every ``ExaminerSays`` an argument carries, wherever it was given: among its premises (any argument form,
+        inside an Inference or a Rebuts too: ``all_facts``), and as an acknowledgment held outside the premises
+        (``ByAmendment.acknowledged``). Code only."""
+        out = [f for f in arg.all_facts() if isinstance(f, ExaminerSays)]
+        ack = getattr(arg, "acknowledged", None)
+        if isinstance(ack, ExaminerSays) and not any(ack is x for x in out):
+            out.append(ack)
+        return out
+
+    def examiner_said(self, es: ExaminerSays) -> tuple[str, str]:
+        """Lane SAYFIX: is a statement attributed to the examiner in the action? Code only, no reading. Returns
+        (status, note): "verified" (verbatim in the action's text, at the page it names when it names one; the
+        typographic folding of ``model.normalize``, HTML entities read as their characters, and the pincite
+        allowances of ``model.quote_in`` such as an elision); "found" (verbatim in the action but not at the page
+        it names); "record" (a statement the library builds from the record, not the action's words, confirmed
+        against the record by code: ``from_record``); "failed" (not in the action's text, or empty); "unchecked"
+        (no action text is loaded, so nothing can be compared)."""
+        import html
+        from .model import quote_in
+        rec = getattr(es, "from_record", None)
+        if rec:  # e.g. pull_up_options: "claim N would be allowable if rewritten ...", from the claim's status
+            kind, n = rec
+            if kind == "objected-allowable" and self.matter.claim_status(n) == "objected-allowable":
+                return "record", f"the record lists claim {n} as objected to but allowable"
+            return "failed", f"the record does not list claim {n} as objected to but allowable"
+        words = (es.text or "").strip()
+        if not normalize(words):
+            return "failed", "the statement is empty"
+        status, act, where = self._action_quote(es)
+        if status == "verified":
+            return "verified", f"verbatim in {act.short}" + (f" at {where}" if where else "")
+        if status == "found" and not self.action_has_pages():  # print cites a pageless action as a whole (passim)
+            return "verified", f"verbatim in {act.short} (its text has no pages, so the page named was not checked)"
+        at = self.action_page_of(words, where) if status == "found" else None
+        if at:  # print quotes the words at the page they are on (compile `examiner`), not at the page named
+            return "verified", f"verbatim in {act.short} at page {at} (page {where} named; print cites page {at})"
+        if status == "found":
+            return "found", f"verbatim in {act.short}, but not at page {where}"
+        if status == "unchecked":
+            return "unchecked", "no text of the office action is loaded"
+        for a in [r for r in self.matter.references.values()
+                  if getattr(r, "kind", "") == "office_action" and r.quoted_text]:
+            body = html.unescape(a.quoted_text)
+            if normalize(words) in normalize(body) or quote_in(words, body) is not None:
+                return "verified", f"in {a.short} (HTML entities read as characters, or a quotation allowance)"
+        return "failed", "the words are not in the text of the office action"
+
+    def _examiner_issues(self, arg, err, warn, level: str) -> None:
+        """Lane SAYFIX: every ExaminerSays an argument carries is checked by code against the action text, on every
+        path (element, rationale, amendment, item, finding and finality answers alike). Not found: the integrity
+        error ``examiner-statement-not-in-action`` at every level (print would attribute to the examiner words the
+        action does not hold). Verbatim elsewhere than the page named: ``examiner-page-off`` (warning at draft,
+        error at file). No action text loaded: ``examiner-statement-unchecked`` (warning at draft, error at file);
+        print then gives the words as a summary ("takes the position that"), never in quotation marks."""
+        for es in self.examiner_statements(arg):
+            status, note = self.examiner_said(es)
+            said = f"“{(es.text or '')[:100]}”"
+            if status == "failed":
+                err("examiner-statement-not-in-action",
+                    f"the paper would attribute to the Office Action {said}, but {note}; quote the action's own "
+                    f"words (ExaminerSays takes them verbatim)")
+            elif status == "found":
+                (warn if level == "draft" else err)(
+                    "examiner-page-off", f"{said}: {note}; name the page the words are on (or none)")
+            elif status == "unchecked":
+                (warn if level == "draft" else err)(
+                    "examiner-statement-unchecked", f"{said}: {note}, so the statement attributed to the examiner "
+                                                    f"was not checked")
 
     # ---- the action's own terms in print (lane OUTPUT) --------------------------------------------------------------
     def action_page_of(self, words: str, page: str = "") -> str | None:
@@ -1407,10 +1502,42 @@ class Response:
         pp = self.page_phrase((self.action_page_of(f.text, f.oa_page) or f.oa_page) if f else "")
         return f"the finding the Office Action makes at {pp}" if pp else "the finding stated above"
 
+    @staticmethod
+    def td_over(rej: Rejection | None, arg) -> str:
+        """What a terminal disclaimer is filed over, in print: the author's ``over``, else the rejection's reference(s)."""
+        return getattr(arg, "over", "") or (refs_phrase(rej) if rej is not None else "") or "the reference"
+
+    def td_ownership_statement(self, rej: Rejection | None, arg) -> str:
+        """Lane SAYFIX: the ownership a terminal disclaimer rests on (37 CFR 1.321(c)), printed only as the applicant's
+        own statement, when the program states it (``TerminalDisclaimer(ownership=...)``); "" otherwise."""
+        own, over = getattr(arg, "ownership", ""), self.td_over(rej, arg)
+        if own == "common":
+            return f"Applicant states that this application and {over} are commonly owned"
+        if own == "joint-research-agreement":
+            return (f"Applicant states that the claimed invention and {over} are subject to a joint research "
+                    f"agreement")
+        return ""
+
     def _printed_text(self, rej: Rejection | None, arg: Argument, holder: str | None = None) -> str:
         """``argument_text`` in the action's own terms (lane OUTPUT): every id of an item or finding replaced by what
         the action calls it. Derivative items (FallsWith) print as one sentence per rejection (compile)."""
+        if rej is not None and (isinstance(arg, TerminalDisclaimer) or (
+                isinstance(arg, Argue) and arg.scheme == "terminal-disclaimer-filed" and arg.target == "item")):
+            # lane SAYFIX: the result, for every rejected claim alike (a terminal disclaimer obviates the rejection; it
+            # makes no claim patentable over the reference, and no claim rides on another); the filing itself is the
+            # premise sentence, so it is not printed twice
+            item = self._item(rej, arg)
+            claims = (item.claims if item is not None and item.claims else rej.claims)
+            return (f"The terminal disclaimer obviates the {ground_phrase(rej)} rejection of "
+                    f"{claims_phrase([c for c in claims if c not in self.cancelled])}")
         text = self.argument_text(rej, arg, holder)
+        if not arg.text and arg.target == "element" and arg.element is not None:
+            # lane RECFIX: an element of a claim cancelled into another is the amended claim's limitation in print
+            # ("Koga does not describe every element of claim 4" when claim 4 is cancelled into claim 1); the judge
+            # statement (unprinted) is unchanged
+            host = self.host_claim(arg.element.claim)
+            if host != arg.element.claim:
+                text = re.sub(rf"\bclaim {arg.element.claim}\b", f"claim {host} as amended", text)
         fid = holder or getattr(getattr(arg, "on", None), "id", getattr(arg, "on", None))
         lead = f"the Office Action's finding {fid}"
         if lead in text:
@@ -1529,13 +1656,14 @@ class Response:
                                      frozenset({arg.support.ref.kind}) if arg.support is not None else frozenset(),
                                      True))
             if isinstance(arg, TerminalDisclaimer):
-                cands.append(Premise("procedural", "A terminal disclaimer is filed with this reply"
-                                     + (f" over {arg.over}" if arg.over else "")
-                                     + (", and the application and the reference are commonly owned"
-                                        if arg.ownership == "common" else
-                                        ", and the subject matter is covered by a joint research agreement"
-                                        if arg.ownership == "joint-research-agreement" else ""),
-                                     "procedural", frozenset(), True))
+                # lane SAYFIX: the filing, without conceding the rejection's merits; ownership only as the applicant's
+                # own statement (the record does not show it; taken as given, listed as not checked), never a bare fact
+                over = self.td_over(rej, arg)
+                cands.append(Premise("procedural", "Without conceding the merits of the rejection, Applicant files with "
+                                     f"this reply a terminal disclaimer over {over}", "procedural", frozenset(), True))
+                own = self.td_ownership_statement(rej, arg)
+                if own:
+                    cands.append(Premise("procedural", own, "procedural", frozenset(), True))
         elif arg.target == "finding" or (rej is None and holder not in (None, "final")):
             f = next((x for x in m.findings if x.id == (holder or getattr(arg.on, "id", arg.on))), None)
             if f is not None:
@@ -1844,7 +1972,7 @@ class Response:
                 err("definition-not-from-specification", f"{where}: a definition must come from this application's "
                                                          f"specification")
             if d.status == "failed":
-                err("quote-not-found", f"{where}: {d.reason}")
+                pass  # lane SAYFIX: reported by _fact_issues, on every path (not only claim construction)
             elif d.fault:
                 err("definition-term-not-quoted", f"{where}: {d.fault}")
             elif d.status == "rejected":
@@ -2014,6 +2142,8 @@ class Response:
                 err("reference-not-of-record", f"{f.ref.short} is not part of this matter's record")
             if isinstance(f, Teaches) and f.status == "failed":  # lane MECH: wrong-pinpoint, elision-drops-negation
                 err(getattr(f.cite, "code", "") or "quote-not-found", f"{f.cite.ref.short} {f.cite.where}: {f.reason}")
+            if isinstance(f, Definition) and f.status == "failed":  # lane SAYFIX: as a premise of any argument
+                err(getattr(f.cite, "code", "") or "quote-not-found", f"{f.ref.short} {f.cite.where}: {f.reason}")
             if isinstance(f, Teaches) and f.own_document:  # operator: our own documents are quoted, never glossed
                 if f.paraphrase or not f.cite.quote:
                     err("own-document-paraphrase",
@@ -2031,8 +2161,7 @@ class Response:
                 # lane OUTPUT (ET1 mech_faults2 h2): the pinpoint's form cannot name a passage of this reference
                 err("pinpoint-form-unresolvable", f"{f.ref.short} {f.cite.where}: {f.cite.note.split('; pinpoint-form-unresolvable: ', 1)[-1]}")
             elif isinstance(f, Teaches) and f.cite.status == "found" and level == "draft":
-                warn("pinpoint-unchecked", f"{f.ref.short} {f.cite.where}: the words are in the reference, but no "
-                                           f"passage is loaded for the pinpoint, so the pinpoint was not checked")
+                warn("pinpoint-unchecked", self._unchecked_pinpoint(f))
             if isinstance(f, Teaches) and f.status == "elsewhere":
                 (warn if level == "draft" else err)(
                     "wrong-pinpoint", f"{f.ref.short} {f.cite.where}: the judge found support only at "
@@ -2142,6 +2271,7 @@ class Response:
             out.extend(self._objection_issues(rej, arg, level))
         facts = arg.all_facts()
         self._fact_issues(rej, facts, err, warn, level)
+        self._examiner_issues(arg, err, warn, level)  # lane SAYFIX: every ExaminerSays, every argument form
         text = self.argument_text(rej, arg)
 
         # -------- element arguments
@@ -2230,6 +2360,11 @@ class Response:
                         for p in places:
                             txt = ref.passage(p)
                             parts = [] if txt else ref.cited(p)
+                            if not txt and not parts and item_numerals(p):
+                                # lane RECFIX D2: an item numeral names a part, not a passage: the paragraphs that name
+                                # it are shown as candidates for what the examiner meant (code), never as the place
+                                parts = [(f"{k}, naming numeral {', '.join(item_numerals(p))}", v)
+                                         for k, v in ref.item_passages(p)]
                             cited.append(f"EXAMINER CITED {ref.short} {p}: " + (
                                 txt or ("\n".join(f"[{ref.short}, {k}] {v}" for k, v in parts) if parts
                                         else "(text not loaded)")))
@@ -2483,6 +2618,12 @@ class Response:
                     err("td-ownership-not-stated", "a terminal disclaimer under 37 CFR 1.321(c) needs the application "
                                                    "and the reference commonly owned (or a joint research agreement); "
                                                    "state it: Filed(..., ownership=\"common\")")
+                else:  # lane SAYFIX: said in the report, as the certificate's "filed" list says it
+                    out.append(Issue("ownership-taken-as-given", "info",
+                                     f"ownership ({own}) of the application and {self.td_over(rej, arg)} is the "
+                                     f"applicant's own statement: taken as given, not checked against the record"
+                                     + ("; the paper prints it as Applicant's statement"
+                                        if self.td_ownership_statement(rej, arg) else ""), rej.id))
             if isinstance(arg, AcknowledgeAllowable):
                 bad = [c for c in target_claims if m.claim_status(c) not in ("allowed", "objected-allowable")]
                 if bad:
@@ -2556,6 +2697,20 @@ class Response:
                         deps.append(key)
         out += self._prior_round(rej, arg, text, facts, level, deps)
         return out, deps
+
+    @staticmethod
+    def _unchecked_pinpoint(f) -> str:
+        """The pinpoint-unchecked message (lane RECFIX D1/D2: an item numeral is said to be one, in one sentence)."""
+        nums = item_numerals(f.cite.where)
+        if nums:
+            cands = [k for k, _ in f.ref.item_passages(f.cite.where)]
+            return (f"{f.ref.short} {f.cite.where}: “{f.cite.where}” names a reference numeral, not a passage; the "
+                    f"words are in {f.ref.short}, but a numeral is not a place, so the quotation is not verified at it "
+                    f"(cite the paragraph"
+                    + (f"; the paragraphs naming {', '.join(nums)} are {', '.join(cands)}, candidates only" if cands
+                       else "") + ")")
+        return (f"{f.ref.short} {f.cite.where}: the words are in the reference, but no passage is loaded for the "
+                f"pinpoint, so the pinpoint was not checked")
 
     def _combination(self, rej, arg, e, text, err, deps):
         """Ask whether the argument answers the combination the examiner actually proposed."""
@@ -3634,6 +3789,7 @@ class Response:
                 err("scheme-missing-premise", msg)
         facts = arg.all_facts()
         self._fact_issues(None, facts, err, warn, level)
+        self._examiner_issues(arg, err, warn, level)  # lane SAYFIX
         text = self.argument_text(None, arg, holder)
         self._construction(arg, err, deps)  # the specification's definition only (lane FIXES)
         self._inference_checks(None, arg, f"{label} {arg.scheme}", err, out, deps, holder=label)
@@ -4323,8 +4479,7 @@ class Response:
                                            f"quoted, so the citation was not checked")
                 elif (isinstance(f, (Teaches, Definition)) and f.cite.status == "found"
                       and getattr(f.cite, "code", "") != "pinpoint-form-unresolvable"):  # that one: _fact_issues
-                    err("pinpoint-unchecked", f"{f.ref.short} {f.cite.where}: the words are in the reference, but "
-                                              f"no passage is loaded for the pinpoint, so the pinpoint was not checked")
+                    err("pinpoint-unchecked", self._unchecked_pinpoint(f))
                 elif isinstance(f, Absent) and f.ref.quoted_text is None:
                     err("unchecked-absence", f"\"{f.text}\": the text of {f.ref.short} is not loaded")
                 elif isinstance(f, Depicts) and f.status == "unchecked" and not (f.own_document and not f.text_first):
@@ -4911,6 +5066,7 @@ def pull_up_options(m: Matter, limit: int = 12, only_compiling: bool = True) -> 
             between = chain[chain.index(root) + 1:]
             ack = ExaminerSays(f"claim {n} would be allowable if rewritten in independent form including all of the "
                                f"limitations of the base claim and any intervening claims", m.claims[n].oa_page)
+            ack.from_record = ("objected-allowable", n)  # lane SAYFIX: the record's words, checked by examiner_said
             last = None
             for x in between + [n]:
                 last = resp.amend(root, incorporate=x)

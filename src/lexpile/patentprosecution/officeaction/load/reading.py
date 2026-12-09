@@ -205,6 +205,29 @@ def _other_statute_heading(item: dict, ground) -> str | None:
     return sorted(named)[0] if named and g not in named else None
 
 
+_PUB_NUMBER = re.compile(r"\b(?:US|U\.S\.)\s*(?:Pat(?:ent)?\.?\s*(?:No\.?\s*)?|PGPub\s*|Pub(?:lication)?\.?\s*"
+                         r"(?:No\.?\s*)?)?(?:\d{4}\s*/\s*\d{7}|\d{11}|\d{1,2},?\d{3},?\d{3})\b", re.I)
+
+
+def _reference_list_item(item: dict) -> bool:
+    """Lane RECFIX C3 (real_18792139 R1 "prior-art-cited": "Reference of prior art Koga et al. (US 20220097633, …)"):
+    an item that lists no claim and whose words are the action's list of references, or the standard "prior art made
+    of record and not relied upon" sentence, is not an issue of the rejection. The words with the citations taken out
+    must be no more than a few words, or name "prior art"/"of record". Code only."""
+    if item.get("claims"):
+        return False
+    words = " ".join(str(item.get(k) or "") for k in ("quote", "examiner_words"))
+    if re.search(r"prior\s+art\s+(?:made\s+)?of\s+record|made\s+of\s+record\s+and\s+not\s+relied\s+upon",
+                 words, re.I):
+        return True
+    if not _PUB_NUMBER.search(words):
+        return False
+    rest = re.sub(r"\([^()]*\)", " ", _PUB_NUMBER.sub(" ", words))
+    rest = re.sub(r"\bet\s+al\b\.?", " ", rest)
+    left = re.findall(r"[A-Za-z]{3,}", rest)
+    return len(left) <= 6 or bool(re.search(r"\bprior\s+art\b|\breferences?\s+(?:of|cited)\b", rest, re.I))
+
+
 def hold(reading: dict, action_text: str, claims: dict[int, str], rows: dict[str, dict],
          rejection_ids: set[str]) -> tuple[dict, list[str]]:
     """Hold a reading to the action's words. Returns the kept reading and what was dropped.
@@ -269,6 +292,11 @@ def hold(reading: dict, action_text: str, claims: dict[int, str], rows: dict[str
                 dropped.append(f"{rid}: item {it.get('id')} names 35 U.S.C. {other}, not this §{r.get('ground')} "
                                f"rejection, and no claim (a heading or the statute's quotation read in as an "
                                f"issue); dropped: {str(it.get('quote'))[:80]!r}")
+                continue
+            if _reference_list_item(it):  # lane RECFIX C3: the action's list of references read in as an issue
+                dropped.append(f"{rid}: item {it.get('id')} lists no claim and its words are a list of references "
+                               f"(prior art of record), not an issue of this rejection; dropped: "
+                               f"{str(it.get('quote'))[:80]!r}")
                 continue
             if in_action(it.get("quote")) and it.get("text"):
                 it = _hold_objection_fields(dict(it), rid, in_action, dropped) if r.get("ground") == "objection" else it

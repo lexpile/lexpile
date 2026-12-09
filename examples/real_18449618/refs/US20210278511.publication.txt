@@ -1,7 +1,9 @@
-Krishnan et al (US 20210278511) (full text; [NNNN] = the publication's own paragraph numbers)
+US20210278511A1 (Radar calibration) (full text; [NNNN] = the publication's own paragraph numbers)
 Source: Google Patents page https://patents.google.com/patent/US20210278511A1/en, fetched 2026-12-09 by patent_fetch.py (raw page kept in examples/_fetch_cache/cache/raw/google_patents/). Replaces the as-filed application text (kept as the .as_filed.txt file beside this one), whose paragraph numbers need not be the publication's.
 
 TITLE: Radar calibration
+
+INVENTORS: Krishanth Krishnan; Sangjin Lee; Ankit Girish Vora; Siddharth Agarwal
 
 === ABST (publication US20210278511A1, published 2021-09-09) ===
 A calibration system for a radar sensor and a method of using the system are disclosed. The method may comprise (a) (a) receiving, from a first sensor in a vehicle, a plurality of global navigation satellite system (GNSS) parameters, wherein the plurality of GNSS parameters define a unique terrestrial position of the first sensor; (b) receiving, from a radar sensor in the vehicle, a plurality of radar parameters, wherein the plurality of radar parameters define a position of a calibration target relative to the radar sensor; (c) repeating the receiving of (a) and (b) at additional unique terrestrial positions of the first sensor; (d) using the plurality of GNSS parameters received in (a) and (c) and the plurality of radar parameters received in (b) and (c), determining corresponding positions of the calibration target; and (e) using the corresponding positions of the calibration target, determining radar calibration parameters.

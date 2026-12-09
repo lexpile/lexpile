@@ -1,0 +1,53 @@
+td-plus-pull-up-7 [draft]: compiles on assumed rates (estimated) (0 errors, 1 warnings, 4 persuasion advice)
+  GATE: integrity P(no bad item | all accepted) 0.9989 (floor 0.9989) against 0.99: met [integrity NOT MEASURED: figure computed from assumed rates]
+  LOOK-UPS: off: no record installed; 0 look-up(s) used in 0 judgment(s)
+  INTEGRITY: 0.9989 (floor 0.9989) = P(no bad item | all accepted) over 1 judgments, expected undetected defects 0.0011; pi 0.05 (assumed); integrity NOT MEASURED: figure computed from assumed rates; 6 exact code checks, allowance classes none; diagnostic catch_all_if_all_bad 0.9800
+    facts: 3 quoted only (exact), 0 paraphrased and judged, 0 own-document paraphrase(s); integrity 0.9989 as is, 0.9989 if every paraphrase were its quotation
+    q upper by kind: guard 1 x 0.00111
+    rates by kind: guard assumed (a 0.02, b 0.05)
+  PERSUASION (judge only; no base rate set; truth label: the examiner's next action): 17 judgments (0 measured, 17 on assumed rates); all-correct estimate 0.04, floor 0.00
+  SCORES (estimates, never multiplied together): persuasiveness 0.05 = the weakest answered rejection, R2 (answered-doubtful; judge only, per rejection; unmeasured (assumed rates); not combined with any base rate); robustness not estimated (deferred); assertiveness not estimated (deferred)
+  PERSUASION BY REJECTION (judge only, per rejection; unmeasured (assumed rates); not combined with any base rate): answered-and-carrying 1, answered-doubtful 1, unanswered 0; weakest: R2 0.05 (answered-doubtful)
+    R1 (double patenting): answered-and-carrying, estimate 0.98 over 1 persuasion judgment(s)
+    R2 (§102(a)(1)): answered-doubtful, estimate 0.05 over 16 persuasion judgment(s); refused: claimed (dfe0f5b0fc803613); rests on 3 unbacked inference(s)
+  COMPOSITION: facts quoted only 3, paraphrased 0, absences 0, claim recitations 3, figure readings 0, authorities 0, filed 0; arguments 4 (no-anticipation-mischaracterized 3, terminal-disclaimer-filed 1); INFERENCES (the author's own sentences) 1: backed 0, unbacked 1
+    R1: quoted only 0, paraphrased 0, absences 0, arguments 1, inferences 0 (backed 0, unbacked 0)
+    R2: quoted only 3, paraphrased 0, absences 0, arguments 3, inferences 1 (backed 0, unbacked 1)
+  R1 (double patenting, US12042887): claims 1–3, 5–6, 8–10, 12–13, 15–17 and 19 overcome
+  R2 (§102(a)(1), Wiryadinata): claims 1–6, 8–13 and 15–19 overcome
+  integrity (citations, quotations, support, no characterization of our own specification or claims; gates compiling): 0 error(s), 0 advice
+    info    interview-substance-needed: the record holds an interview summary: a reply needs the applicant's statement of the substance of that interview, which this library does not write; add it by hand. The rule, quoted from 37 C.F.R. 1.133 (eCFR as of 2026-12-07): “(b) In every instance where reconsideration is requested in view of an interview with an examiner, a complete written statement of the reasons presented at the interview as warranting favorable action must be filed by the applicant.”
+    info    ownership-taken-as-given: R1: ownership (common) of the application and U.S. Patent No. 12,042,887 is the applicant's own statement: taken as given, not checked against the record; the paper prints it as Applicant's statement
+  persuasion (do the arguments carry; the examiner decides; a refusal is scored advice, an unanswered ground is still an error): 0 error(s), 4 advice
+    advice  unclaimed-feature: R2: the argument relies on something “in response to receiving a downtime activity, send an enable command to the welding device, via the communication circuitry” does not recite: The argument depends on the Office Action's mapping of 'downtime activity' to 'shut down welding power source' and on requiring the enable command to follow the shutdown, but claim 7 as recited and its inherited limitations do not recite shutting down the welding power source or define 'downtime activity' that way, so the argument relies on a feature not recited.
+    advice  inference-unbacked: R2: “Wiryadinata turns its power supplies on upon receipt of the weld signal, which t”: attorney argument without evidence: an examiner can dismiss it; a further quotation, or a declaration under 37 CFR 1.132, would back it
+    advice  inference-unbacked: R2: “Wiryadinata turns its power supplies on upon receipt of the weld signal, which t”: attorney argument without evidence: an examiner can dismiss it; a further quotation, or a declaration under 37 CFR 1.132, would back it
+    advice  inference-unbacked: R2: “Wiryadinata turns its power supplies on upon receipt of the weld signal, which t”: attorney argument without evidence: an examiner can dismiss it; a further quotation, or a declaration under 37 CFR 1.132, would back it
+    warning after-final-amendment: the action is final; an amendment is not entered as of right (37 CFR 1.116)
+  inferences (the author's own sentences; judged under persuasion by 'follows', guarded under integrity):
+    [R2 no-anticipation-mischaracterized] “Wiryadinata turns its power supplies on upon receipt of the weld signal, which the Office Action maps to the claimed welding data, and the cited passages do not”
+      premise: The Office Action states: in response to receiving a downtime activity, send an enable command (e.g. turning on power supply) to the welding device, via the com
+      premise: The Office Action states: receive welding data (e.g. weld signal) from the welding device during a first time period (e.g. idle delay period or monitoring delay
+      premise: The Office Action states: in response to receiving a downtime activity (e.g. shut down welding power source)
+      premise: Wiryadinata states: “Upon receiving the high value weld signal 176 at time t6, the supervising circuitry transitions from the first monitoring mode 198 to the s
+      premise: Wiryadinata states: “the supervising circuitry in the second welding mode 200 distributes input power to turn on the power conversion circuitry, the welding acc
+      premise: Wiryadinata states: “the supervising circuitry 14 may close the weld switch 74 and re-enter the welding mode upon receipt of the weld signal” [Wiryadinata, [003
+      follows: follows (The quoted Wiryadinata passages (¶36, ¶45) show power being turned on upon receipt of the weld signal, which the Office Action maps to welding data, and none of); guard: passed; UNBACKED: attorney argument without evidence: an examiner can dismiss it; a further quotation, or a declaration under 37 CFR 1.132, would back it
+    [R2 no-anticipation-mischaracterized] “Wiryadinata turns its power supplies on upon receipt of the weld signal, which the Office Action maps to the claimed welding data, and the cited passages do not”
+      premise: The Office Action states: in response to receiving a downtime activity, send an enable command (e.g. turning on power supply) to the welding device, via the com
+      premise: The Office Action states: receive welding data (e.g. weld signal) from the welding device during a first time period (e.g. idle delay period or monitoring delay
+      premise: The Office Action states: in response to receiving a downtime activity (e.g. shut down welding power source)
+      premise: Wiryadinata states: “Upon receiving the high value weld signal 176 at time t6, the supervising circuitry transitions from the first monitoring mode 198 to the s
+      premise: Wiryadinata states: “the supervising circuitry in the second welding mode 200 distributes input power to turn on the power conversion circuitry, the welding acc
+      premise: Wiryadinata states: “the supervising circuitry 14 may close the weld switch 74 and re-enter the welding mode upon receipt of the weld signal” [Wiryadinata, [003
+      follows: follows (The quoted Wiryadinata passages (¶36, ¶45) show power being turned on upon receipt of the weld signal, which the Office Action maps to welding data, and none of); guard: passed; UNBACKED: attorney argument without evidence: an examiner can dismiss it; a further quotation, or a declaration under 37 CFR 1.132, would back it
+    [R2 no-anticipation-mischaracterized] “Wiryadinata turns its power supplies on upon receipt of the weld signal, which the Office Action maps to the claimed welding data, and the cited passages do not”
+      premise: The Office Action states: in response to receiving a downtime activity, send an enable command (e.g. turning on power supply) to the welding device, via the com
+      premise: The Office Action states: receive welding data (e.g. weld signal) from the welding device during a first time period (e.g. idle delay period or monitoring delay
+      premise: The Office Action states: in response to receiving a downtime activity (e.g. shut down welding power source)
+      premise: Wiryadinata states: “Upon receiving the high value weld signal 176 at time t6, the supervising circuitry transitions from the first monitoring mode 198 to the s
+      premise: Wiryadinata states: “the supervising circuitry in the second welding mode 200 distributes input power to turn on the power conversion circuitry, the welding acc
+      premise: Wiryadinata states: “the supervising circuitry 14 may close the weld switch 74 and re-enter the welding mode upon receipt of the weld signal” [Wiryadinata, [003
+      follows: follows (The quoted Wiryadinata passages (¶36, ¶45) show power being turned on upon receipt of the weld signal, which the Office Action maps to welding data, and none of); guard: passed; UNBACKED: attorney argument without evidence: an examiner can dismiss it; a further quotation, or a declaration under 37 CFR 1.132, would back it
+  refusals by the judge, most likely wrong first (false-reject rate):
+    0.05 [persuasion] unclaimed-feature (claimed): the argument relies on something “in response to receiving a downtime activity, send an en

@@ -65,8 +65,6 @@ The Office Action asserts that Krishnan discloses “calibrate the first radar a
 
 As to this position, Applicant also relies on Krishnan [0048], Krishnan [0033] and Crouch [0079], quoted above. For the reasons stated above, the Office Action does not articulate a reasoned basis for the proposed combination.
 
-The Office Action asserts that Krishnan discloses “calibrate the first radar and the second radar using an additional landmark to enhance calibration accuracy” at para [0031], pointing to “by taking multiple measurements using the radar sensor 12 and the calibration target 18”. Office Action, passim. Claim 19 recites “calibrate the first radar and the second radar using an additional landmark to enhance calibration accuracy”. Krishnan states: “For each iteration of this loop, vehicle 14 is relocated to a unique position P(a).” Krishnan ¶ [0055]. Crouch does not disclose calibrating its radar sensors using an additional landmark to enhance calibration accuracy. See generally Crouch. As to this position, Applicant also relies on Krishnan [0031], quoted above. Neither Crouch nor Krishnan teaches or suggests “calibrate the first radar and the second radar using an additional landmark to enhance calibration accuracy”, so the proposed combination does not teach or suggest every limitation of claim 19.
-
 Claim 18 therefore would not have been obvious over Crouch in view of Krishnan. Claim 19 recites “The non-transitory computer readable storage medium of claim 18”. Claim 20 recites “The non-transitory computer readable storage medium of claim 18”. Claims 19–20 depend from claim 18 and are patentable over Crouch in view of Krishnan for at least the same reasons.
 
 REJECTION OF CLAIM 20 UNDER 35 U.S.C. § 103

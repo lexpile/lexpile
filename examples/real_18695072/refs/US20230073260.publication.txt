@@ -1,7 +1,9 @@
-Fujiwara et al (US PUB. 20230073260) (full text; [NNNN] = the publication's own paragraph numbers)
+US20230073260A1 (Optimization system) (full text; [NNNN] = the publication's own paragraph numbers)
 Source: Google Patents page https://patents.google.com/patent/US20230073260A1/en, fetched 2026-12-09 by patent_fetch.py (raw page kept in examples/_fetch_cache/cache/raw/google_patents/). Replaces the as-filed application text (kept as the .as_filed.txt file beside this one), whose paragraph numbers need not be the publication's.
 
 TITLE: Optimization system
+
+INVENTORS: Eiichiro FUJIWARA; Masao Ono
 
 === ABST (publication US20230073260A1, published 2023-03-09) ===
 Provided is an optimization system (1) including: a plurality of individual systems (20); and a host system (12) configured to communicate to and from the individual systems (20). Each of the individual systems (20) includes: a device (electric device (30)) which is connected to an energy source (electric power system (22)), and is configured to receive energy from the energy source, or transmit energy to the energy source; and an optimization calculation module (50) configured to execute optimization calculation so that an objective function is minimized under a state in which parameters of the energy through the device are set to the objective function and a constraint condition, respectively. The host system (12) includes a host calculation module (70) configured to derive an incentive based on a plurality of optimization calculation results each derived by a corresponding one of the individual systems (20). The optimization calculation module (50) is configured to again execute the optimization calculation based on the incentive derived by the host calculation module (70).

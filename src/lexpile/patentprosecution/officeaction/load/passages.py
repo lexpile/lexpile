@@ -21,6 +21,7 @@ import re
 from .pack import split_claims
 
 _MARK = re.compile(r"\[(\d{4,5})\]")
+_CAPS_TAIL = re.compile(r"(?:(?<=\s)|^)(?:[A-Z][A-Z0-9-]+\s+){1,7}[A-Z][A-Z0-9-]+$")
 _HEADING = re.compile(r"\n\s*(?:[A-Z][A-Z0-9 ,;:()/&'-]{3,}|=== .* ===|Claims \( ?\d+ ?\)[^\n]*)\s*(?:\n|$)")
 
 
@@ -28,16 +29,34 @@ def paragraphs(text: str) -> dict[str, str]:
     """Paragraph markers in order -> the paragraph's text.
 
     Markers must rise; one that does not (a cross-reference such as "see [0012]"
-    inside a later paragraph) is treated as text.
+    inside a later paragraph) is treated as text. Lane RECFIX (real_18792139: the filed text runs [0035], [0054] ...
+    [00121], [0036] ... [00121], so [0035] swallowed 57,475 characters): a marker that jumps is still a paragraph
+    mark when it starts a paragraph (after a sentence end or a line break) and the next two markers, each also starting
+    a paragraph, are its next two numbers. A number met twice keeps its first paragraph.
     """
-    marks, last = [], None
-    for m in _MARK.finditer(text):
+    every = [m for m in _MARK.finditer(text) if m.start() == 0 or text[m.start() - 1] in "\n "]
+
+    def at_start(m) -> bool:
+        before = text[:m.start()].rstrip(" \t")
+        before = _CAPS_TAIL.sub("", before).rstrip(" \t")  # a run-in heading ("DESCRIPTION OF DRAWINGS [0036]")
+        return not before or before[-1] in "\n.:;!?)\"\u201d"
+
+    def starts_run(i: int) -> bool:
+        n = int(every[i][1])
+        nxt = every[i + 1:i + 3]
+        return len(nxt) == 2 and all(at_start(x) and int(x[1]) == n + k + 1 for k, x in enumerate(nxt)) \
+            and at_start(every[i])
+
+    marks, last, restarts = [], None, set()
+    for i, m in enumerate(every):
         n = int(m[1])
-        if m.start() > 0 and text[m.start() - 1] not in "\n ":
-            continue
-        # paragraphs run in sequence; a marker far ahead or behind is a cross-reference
+        # paragraphs run in sequence; a marker far ahead or behind is a cross-reference, unless a run starts there
         if last is None or last < n <= last + 3:
             marks.append(m)
+            last = n
+        elif starts_run(i):
+            marks.append(m)
+            restarts.add(len(marks) - 1)
             last = n
     out: dict[str, str] = {}
     for i, m in enumerate(marks):
@@ -47,8 +66,10 @@ def paragraphs(text: str) -> dict[str, str]:
         if h:
             seg = seg[:h.start()]
         seg = re.sub(r"\s+", " ", seg).strip()
+        if i + 1 in restarts:  # the run-in heading before a restarted run is not this paragraph's text
+            seg = _CAPS_TAIL.sub("", seg).strip()
         if seg:
-            out[f"[{m[1]}]"] = seg
+            out.setdefault(f"[{m[1]}]", seg)
     return out
 
 

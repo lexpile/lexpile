@@ -87,6 +87,14 @@ Ranked by how much each one limits the library today.
    the gate, and is not measured. The paper's Part I reports a pre-registered attempt to predict
    examiner outcomes that found nothing; treat any persuasion score as unvalidated.
 
+10. **Stability of a verdict.** In one drafted example (18/449,618) the same absence statement was
+    passed by the same judge in three runs and refused in a fourth, after a header line was removed
+    from the reference text shown to it; on reading the passage the refusal was right, so three
+    false accepts had been counted as sound. A persuasion verdict in another example flipped the
+    same way. No study has measured how often a verdict changes under a change to the shown text
+    that should not matter (order, headers, whitespace). Needed: each item asked under several such
+    variations, reporting the share of items whose verdict changes.
+
 ## How to run a study and contribute it
 
 A study is useful to others only if they can check it without trusting you. The runs in `studies/`

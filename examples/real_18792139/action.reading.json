@@ -1,0 +1,594 @@
+{
+ "schema": "patents/action-reading@1",
+ "rejections": [
+  {
+   "id": "R1",
+   "ground": "112b",
+   "statute": "112(b)",
+   "claims": [
+    12,
+    13,
+    14
+   ],
+   "references": [],
+   "quote": "Claims 12-14 rejected under 35 U.S.C.",
+   "items": [
+    {
+     "id": "112b-optional-language",
+     "claims": [
+      12,
+      13,
+      14
+     ],
+     "text": "The examiner rejects the claims as indefinite because the wording \"can be/cannot be\" is indirect, passive, and suggests the feature is optional.",
+     "quote": "is indirect, suggests optionally, and passive"
+    },
+    {
+     "id": "112b-no-patentable-weight",
+     "claims": [
+      12,
+      13,
+      14
+     ],
+     "text": "The examiner states that any limitations recited after the \"can be/cannot be\" wording are given no patentable weight.",
+     "quote": "renders any recitation claimed after not being patentable weight"
+    },
+    {
+     "id": "112b-examined-as-understood",
+     "claims": [
+      12,
+      13,
+      14
+     ],
+     "text": "The examiner states that the claims will be examined as best understood despite the indefiniteness.",
+     "quote": "The above identified claims will be examined as best understood."
+    },
+    {
+     "id": "112b-required-amendment",
+     "claims": [
+      12,
+      13,
+      14
+     ],
+     "text": "The examiner requires correction and suggests amending the claims to recite \"is\" or \"will be\" instead.",
+     "quote": "Appropriate correction is required. Claims should be amended to recite"
+    },
+    {
+     "id": "prior-art-cited",
+     "claims": [],
+     "text": "The examiner lists the Koga, Boivin, Murphy, and Dolata references as prior art but does not tie them to any claim or explain their relevance in this passage.",
+     "quote": "Reference of prior art Koga et al. (US 20220097633, VIBRATION DAMPING MOUNTS FOR BATTERIES IN ELECTRIC REFUSE VEHICLE)."
+    },
+    {
+     "id": "102-heading-only",
+     "claims": [],
+     "text": "The examiner opens a 35 U.S.C. 102 rejection section and quotes the statute, but the text ends before any claims or references are applied.",
+     "quote": "The following is a quotation of the appropriate paragraphs of 35 U.S.C. 102 that form the basis for the rejections under this section made in this Office action"
+    }
+   ]
+  },
+  {
+   "id": "R2",
+   "ground": "102",
+   "statute": "102",
+   "claims": [
+    1,
+    2,
+    3,
+    4,
+    6,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    18,
+    24,
+    25
+   ],
+   "references": [
+    "Koga"
+   ],
+   "quote": "Claims 1-4, 6, 9-16, 18, 24 and 25 are rejected under 35 U.S.C.",
+   "builds_on": null,
+   "by_reference": [],
+   "acknowledged_missing": [],
+   "mappings": [
+    {
+     "claim": 1,
+     "element": "A refuse collection vehicle",
+     "reference": "Koga",
+     "where": "item 10",
+     "features": [],
+     "quote": "A refuse collection vehicle (item 10)"
+    },
+    {
+     "claim": 1,
+     "element": "a chassis",
+     "reference": "Koga",
+     "where": "claim 1",
+     "features": [],
+     "quote": "a chassis (claim 1)"
+    },
+    {
+     "claim": 1,
+     "element": "a refuse collecting body supported by the chassis",
+     "reference": "Koga",
+     "where": "claim 1",
+     "features": [],
+     "quote": "a refuse collecting body supported by the chassis (claim 1)"
+    },
+    {
+     "claim": 1,
+     "element": "a tailgate coupled to the refuse collecting body",
+     "reference": "Koga",
+     "where": "item 34",
+     "features": [],
+     "quote": "a tailgate coupled to the refuse collecting body (item 34)"
+    },
+    {
+     "claim": 1,
+     "element": "at least one battery compartment configured to receive one or more batteries",
+     "reference": "Koga",
+     "where": "item 20",
+     "features": [],
+     "quote": "at least one battery compartment configured to receive one or more batteries (item 20)"
+    },
+    {
+     "claim": 1,
+     "element": "the at least one battery compartment positioned within an interior volume of the refuse collecting body",
+     "reference": "Koga",
+     "where": "item 20",
+     "features": [],
+     "quote": "the at least one battery compartment positioned within an interior volume of the refuse collecting body (item 20)"
+    },
+    {
+     "claim": 2,
+     "element": "a longitudinal axis of the at least one battery compartment is aligned with a longitudinal axis of the refuse collecting body",
+     "reference": "Koga",
+     "where": "item 20",
+     "features": [],
+     "quote": "wherein a longitudinal axis of the at least one battery compartment is aligned with a longitudinal axis of the refuse collecting body (item 20)"
+    },
+    {
+     "claim": 3,
+     "element": "the interior volume comprises a refuse collection area",
+     "reference": "Koga",
+     "where": "item 20",
+     "features": [],
+     "quote": "wherein the interior volume comprises a refuse collection area and the at least one battery compartment is separated from refuse collection area (item 20)"
+    },
+    {
+     "claim": 3,
+     "element": "the at least one battery compartment is separated from refuse collection area",
+     "reference": "Koga",
+     "where": "item 20",
+     "features": [],
+     "quote": "wherein the interior volume comprises a refuse collection area and the at least one battery compartment is separated from refuse collection area (item 20)"
+    },
+    {
+     "claim": 4,
+     "element": "the at least one battery compartment is separated from refuse collection area by a portion of a floor of the refuse collecting body",
+     "reference": "Koga",
+     "where": "item 20",
+     "features": [],
+     "quote": "wherein the at least one battery compartment is separated from refuse collection area by a portion of a floor of the refuse collecting body (top panel of item 20 is construed as a floor portion)"
+    },
+    {
+     "claim": 6,
+     "element": "the at least one battery compartment is separated from refuse collection area by at least one panel that covers the battery compartment",
+     "reference": "Koga",
+     "where": "item 20",
+     "features": [],
+     "quote": "wherein the at least one battery compartment is separated from refuse collection area by at least one panel that covers the battery compartment (top panel of item 20)"
+    },
+    {
+     "claim": 9,
+     "element": "one or more body components powered by the one or more batteries",
+     "reference": "Koga",
+     "where": "claim 9",
+     "features": [
+      {
+       "feature": "the one or more battery cells are configured to provide electrical power to the vehicle.",
+       "where": "claim 9",
+       "kind": "text"
+      }
+     ],
+     "quote": "further comprising one or more body components powered by the one or more batteries (claim 9, … the one or more battery cells are configured to provide electrical power to the vehicle.)"
+    },
+    {
+     "claim": 10,
+     "element": "the at least one battery compartment is positioned above a frame rail of the chassis",
+     "reference": "Koga",
+     "where": "items 20",
+     "features": [],
+     "quote": "wherein the at least one battery compartment is positioned above a frame rail of the chassis (items 20)"
+    },
+    {
+     "claim": 11,
+     "element": "a panel configured to cover the at least one battery compartment",
+     "reference": "Koga",
+     "where": "item 20",
+     "features": [],
+     "quote": "further comprising a panel configured to cover the at least one battery compartment (panel that covers item 20)"
+    },
+    {
+     "claim": 12,
+     "element": "the panel can be moved between an open position and a closed position",
+     "reference": "Koga",
+     "where": "¶ 0038",
+     "features": [
+      {
+       "feature": "the energy storage and/or generation system 20 may allow a battery cell to be inserted from one end",
+       "where": "¶ 0038",
+       "kind": "text"
+      }
+     ],
+     "quote": "wherein the panel can be moved between an open position and a closed position (¶ 0038, … the energy storage and/or generation system 20 may allow a battery cell to be inserted from one end, thus it performs the limitation)"
+    },
+    {
+     "claim": 13,
+     "element": "the one or more batteries can be accessed from outside the refuse collecting vehicle when the panel is in an open position",
+     "reference": "Koga",
+     "where": "items 20",
+     "features": [],
+     "quote": "wherein the one or more batteries can be accessed from outside the refuse collecting vehicle when the panel is in an open position (items 20 on top of the vehicle)"
+    },
+    {
+     "claim": 14,
+     "element": "the one or more batteries cannot be accessed from outside the refuse collecting vehicle when the panel is in a closed position",
+     "reference": "Koga",
+     "where": "items 20",
+     "features": [],
+     "quote": "wherein the one or more batteries cannot be accessed from outside the refuse collecting vehicle when the panel is in a closed position (items 20 capable of performing the limitation)"
+    },
+    {
+     "claim": 15,
+     "element": "the panel comprises an upper portion configured to cover the one or more batteries",
+     "reference": "Koga",
+     "where": "¶ 0024",
+     "features": [
+      {
+       "feature": "vibration isolation devices 24 may be located at the connection points (e.g., ports) of the cables",
+       "where": "¶ 0024",
+       "kind": "text"
+      }
+     ],
+     "quote": "(¶ 0024, … vibration isolation devices 24 may be located at the connection points (e.g., ports) of the cables, item 24 is located and covered by the panel )"
+    },
+    {
+     "claim": 15,
+     "element": "a lower portion configured to cover cabling attached to the one or more batteries",
+     "reference": "Koga",
+     "where": "¶ 0024",
+     "features": [
+      {
+       "feature": "vibration isolation devices 24 may be located at the connection points (e.g., ports) of the cables",
+       "where": "¶ 0024",
+       "kind": "text"
+      }
+     ],
+     "quote": "(¶ 0024, … vibration isolation devices 24 may be located at the connection points (e.g., ports) of the cables, item 24 is located and covered by the panel )"
+    },
+    {
+     "claim": 16,
+     "element": "the at least one battery compartment comprises at least one support structure configured to support the one or more batteries",
+     "reference": "Koga",
+     "where": "fig. 8",
+     "features": [],
+     "quote": "wherein the at least one battery compartment comprises at least one support structure configured to support the one or more batteries (fig. 8, batteries are supported in place via a proper support)"
+    },
+    {
+     "claim": 18,
+     "element": "a plurality of cables configured to electrically couple the one or more batteries to a battery management system",
+     "reference": "Koga",
+     "where": "¶ 0024",
+     "features": [],
+     "quote": "further comprising a plurality of cables configured to electrically couple the one or more batteries to a battery management system (¶ 0024)"
+    },
+    {
+     "claim": 24,
+     "element": "a charging port for charging the one or more batteries",
+     "reference": "Koga",
+     "where": "¶ 0040",
+     "features": [],
+     "quote": "further comprising a charging port for charging the one or more batteries (¶ 0040)"
+    },
+    {
+     "claim": 25,
+     "element": "one or more sensors to detect at least one of a voltage, a temperature, or a charging level of each battery of the one or more batteries",
+     "reference": "Koga",
+     "where": "¶ 0029",
+     "features": [],
+     "quote": "further comprising one or more sensors to detect at least one of a voltage, a temperature, or a charging level of each battery of the one or more batteries (¶ 0029)"
+    }
+   ]
+  },
+  {
+   "id": "R3",
+   "ground": "103",
+   "statute": "103",
+   "claims": [
+    5,
+    7,
+    17
+   ],
+   "references": [
+    "Koga"
+   ],
+   "quote": "Claim(s) 5, 7 and 17 is/are rejected under 35 U.S.C.",
+   "rationale": {
+    "text": "it would have been an obvious matter of design choice to curve a portion of the floor inward to define a space for the battery compartment, in order to provide more space in the refuse collection body, because a change in form or shape is generally within the level of ordinary skill in the art (similar design-choice reasoning is given for claim 7 and, to reduce the occupied volume, for claim 17)",
+    "quote": "it would have been an obvious matter of design choice to make the different portions of a portion of the floor is curved inward to define a space corresponding to the at least one battery compartment to provide more space in the refuse collection body of whatever form or shape was desired or expedient."
+   },
+   "builds_on": null,
+   "by_reference": [],
+   "acknowledged_missing": [
+    {
+     "claim": 5,
+     "reference": "Koga",
+     "quote": "Koga discloses the claimed invention except for a portion of the floor is curved inward to define a space corresponding to the at least one battery compartment"
+    },
+    {
+     "claim": 7,
+     "reference": "Koga",
+     "quote": "Koga discloses the claimed invention except for the at least one panel is curved inward to define a space corresponding to the at least one battery compartment"
+    },
+    {
+     "claim": 17,
+     "reference": "Koga",
+     "quote": "Koga discloses the claimed invention except for the at least one support structure is angled downwards towards a center line of the interior volume"
+    }
+   ],
+   "mappings": [
+    {
+     "claim": 5,
+     "element": "The refuse collection vehicle of claim 4,",
+     "reference": "Koga",
+     "where": "the figures and the Detailed Description",
+     "features": [],
+     "quote": "Referring to the figures and the Detailed Description, Koga discloses the claimed invention"
+    },
+    {
+     "claim": 5,
+     "element": "wherein a portion of the floor is curved inward to define a space corresponding to the at least one battery compartment.",
+     "reference": "Koga",
+     "where": "",
+     "features": [],
+     "quote": "Koga discloses the claimed invention except for a portion of the floor is curved inward to define a space corresponding to the at least one battery compartment. it would have been an obvious matter of design choice to make the different portions of a portion of the floor is curved inward to define a space corresponding to the at least one battery compartment to provide more space in the refuse collection body of whatever form or shape was desired or expedient."
+    },
+    {
+     "claim": 7,
+     "element": "The refuse collection vehicle of claim 6,",
+     "reference": "Koga",
+     "where": "the figures and the Detailed Description",
+     "features": [],
+     "quote": "Referring to the figures and the Detailed Description, Koga discloses the claimed invention"
+    },
+    {
+     "claim": 7,
+     "element": "wherein the at least one panel is curved inward to define a space corresponding to the at least one battery compartment.",
+     "reference": "Koga",
+     "where": "",
+     "features": [],
+     "quote": "Koga discloses the claimed invention except for the at least one panel is curved inward to define a space corresponding to the at least one battery compartment. it would have been an obvious matter of design choice to make the different portions of the at least one panel is curved inward to define a space corresponding to the at least one battery compartment to provide more space in the refuse collection body of whatever form or shape was desired or expedient."
+    },
+    {
+     "claim": 17,
+     "element": "The refuse collection vehicle of claim 16,",
+     "reference": "Koga",
+     "where": "the figures and the Detailed Description",
+     "features": [],
+     "quote": "Referring to the figures and the Detailed Description, Koga discloses the claimed invention"
+    },
+    {
+     "claim": 17,
+     "element": "wherein the at least one support structure is angled downwards towards a center line of the interior volume.",
+     "reference": "Koga",
+     "where": "",
+     "features": [],
+     "quote": "Koga discloses the claimed invention except for the at least one support structure is angled downwards towards a center line of the interior volume. It would have been an obvious matter of design choice to make the different portions of the at least one support structure is angled downwards towards a center line of the interior volume to reduce the occupied volume, of whatever form or shape was desired or expedient."
+    }
+   ]
+  },
+  {
+   "id": "R4",
+   "ground": "103",
+   "statute": "103",
+   "claims": [
+    8
+   ],
+   "references": [
+    "Koga",
+    "Boivin"
+   ],
+   "quote": "Claim(s) 8 is/are rejected under 35 U.S.C.",
+   "rationale": {
+    "text": "adding Boivin's ejector to Koga would facilitate and expedite removal of refuse from the refuse collection area.",
+    "quote": "Therefore, it would have been obvious to a person of ordinary skill in the art before the effective filing date of the invention to add the Boivin teachings of an ejector configured to eject refuse from the refuse collection area into the Koga, to facilitate and expedite removal of refuse from the refuse collection area."
+   },
+   "builds_on": null,
+   "by_reference": [],
+   "acknowledged_missing": [
+    {
+     "claim": 8,
+     "reference": "Koga",
+     "quote": "Koga fails to teach as disclosed by Boivin: The refuse collection vehicle of claim 3, further comprising an ejector configured to eject refuse from the refuse collection area"
+    }
+   ],
+   "mappings": [
+    {
+     "claim": 8,
+     "element": "The refuse collection vehicle of claim 3",
+     "reference": "Koga",
+     "where": "claim 3",
+     "features": [],
+     "quote": "Koga fails to teach as disclosed by Boivin: The refuse collection vehicle of claim 3"
+    },
+    {
+     "claim": 8,
+     "element": "further comprising an ejector configured to eject refuse from the refuse collection area",
+     "reference": "Boivin",
+     "where": "claim 8",
+     "features": [
+      {
+       "feature": "an ejector configured to eject refuse from the refuse collection area",
+       "where": "item 34",
+       "kind": "text"
+      }
+     ],
+     "quote": "further comprising an ejector configured to eject refuse from the refuse collection area (item 34)"
+    }
+   ]
+  },
+  {
+   "id": "R5",
+   "ground": "103",
+   "statute": "103",
+   "claims": [
+    19,
+    20,
+    21,
+    22,
+    23
+   ],
+   "references": [
+    "Koga",
+    "Murphy"
+   ],
+   "quote": "Claim(s) 19-23 is/are rejected under 35 U.S.C.",
+   "rationale": {
+    "text": "a person of ordinary skill would add the battery compartment teachings into Koga to increase the number of batteries and thereby increase the capacity of the electric system.",
+    "quote": "Therefore, it would have been obvious to a person of ordinary skill in the art before the effective filing date of the invention to add the Boivin teachings of the at least one battery compartment comprises: a first battery compartment positioned proximate a first side of the interior volume; and a second battery compartment positioned proximate a second side of the interior volume opposite the first side of the interior volume into the Koga, to increase the number of the batteries to increase the capacity of the electric system."
+   },
+   "builds_on": null,
+   "by_reference": [],
+   "acknowledged_missing": [
+    {
+     "claim": 19,
+     "reference": "Koga",
+     "quote": "Koga fails to teach as disclosed by Murphy"
+    },
+    {
+     "claim": 23,
+     "reference": "Koga",
+     "quote": "Koga fails to teach as disclosed by Murphy"
+    }
+   ],
+   "mappings": [
+    {
+     "claim": 19,
+     "element": "a first battery compartment positioned proximate a first side of the interior volume",
+     "reference": "Murphy",
+     "where": "items 60 arranged in 3060 left bottom side",
+     "features": [
+      {
+       "feature": "items 60 arranged in 3060 left bottom side",
+       "where": "items 60, 3060",
+       "kind": "text"
+      }
+     ],
+     "quote": "Koga fails to teach as disclosed by Murphy: The refuse collection vehicle of claim 1, wherein the at least one battery compartment comprises: a first battery compartment positioned proximate a first side of the interior volume (items 60 arranged in 3060 left bottom side)"
+    },
+    {
+     "claim": 19,
+     "element": "a second battery compartment positioned proximate a second side of the interior volume opposite the first side of the interior volume",
+     "reference": "Murphy",
+     "where": "items 60 arranged in 3060 right bottom side",
+     "features": [
+      {
+       "feature": "items 60 arranged in 3060 right bottom side",
+       "where": "items 60, 3060",
+       "kind": "text"
+      }
+     ],
+     "quote": "a second battery compartment positioned proximate a second side of the interior volume opposite the first side of the interior volume (items 60 arranged in 3060 right bottom side)"
+    },
+    {
+     "claim": 20,
+     "element": "cabling that electrically couples one or more batteries in the first battery compartment and one or more batteries in the second battery compartment to a battery management system",
+     "reference": "Murphy",
+     "where": "col. 16, l 48-61",
+     "features": [],
+     "quote": "further comprising cabling that electrically couples one or more batteries in the first battery compartment and one or more batteries in the second battery compartment to a battery management system (Murphy, ¶ col. 16, l 48-61)"
+    },
+    {
+     "claim": 21,
+     "element": "a channel extending between the first battery compartment and the second battery compartment",
+     "reference": "Murphy",
+     "where": "col. 16, l 48-61",
+     "features": [],
+     "quote": "further comprising a channel extending between the first battery compartment and the second battery compartment, wherein the cabling is positioned within the channel (Murphy, ¶ col. 16, l 48-61)"
+    },
+    {
+     "claim": 21,
+     "element": "wherein the cabling is positioned within the channel",
+     "reference": "Murphy",
+     "where": "col. 16, l 48-61",
+     "features": [],
+     "quote": "wherein the cabling is positioned within the channel (Murphy, ¶ col. 16, l 48-61)"
+    },
+    {
+     "claim": 22,
+     "element": "a third battery compartment positioned proximate the first side of the interior volume",
+     "reference": "Koga, as modified above",
+     "where": "items 60 arranged in 3060 left top side",
+     "features": [
+      {
+       "feature": "items 60 arranged in 3060 left top side",
+       "where": "items 60, 3060",
+       "kind": "text"
+      }
+     ],
+     "quote": "a third battery compartment positioned proximate the first side of the interior volume (items 60 arranged in 3060 left top side)"
+    },
+    {
+     "claim": 22,
+     "element": "a fourth battery compartment positioned proximate the second side of the interior volume",
+     "reference": "Koga, as modified above",
+     "where": "items 60 arranged in 3060 right top side",
+     "features": [
+      {
+       "feature": "items 60 arranged in 3060 right top side",
+       "where": "items 60, 3060",
+       "kind": "text"
+      }
+     ],
+     "quote": "a fourth battery compartment positioned proximate the second side of the interior volume (items 60 arranged in 3060 right top side)"
+    },
+    {
+     "claim": 23,
+     "element": "wherein the one or more batteries comprises 20 batteries",
+     "reference": "Murphy",
+     "where": "fig. 44, items 60",
+     "features": [
+      {
+       "feature": "items 60",
+       "where": "fig. 44",
+       "kind": "text"
+      }
+     ],
+     "quote": "Koga fails to teach as disclosed by Murphy: The refuse collection vehicle of claim 1, wherein the one or more batteries comprises 20 batteries (fig. 44, items 60)"
+    }
+   ]
+  }
+ ],
+ "row_notes": {},
+ "final": false,
+ "final_quote": null,
+ "claim_status": [],
+ "interpretations": [
+  {
+   "kind": "other",
+   "claims": [],
+   "limitation": "",
+   "quote": "will be deemed met by an element in the prior art capable of performing the function recited in connection with"
+  }
+ ],
+ "prior_rounds": [],
+ "not_expressible": [],
+ "read_by": "claude-opus-5-5 via claude -p (lane REALSET reader, patents/action-reading@1, realset-statements/0.1), not confirmed by a person"
+}

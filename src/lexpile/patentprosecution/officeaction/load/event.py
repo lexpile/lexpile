@@ -36,7 +36,7 @@ from dataclasses import dataclass, field
 from pathlib import Path
 from typing import Callable
 
-from ..model import normalize
+from ..model import item_numerals, normalize
 from . import reading as rd
 from .build import Built, load_pack
 from .figures import labels_in
@@ -224,6 +224,9 @@ _SECTION = re.compile(r"^=== (ABSTRACT|ABST|SPEC|CLM)(?: \(([^)]*)\))? ===\s*$",
 _SEC_HEAD = re.compile(r"^\W*(?:ABST|SPEC|CLM)\s+\d{8}(?:\s+\d+){0,2}(?:\s+\d{4}-\d{2}-\d{2})?\s*")
 
 
+_EVENT_HEADING_RX = re.compile(r"^=== (?:ABSTRACT|ABST|SPEC|CLM)\b[^\n]*===[ \t]*$", re.M)
+
+
 def sections(text: str) -> dict[str, str]:
     """{"ABST"|"SPEC"|"CLM": section text} from the event layout's "=== SPEC (as filed, date) ===" headings."""
     parts = _SECTION.split(text)
@@ -285,7 +288,7 @@ AS_FILED_SUFFIX = ".as_filed.txt"
 
 def publication_text(*, label: str, number: str, published: str | None, source: str, abstract: str | None,
                      paragraphs: list[tuple[str, str]], claims: list[tuple[int, str]],
-                     title: str | None = None) -> str:
+                     title: str | None = None, inventors: list[str] | None = None) -> str:
     """A publication's text in the event layout ("=== ABST/SPEC/CLM (...) ==="), so ``reference_passages_event``
     keys it: each paragraph on its own line under its printed label "[NNNN]", claims "N. text". ``paragraphs`` are
     (printed label, text) in order; every label must be a printed one (the caller refuses a page without them)."""
@@ -298,6 +301,8 @@ def publication_text(*, label: str, number: str, published: str | None, source: 
              f"this one), whose paragraph numbers need not be the publication's.", ""]
     if title:
         lines += [f"TITLE: {title}", ""]
+    if inventors:  # lane RECFIX: the publication's own bibliographic data, compared with the action's citation
+        lines += ["INVENTORS: " + "; ".join(inventors), ""]
     if abstract:
         lines += [f"=== ABST ({where}) ===", re.sub(r"\s+", " ", abstract).strip(), ""]
     lines += [f"=== SPEC ({where}) ==="]
@@ -338,8 +343,47 @@ def use_publication_text(out: Path, entry: dict, number: str) -> list[str] | Non
     entry["source_note"] = (f"The text is the publication's own, with its printed [NNNN] paragraph numbers "
                             f"({pub.name}); it replaces the application-as-filed copy from the event folder, kept as "
                             f"{asf.name}, whose paragraph numbers did not always match the ones the examiner cites.")
+    cit_notes = publication_citation(entry, text)
     return [f"text replaced by the publication's own ({pub.name}; {sum(1 for k in passages if k.startswith('['))} "
-            f"printed paragraphs); the as-filed copy is kept as {asf.name}"] + notes
+            f"printed paragraphs); the as-filed copy is kept as {asf.name}"] + notes + cit_notes
+
+
+def _fold(s: str) -> str:
+    return re.sub(r"[^a-z0-9]+", " ", (s or "").lower()).strip()
+
+
+def publication_citation(entry: dict, text: str) -> list[str]:
+    """Lane RECFIX: the citation printed for a publication is the publication's own where the text file carries its
+    bibliographic data (the "TITLE:" and "INVENTORS:" lines written by examples/publication_texts.py). The action's
+    citation ("Boivin et al. (US 20230016127, VIBRATION DAMPING MOUNTS …)") is kept when it agrees; when its title or
+    its first-named inventor disagrees with the publication's (real_18792139: Boivin cited under Koga's title), the
+    publication's title and inventor are used, the action's words are kept in ``action_citation`` and a note (caveat)
+    says so. Code only: the comparison is of words, case and punctuation aside."""
+    head = text[:_EVENT_HEADING_RX.search(text).start()] if _EVENT_HEADING_RX.search(text) else ""
+    title = next((ln[6:].strip() for ln in head.splitlines() if ln.startswith("TITLE:")), "")
+    inventors = next(([x.strip() for x in ln[10:].split(";") if x.strip()] for ln in head.splitlines()
+                      if ln.startswith("INVENTORS:")), [])
+    cit = entry.get("citation") or ""
+    m = re.fullmatch(r"\s*(?P<name>[^()]*?)\s*\((?P<num>[^,()]+)(?:,\s*(?P<title>.+))?\)\s*", cit)
+    if not m or not (title or inventors):
+        return []
+    name = re.sub(r"\s*,?\s*et\s+al\.?\s*$", "", m["name"]).strip()
+    surnames = {_fold(n.split()[-1]) for n in inventors if n.split()}
+    bad_title = bool(title) and bool(m["title"]) and _fold(m["title"]) != _fold(title)
+    bad_name = bool(inventors) and bool(name) and _fold(name.split()[-1]) not in surnames
+    if not (bad_title or bad_name):
+        return []
+    if bad_name:
+        last = inventors[0].split()[-1]
+        name = last.title() if last.isupper() else last
+    lead = name + (" et al." if len(inventors) > 1 or (not inventors and "et al" in m["name"]) else "")
+    new = f"{lead} ({m['num'].strip()}" + (f", {title or m['title'].strip()}" if m["title"] else "") + ")"
+    entry["action_citation"] = cit
+    entry["citation"] = new
+    what = " and ".join(x for x in (f"title “{title}”" if bad_title else "",
+                                     f"inventors {', '.join(inventors)}" if bad_name else "") if x)
+    return [f"citation: the action cites this reference as “{cit}”, but the publication's own data give {what}; the "
+            f"publication's is used (“{new}”); the action's wording is kept as action_citation"]
 
 
 # ------------------------------------------------------------------ the event
@@ -1033,7 +1077,7 @@ def load_event(event_dir: str | Path, out_dir: str | Path, *, reader: Callable |
     m["caveats"] = event_caveats(ev, st, raw, clean_log, fig_stats) + keep + \
         [f"STATEMENTS: {x}" for x in st_dropped] + [f"READING: {x}" for x in patch_notes] + \
         [f"REFERENCES: {x}" for x in ref_notes] + [f"FIGURES: {x}" for x in fig_notes] + \
-        [f"CROSS-CHECK: {x}" for x in cross] + \
+        [f"CROSS-CHECK: {x}" for x in cross] + [f"PINPOINTS: {x}" for x in pinpoint_caveats(m)] + \
         [f"CLAIMS: claim {n}: {x[len(NOT_CLEANED):]}" for n, xs in sorted(clean_log.items()) for x in xs
          if x.startswith(NOT_CLEANED)]
     if raw is not None and reading_final is not None and bool(reading_final) != m["final"]:
@@ -1047,6 +1091,60 @@ def load_event(event_dir: str | Path, out_dir: str | Path, *, reader: Callable |
     (out / "matter.json").write_text(json.dumps(m, indent=1, ensure_ascii=False), encoding="utf-8")
     (out / "matter.drafter.json").write_text(json.dumps(drafter_view(m), indent=1, ensure_ascii=False), encoding="utf-8")
     return built
+
+
+_COL_LINE = re.compile(r"\b(?:col(?:umn|s?\.)?\s*\d+|\d+\s*:\s*\d+)", re.I)
+
+
+def pinpoint_caveats(m: dict) -> list[str]:
+    """Lane RECFIX D1: the examiner's pinpoints the loaded texts cannot read, per reference, in plain words with what
+    would be needed: a column:line place on a text not keyed by column and line (a granted patent held as its
+    application as filed); a claim of a patent whose issued claims are not loaded; a reference numeral ("item 20"),
+    which names a part, not a passage. Code only (the pinpoint's form and the index's keys)."""
+    refs = {e["id"]: e for e in m.get("references", []) if e.get("kind") == "prior_art"}
+    found: dict = {}
+    for r in m.get("rejections", []):
+        for mp in r.get("mappings", []):
+            e = refs.get(mp.get("reference"))
+            if e is None or mp.get("acknowledged_missing"):
+                continue
+            keys = list(e.get("passages") or {})
+            for w in [mp.get("where") or ""] + [f.get("where") or "" for f in mp.get("features") or []]:
+                w = w.strip()
+                if not w:
+                    continue
+                kind = ("col" if _COL_LINE.match(w) and not any(re.fullmatch(r"\d+:\d+.*", k) for k in keys) else
+                        "claim" if re.match(r"(?:claims?|cls?\.)\s*\d+", w, re.I) and e.get("source_kind") == "patent"
+                        and not any(k.startswith("claim ") for k in keys) else
+                        "item" if item_numerals(w) else None)
+                if kind:
+                    got = found.setdefault((e["id"], kind), {})
+                    got.setdefault(w, [])
+                    if mp["element"] not in got[w]:
+                        got[w].append(mp["element"])
+    out = []
+    for (rid, kind), places in found.items():
+        e = refs[rid]
+        name = f"{e.get('short')} ({e.get('number') or e.get('citation')})"
+        listed = "; ".join(f"{w!r} for {', '.join(els)}" for w, els in places.items())
+        patent = e.get("source_kind") == "patent" and not str(e.get("text_file", "")).endswith(".patent.txt")
+        held = ("a granted patent held as its application as filed, keyed by paragraph" if patent
+                else "keyed by paragraph" if any(k.startswith("[") for k in e.get("passages") or {}) else "")
+        if kind == "col":
+            out.append(f"{name}, {held or 'not keyed by column and line'}: the action cites it by column and line "
+                       f"({listed}). Those places cannot be read in this text, and a quotation cited to one is never "
+                       f"verified at its place. Needed: the granted patent's printed text with its column and line "
+                       f"numbers (or its PDF), loaded with column:line keys.")
+        elif kind == "claim":
+            out.append(f"{name}: the action cites its claims ({listed}), but the text held is the application as filed, "
+                       f"whose claims are not the issued claims, so no 'claim N' key exists. Needed: the issued claims "
+                       f"of the patent, loaded as 'claim N' keys.")
+        else:
+            out.append(f"{name}: the action cites reference numerals as places ({listed}). A numeral names a part, not "
+                       f"a passage: code offers the paragraphs that name it as candidates to a same-passage question, "
+                       f"never as the place"
+                       + ("; no drawing of this reference is in the record" if not e.get("figures") else "") + ".")
+    return out
 
 
 def event_read_by(ev: Event, st, raw) -> dict:

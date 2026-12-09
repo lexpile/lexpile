@@ -1,0 +1,1312 @@
+{
+ "lexpile": "0.3",
+ "id": "18746849-td-plus-pull-up-7",
+ "title": "Response to Office Action",
+ "pack": "us-patent-prosecution@0.3",
+ "metadata": {
+  "application": "18746849",
+  "strategy": "td-plus-pull-up-7",
+  "generator": "lexpile 0.3.0",
+  "compiled_with_errors": false,
+  "confidence": {
+   "note": "Two figures, never multiplied together. INTEGRITY estimates P(no bad item | every integrity check accepted): citations, quotations, absences, figure readings and amendment support good, the prose saying what the program says, and no sentence characterizing our own specification or claims. PERSUASION is the judge-only estimate that the persuasion points hold; whether the examiner agrees is decided by the examiner's next action, which judge rates alone do not give. Neither covers whether the office action was read into the record correctly.",
+   "gate": {
+    "compared": "integrity P(no bad item | all accepted)",
+    "threshold": 0.99,
+    "all_correct": 0.9989,
+    "floor": 0.9989,
+    "expected_undetected_defects": 0.0011,
+    "status": "integrity NOT MEASURED: figure computed from assumed rates",
+    "require_measured": false
+   },
+   "scores": {
+    "gate": "passed",
+    "persuasiveness": {
+     "score": 0.0452,
+     "status": "estimate",
+     "label": "judge only, per rejection; unmeasured (assumed rates); not combined with any base rate"
+    },
+    "robustness": {
+     "score": null,
+     "status": "not estimated (deferred)",
+     "label": null
+    },
+    "assertiveness": {
+     "score": null,
+     "status": "not estimated (deferred)",
+     "label": null
+    }
+   },
+   "integrity": {
+    "judgments": 1,
+    "measured": 0,
+    "assumed": 1,
+    "all_correct": 0.9989,
+    "floor": 0.9989,
+    "expected_undetected_defects": 0.0011,
+    "prior_bad": 0.05,
+    "prior_bad_status": "assumed",
+    "measured_status": "integrity NOT MEASURED: figure computed from assumed rates",
+    "allowance_classes": {},
+    "catch_all_if_all_bad": 0.98,
+    "exact_checks": {
+     "exact": 6,
+     "allowance_classes": {},
+     "what": "exact (q = 0): verbatim quotation at a resolved pinpoint after normalization only, claim wording, authority words in a pinned copy; every other match is counted in its allowance class"
+    },
+    "extraction": {
+     "recall": 1.0,
+     "status": "program-built: every citation is in the program (recall 1 by construction)"
+    },
+    "errors": 0
+   },
+   "composition": {
+    "facts_quoted_only": 3,
+    "facts_paraphrased": 0,
+    "own_document_paraphrases": 0,
+    "absences": 0,
+    "claim_recitations": 3,
+    "figure_readings": 0,
+    "authorities": 0,
+    "filed": 0,
+    "examiner_statements": 3,
+    "unsourced_assertions": 0,
+    "arguments": 4,
+    "arguments_by_scheme": {
+     "no-anticipation-mischaracterized": 3,
+     "terminal-disclaimer-filed": 1
+    },
+    "inferences": 1,
+    "inferences_backed": 0,
+    "inferences_unbacked": 1,
+    "inferences_implicit": 0
+   },
+   "persuasion_by_rejection": {
+    "label": "judge only, per rejection; unmeasured (assumed rates); not combined with any base rate",
+    "counts": {
+     "answered-and-carrying": [
+      "R1"
+     ],
+     "answered-doubtful": [
+      "R2"
+     ],
+     "unanswered": [],
+     "held in abeyance": [],
+     "no live claims": []
+    },
+    "weakest": {
+     "rejection": "R2",
+     "status": "answered-doubtful",
+     "estimate": 0.0452
+    }
+   },
+   "persuasion": {
+    "judgments": 17,
+    "measured": 0,
+    "assumed": 17,
+    "all_correct": 0.0362,
+    "floor": 0.0,
+    "label": "judge only; no base rate set",
+    "prior": null,
+    "combined": null,
+    "truth_label": "the examiner's next action",
+    "errors": 0
+   }
+  },
+  "pack_file": {
+   "id": "us-patent-prosecution",
+   "version": "0.3.5",
+   "sha256": "ef0fe9b23a9bcab5ac5775e8aa341543f6ad3012b44414d1663aa068d1004b45"
+  }
+ },
+ "sections": [
+  {
+   "id": "amendments",
+   "heading": "Amendments to the Claims"
+  },
+  {
+   "id": "R1",
+   "heading": "Rejection of Claims 1–3, 5–10, 12–17 and 19–20 for Double Patenting"
+  },
+  {
+   "id": "R2",
+   "heading": "Rejection of Claims 1–20 under 35 U.S.C. § 102(a)(1)"
+  },
+  {
+   "id": "closing",
+   "heading": "Conclusion"
+  }
+ ],
+ "sources": [
+  {
+   "id": "oa",
+   "kind": "office_action",
+   "citation": "Office Action",
+   "short": "Office Action"
+  },
+  {
+   "id": "mpep",
+   "kind": "mpep",
+   "citation": "MPEP",
+   "version": "Rev. 01.2024 (the latest on uspto.gov on 8 December 2026); each rule's section revision mark is in its verification record"
+  },
+  {
+   "id": "verdegaal",
+   "kind": "case",
+   "citation": "Verdegaal Bros. v. Union Oil Co. of Cal., 814 F.2d 628, {pin} (Fed. Cir. 1987)",
+   "short": "Verdegaal, 814 F.2d at {pin}"
+  },
+  {
+   "id": "claims",
+   "kind": "claims",
+   "citation": "claim {pin}"
+  },
+  {
+   "id": "wiryadinata",
+   "kind": "prior_art",
+   "citation": "Wiryadinata et al. U.S. PGPub 2014/0251965",
+   "short": "Wiryadinata"
+  }
+ ],
+ "sentences": [
+  {
+   "id": "s1",
+   "type": "amendment",
+   "section": "amendments",
+   "text": "Claim 1 is amended to incorporate the limitations of claim 7, and claim 7 is cancelled",
+   "declaration": "needs_support"
+  },
+  {
+   "id": "s2",
+   "type": "amendment",
+   "section": "amendments",
+   "text": "Claim 8 is amended to incorporate the limitations of claim 14, and claim 14 is cancelled",
+   "declaration": "needs_support"
+  },
+  {
+   "id": "s3",
+   "type": "amendment",
+   "section": "amendments",
+   "text": "Claim 15 is amended to incorporate the limitations of claim 20, and claim 20 is cancelled",
+   "declaration": "needs_support"
+  },
+  {
+   "id": "s4",
+   "type": "amendment",
+   "section": "amendments",
+   "text": "Claim 6 is amended to replace “in response to receiving a downtime activity” with “in response to receiving the downtime activity”",
+   "declaration": "needs_support"
+  },
+  {
+   "id": "s5",
+   "type": "amendment",
+   "section": "amendments",
+   "text": "Claim 13 is amended to replace “in response to receiving a downtime activity” with “in response to receiving the downtime activity”",
+   "declaration": "needs_support"
+  },
+  {
+   "id": "s6",
+   "type": "amendment",
+   "section": "amendments",
+   "text": "Claim 19 is amended to replace “in response to receiving a downtime activity” with “in response to receiving the downtime activity”",
+   "declaration": "needs_support"
+  },
+  {
+   "id": "s7",
+   "type": "examiner_position",
+   "section": "R1",
+   "text": "The Office Action rejects claims 1–3, 5–10, 12–17 and 19–20 on the ground of double patenting over US12042887",
+   "support": [
+    {
+     "source": "oa",
+     "locator": {
+      "scheme": "pinpoint",
+      "text": "passim"
+     },
+     "verification": {
+      "status": "unchecked"
+     }
+    }
+   ]
+  },
+  {
+   "id": "s8",
+   "type": "rule",
+   "section": "R1",
+   "text": "A rejection based on a nonstatutory type of double patenting can be avoided by filing a terminal disclaimer in the application or proceeding in which the rejection is made",
+   "support": [
+    {
+     "source": "mpep",
+     "locator": {
+      "scheme": "section",
+      "section": "804.02, subsection II"
+     },
+     "verification": {
+      "status": "verified",
+      "note": "checked against MPEP 804.02, subsection II by a model, not a person (2026-12-08); text sha256 8012ffa52288"
+     },
+     "quote": "A rejection based on a nonstatutory type of double patenting can be avoided by filing a terminal disclaimer in the application or proceeding in which the rejection is made"
+    }
+   ]
+  },
+  {
+   "id": "s9",
+   "type": "procedural",
+   "section": "R1",
+   "text": "Without conceding the merits of the rejection, Applicant files with this reply a terminal disclaimer over U.S. Patent No. 12,042,887"
+  },
+  {
+   "id": "s10",
+   "type": "procedural",
+   "section": "R1",
+   "text": "Applicant states that this application and U.S. Patent No. 12,042,887 are commonly owned"
+  },
+  {
+   "id": "s11",
+   "type": "argument",
+   "section": "R1",
+   "text": "The terminal disclaimer obviates the double patenting rejection of claims 1–3, 5–6, 8–10, 12–13, 15–17 and 19",
+   "challenges": [
+    "s7"
+   ]
+  },
+  {
+   "id": "s12",
+   "type": "conclusion",
+   "section": "R1",
+   "text": "The double patenting rejection of claims 1–3, 5–6, 8–10, 12–13, 15–17 and 19 is therefore answered",
+   "resolves": [
+    "R1"
+   ]
+  },
+  {
+   "id": "s13",
+   "type": "examiner_position",
+   "section": "R2",
+   "text": "The Office Action rejects claims 1–20 under 35 U.S.C. § 102(a)(1) as anticipated by Wiryadinata",
+   "support": [
+    {
+     "source": "oa",
+     "locator": {
+      "scheme": "pinpoint",
+      "text": "passim"
+     },
+     "verification": {
+      "status": "unchecked"
+     }
+    }
+   ]
+  },
+  {
+   "id": "s14",
+   "type": "examiner_position",
+   "section": "R2",
+   "text": "The Office Action asserts that Wiryadinata discloses “in response to receiving a downtime activity, send an enable command to the welding device, via the communication circuitry” at ¶36 and 45, pointing to “turning on power supply”",
+   "support": [
+    {
+     "source": "oa",
+     "locator": {
+      "scheme": "pinpoint",
+      "text": "passim"
+     },
+     "verification": {
+      "status": "unchecked"
+     }
+    }
+   ],
+   "attrs": {
+    "mapping": "mischaracterized"
+   }
+  },
+  {
+   "id": "s15",
+   "type": "rule",
+   "section": "R2",
+   "text": "A claim is anticipated only if each and every element as set forth in the claim is found, either expressly or inherently described, in a single prior art reference",
+   "support": [
+    {
+     "source": "verdegaal",
+     "locator": {
+      "scheme": "page",
+      "page": "631"
+     },
+     "verification": {
+      "status": "verified",
+      "note": "checked against Verdegaal Bros. v. Union Oil Co. of Cal., 814 F.2d 628, 631 (Fed. Cir. 1987); MPEP 2131 by a model, not a person (2026-12-08); text sha256 085fa0964377"
+     },
+     "quote": "A claim is anticipated only if each and every element as set forth in the claim is found, either expressly or inherently described, in a single prior art reference"
+    },
+    {
+     "source": "mpep",
+     "locator": {
+      "scheme": "section",
+      "section": "2131"
+     },
+     "verification": {
+      "status": "verified",
+      "note": "checked against Verdegaal Bros. v. Union Oil Co. of Cal., 814 F.2d 628, 631 (Fed. Cir. 1987); MPEP 2131 by a model, not a person (2026-12-08); text sha256 085fa0964377"
+     },
+     "quote": "A claim is anticipated only if each and every element as set forth in the claim is found, either expressly or inherently described, in a single prior art reference"
+    }
+   ]
+  },
+  {
+   "id": "s16",
+   "type": "claim_language",
+   "section": "R2",
+   "text": "Claim 1, as amended, recites “in response to receiving a downtime activity, send an enable command to the welding device, via the communication circuitry”",
+   "support": [
+    {
+     "source": "claims",
+     "locator": {
+      "scheme": "pinpoint",
+      "text": "1"
+     },
+     "quote": "in response to receiving a downtime activity, send an enable command to the welding device, via the communication circuitry",
+     "verification": {
+      "status": "verified"
+     }
+    }
+   ]
+  },
+  {
+   "id": "s17",
+   "type": "examiner_position",
+   "section": "R2",
+   "text": "The Office Action states: “in response to receiving a downtime activity, send an enable command (e.g. turning on power supply) to the welding device, via the communication circuitry (e.g. ¶36 and 45)”",
+   "support": [
+    {
+     "source": "oa",
+     "locator": {
+      "scheme": "pinpoint",
+      "text": "passim"
+     },
+     "verification": {
+      "status": "unchecked"
+     },
+     "quote": "in response to receiving a downtime activity, send an enable command (e.g. turning on power supply) to the welding device, via the communication circuitry (e.g. ¶36 and 45)"
+    }
+   ]
+  },
+  {
+   "id": "s18",
+   "type": "examiner_position",
+   "section": "R2",
+   "text": "The Office Action states: “receive welding data (e.g. weld signal) from the welding device during a first time period (e.g. idle delay period or monitoring delay period)”",
+   "support": [
+    {
+     "source": "oa",
+     "locator": {
+      "scheme": "pinpoint",
+      "text": "passim"
+     },
+     "verification": {
+      "status": "unchecked"
+     },
+     "quote": "receive welding data (e.g. weld signal) from the welding device during a first time period (e.g. idle delay period or monitoring delay period)"
+    }
+   ]
+  },
+  {
+   "id": "s19",
+   "type": "examiner_position",
+   "section": "R2",
+   "text": "The Office Action states: “in response to receiving a downtime activity (e.g. shut down welding power source)”",
+   "support": [
+    {
+     "source": "oa",
+     "locator": {
+      "scheme": "pinpoint",
+      "text": "passim"
+     },
+     "verification": {
+      "status": "unchecked"
+     },
+     "quote": "in response to receiving a downtime activity (e.g. shut down welding power source)"
+    }
+   ]
+  },
+  {
+   "id": "s20",
+   "type": "fact",
+   "section": "R2",
+   "text": "Wiryadinata states: “Upon receiving the high value weld signal 176 at time t6, the supervising circuitry transitions from the first monitoring mode 198 to the second welding mode 200”",
+   "support": [
+    {
+     "source": "wiryadinata",
+     "locator": {
+      "scheme": "paragraph",
+      "para": "[0045]"
+     },
+     "quote": "Upon receiving the high value weld signal 176 at time t6, the supervising circuitry transitions from the first monitoring mode 198 to the second welding mode 200",
+     "verification": {
+      "status": "verified",
+      "note": "the fact is the quotation itself, found by code; no judge was asked; quote checked against the passage at [0045]"
+     }
+    }
+   ]
+  },
+  {
+   "id": "s21",
+   "type": "fact",
+   "section": "R2",
+   "text": "Wiryadinata states: “the supervising circuitry in the second welding mode 200 distributes input power to turn on the power conversion circuitry, the welding accessory (e.g., wire feeder), the fan (e.g., conversion fan), and the tool (e.g., grinder) at t7”",
+   "support": [
+    {
+     "source": "wiryadinata",
+     "locator": {
+      "scheme": "paragraph",
+      "para": "[0045]"
+     },
+     "quote": "the supervising circuitry in the second welding mode 200 distributes input power to turn on the power conversion circuitry, the welding accessory (e.g., wire feeder), the fan (e.g., conversion fan), and the tool (e.g., grinder) at t7",
+     "verification": {
+      "status": "verified",
+      "note": "the fact is the quotation itself, found by code; no judge was asked; quote checked against the passage at [0045]"
+     }
+    }
+   ]
+  },
+  {
+   "id": "s22",
+   "type": "fact",
+   "section": "R2",
+   "text": "Wiryadinata states: “the supervising circuitry 14 may close the weld switch 74 and re-enter the welding mode upon receipt of the weld signal”",
+   "support": [
+    {
+     "source": "wiryadinata",
+     "locator": {
+      "scheme": "paragraph",
+      "para": "[0036]"
+     },
+     "quote": "the supervising circuitry 14 may close the weld switch 74 and re-enter the welding mode upon receipt of the weld signal",
+     "verification": {
+      "status": "verified",
+      "note": "the fact is the quotation itself, found by code; no judge was asked; quote checked against the passage at [0036]"
+     }
+    }
+   ]
+  },
+  {
+   "id": "s23",
+   "type": "argument",
+   "section": "R2",
+   "text": "Wiryadinata turns its power supplies on upon receipt of the weld signal, which the Office Action maps to the claimed welding data, and the cited passages do not describe turning them on in response to the shut down of the welding power source, which the Office Action maps to the claimed downtime activity.",
+   "declaration": "needs_support"
+  },
+  {
+   "id": "s24",
+   "type": "argument",
+   "section": "R2",
+   "text": "The cited passage of Wiryadinata does not disclose “in response to receiving a downtime activity, send an enable command to the welding device, via the communication circuitry” as recited in claim 1 as amended",
+   "challenges": [
+    "s14"
+   ]
+  },
+  {
+   "id": "s25",
+   "type": "examiner_position",
+   "section": "R2",
+   "text": "The Office Action asserts that Wiryadinata discloses “in response to receiving a downtime activity, sending an enable command to the welding device, via the communication circuitry” at ¶36 and 45, pointing to “turning on power supply”",
+   "support": [
+    {
+     "source": "oa",
+     "locator": {
+      "scheme": "pinpoint",
+      "text": "passim"
+     },
+     "verification": {
+      "status": "unchecked"
+     }
+    }
+   ],
+   "attrs": {
+    "mapping": "mischaracterized"
+   }
+  },
+  {
+   "id": "s26",
+   "type": "claim_language",
+   "section": "R2",
+   "text": "Claim 8, as amended, recites “in response to receiving a downtime activity, sending an enable command to the welding device, via the communication circuitry”",
+   "support": [
+    {
+     "source": "claims",
+     "locator": {
+      "scheme": "pinpoint",
+      "text": "8"
+     },
+     "quote": "in response to receiving a downtime activity, sending an enable command to the welding device, via the communication circuitry",
+     "verification": {
+      "status": "verified"
+     }
+    }
+   ]
+  },
+  {
+   "id": "s27",
+   "type": "procedural",
+   "section": "R2",
+   "text": "As to this position, Applicant also relies on Wiryadinata [0045] and Wiryadinata [0036], quoted above"
+  },
+  {
+   "id": "s28",
+   "type": "argument",
+   "section": "R2",
+   "text": "The cited passage of Wiryadinata does not disclose “in response to receiving a downtime activity, sending an enable command to the welding device, via the communication circuitry” as recited in claim 8 as amended",
+   "challenges": [
+    "s25"
+   ]
+  },
+  {
+   "id": "s29",
+   "type": "examiner_position",
+   "section": "R2",
+   "text": "The Office Action asserts that Wiryadinata discloses “in response to receiving a downtime activity, send an enable command to the welding device, via the communication circuitry” at ¶36 and 45, pointing to “turning on power supply”",
+   "support": [
+    {
+     "source": "oa",
+     "locator": {
+      "scheme": "pinpoint",
+      "text": "passim"
+     },
+     "verification": {
+      "status": "unchecked"
+     }
+    }
+   ],
+   "attrs": {
+    "mapping": "mischaracterized"
+   }
+  },
+  {
+   "id": "s30",
+   "type": "claim_language",
+   "section": "R2",
+   "text": "Claim 15, as amended, recites “in response to receiving a downtime activity, send an enable command to the welding device, via the communication circuitry”",
+   "support": [
+    {
+     "source": "claims",
+     "locator": {
+      "scheme": "pinpoint",
+      "text": "15"
+     },
+     "quote": "in response to receiving a downtime activity, send an enable command to the welding device, via the communication circuitry",
+     "verification": {
+      "status": "verified"
+     }
+    }
+   ]
+  },
+  {
+   "id": "s31",
+   "type": "procedural",
+   "section": "R2",
+   "text": "As to this position, Applicant also relies on Wiryadinata [0045] and Wiryadinata [0036], quoted above"
+  },
+  {
+   "id": "s32",
+   "type": "argument",
+   "section": "R2",
+   "text": "The cited passage of Wiryadinata does not disclose “in response to receiving a downtime activity, send an enable command to the welding device, via the communication circuitry” as recited in claim 15 as amended",
+   "challenges": [
+    "s29"
+   ]
+  },
+  {
+   "id": "s33",
+   "type": "conclusion",
+   "section": "R2",
+   "text": "Wiryadinata therefore does not anticipate claims 1, 8 and 15"
+  },
+  {
+   "id": "s34",
+   "type": "claim_language",
+   "section": "R2",
+   "text": "Claim 2 recites “The weld monitoring station of claim 1”",
+   "support": [
+    {
+     "source": "claims",
+     "locator": {
+      "scheme": "pinpoint",
+      "text": "2"
+     },
+     "quote": "The weld monitoring station of claim 1",
+     "verification": {
+      "status": "verified"
+     }
+    }
+   ]
+  },
+  {
+   "id": "s35",
+   "type": "claim_language",
+   "section": "R2",
+   "text": "Claim 3 recites “The weld monitoring station of claim 1”",
+   "support": [
+    {
+     "source": "claims",
+     "locator": {
+      "scheme": "pinpoint",
+      "text": "3"
+     },
+     "quote": "The weld monitoring station of claim 1",
+     "verification": {
+      "status": "verified"
+     }
+    }
+   ]
+  },
+  {
+   "id": "s36",
+   "type": "claim_language",
+   "section": "R2",
+   "text": "Claim 4 recites “The weld monitoring station of claim 1”",
+   "support": [
+    {
+     "source": "claims",
+     "locator": {
+      "scheme": "pinpoint",
+      "text": "4"
+     },
+     "quote": "The weld monitoring station of claim 1",
+     "verification": {
+      "status": "verified"
+     }
+    }
+   ]
+  },
+  {
+   "id": "s37",
+   "type": "claim_language",
+   "section": "R2",
+   "text": "Claim 5 recites “The weld monitoring station of claim 1”",
+   "support": [
+    {
+     "source": "claims",
+     "locator": {
+      "scheme": "pinpoint",
+      "text": "5"
+     },
+     "quote": "The weld monitoring station of claim 1",
+     "verification": {
+      "status": "verified"
+     }
+    }
+   ]
+  },
+  {
+   "id": "s38",
+   "type": "claim_language",
+   "section": "R2",
+   "text": "Claim 6 recites “The weld monitoring station of claim 1”",
+   "support": [
+    {
+     "source": "claims",
+     "locator": {
+      "scheme": "pinpoint",
+      "text": "6"
+     },
+     "quote": "The weld monitoring station of claim 1",
+     "verification": {
+      "status": "verified"
+     }
+    }
+   ]
+  },
+  {
+   "id": "s39",
+   "type": "claim_language",
+   "section": "R2",
+   "text": "Claim 9 recites “The method of claim 8”",
+   "support": [
+    {
+     "source": "claims",
+     "locator": {
+      "scheme": "pinpoint",
+      "text": "9"
+     },
+     "quote": "The method of claim 8",
+     "verification": {
+      "status": "verified"
+     }
+    }
+   ]
+  },
+  {
+   "id": "s40",
+   "type": "claim_language",
+   "section": "R2",
+   "text": "Claim 10 recites “The method of claim 8”",
+   "support": [
+    {
+     "source": "claims",
+     "locator": {
+      "scheme": "pinpoint",
+      "text": "10"
+     },
+     "quote": "The method of claim 8",
+     "verification": {
+      "status": "verified"
+     }
+    }
+   ]
+  },
+  {
+   "id": "s41",
+   "type": "claim_language",
+   "section": "R2",
+   "text": "Claim 11 recites “The method of claim 8”",
+   "support": [
+    {
+     "source": "claims",
+     "locator": {
+      "scheme": "pinpoint",
+      "text": "11"
+     },
+     "quote": "The method of claim 8",
+     "verification": {
+      "status": "verified"
+     }
+    }
+   ]
+  },
+  {
+   "id": "s42",
+   "type": "claim_language",
+   "section": "R2",
+   "text": "Claim 12 recites “The method of claim 8”",
+   "support": [
+    {
+     "source": "claims",
+     "locator": {
+      "scheme": "pinpoint",
+      "text": "12"
+     },
+     "quote": "The method of claim 8",
+     "verification": {
+      "status": "verified"
+     }
+    }
+   ]
+  },
+  {
+   "id": "s43",
+   "type": "claim_language",
+   "section": "R2",
+   "text": "Claim 13 recites “The method of claim 8”",
+   "support": [
+    {
+     "source": "claims",
+     "locator": {
+      "scheme": "pinpoint",
+      "text": "13"
+     },
+     "quote": "The method of claim 8",
+     "verification": {
+      "status": "verified"
+     }
+    }
+   ]
+  },
+  {
+   "id": "s44",
+   "type": "claim_language",
+   "section": "R2",
+   "text": "Claim 16 recites “The system of claim 15”",
+   "support": [
+    {
+     "source": "claims",
+     "locator": {
+      "scheme": "pinpoint",
+      "text": "16"
+     },
+     "quote": "The system of claim 15",
+     "verification": {
+      "status": "verified"
+     }
+    }
+   ]
+  },
+  {
+   "id": "s45",
+   "type": "claim_language",
+   "section": "R2",
+   "text": "Claim 17 recites “The system of claim 15”",
+   "support": [
+    {
+     "source": "claims",
+     "locator": {
+      "scheme": "pinpoint",
+      "text": "17"
+     },
+     "quote": "The system of claim 15",
+     "verification": {
+      "status": "verified"
+     }
+    }
+   ]
+  },
+  {
+   "id": "s46",
+   "type": "claim_language",
+   "section": "R2",
+   "text": "Claim 18 recites “The system of claim 15”",
+   "support": [
+    {
+     "source": "claims",
+     "locator": {
+      "scheme": "pinpoint",
+      "text": "18"
+     },
+     "quote": "The system of claim 15",
+     "verification": {
+      "status": "verified"
+     }
+    }
+   ]
+  },
+  {
+   "id": "s47",
+   "type": "claim_language",
+   "section": "R2",
+   "text": "Claim 19 recites “The system of claim 15”",
+   "support": [
+    {
+     "source": "claims",
+     "locator": {
+      "scheme": "pinpoint",
+      "text": "19"
+     },
+     "quote": "The system of claim 15",
+     "verification": {
+      "status": "verified"
+     }
+    }
+   ]
+  },
+  {
+   "id": "s48",
+   "type": "conclusion",
+   "section": "R2",
+   "text": "Claims 2–6, 9–13 and 16–19 depend from the claims addressed above and are patentable over Wiryadinata for at least the same reasons",
+   "resolves": [
+    "R2"
+   ]
+  },
+  {
+   "id": "s49",
+   "type": "request",
+   "section": "closing",
+   "text": "Applicant requests withdrawal of the double patenting rejection of claims 1–3, 5–6, 8–10, 12–13, 15–17 and 19"
+  },
+  {
+   "id": "s50",
+   "type": "request",
+   "section": "closing",
+   "text": "Applicant requests withdrawal of the rejection of claims 1–6, 8–13 and 15–19 under 35 U.S.C. § 102(a)(1)"
+  }
+ ],
+ "inferences": [
+  {
+   "id": "i1",
+   "conclusion": "s11",
+   "premises": [
+    "s8",
+    "s7",
+    "s9",
+    "s10"
+   ],
+   "scheme": "terminal-disclaimer-filed"
+  },
+  {
+   "id": "i2",
+   "conclusion": "s12",
+   "premises": [
+    "s11"
+   ]
+  },
+  {
+   "id": "i3",
+   "conclusion": "s23",
+   "premises": [
+    "s17",
+    "s18",
+    "s19",
+    "s20",
+    "s21",
+    "s22"
+   ]
+  },
+  {
+   "id": "i4",
+   "conclusion": "s24",
+   "premises": [
+    "s15",
+    "s16",
+    "s14",
+    "s17",
+    "s18",
+    "s19",
+    "s20",
+    "s21",
+    "s22",
+    "s23"
+   ],
+   "scheme": "no-anticipation-mischaracterized"
+  },
+  {
+   "id": "i5",
+   "conclusion": "s28",
+   "premises": [
+    "s15",
+    "s26",
+    "s25",
+    "s17",
+    "s18",
+    "s19",
+    "s20",
+    "s21",
+    "s22",
+    "s23"
+   ],
+   "scheme": "no-anticipation-mischaracterized"
+  },
+  {
+   "id": "i6",
+   "conclusion": "s32",
+   "premises": [
+    "s15",
+    "s30",
+    "s29",
+    "s17",
+    "s18",
+    "s19",
+    "s20",
+    "s21",
+    "s22",
+    "s23"
+   ],
+   "scheme": "no-anticipation-mischaracterized"
+  },
+  {
+   "id": "i7",
+   "conclusion": "s33",
+   "premises": [
+    "s24",
+    "s28",
+    "s32"
+   ]
+  },
+  {
+   "id": "i8",
+   "conclusion": "s48",
+   "premises": [
+    "s33",
+    "s24",
+    "s28",
+    "s32",
+    "s34",
+    "s35",
+    "s36",
+    "s37",
+    "s38",
+    "s39",
+    "s40",
+    "s41",
+    "s42",
+    "s43",
+    "s44",
+    "s45",
+    "s46",
+    "s47"
+   ],
+   "scheme": "allowable-by-dependency"
+  },
+  {
+   "id": "i9",
+   "conclusion": "s49",
+   "premises": [
+    "s12"
+   ]
+  },
+  {
+   "id": "i10",
+   "conclusion": "s50",
+   "premises": [
+    "s48"
+   ]
+  }
+ ],
+ "issues": [
+  {
+   "id": "R1",
+   "raised_by": [
+    "s7"
+   ],
+   "title": "Claims 1–3, 5–10, 12–17 and 19–20, double patenting over US12042887",
+   "ground": "double-patenting"
+  },
+  {
+   "id": "R2",
+   "raised_by": [
+    "s13"
+   ],
+   "title": "Claims 1–20, §102(a)(1) over Wiryadinata",
+   "ground": "102"
+  }
+ ],
+ "judgments": [
+  {
+   "target": {
+    "kind": "inference",
+    "id": "i1"
+   },
+   "by": {
+    "kind": "model",
+    "name": "claude-sonnet-5-5 adapt-judge/0.5"
+   },
+   "answer": "supported: The rejection is described as nonstatutory double patenting rather than same-invention statutory, so a terminal disclaimer over U.S. 12,042,887 filed with the reply is the recognized way to avoid it, and filing one is not itself a concession that the claims are obvious over the reference claims.",
+   "shown": "RULE:\n- A rejection based on a nonstatutory type of double patenting can be avoided by filing a terminal disclaimer in the application or proceeding in which the rejection is made (MPEP 804.02, subsection II)\nPREMISES:\n- (the applicant's own paper, taken as given) A terminal disclaimer over U.S. Patent No. 12,042,887 is filed with this reply",
+   "flag": false,
+   "prompt_version": "patents-judge/0.2"
+  },
+  {
+   "target": {
+    "kind": "inference",
+    "id": "i4"
+   },
+   "by": {
+    "kind": "model",
+    "name": "claude-sonnet-5-5 adapt-judge/0.5"
+   },
+   "answer": "not supported: The argument depends on the Office Action's mapping of 'downtime activity' to 'shut down welding power source' and on requiring the enable command to follow the shutdown, but claim 7 as recited and its inherited limitations do not recite shutting down the welding power source or define 'downtime activity' that way, so the argument relies on a feature not recited.",
+   "shown": "LIMITATION (claim 7, element b): in response to receiving a downtime activity, send an enable command to the welding device, via the communication circuitry\nINHERITED LIMITATIONS: A weld monitoring station; communication circuitry configured for communication with a welding device; the welding device comprising a gas supply, a wire feeder, a welding torch, or a welding-type power supply configured to receive input power and convert the input power to welding-type output power for use by the welding torch in a welding-type operation; the welding device comprising a gas supply; a wire feeder; a welding torch; or a welding-type power supply; configured to receive input power and convert the input power to welding-type output power for use by the welding torch in a welding-type operation; processing circuitry; memory circuitry comprising computer readable instructions which, when executed, cause the processing circuitry to:; receive welding data from the welding device during a first time period, via the communication circuitry; determine whether a threshold amount of time has passed since an end of the first time period with no further welding data being received; in response to determining the threshold amount of time has passed, send a disable command to the welding device, via the communication circuitry\nTHE EXAMINER'S MAPPING (Office Action): Wiryadinata, turning on power supply (¶36 and 45); the examiner's words: in response to receiving a downtime activity, send an enable command (e.g. turning on power supply) to the welding device, via the communication circuitry (e.g. ¶36 and 45)\nTHE EXAMINER'S MAPPING OF ANOTHER ELEMENT (claim 1, element b, “communication circuitry configured for communication with a welding device”): Wiryadinata, Fig. 1-2; the examiner's words: communication circuitry configured for communication with a welding device (e.g. Fig. 1-2)\nTHE EXAMINER'S MAPPING OF ANOTHER ELEMENT (claim 1, element d, “the welding device comprising a gas supply”): Wiryadinata, Fig. 1, #46; the examiner's words: the welding device comprising a gas supply (e.g. Fig. 1, #46)\nTHE EXAMINER'S MAPPING OF ANOTHER ELEMENT (claim 1, element f, “a welding torch”): Wiryadinata, Fig. 1-2, #16; the examiner's words: a welding torch (e.g. Fig. 1-2, #16))\nTHE EXAMINER'S MAPPING OF ANOTHER ELEMENT (claim 1, element h, “configured to receive input power and convert the input power to welding-type output power for use by the welding torch ”): Wiryadinata, ¶11-12, 14-17 and 34-35; Fig. 1-2; the examiner's words: configured to receive input power and convert the input power to welding-type output power for use by the welding torch in a welding-type operation (e.g. ¶11-12, 14-17 and 34-35; Fig. 1-2)\nTHE EXAMINER'S MAPPING OF ANOTHER ELEMENT (claim 1, element i, “processing circuitry”): Wiryadinata, supervisory circuitry (¶11-12, 14-17 and 34-35; Fig. 1-2); the examiner's words: processing circuitry (e.g. supervisory circuitry) (e.g. ¶11-12, 14-17 and 34-35; Fig. 1-2)\nTHE EXAMINER'S MAPPING OF ANOTHER ELEMENT (claim 1, element j, “memory circuitry comprising computer readable instructions which, when executed, cause the processing circuitry to:”): Wiryadinata, ¶11-12, 14-17 and 34-35; Fig. 1-2; the examiner's words: memory circuitry comprising computer readable instructions which (e.g. ¶11-12, 14-17 and 34-35; Fig. 1-2)\nTHE EXAMINER'S MAPPING OF ANOTHER ELEMENT (claim 1, element k, “receive welding data from the welding device during a first time period, via the communication circuitry”): Wiryadinata, weld signal (¶36, 39, 40 and 47; Fig. 1-2); idle delay period or monitoring delay period (¶36, 39, 40 and 47; Fig. 1-2); the examiner's words: receive welding data (e.g. weld signal) from the welding device during a first time period (e.g. idle delay period or monitoring delay period), via the communication circuitry (e.g. ¶36, 39, 40 and 47; Fig. 1-2)\nTHE EXAMINER'S MAPPING OF ANOTHER ELEMENT (claim 1, element l, “determine whether a threshold amount of time has passed since an end of the first time period with no further welding da”): Wiryadinata, idle delay period or monitoring delay period of time exceeded (¶36, 39, 40 and 47; Fig. 1-2); the examiner's words: determine whether a threshold amount of time has passed since an end of the first time period (e.g. idle delay period or monitoring delay period of time exceeded) with no further welding data being received (e.g. ¶36, 39, 40 and 47; Fig. 1-2)\nARGUMENT: The cited passage of Wiryadinata does not disclose “in response to receiving a downtime activity, send an enable command to the welding device, via the communication circuitry” as recited in claim 7\nFACTS:\n- Claim 7 recites “in response to receiving a downtime activity, send an enable command to the welding device, via the communication circuitry”\n- in response to receiving a downtime activity, send an enable command (e.g. turning on power supply) to the welding device, via the communication circuitry (e.g. ¶36 and 45)\n- receive welding data (e.g. weld signal) from the welding device during a first time period (e.g. idle delay period or monitoring delay period)\n- in response to receiving a downtime activity (e.g. shut down welding power source)\n- Wiryadinata states: “Upon receiving the high value weld signal 176 at time t6, the supervising circuitry transitions from the first monitoring mode 198 to the second welding mode 200”\n- Wiryadinata states: “the supervising circuitry in the second welding mode 200 distributes input power to turn on the power conversion circuitry, the welding accessory (e.g., wire feeder), the fan (e.g., conversion fan), and the tool (e.g., grinder) at t7”\n- Wiryadinata states: “the supervising circuitry 14 may close the weld switch 74 and re-enter the welding mode upon receipt of the weld signal”\n- Wiryadinata turns its power supplies on upon receipt of the weld signal, which the Office Action maps to the claimed welding data, and the cited passages do not describe turning them on in response to the shut down of the welding power source, which the Office Action maps to the claimed downtime activity.\n- in response to receiving a downtime activity, send an enable command (e.g. turning on power supply) to the welding device, via the communication circuitry (e.g. ¶36 and 45)\n- receive welding data (e.g. weld signal) from the welding device during a first time period (e.g. idle delay period or monitoring delay period)\n- in response to receiving a downtime activity (e.g. shut down welding power source)\n- Wiryadinata states: “Upon receiving the high value weld signal 176 at time t6, the supervising circuitry transitions from the first monitoring mode 198 to the second welding mode 200”\n- Wiryadinata states: “the supervising circuitry in the second welding mode 200 distributes input power to turn on the power conversion circuitry, the welding accessory (e.g., wire feeder), the fan (e.g., conversion fan), and the tool (e.g., grinder) at t7”\n- Wiryadinata states: “the supervising circuitry 14 may close the weld switch 74 and re-enter the welding mode upon receipt of the weld signal”",
+   "flag": true,
+   "prompt_version": "patents-judge/0.2"
+  },
+  {
+   "target": {
+    "kind": "inference",
+    "id": "i4"
+   },
+   "by": {
+    "kind": "model",
+    "name": "claude-sonnet-5-5 adapt-judge/0.5"
+   },
+   "answer": "supported: The statement, from ¶45 which the examiner cites for the enable command, describes the supervising circuitry transitioning to the welding mode upon a weld signal and turning on power conversion circuitry and accessories, which is the 'turning on power supply' the examiner maps to sending an enable command in response to a downtime activity, so it bears on that limitation and on the argument that the cited passage lacks it.",
+   "shown": "CLAIM LIMITATION (claim 7, element b): in response to receiving a downtime activity, send an enable command to the welding device, via the communication circuitry\nTHE EXAMINER'S MAPPING (Office Action): Wiryadinata, turning on power supply (¶36 and 45); the examiner's words: in response to receiving a downtime activity, send an enable command (e.g. turning on power supply) to the welding device, via the communication circuitry (e.g. ¶36 and 45)\n  [Wiryadinata, [0036]] The supervising circuitry 14 transitions between modes in different orders based at least in part on the current application of the welding power source 12. In some situations, the operator may form welds intermittently with relatively long periods between welds. In other situations, the operator may form many welds in a short period of time with relatively small periods between welds. The supervising circuitry 14 may enable the welding power source 12 to reduce power consumption and/or EMI by turning off power supplies 24 and the power conversion circuitry 22 when each is not currently being \n  [Wiryadinata, [0045]] Upon receiving the high value weld signal 176 at time t6, the supervising circuitry transitions from the first monitoring mode 198 to the second welding mode 200. As described above with the first welding mode 178, the supervising circuitry in the second welding mode 200 distributes input power to turn on the power conversion circuitry, the welding accessory (e.g., wire feeder), the fan (e.g., conversion fan), and the tool (e.g., grinder) at t7. A charge delay 201 between t6 and t7 may be less than or equal to approximately 1, 0.5, 0.2, or 0.08 seconds. In some embodiments, the bus capacitor o\nINHERITED (claim 1, “communication circuitry configured for communication with a welding device”): Wiryadinata, Fig. 1-2; the examiner's words: communication circuitry configured for communication with a welding device (e.g. Fig. 1-2)\nINHERITED (claim 1, “the welding device comprising a gas supply”): Wiryadinata, Fig. 1, #46; the examiner's words: the welding device comprising a gas supply (e.g. Fig. 1, #46)\nINHERITED (claim 1, “a wire feeder”): Wiryadinata, ¶26; the examiner's words: a wire feeder (e.g. ¶26)\nINHERITED (claim 1, “a welding torch”): Wiryadinata, Fig. 1-2, #16; the examiner's words: a welding torch (e.g. Fig. 1-2, #16))\nINHERITED (claim 1, “or a welding-type power supply”): Wiryadinata, Fig. 1-2, #24, 26, 34 and 38; the examiner's words: or a welding-type power supply (e.g. Fig. 1-2, #24, 26, 34 and 38)\nINHERITED (claim 1, “configured to receive input power and convert the input power to welding-type output power for use by the welding torch ”): Wiryadinata, ¶11-12, 14-17 and 34-35; Fig. 1-2; the examiner's words: configured to receive input power and convert the input power to welding-type output power for use by the welding torch in a welding-type operation (e.g. ¶11-12, 14-17 and 34-35; Fig. 1-2)\nINHERITED (claim 1, “processing circuitry”): Wiryadinata, supervisory circuitry (¶11-12, 14-17 and 34-35; Fig. 1-2); the examiner's words: processing circuitry (e.g. supervisory circuitry) (e.g. ¶11-12, 14-17 and 34-35; Fig. 1-2)\nINHERITED (claim 1, “memory circuitry comprising computer readable instructions which, when executed, cause the processing circuitry to:”): Wiryadinata, ¶11-12, 14-17 and 34-35; Fig. 1-2; the examiner's words: memory circuitry comprising computer readable instructions which (e.g. ¶11-12, 14-17 and 34-35; Fig. 1-2)\nINHERITED (claim 1, “receive welding data from the welding device during a first time period, via the communication circuitry”): Wiryadinata, weld signal (¶36, 39, 40 and 47; Fig. 1-2); idle delay period or monitoring delay period (¶36, 39, 40 and 47; Fig. 1-2); the examiner's words: receive welding data (e.g. weld signal) from the welding device during a first time period (e.g. idle delay period or monitoring delay period), via the communication circuitry (e.g. ¶36, 39, 40 and 47; Fig. 1-2)\nINHERITED (claim 1, “determine whether a threshold amount of time has passed since an end of the first time period with no further welding da”): Wiryadinata, idle delay period or monitoring delay period of time exceeded (¶36, 39, 40 and 47; Fig. 1-2); the examiner's words: determine whether a threshold amount of time has passed since an end of the first time period (e.g. idle delay period or monitoring delay period of time exceeded) with no further welding data being received (e.g. ¶36, 39, 40 and 47; Fig. 1-2)\nINHERITED (claim 1, “in response to determining the threshold amount of time has passed, send a disable command to the welding device, via th”): Wiryadinata, shut down command (¶36, 39, 40 and 47; Fig. 1-2); the examiner's words: in response to determining the threshold amount of time has passed, send a disable command (e.g. shut down command) to the welding device, via the communication circuitry (e.g. ¶36, 39, 40 and 47; Fig. 1-2)\nTHE ARGUMENT: The cited passage of Wiryadinata does not disclose “in response to receiving a downtime activity, send an enable command to the welding device, via the communication circuitry” as recited in claim 7\nTHE FACT IS FROM: [Wiryadinata, [0045]]",
+   "flag": false,
+   "prompt_version": "patents-judge/0.2"
+  },
+  {
+   "target": {
+    "kind": "inference",
+    "id": "i4"
+   },
+   "by": {
+    "kind": "model",
+    "name": "claude-sonnet-5-5 adapt-judge/0.5"
+   },
+   "answer": "supported: The statement from Wiryadinata ¶45 describes the supervising circuitry distributing input power to turn on the power conversion circuitry, accessory, fan and tool upon a weld signal, which is the 'turning on power supply' the examiner maps to the enable command sent in response to a downtime-ending activity, so it bears directly on the limitation and the argument about it.",
+   "shown": "CLAIM LIMITATION (claim 7, element b): in response to receiving a downtime activity, send an enable command to the welding device, via the communication circuitry\nTHE EXAMINER'S MAPPING (Office Action): Wiryadinata, turning on power supply (¶36 and 45); the examiner's words: in response to receiving a downtime activity, send an enable command (e.g. turning on power supply) to the welding device, via the communication circuitry (e.g. ¶36 and 45)\n  [Wiryadinata, [0036]] The supervising circuitry 14 transitions between modes in different orders based at least in part on the current application of the welding power source 12. In some situations, the operator may form welds intermittently with relatively long periods between welds. In other situations, the operator may form many welds in a short period of time with relatively small periods between welds. The supervising circuitry 14 may enable the welding power source 12 to reduce power consumption and/or EMI by turning off power supplies 24 and the power conversion circuitry 22 when each is not currently being \n  [Wiryadinata, [0045]] Upon receiving the high value weld signal 176 at time t6, the supervising circuitry transitions from the first monitoring mode 198 to the second welding mode 200. As described above with the first welding mode 178, the supervising circuitry in the second welding mode 200 distributes input power to turn on the power conversion circuitry, the welding accessory (e.g., wire feeder), the fan (e.g., conversion fan), and the tool (e.g., grinder) at t7. A charge delay 201 between t6 and t7 may be less than or equal to approximately 1, 0.5, 0.2, or 0.08 seconds. In some embodiments, the bus capacitor o\nINHERITED (claim 1, “communication circuitry configured for communication with a welding device”): Wiryadinata, Fig. 1-2; the examiner's words: communication circuitry configured for communication with a welding device (e.g. Fig. 1-2)\nINHERITED (claim 1, “the welding device comprising a gas supply”): Wiryadinata, Fig. 1, #46; the examiner's words: the welding device comprising a gas supply (e.g. Fig. 1, #46)\nINHERITED (claim 1, “a wire feeder”): Wiryadinata, ¶26; the examiner's words: a wire feeder (e.g. ¶26)\nINHERITED (claim 1, “a welding torch”): Wiryadinata, Fig. 1-2, #16; the examiner's words: a welding torch (e.g. Fig. 1-2, #16))\nINHERITED (claim 1, “or a welding-type power supply”): Wiryadinata, Fig. 1-2, #24, 26, 34 and 38; the examiner's words: or a welding-type power supply (e.g. Fig. 1-2, #24, 26, 34 and 38)\nINHERITED (claim 1, “configured to receive input power and convert the input power to welding-type output power for use by the welding torch ”): Wiryadinata, ¶11-12, 14-17 and 34-35; Fig. 1-2; the examiner's words: configured to receive input power and convert the input power to welding-type output power for use by the welding torch in a welding-type operation (e.g. ¶11-12, 14-17 and 34-35; Fig. 1-2)\nINHERITED (claim 1, “processing circuitry”): Wiryadinata, supervisory circuitry (¶11-12, 14-17 and 34-35; Fig. 1-2); the examiner's words: processing circuitry (e.g. supervisory circuitry) (e.g. ¶11-12, 14-17 and 34-35; Fig. 1-2)\nINHERITED (claim 1, “memory circuitry comprising computer readable instructions which, when executed, cause the processing circuitry to:”): Wiryadinata, ¶11-12, 14-17 and 34-35; Fig. 1-2; the examiner's words: memory circuitry comprising computer readable instructions which (e.g. ¶11-12, 14-17 and 34-35; Fig. 1-2)\nINHERITED (claim 1, “receive welding data from the welding device during a first time period, via the communication circuitry”): Wiryadinata, weld signal (¶36, 39, 40 and 47; Fig. 1-2); idle delay period or monitoring delay period (¶36, 39, 40 and 47; Fig. 1-2); the examiner's words: receive welding data (e.g. weld signal) from the welding device during a first time period (e.g. idle delay period or monitoring delay period), via the communication circuitry (e.g. ¶36, 39, 40 and 47; Fig. 1-2)\nINHERITED (claim 1, “determine whether a threshold amount of time has passed since an end of the first time period with no further welding da”): Wiryadinata, idle delay period or monitoring delay period of time exceeded (¶36, 39, 40 and 47; Fig. 1-2); the examiner's words: determine whether a threshold amount of time has passed since an end of the first time period (e.g. idle delay period or monitoring delay period of time exceeded) with no further welding data being received (e.g. ¶36, 39, 40 and 47; Fig. 1-2)\nINHERITED (claim 1, “in response to determining the threshold amount of time has passed, send a disable command to the welding device, via th”): Wiryadinata, shut down command (¶36, 39, 40 and 47; Fig. 1-2); the examiner's words: in response to determining the threshold amount of time has passed, send a disable command (e.g. shut down command) to the welding device, via the communication circuitry (e.g. ¶36, 39, 40 and 47; Fig. 1-2)\nTHE ARGUMENT: The cited passage of Wiryadinata does not disclose “in response to receiving a downtime activity, send an enable command to the welding device, via the communication circuitry” as recited in claim 7\nTHE FACT IS FROM: [Wiryadinata, [0045]]",
+   "flag": false,
+   "prompt_version": "patents-judge/0.2"
+  },
+  {
+   "target": {
+    "kind": "inference",
+    "id": "i4"
+   },
+   "by": {
+    "kind": "model",
+    "name": "claude-sonnet-5-5 adapt-judge/0.5"
+   },
+   "answer": "supported: The statement says the supervising circuitry closes the weld switch and re-enters the welding mode upon receiving the weld signal, which is a response to a trigger that turns power back on and so bears on whether Wiryadinata teaches an enable action in response to a received signal, the point the examiner mapped and the applicant argued.",
+   "shown": "CLAIM LIMITATION (claim 7, element b): in response to receiving a downtime activity, send an enable command to the welding device, via the communication circuitry\nTHE EXAMINER'S MAPPING (Office Action): Wiryadinata, turning on power supply (¶36 and 45); the examiner's words: in response to receiving a downtime activity, send an enable command (e.g. turning on power supply) to the welding device, via the communication circuitry (e.g. ¶36 and 45)\n  [Wiryadinata, [0036]] The supervising circuitry 14 transitions between modes in different orders based at least in part on the current application of the welding power source 12. In some situations, the operator may form welds intermittently with relatively long periods between welds. In other situations, the operator may form many welds in a short period of time with relatively small periods between welds. The supervising circuitry 14 may enable the welding power source 12 to reduce power consumption and/or EMI by turning off power supplies 24 and the power conversion circuitry 22 when each is not currently being \n  [Wiryadinata, [0045]] Upon receiving the high value weld signal 176 at time t6, the supervising circuitry transitions from the first monitoring mode 198 to the second welding mode 200. As described above with the first welding mode 178, the supervising circuitry in the second welding mode 200 distributes input power to turn on the power conversion circuitry, the welding accessory (e.g., wire feeder), the fan (e.g., conversion fan), and the tool (e.g., grinder) at t7. A charge delay 201 between t6 and t7 may be less than or equal to approximately 1, 0.5, 0.2, or 0.08 seconds. In some embodiments, the bus capacitor o\nINHERITED (claim 1, “communication circuitry configured for communication with a welding device”): Wiryadinata, Fig. 1-2; the examiner's words: communication circuitry configured for communication with a welding device (e.g. Fig. 1-2)\nINHERITED (claim 1, “the welding device comprising a gas supply”): Wiryadinata, Fig. 1, #46; the examiner's words: the welding device comprising a gas supply (e.g. Fig. 1, #46)\nINHERITED (claim 1, “a wire feeder”): Wiryadinata, ¶26; the examiner's words: a wire feeder (e.g. ¶26)\nINHERITED (claim 1, “a welding torch”): Wiryadinata, Fig. 1-2, #16; the examiner's words: a welding torch (e.g. Fig. 1-2, #16))\nINHERITED (claim 1, “or a welding-type power supply”): Wiryadinata, Fig. 1-2, #24, 26, 34 and 38; the examiner's words: or a welding-type power supply (e.g. Fig. 1-2, #24, 26, 34 and 38)\nINHERITED (claim 1, “configured to receive input power and convert the input power to welding-type output power for use by the welding torch ”): Wiryadinata, ¶11-12, 14-17 and 34-35; Fig. 1-2; the examiner's words: configured to receive input power and convert the input power to welding-type output power for use by the welding torch in a welding-type operation (e.g. ¶11-12, 14-17 and 34-35; Fig. 1-2)\nINHERITED (claim 1, “processing circuitry”): Wiryadinata, supervisory circuitry (¶11-12, 14-17 and 34-35; Fig. 1-2); the examiner's words: processing circuitry (e.g. supervisory circuitry) (e.g. ¶11-12, 14-17 and 34-35; Fig. 1-2)\nINHERITED (claim 1, “memory circuitry comprising computer readable instructions which, when executed, cause the processing circuitry to:”): Wiryadinata, ¶11-12, 14-17 and 34-35; Fig. 1-2; the examiner's words: memory circuitry comprising computer readable instructions which (e.g. ¶11-12, 14-17 and 34-35; Fig. 1-2)\nINHERITED (claim 1, “receive welding data from the welding device during a first time period, via the communication circuitry”): Wiryadinata, weld signal (¶36, 39, 40 and 47; Fig. 1-2); idle delay period or monitoring delay period (¶36, 39, 40 and 47; Fig. 1-2); the examiner's words: receive welding data (e.g. weld signal) from the welding device during a first time period (e.g. idle delay period or monitoring delay period), via the communication circuitry (e.g. ¶36, 39, 40 and 47; Fig. 1-2)\nINHERITED (claim 1, “determine whether a threshold amount of time has passed since an end of the first time period with no further welding da”): Wiryadinata, idle delay period or monitoring delay period of time exceeded (¶36, 39, 40 and 47; Fig. 1-2); the examiner's words: determine whether a threshold amount of time has passed since an end of the first time period (e.g. idle delay period or monitoring delay period of time exceeded) with no further welding data being received (e.g. ¶36, 39, 40 and 47; Fig. 1-2)\nINHERITED (claim 1, “in response to determining the threshold amount of time has passed, send a disable command to the welding device, via th”): Wiryadinata, shut down command (¶36, 39, 40 and 47; Fig. 1-2); the examiner's words: in response to determining the threshold amount of time has passed, send a disable command (e.g. shut down command) to the welding device, via the communication circuitry (e.g. ¶36, 39, 40 and 47; Fig. 1-2)\nTHE ARGUMENT: The cited passage of Wiryadinata does not disclose “in response to receiving a downtime activity, send an enable command to the welding device, via the communication circuitry” as recited in claim 7\nTHE FACT IS FROM: [Wiryadinata, [0036]]",
+   "flag": false,
+   "prompt_version": "patents-judge/0.2"
+  },
+  {
+   "target": {
+    "kind": "inference",
+    "id": "i4"
+   },
+   "by": {
+    "kind": "model",
+    "name": "claude-sonnet-5-5 adapt-judge/0.5"
+   },
+   "answer": "supported: The sentence only restates the Office Action's mapping and what the prior-art Wiryadinata passages do not describe; it does not characterize claim scope, suggest an interview, call anything conventional, or describe the applicant's own specification in its own words.",
+   "shown": "Wiryadinata turns its power supplies on upon receipt of the weld signal, which the Office Action maps to the claimed welding data, and the cited passages do not describe turning them on in response to the shut down of the welding power source, which the Office Action maps to the claimed downtime activity.\n\nTHE DOCUMENTS IT RESTS ON:\n- the Office Action (restating it is allowed)\n- the Office Action (restating it is allowed)\n- the Office Action (restating it is allowed)\n- Wiryadinata [0045]: a prior-art reference (restating it is allowed)\n- Wiryadinata [0045]: a prior-art reference (restating it is allowed)\n- Wiryadinata [0036]: a prior-art reference (restating it is allowed)",
+   "flag": false,
+   "prompt_version": "patents-judge/0.2"
+  },
+  {
+   "target": {
+    "kind": "inference",
+    "id": "i4"
+   },
+   "by": {
+    "kind": "model",
+    "name": "claude-sonnet-5-5 adapt-judge/0.5"
+   },
+   "answer": "supported: The quoted Wiryadinata passages (¶36, ¶45) show power being turned on upon receipt of the weld signal, which the Office Action maps to welding data, and none of them mention a shut down of the welding power source, so the statement is a reasonable inference from the quoted text, though only excerpts are shown.",
+   "shown": "PREMISES:\n- The Office Action states: in response to receiving a downtime activity, send an enable command (e.g. turning on power supply) to the welding device, via the communication circuitry (e.g. ¶36 and 45)\n- The Office Action states: receive welding data (e.g. weld signal) from the welding device during a first time period (e.g. idle delay period or monitoring delay period)\n- The Office Action states: in response to receiving a downtime activity (e.g. shut down welding power source)\n- Wiryadinata states: “Upon receiving the high value weld signal 176 at time t6, the supervising circuitry transitions from the first monitoring mode 198 to the second welding mode 200” [Wiryadinata, [0045]]\n- Wiryadinata states: “the supervising circuitry in the second welding mode 200 distributes input power to turn on the power conversion circuitry, the welding accessory (e.g., wire feeder), the fan (e.g., conversion fan), and the tool (e.g., grinder) at t7” [Wiryadinata, [0045]]\n- Wiryadinata states: “the supervising circuitry 14 may close the weld switch 74 and re-enter the welding mode upon receipt of the weld signal” [Wiryadinata, [0036]]",
+   "flag": false,
+   "prompt_version": "patents-judge/0.2"
+  },
+  {
+   "target": {
+    "kind": "inference",
+    "id": "i4"
+   },
+   "by": {
+    "kind": "model",
+    "name": "claude-sonnet-5-5 adapt-judge/0.5"
+   },
+   "answer": "supported: The cited ¶36 and ¶45 describe turning power on in response to the weld signal, which the examiner maps to welding data, not in response to the shut-down the examiner maps to the downtime activity; this is a different trigger rather than a wording difference, and nothing shown puts the claimed enable-on-downtime step in another part of Wiryadinata.",
+   "shown": "RULE:\n- A claim is anticipated only if each and every element as set forth in the claim is found, either expressly or inherently described, in a single prior art reference (Verdegaal Bros. v. Union Oil Co. of Cal., 814 F.2d 628, 631 (Fed. Cir. 1987); MPEP 2131)\nPREMISES:\n- Claim 7 recites “in response to receiving a downtime activity, send an enable command to the welding device, via the communication circuitry”\n- THE EXAMINER'S MAPPING (Office Action): Wiryadinata, turning on power supply (¶36 and 45); the examiner's words: in response to receiving a downtime activity, send an enable command (e.g. turning on power supply) to the welding device, via the communication circuitry (e.g. ¶36 and 45)\n-   [Wiryadinata, [0036]] The supervising circuitry 14 transitions between modes in different orders based at least in part on the current application of the welding power source 12. In some situations, the operator may form welds intermittently with relatively long periods between welds. In other situations, the operator may form many welds in a short period of time with relatively small periods between welds. The supervising circuitry 14 may enable the welding power source 12 to reduce power consumption and/or EMI by turning off power supplies 24 and the power conversion circuitry 22 when each is not currently being \n-   [Wiryadinata, [0045]] Upon receiving the high value weld signal 176 at time t6, the supervising circuitry transitions from the first monitoring mode 198 to the second welding mode 200. As described above with the first welding mode 178, the supervising circuitry in the second welding mode 200 distributes input power to turn on the power conversion circuitry, the welding accessory (e.g., wire feeder), the fan (e.g., conversion fan), and the tool (e.g., grinder) at t7. A charge delay 201 between t6 and t7 may be less than or equal to approximately 1, 0.5, 0.2, or 0.08 seconds. In some embodiments, the bus capacitor o\n- Claim 7 recites “in response to receiving a downtime activity, send an enable command to the welding device, via the communication circuitry”\n- in response to receiving a downtime activity, send an enable command (e.g. turning on power supply) to the welding device, via the communication circuitry (e.g. ¶36 and 45)\n- receive welding data (e.g. weld signal) from the welding device during a first time period (e.g. idle delay period or monitoring delay period)\n- in response to receiving a downtime activity (e.g. shut down welding power source)\n- Wiryadinata states: “Upon receiving the high value weld signal 176 at time t6, the supervising circuitry transitions from the first monitoring mode 198 to the second welding mode 200”\n-   PASSAGE [Wiryadinata, [0045]] Upon receiving the high value weld signal 176 at time t6, the supervising circuitry transitions from the first monitoring mode 198 to the second welding mode 200. As described above with the first welding mode 178, the supervising circuitry in the second welding mode 200 distributes input power to turn on the power conversion circuitry, the welding accessory (e.g., wire feeder), the fan (e.g., conversion fan), and the tool (e.g., grinder) at t7. A charge delay 201 between t6 and t7 may be less than or equal to approximately 1, 0.5, 0.2, or 0.08 seconds. In some embodiments, the bus capacitor of the power conversion circuitry is charged between t6 and t7. The operator may resume welding operations and/or resume using the accessory (e.g., tool) after time t7. The supervising circuitry in the second welding mode 200 continues to distribute the input power to the background power supply and to the light.\n- Wiryadinata states: “the supervising circuitry in the second welding mode 200 distributes input power to turn on the power conversion circuitry, the welding accessory (e.g., wire feeder), the fan (e.g., conversion fan), and the tool (e.g., grinder) at t7”\n-   PASSAGE [Wiryadinata, [0045]] Upon receiving the high value weld signal 176 at time t6, the supervising circuitry transitions from the first monitoring mode 198 to the second welding mode 200. As described above with the first welding mode 178, the supervising circuitry in the second welding mode 200 distributes input power to turn on the power conversion circuitry, the welding accessory (e.g., wire feeder), the fan (e.g., conversion fan), and the tool (e.g., grinder) at t7. A charge delay 201 between t6 and t7 may be less than or equal to approximately 1, 0.5, 0.2, or 0.08 seconds. In some embodiments, the bus capacitor of the power conversion circuitry is charged between t6 and t7. The operator may resume welding operations and/or resume using the accessory (e.g., tool) after time t7. The supervising circuitry in the second welding mode 200 continues to distribute the input power to the background power supply and to the light.\n- Wiryadinata states: “the supervising circuitry 14 may close the weld switch 74 and re-enter the welding mode upon receipt of the weld signal”\n-   PASSAGE [Wiryadinata, [0036], an excerpt] ... 12 to reduce power consumption and/or EMI by turning off power supplies 24 and the power conversion circuitry 22 when each is not currently being utilized, thereby not disrupting the operator's use of the welding power source 12. The supervising circuitry 14 may transition between modes to turn on or turn off various power supplies 24 based at least in part on a value of a timer. The timer may be reset by the weld signal. For example, the supervising circuitry 14 may close the weld switch 74 and re-enter the welding mode upon receipt of the weld signal. In some embodiment, the supervising circuitry 14 progressively turns off more components of the welding power source 12 as the value of the timer increases. For example, the supervising circuitry 14 may enter the accessory mode when the weld signal stops, enter the monitoring mode after an idle delay period has elapsed since entering the accessory mode, and enter a shut down mode to shut down the welding power source after a monitorin...\n- (the applicant's own inference, attorney argument, unbacked; it rests on the 6 line(s) that follow) Wiryadinata turns its power supplies on upon receipt of the weld signal, which the Office Action maps to the claimed welding data, and the cited passages do not describe turning them on in response to the shut down of the welding power source, which the Office Action maps to the claimed downtime activity.\n- in response to receiving a downtime activity, send an enable command (e.g. turning on power supply) to the welding device, via the communication circuitry (e.g. ¶36 and 45)\n- receive welding data (e.g. weld signal) from the welding device during a first time period (e.g. idle delay period or monitoring delay period)\n- in response to receiving a downtime activity (e.g. shut down welding power source)\n- Wiryadinata states: “Upon receiving the high value weld signal 176 at time t6, the supervising circuitry transitions from the first monitoring mode 198 to the second welding mode 200”\n-   PASSAGE [Wiryadinata, [0045]] Upon receiving the high value weld signal 176 at time t6, the supervising circuitry transitions from the first monitoring mode 198 to the second welding mode 200. As described above with the first welding mode 178, the supervising circuitry in the second welding mode 200 distributes input power to turn on the power conversion circuitry, the welding accessory (e.g., wire feeder), the fan (e.g., conversion fan), and the tool (e.g., grinder) at t7. A charge delay 201 between t6 and t7 may be less than or equal to approximately 1, 0.5, 0.2, or 0.08 seconds. In some embodiments, the bus capacitor of the power conversion circuitry is charged between t6 and t7. The operator may resume welding operations and/or resume using the accessory (e.g., tool) after time t7. The supervising circuitry in the second welding mode 200 continues to distribute the input power to the background power supply and to the light.\n- Wiryadinata states: “the supervising circuitry in the second welding mode 200 distributes input power to turn on the power conversion circuitry, the welding accessory (e.g., wire feeder), the fan (e.g., conversion fan), and the tool (e.g., grinder) at t7”\n-   PASSAGE [Wiryadinata, [0045]] Upon receiving the high value weld signal 176 at time t6, the supervising circuitry transitions from the first monitoring mode 198 to the second welding mode 200. As described above with the first welding mode 178, the supervising circuitry in the second welding mode 200 distributes input power to turn on the power conversion circuitry, the welding accessory (e.g., wire feeder), the fan (e.g., conversion fan), and the tool (e.g., grinder) at t7. A charge delay 201 between t6 and t7 may be less than or equal to approximately 1, 0.5, 0.2, or 0.08 seconds. In some embodiments, the bus capacitor of the power conversion circuitry is charged between t6 and t7. The operator may resume welding operations and/or resume using the accessory (e.g., tool) after time t7. The supervising circuitry in the second welding mode 200 continues to distribute the input power to the background power supply and to the light.\n- Wiryadinata states: “the supervising circuitry 14 may close the weld switch 74 and re-enter the welding mode upon receipt of the weld signal”\n-   PASSAGE [Wiryadinata, [0036], an excerpt] ... 12 to reduce power consumption and/or EMI by turning off power supplies 24 and the power conversion circuitry 22 when each is not currently being utilized, thereby not disrupting the operator's use of the welding power source 12. The supervising circuitry 14 may transition between modes to turn on or turn off various power supplies 24 based at least in part on a value of a timer. The timer may be reset by the weld signal. For example, the supervising circuitry 14 may close the weld switch 74 and re-enter the welding mode upon receipt of the weld signal. In some embodiment, the supervising circuitry 14 progressively turns off more components of the welding power source 12 as the value of the timer increases. For example, the supervising circuitry 14 may enter the accessory mode when the weld signal stops, enter the monitoring mode after an idle delay period has elapsed since entering the accessory mode, and enter a shut down mode to shut down the welding power source after a monitorin...\n- THE EXAMINER'S MAPPING OF ANOTHER ELEMENT (claim 1, element b, “communication circuitry configured for communication with a welding device”): Wiryadinata, Fig. 1-2; the examiner's words: communication circuitry configured for communication with a welding device (e.g. Fig. 1-2)\n- THE EXAMINER'S MAPPING OF ANOTHER ELEMENT (claim 1, element d, “the welding device comprising a gas supply”): Wiryadinata, Fig. 1, #46; the examiner's words: the welding device comprising a gas supply (e.g. Fig. 1, #46)\n- THE EXAMINER'S MAPPING OF ANOTHER ELEMENT (claim 1, element f, “a welding torch”): Wiryadinata, Fig. 1-2, #16; the examiner's words: a welding torch (e.g. Fig. 1-2, #16))\n- THE EXAMINER'S MAPPING OF ANOTHER ELEMENT (claim 1, element h, “configured to receive input power and convert the input power to welding-type output power for use by the welding torch ”): Wiryadinata, ¶11-12, 14-17 and 34-35; Fig. 1-2; the examiner's words: configured to receive input power and convert the input power to welding-type output power for use by the welding torch in a welding-type operation (e.g. ¶11-12, 14-17 and 34-35; Fig. 1-2)\n- THE EXAMINER'S MAPPING OF ANOTHER ELEMENT (claim 1, element i, “processing circuitry”): Wiryadinata, supervisory circuitry (¶11-12, 14-17 and 34-35; Fig. 1-2); the examiner's words: processing circuitry (e.g. supervisory circuitry) (e.g. ¶11-12, 14-17 and 34-35; Fig. 1-2)\n- THE EXAMINER'S MAPPING OF ANOTHER ELEMENT (claim 1, element j, “memory circuitry comprising computer readable instructions which, when executed, cause the processing circuitry to:”): Wiryadinata, ¶11-12, 14-17 and 34-35; Fig. 1-2; the examiner's words: memory circuitry comprising computer readable instructions which (e.g. ¶11-12, 14-17 and 34-35; Fig. 1-2)\n- THE EXAMINER'S MAPPING OF ANOTHER ELEMENT (claim 1, element k, “receive welding data from the welding device during a first time period, via the communication circuitry”): Wiryadinata, weld signal (¶36, 39, 40 and 47; Fig. 1-2); idle delay period or monitoring delay period (¶36, 39, 40 and 47; Fig. 1-2); the examiner's words: receive welding data (e.g. weld signal) from the welding device during a first time period (e.g. idle delay period or monitoring delay period), via the communication circuitry (e.g. ¶36, 39, 40 and 47; Fig. 1-2)\n- THE EXAMINER'S MAPPING OF ANOTHER ELEMENT (claim 1, element l, “determine whether a threshold amount of time has passed since an end of the first time period with no further welding da”): Wiryadinata, idle delay period or monitoring delay period of time exceeded (¶36, 39, 40 and 47; Fig. 1-2); the examiner's words: determine whether a threshold amount of time has passed since an end of the first time period (e.g. idle delay period or monitoring delay period of time exceeded) with no further welding data being received (e.g. ¶36, 39, 40 and 47; Fig. 1-2)",
+   "flag": false,
+   "prompt_version": "patents-judge/0.2"
+  },
+  {
+   "target": {
+    "kind": "inference",
+    "id": "i5"
+   },
+   "by": {
+    "kind": "model",
+    "name": "claude-sonnet-5-5 adapt-judge/0.5"
+   },
+   "answer": "supported: The argument only contrasts the recited enable command sent 'in response to receiving a downtime activity' with Wiryadinata turning power on upon the weld signal, which the examiner mapped to the claimed welding data. It does not add any unrecited feature.",
+   "shown": "LIMITATION (claim 14, element b): in response to receiving a downtime activity, sending an enable command to the welding device, via the communication circuitry\nINHERITED LIMITATIONS: A weld monitoring method; receiving welding data from a welding device during a first time period, via communication circuitry; the welding data relating to a welding-type operation; the welding device comprising a gas supply, a wire feeder, a welding torch, or a welding-type power supply configured to receive input power and convert the input power to welding-type output power for use by the welding torch in a welding-type operation; the welding device comprising a gas supply; a wire feeder; a welding torch; or a welding-type power supply; configured to receive input power and convert the input power to welding-type output power for use by the welding torch in a welding-type operation; determining, via processing circuitry, whether a threshold amount of time has passed since an end of the first time period with no further welding data being received; in response to determining the threshold amount of time has passed, sending a disable command to the welding device, via the communication circuitry\nTHE EXAMINER'S MAPPING (Office Action): Wiryadinata, turning on power supply (¶36 and 45); the examiner's words: in response to receiving a downtime activity, send an enable command (e.g. turning on power supply) to the welding device, via the communication circuitry (e.g. ¶36 and 45)\nTHE EXAMINER'S MAPPING OF ANOTHER ELEMENT (claim 8, element b, “receiving welding data from a welding device during a first time period, via communication circuitry”): Wiryadinata, weld signal (¶36, 39, 40 and 47; Fig. 1-2); idle delay period or monitoring delay period (¶36, 39, 40 and 47; Fig. 1-2); the examiner's words: receive welding data (e.g. weld signal) from the welding device during a first time period (e.g. idle delay period or monitoring delay period), via the communication circuitry (e.g. ¶36, 39, 40 and 47; Fig. 1-2)\nTHE EXAMINER'S MAPPING OF ANOTHER ELEMENT (claim 8, element c, “the welding data relating to a welding-type operation”): Wiryadinata, not specified; the examiner's words: Regarding claims 1, 8 and 15, Wiryadinata discloses a weld monitoring station\nTHE EXAMINER'S MAPPING OF ANOTHER ELEMENT (claim 8, element e, “the welding device comprising a gas supply”): Wiryadinata, Fig. 1, #46; the examiner's words: the welding device comprising a gas supply (e.g. Fig. 1, #46)\nTHE EXAMINER'S MAPPING OF ANOTHER ELEMENT (claim 8, element g, “a welding torch”): Wiryadinata, Fig. 1-2, #16; the examiner's words: a welding torch (e.g. Fig. 1-2, #16))\nTHE EXAMINER'S MAPPING OF ANOTHER ELEMENT (claim 8, element i, “configured to receive input power and convert the input power to welding-type output power for use by the welding torch ”): Wiryadinata, ¶11-12, 14-17 and 34-35; Fig. 1-2; the examiner's words: configured to receive input power and convert the input power to welding-type output power for use by the welding torch in a welding-type operation (e.g. ¶11-12, 14-17 and 34-35; Fig. 1-2)\nTHE EXAMINER'S MAPPING OF ANOTHER ELEMENT (claim 8, element j, “determining, via processing circuitry, whether a threshold amount of time has passed since an end of the first time peri”): Wiryadinata, supervisory circuitry (¶11-12, 14-17 and 34-35; Fig. 1-2); idle delay period or monitoring delay period of time exceeded (¶36, 39, 40 and 47; Fig. 1-2); the examiner's words: determine whether a threshold amount of time has passed since an end of the first time period (e.g. idle delay period or monitoring delay period of time exceeded) with no further welding data being received (e.g. ¶36, 39, 40 and 47; Fig. 1-2)\nTHE EXAMINER'S MAPPING OF ANOTHER ELEMENT (claim 8, element k, “in response to determining the threshold amount of time has passed, sending a disable command to the welding device, via”): Wiryadinata, shut down command (¶36, 39, 40 and 47; Fig. 1-2); the examiner's words: in response to determining the threshold amount of time has passed, send a disable command (e.g. shut down command) to the welding device, via the communication circuitry (e.g. ¶36, 39, 40 and 47; Fig. 1-2)\nARGUMENT: The cited passage of Wiryadinata does not disclose “in response to receiving a downtime activity, sending an enable command to the welding device, via the communication circuitry” as recited in claim 14\nFACTS:\n- Claim 14 recites “in response to receiving a downtime activity, sending an enable command to the welding device, via the communication circuitry”\n- in response to receiving a downtime activity, send an enable command (e.g. turning on power supply) to the welding device, via the communication circuitry (e.g. ¶36 and 45)\n- receive welding data (e.g. weld signal) from the welding device during a first time period (e.g. idle delay period or monitoring delay period)\n- in response to receiving a downtime activity (e.g. shut down welding power source)\n- Wiryadinata states: “Upon receiving the high value weld signal 176 at time t6, the supervising circuitry transitions from the first monitoring mode 198 to the second welding mode 200”\n- Wiryadinata states: “the supervising circuitry in the second welding mode 200 distributes input power to turn on the power conversion circuitry, the welding accessory (e.g., wire feeder), the fan (e.g., conversion fan), and the tool (e.g., grinder) at t7”\n- Wiryadinata states: “the supervising circuitry 14 may close the weld switch 74 and re-enter the welding mode upon receipt of the weld signal”\n- Wiryadinata turns its power supplies on upon receipt of the weld signal, which the Office Action maps to the claimed welding data, and the cited passages do not describe turning them on in response to the shut down of the welding power source, which the Office Action maps to the claimed downtime activity.\n- in response to receiving a downtime activity, send an enable command (e.g. turning on power supply) to the welding device, via the communication circuitry (e.g. ¶36 and 45)\n- receive welding data (e.g. weld signal) from the welding device during a first time period (e.g. idle delay period or monitoring delay period)\n- in response to receiving a downtime activity (e.g. shut down welding power source)\n- Wiryadinata states: “Upon receiving the high value weld signal 176 at time t6, the supervising circuitry transitions from the first monitoring mode 198 to the second welding mode 200”\n- Wiryadinata states: “the supervising circuitry in the second welding mode 200 distributes input power to turn on the power conversion circuitry, the welding accessory (e.g., wire feeder), the fan (e.g., conversion fan), and the tool (e.g., grinder) at t7”\n- Wiryadinata states: “the supervising circuitry 14 may close the weld switch 74 and re-enter the welding mode upon receipt of the weld signal”",
+   "flag": false,
+   "prompt_version": "patents-judge/0.2"
+  },
+  {
+   "target": {
+    "kind": "inference",
+    "id": "i5"
+   },
+   "by": {
+    "kind": "model",
+    "name": "claude-sonnet-5-5 adapt-judge/0.5"
+   },
+   "answer": "supported: The statement from ¶45 describes the supervising circuitry responding to a weld signal by transitioning modes and turning on power conversion circuitry and accessories, which is the passage the examiner cites as the enable command (turning on power supply) and so bears directly on the disputed limitation.",
+   "shown": "CLAIM LIMITATION (claim 14, element b): in response to receiving a downtime activity, sending an enable command to the welding device, via the communication circuitry\nTHE EXAMINER'S MAPPING (Office Action): Wiryadinata, turning on power supply (¶36 and 45); the examiner's words: in response to receiving a downtime activity, send an enable command (e.g. turning on power supply) to the welding device, via the communication circuitry (e.g. ¶36 and 45)\n  [Wiryadinata, [0036]] The supervising circuitry 14 transitions between modes in different orders based at least in part on the current application of the welding power source 12. In some situations, the operator may form welds intermittently with relatively long periods between welds. In other situations, the operator may form many welds in a short period of time with relatively small periods between welds. The supervising circuitry 14 may enable the welding power source 12 to reduce power consumption and/or EMI by turning off power supplies 24 and the power conversion circuitry 22 when each is not currently being \n  [Wiryadinata, [0045]] Upon receiving the high value weld signal 176 at time t6, the supervising circuitry transitions from the first monitoring mode 198 to the second welding mode 200. As described above with the first welding mode 178, the supervising circuitry in the second welding mode 200 distributes input power to turn on the power conversion circuitry, the welding accessory (e.g., wire feeder), the fan (e.g., conversion fan), and the tool (e.g., grinder) at t7. A charge delay 201 between t6 and t7 may be less than or equal to approximately 1, 0.5, 0.2, or 0.08 seconds. In some embodiments, the bus capacitor o\nINHERITED (claim 8, “receiving welding data from a welding device during a first time period, via communication circuitry”): Wiryadinata, weld signal (¶36, 39, 40 and 47; Fig. 1-2); idle delay period or monitoring delay period (¶36, 39, 40 and 47; Fig. 1-2); the examiner's words: receive welding data (e.g. weld signal) from the welding device during a first time period (e.g. idle delay period or monitoring delay period), via the communication circuitry (e.g. ¶36, 39, 40 and 47; Fig. 1-2)\nINHERITED (claim 8, “the welding data relating to a welding-type operation”): Wiryadinata, not specified; the examiner's words: Regarding claims 1, 8 and 15, Wiryadinata discloses a weld monitoring station\nINHERITED (claim 8, “the welding device comprising a gas supply”): Wiryadinata, Fig. 1, #46; the examiner's words: the welding device comprising a gas supply (e.g. Fig. 1, #46)\nINHERITED (claim 8, “a wire feeder”): Wiryadinata, ¶26; the examiner's words: a wire feeder (e.g. ¶26)\nINHERITED (claim 8, “a welding torch”): Wiryadinata, Fig. 1-2, #16; the examiner's words: a welding torch (e.g. Fig. 1-2, #16))\nINHERITED (claim 8, “or a welding-type power supply”): Wiryadinata, Fig. 1-2, #24, 26, 34 and 38; the examiner's words: or a welding-type power supply (e.g. Fig. 1-2, #24, 26, 34 and 38)\nINHERITED (claim 8, “configured to receive input power and convert the input power to welding-type output power for use by the welding torch ”): Wiryadinata, ¶11-12, 14-17 and 34-35; Fig. 1-2; the examiner's words: configured to receive input power and convert the input power to welding-type output power for use by the welding torch in a welding-type operation (e.g. ¶11-12, 14-17 and 34-35; Fig. 1-2)\nINHERITED (claim 8, “determining, via processing circuitry, whether a threshold amount of time has passed since an end of the first time peri”): Wiryadinata, supervisory circuitry (¶11-12, 14-17 and 34-35; Fig. 1-2); idle delay period or monitoring delay period of time exceeded (¶36, 39, 40 and 47; Fig. 1-2); the examiner's words: determine whether a threshold amount of time has passed since an end of the first time period (e.g. idle delay period or monitoring delay period of time exceeded) with no further welding data being received (e.g. ¶36, 39, 40 and 47; Fig. 1-2)\nINHERITED (claim 8, “in response to determining the threshold amount of time has passed, sending a disable command to the welding device, via”): Wiryadinata, shut down command (¶36, 39, 40 and 47; Fig. 1-2); the examiner's words: in response to determining the threshold amount of time has passed, send a disable command (e.g. shut down command) to the welding device, via the communication circuitry (e.g. ¶36, 39, 40 and 47; Fig. 1-2)\nTHE ARGUMENT: The cited passage of Wiryadinata does not disclose “in response to receiving a downtime activity, sending an enable command to the welding device, via the communication circuitry” as recited in claim 14\nTHE FACT IS FROM: [Wiryadinata, [0045]]",
+   "flag": false,
+   "prompt_version": "patents-judge/0.2"
+  },
+  {
+   "target": {
+    "kind": "inference",
+    "id": "i5"
+   },
+   "by": {
+    "kind": "model",
+    "name": "claude-sonnet-5-5 adapt-judge/0.5"
+   },
+   "answer": "supported: The statement describes the supervising circuitry turning on power conversion circuitry, wire feeder, fan, and tool upon receiving a weld signal, which is the very passage the examiner cites as the claimed enable command sent in response to a triggering event, so it bears directly on the limitation and the applicant's argument against it.",
+   "shown": "CLAIM LIMITATION (claim 14, element b): in response to receiving a downtime activity, sending an enable command to the welding device, via the communication circuitry\nTHE EXAMINER'S MAPPING (Office Action): Wiryadinata, turning on power supply (¶36 and 45); the examiner's words: in response to receiving a downtime activity, send an enable command (e.g. turning on power supply) to the welding device, via the communication circuitry (e.g. ¶36 and 45)\n  [Wiryadinata, [0036]] The supervising circuitry 14 transitions between modes in different orders based at least in part on the current application of the welding power source 12. In some situations, the operator may form welds intermittently with relatively long periods between welds. In other situations, the operator may form many welds in a short period of time with relatively small periods between welds. The supervising circuitry 14 may enable the welding power source 12 to reduce power consumption and/or EMI by turning off power supplies 24 and the power conversion circuitry 22 when each is not currently being \n  [Wiryadinata, [0045]] Upon receiving the high value weld signal 176 at time t6, the supervising circuitry transitions from the first monitoring mode 198 to the second welding mode 200. As described above with the first welding mode 178, the supervising circuitry in the second welding mode 200 distributes input power to turn on the power conversion circuitry, the welding accessory (e.g., wire feeder), the fan (e.g., conversion fan), and the tool (e.g., grinder) at t7. A charge delay 201 between t6 and t7 may be less than or equal to approximately 1, 0.5, 0.2, or 0.08 seconds. In some embodiments, the bus capacitor o\nINHERITED (claim 8, “receiving welding data from a welding device during a first time period, via communication circuitry”): Wiryadinata, weld signal (¶36, 39, 40 and 47; Fig. 1-2); idle delay period or monitoring delay period (¶36, 39, 40 and 47; Fig. 1-2); the examiner's words: receive welding data (e.g. weld signal) from the welding device during a first time period (e.g. idle delay period or monitoring delay period), via the communication circuitry (e.g. ¶36, 39, 40 and 47; Fig. 1-2)\nINHERITED (claim 8, “the welding data relating to a welding-type operation”): Wiryadinata, not specified; the examiner's words: Regarding claims 1, 8 and 15, Wiryadinata discloses a weld monitoring station\nINHERITED (claim 8, “the welding device comprising a gas supply”): Wiryadinata, Fig. 1, #46; the examiner's words: the welding device comprising a gas supply (e.g. Fig. 1, #46)\nINHERITED (claim 8, “a wire feeder”): Wiryadinata, ¶26; the examiner's words: a wire feeder (e.g. ¶26)\nINHERITED (claim 8, “a welding torch”): Wiryadinata, Fig. 1-2, #16; the examiner's words: a welding torch (e.g. Fig. 1-2, #16))\nINHERITED (claim 8, “or a welding-type power supply”): Wiryadinata, Fig. 1-2, #24, 26, 34 and 38; the examiner's words: or a welding-type power supply (e.g. Fig. 1-2, #24, 26, 34 and 38)\nINHERITED (claim 8, “configured to receive input power and convert the input power to welding-type output power for use by the welding torch ”): Wiryadinata, ¶11-12, 14-17 and 34-35; Fig. 1-2; the examiner's words: configured to receive input power and convert the input power to welding-type output power for use by the welding torch in a welding-type operation (e.g. ¶11-12, 14-17 and 34-35; Fig. 1-2)\nINHERITED (claim 8, “determining, via processing circuitry, whether a threshold amount of time has passed since an end of the first time peri”): Wiryadinata, supervisory circuitry (¶11-12, 14-17 and 34-35; Fig. 1-2); idle delay period or monitoring delay period of time exceeded (¶36, 39, 40 and 47; Fig. 1-2); the examiner's words: determine whether a threshold amount of time has passed since an end of the first time period (e.g. idle delay period or monitoring delay period of time exceeded) with no further welding data being received (e.g. ¶36, 39, 40 and 47; Fig. 1-2)\nINHERITED (claim 8, “in response to determining the threshold amount of time has passed, sending a disable command to the welding device, via”): Wiryadinata, shut down command (¶36, 39, 40 and 47; Fig. 1-2); the examiner's words: in response to determining the threshold amount of time has passed, send a disable command (e.g. shut down command) to the welding device, via the communication circuitry (e.g. ¶36, 39, 40 and 47; Fig. 1-2)\nTHE ARGUMENT: The cited passage of Wiryadinata does not disclose “in response to receiving a downtime activity, sending an enable command to the welding device, via the communication circuitry” as recited in claim 14\nTHE FACT IS FROM: [Wiryadinata, [0045]]",
+   "flag": false,
+   "prompt_version": "patents-judge/0.2"
+  },
+  {
+   "target": {
+    "kind": "inference",
+    "id": "i5"
+   },
+   "by": {
+    "kind": "model",
+    "name": "claude-sonnet-5-5 adapt-judge/0.5"
+   },
+   "answer": "supported: The statement says the supervising circuitry re-enters the welding mode (closing the weld switch) upon receiving a weld signal, which bears on whether Wiryadinata discloses an enable action in response to a received activity signal, the very point the examiner maps to turning on power in ¶36/45 and the applicant disputes.",
+   "shown": "CLAIM LIMITATION (claim 14, element b): in response to receiving a downtime activity, sending an enable command to the welding device, via the communication circuitry\nTHE EXAMINER'S MAPPING (Office Action): Wiryadinata, turning on power supply (¶36 and 45); the examiner's words: in response to receiving a downtime activity, send an enable command (e.g. turning on power supply) to the welding device, via the communication circuitry (e.g. ¶36 and 45)\n  [Wiryadinata, [0036]] The supervising circuitry 14 transitions between modes in different orders based at least in part on the current application of the welding power source 12. In some situations, the operator may form welds intermittently with relatively long periods between welds. In other situations, the operator may form many welds in a short period of time with relatively small periods between welds. The supervising circuitry 14 may enable the welding power source 12 to reduce power consumption and/or EMI by turning off power supplies 24 and the power conversion circuitry 22 when each is not currently being \n  [Wiryadinata, [0045]] Upon receiving the high value weld signal 176 at time t6, the supervising circuitry transitions from the first monitoring mode 198 to the second welding mode 200. As described above with the first welding mode 178, the supervising circuitry in the second welding mode 200 distributes input power to turn on the power conversion circuitry, the welding accessory (e.g., wire feeder), the fan (e.g., conversion fan), and the tool (e.g., grinder) at t7. A charge delay 201 between t6 and t7 may be less than or equal to approximately 1, 0.5, 0.2, or 0.08 seconds. In some embodiments, the bus capacitor o\nINHERITED (claim 8, “receiving welding data from a welding device during a first time period, via communication circuitry”): Wiryadinata, weld signal (¶36, 39, 40 and 47; Fig. 1-2); idle delay period or monitoring delay period (¶36, 39, 40 and 47; Fig. 1-2); the examiner's words: receive welding data (e.g. weld signal) from the welding device during a first time period (e.g. idle delay period or monitoring delay period), via the communication circuitry (e.g. ¶36, 39, 40 and 47; Fig. 1-2)\nINHERITED (claim 8, “the welding data relating to a welding-type operation”): Wiryadinata, not specified; the examiner's words: Regarding claims 1, 8 and 15, Wiryadinata discloses a weld monitoring station\nINHERITED (claim 8, “the welding device comprising a gas supply”): Wiryadinata, Fig. 1, #46; the examiner's words: the welding device comprising a gas supply (e.g. Fig. 1, #46)\nINHERITED (claim 8, “a wire feeder”): Wiryadinata, ¶26; the examiner's words: a wire feeder (e.g. ¶26)\nINHERITED (claim 8, “a welding torch”): Wiryadinata, Fig. 1-2, #16; the examiner's words: a welding torch (e.g. Fig. 1-2, #16))\nINHERITED (claim 8, “or a welding-type power supply”): Wiryadinata, Fig. 1-2, #24, 26, 34 and 38; the examiner's words: or a welding-type power supply (e.g. Fig. 1-2, #24, 26, 34 and 38)\nINHERITED (claim 8, “configured to receive input power and convert the input power to welding-type output power for use by the welding torch ”): Wiryadinata, ¶11-12, 14-17 and 34-35; Fig. 1-2; the examiner's words: configured to receive input power and convert the input power to welding-type output power for use by the welding torch in a welding-type operation (e.g. ¶11-12, 14-17 and 34-35; Fig. 1-2)\nINHERITED (claim 8, “determining, via processing circuitry, whether a threshold amount of time has passed since an end of the first time peri”): Wiryadinata, supervisory circuitry (¶11-12, 14-17 and 34-35; Fig. 1-2); idle delay period or monitoring delay period of time exceeded (¶36, 39, 40 and 47; Fig. 1-2); the examiner's words: determine whether a threshold amount of time has passed since an end of the first time period (e.g. idle delay period or monitoring delay period of time exceeded) with no further welding data being received (e.g. ¶36, 39, 40 and 47; Fig. 1-2)\nINHERITED (claim 8, “in response to determining the threshold amount of time has passed, sending a disable command to the welding device, via”): Wiryadinata, shut down command (¶36, 39, 40 and 47; Fig. 1-2); the examiner's words: in response to determining the threshold amount of time has passed, send a disable command (e.g. shut down command) to the welding device, via the communication circuitry (e.g. ¶36, 39, 40 and 47; Fig. 1-2)\nTHE ARGUMENT: The cited passage of Wiryadinata does not disclose “in response to receiving a downtime activity, sending an enable command to the welding device, via the communication circuitry” as recited in claim 14\nTHE FACT IS FROM: [Wiryadinata, [0036]]",
+   "flag": false,
+   "prompt_version": "patents-judge/0.2"
+  },
+  {
+   "target": {
+    "kind": "inference",
+    "id": "i5"
+   },
+   "by": {
+    "kind": "model",
+    "name": "claude-sonnet-5-5 adapt-judge/0.5"
+   },
+   "answer": "supported: The cited ¶36 and ¶45 passages turn power on upon receipt of the weld signal, which the examiner maps to welding data in claim 8, not in response to the shut down the examiner maps to the downtime activity, and the record shows no other passage or merely verbal difference that closes that gap.",
+   "shown": "RULE:\n- A claim is anticipated only if each and every element as set forth in the claim is found, either expressly or inherently described, in a single prior art reference (Verdegaal Bros. v. Union Oil Co. of Cal., 814 F.2d 628, 631 (Fed. Cir. 1987); MPEP 2131)\nPREMISES:\n- Claim 14 recites “in response to receiving a downtime activity, sending an enable command to the welding device, via the communication circuitry”\n- THE EXAMINER'S MAPPING (Office Action): Wiryadinata, turning on power supply (¶36 and 45); the examiner's words: in response to receiving a downtime activity, send an enable command (e.g. turning on power supply) to the welding device, via the communication circuitry (e.g. ¶36 and 45)\n-   [Wiryadinata, [0036]] The supervising circuitry 14 transitions between modes in different orders based at least in part on the current application of the welding power source 12. In some situations, the operator may form welds intermittently with relatively long periods between welds. In other situations, the operator may form many welds in a short period of time with relatively small periods between welds. The supervising circuitry 14 may enable the welding power source 12 to reduce power consumption and/or EMI by turning off power supplies 24 and the power conversion circuitry 22 when each is not currently being \n-   [Wiryadinata, [0045]] Upon receiving the high value weld signal 176 at time t6, the supervising circuitry transitions from the first monitoring mode 198 to the second welding mode 200. As described above with the first welding mode 178, the supervising circuitry in the second welding mode 200 distributes input power to turn on the power conversion circuitry, the welding accessory (e.g., wire feeder), the fan (e.g., conversion fan), and the tool (e.g., grinder) at t7. A charge delay 201 between t6 and t7 may be less than or equal to approximately 1, 0.5, 0.2, or 0.08 seconds. In some embodiments, the bus capacitor o\n- Claim 14 recites “in response to receiving a downtime activity, sending an enable command to the welding device, via the communication circuitry”\n- in response to receiving a downtime activity, send an enable command (e.g. turning on power supply) to the welding device, via the communication circuitry (e.g. ¶36 and 45)\n- receive welding data (e.g. weld signal) from the welding device during a first time period (e.g. idle delay period or monitoring delay period)\n- in response to receiving a downtime activity (e.g. shut down welding power source)\n- Wiryadinata states: “Upon receiving the high value weld signal 176 at time t6, the supervising circuitry transitions from the first monitoring mode 198 to the second welding mode 200”\n-   PASSAGE [Wiryadinata, [0045]] Upon receiving the high value weld signal 176 at time t6, the supervising circuitry transitions from the first monitoring mode 198 to the second welding mode 200. As described above with the first welding mode 178, the supervising circuitry in the second welding mode 200 distributes input power to turn on the power conversion circuitry, the welding accessory (e.g., wire feeder), the fan (e.g., conversion fan), and the tool (e.g., grinder) at t7. A charge delay 201 between t6 and t7 may be less than or equal to approximately 1, 0.5, 0.2, or 0.08 seconds. In some embodiments, the bus capacitor of the power conversion circuitry is charged between t6 and t7. The operator may resume welding operations and/or resume using the accessory (e.g., tool) after time t7. The supervising circuitry in the second welding mode 200 continues to distribute the input power to the background power supply and to the light.\n- Wiryadinata states: “the supervising circuitry in the second welding mode 200 distributes input power to turn on the power conversion circuitry, the welding accessory (e.g., wire feeder), the fan (e.g., conversion fan), and the tool (e.g., grinder) at t7”\n-   PASSAGE [Wiryadinata, [0045]] Upon receiving the high value weld signal 176 at time t6, the supervising circuitry transitions from the first monitoring mode 198 to the second welding mode 200. As described above with the first welding mode 178, the supervising circuitry in the second welding mode 200 distributes input power to turn on the power conversion circuitry, the welding accessory (e.g., wire feeder), the fan (e.g., conversion fan), and the tool (e.g., grinder) at t7. A charge delay 201 between t6 and t7 may be less than or equal to approximately 1, 0.5, 0.2, or 0.08 seconds. In some embodiments, the bus capacitor of the power conversion circuitry is charged between t6 and t7. The operator may resume welding operations and/or resume using the accessory (e.g., tool) after time t7. The supervising circuitry in the second welding mode 200 continues to distribute the input power to the background power supply and to the light.\n- Wiryadinata states: “the supervising circuitry 14 may close the weld switch 74 and re-enter the welding mode upon receipt of the weld signal”\n-   PASSAGE [Wiryadinata, [0036], an excerpt] ... 12 to reduce power consumption and/or EMI by turning off power supplies 24 and the power conversion circuitry 22 when each is not currently being utilized, thereby not disrupting the operator's use of the welding power source 12. The supervising circuitry 14 may transition between modes to turn on or turn off various power supplies 24 based at least in part on a value of a timer. The timer may be reset by the weld signal. For example, the supervising circuitry 14 may close the weld switch 74 and re-enter the welding mode upon receipt of the weld signal. In some embodiment, the supervising circuitry 14 progressively turns off more components of the welding power source 12 as the value of the timer increases. For example, the supervising circuitry 14 may enter the accessory mode when the weld signal stops, enter the monitoring mode after an idle delay period has elapsed since entering the accessory mode, and enter a shut down mode to shut down the welding power source after a monitorin...\n- (the applicant's own inference, attorney argument, unbacked; it rests on the 6 line(s) that follow) Wiryadinata turns its power supplies on upon receipt of the weld signal, which the Office Action maps to the claimed welding data, and the cited passages do not describe turning them on in response to the shut down of the welding power source, which the Office Action maps to the claimed downtime activity.\n- in response to receiving a downtime activity, send an enable command (e.g. turning on power supply) to the welding device, via the communication circuitry (e.g. ¶36 and 45)\n- receive welding data (e.g. weld signal) from the welding device during a first time period (e.g. idle delay period or monitoring delay period)\n- in response to receiving a downtime activity (e.g. shut down welding power source)\n- Wiryadinata states: “Upon receiving the high value weld signal 176 at time t6, the supervising circuitry transitions from the first monitoring mode 198 to the second welding mode 200”\n-   PASSAGE [Wiryadinata, [0045]] Upon receiving the high value weld signal 176 at time t6, the supervising circuitry transitions from the first monitoring mode 198 to the second welding mode 200. As described above with the first welding mode 178, the supervising circuitry in the second welding mode 200 distributes input power to turn on the power conversion circuitry, the welding accessory (e.g., wire feeder), the fan (e.g., conversion fan), and the tool (e.g., grinder) at t7. A charge delay 201 between t6 and t7 may be less than or equal to approximately 1, 0.5, 0.2, or 0.08 seconds. In some embodiments, the bus capacitor of the power conversion circuitry is charged between t6 and t7. The operator may resume welding operations and/or resume using the accessory (e.g., tool) after time t7. The supervising circuitry in the second welding mode 200 continues to distribute the input power to the background power supply and to the light.\n- Wiryadinata states: “the supervising circuitry in the second welding mode 200 distributes input power to turn on the power conversion circuitry, the welding accessory (e.g., wire feeder), the fan (e.g., conversion fan), and the tool (e.g., grinder) at t7”\n-   PASSAGE [Wiryadinata, [0045]] Upon receiving the high value weld signal 176 at time t6, the supervising circuitry transitions from the first monitoring mode 198 to the second welding mode 200. As described above with the first welding mode 178, the supervising circuitry in the second welding mode 200 distributes input power to turn on the power conversion circuitry, the welding accessory (e.g., wire feeder), the fan (e.g., conversion fan), and the tool (e.g., grinder) at t7. A charge delay 201 between t6 and t7 may be less than or equal to approximately 1, 0.5, 0.2, or 0.08 seconds. In some embodiments, the bus capacitor of the power conversion circuitry is charged between t6 and t7. The operator may resume welding operations and/or resume using the accessory (e.g., tool) after time t7. The supervising circuitry in the second welding mode 200 continues to distribute the input power to the background power supply and to the light.\n- Wiryadinata states: “the supervising circuitry 14 may close the weld switch 74 and re-enter the welding mode upon receipt of the weld signal”\n-   PASSAGE [Wiryadinata, [0036], an excerpt] ... 12 to reduce power consumption and/or EMI by turning off power supplies 24 and the power conversion circuitry 22 when each is not currently being utilized, thereby not disrupting the operator's use of the welding power source 12. The supervising circuitry 14 may transition between modes to turn on or turn off various power supplies 24 based at least in part on a value of a timer. The timer may be reset by the weld signal. For example, the supervising circuitry 14 may close the weld switch 74 and re-enter the welding mode upon receipt of the weld signal. In some embodiment, the supervising circuitry 14 progressively turns off more components of the welding power source 12 as the value of the timer increases. For example, the supervising circuitry 14 may enter the accessory mode when the weld signal stops, enter the monitoring mode after an idle delay period has elapsed since entering the accessory mode, and enter a shut down mode to shut down the welding power source after a monitorin...\n- THE EXAMINER'S MAPPING OF ANOTHER ELEMENT (claim 8, element b, “receiving welding data from a welding device during a first time period, via communication circuitry”): Wiryadinata, weld signal (¶36, 39, 40 and 47; Fig. 1-2); idle delay period or monitoring delay period (¶36, 39, 40 and 47; Fig. 1-2); the examiner's words: receive welding data (e.g. weld signal) from the welding device during a first time period (e.g. idle delay period or monitoring delay period), via the communication circuitry (e.g. ¶36, 39, 40 and 47; Fig. 1-2)\n- THE EXAMINER'S MAPPING OF ANOTHER ELEMENT (claim 8, element c, “the welding data relating to a welding-type operation”): Wiryadinata, not specified; the examiner's words: Regarding claims 1, 8 and 15, Wiryadinata discloses a weld monitoring station\n- THE EXAMINER'S MAPPING OF ANOTHER ELEMENT (claim 8, element e, “the welding device comprising a gas supply”): Wiryadinata, Fig. 1, #46; the examiner's words: the welding device comprising a gas supply (e.g. Fig. 1, #46)\n- THE EXAMINER'S MAPPING OF ANOTHER ELEMENT (claim 8, element g, “a welding torch”): Wiryadinata, Fig. 1-2, #16; the examiner's words: a welding torch (e.g. Fig. 1-2, #16))\n- THE EXAMINER'S MAPPING OF ANOTHER ELEMENT (claim 8, element i, “configured to receive input power and convert the input power to welding-type output power for use by the welding torch ”): Wiryadinata, ¶11-12, 14-17 and 34-35; Fig. 1-2; the examiner's words: configured to receive input power and convert the input power to welding-type output power for use by the welding torch in a welding-type operation (e.g. ¶11-12, 14-17 and 34-35; Fig. 1-2)\n- THE EXAMINER'S MAPPING OF ANOTHER ELEMENT (claim 8, element j, “determining, via processing circuitry, whether a threshold amount of time has passed since an end of the first time peri”): Wiryadinata, supervisory circuitry (¶11-12, 14-17 and 34-35; Fig. 1-2); idle delay period or monitoring delay period of time exceeded (¶36, 39, 40 and 47; Fig. 1-2); the examiner's words: determine whether a threshold amount of time has passed since an end of the first time period (e.g. idle delay period or monitoring delay period of time exceeded) with no further welding data being received (e.g. ¶36, 39, 40 and 47; Fig. 1-2)\n- THE EXAMINER'S MAPPING OF ANOTHER ELEMENT (claim 8, element k, “in response to determining the threshold amount of time has passed, sending a disable command to the welding device, via”): Wiryadinata, shut down command (¶36, 39, 40 and 47; Fig. 1-2); the examiner's words: in response to determining the threshold amount of time has passed, send a disable command (e.g. shut down command) to the welding device, via the communication circuitry (e.g. ¶36, 39, 40 and 47; Fig. 1-2)",
+   "flag": false,
+   "prompt_version": "patents-judge/0.2"
+  },
+  {
+   "target": {
+    "kind": "inference",
+    "id": "i6"
+   },
+   "by": {
+    "kind": "model",
+    "name": "claude-sonnet-5-5 adapt-judge/0.5"
+   },
+   "answer": "supported: The argument rests only on the recited causal link, an enable command sent in response to receiving a downtime activity, set against the inherited welding-data and disable-command limitations and the examiner's own mapping, and it imports no unrecited feature.",
+   "shown": "LIMITATION (claim 20, element b): in response to receiving a downtime activity, send an enable command to the welding device, via the communication circuitry\nINHERITED LIMITATIONS: A weld monitoring system; a welding device having one or more sensors configured to detect welding data relating to a welding-type operation of the welding device; the welding device comprising a gas supply, a wire feeder, a welding torch, or a welding-type power supply configured to receive input power and convert the input power to welding-type output power for use by the welding torch in a welding-type operation; the welding device comprising a gas supply; a wire feeder; a welding torch; or a welding-type power supply; configured to receive input power and convert the input power to welding-type output power for use by the welding torch in a welding-type operation; a weld monitoring station in communication with the welding device; the weld monitoring station comprising communication circuitry configured for communication with the welding device; processing circuitry; memory circuitry comprising computer readable instructions which, when executed, cause the processing circuitry to:; receive the welding data from the welding device during a first time period, via the communication circuitry; determine whether a threshold amount of time has passed since an end of the first time period with no further welding data being received; in response to determining the threshold amount of time has passed, send a disable command to the welding device, via the communication circuitry\nTHE EXAMINER'S MAPPING (Office Action): Wiryadinata, turning on power supply (¶36 and 45); the examiner's words: in response to receiving a downtime activity, send an enable command (e.g. turning on power supply) to the welding device, via the communication circuitry (e.g. ¶36 and 45)\nTHE EXAMINER'S MAPPING OF ANOTHER ELEMENT (claim 15, element b, “a welding device having one or more sensors configured to detect welding data relating to a welding-type operation of th”): Wiryadinata, not specified; the examiner's words: Regarding claims 1, 8 and 15, Wiryadinata discloses a weld monitoring station\nTHE EXAMINER'S MAPPING OF ANOTHER ELEMENT (claim 15, element d, “the welding device comprising a gas supply”): Wiryadinata, Fig. 1, #46; the examiner's words: the welding device comprising a gas supply (e.g. Fig. 1, #46)\nTHE EXAMINER'S MAPPING OF ANOTHER ELEMENT (claim 15, element f, “a welding torch”): Wiryadinata, Fig. 1-2, #16; the examiner's words: a welding torch (e.g. Fig. 1-2, #16))\nTHE EXAMINER'S MAPPING OF ANOTHER ELEMENT (claim 15, element h, “configured to receive input power and convert the input power to welding-type output power for use by the welding torch ”): Wiryadinata, ¶11-12, 14-17 and 34-35; Fig. 1-2; the examiner's words: configured to receive input power and convert the input power to welding-type output power for use by the welding torch in a welding-type operation (e.g. ¶11-12, 14-17 and 34-35; Fig. 1-2)\nTHE EXAMINER'S MAPPING OF ANOTHER ELEMENT (claim 15, element i, “a weld monitoring station in communication with the welding device”): Wiryadinata, not specified; the examiner's words: Wiryadinata discloses a weld monitoring station\nTHE EXAMINER'S MAPPING OF ANOTHER ELEMENT (claim 15, element j, “the weld monitoring station comprising communication circuitry configured for communication with the welding device”): Wiryadinata, Fig. 1-2; the examiner's words: communication circuitry configured for communication with a welding device (e.g. Fig. 1-2)\nTHE EXAMINER'S MAPPING OF ANOTHER ELEMENT (claim 15, element k, “processing circuitry”): Wiryadinata, supervisory circuitry (¶11-12, 14-17 and 34-35; Fig. 1-2); the examiner's words: processing circuitry (e.g. supervisory circuitry) (e.g. ¶11-12, 14-17 and 34-35; Fig. 1-2)\nTHE EXAMINER'S MAPPING OF ANOTHER ELEMENT (claim 15, element l, “memory circuitry comprising computer readable instructions which, when executed, cause the processing circuitry to:”): Wiryadinata, ¶11-12, 14-17 and 34-35; Fig. 1-2; the examiner's words: memory circuitry comprising computer readable instructions which (e.g. ¶11-12, 14-17 and 34-35; Fig. 1-2)\nARGUMENT: The cited passage of Wiryadinata does not disclose “in response to receiving a downtime activity, send an enable command to the welding device, via the communication circuitry” as recited in claim 20\nFACTS:\n- Claim 20 recites “in response to receiving a downtime activity, send an enable command to the welding device, via the communication circuitry”\n- in response to receiving a downtime activity, send an enable command (e.g. turning on power supply) to the welding device, via the communication circuitry (e.g. ¶36 and 45)\n- receive welding data (e.g. weld signal) from the welding device during a first time period (e.g. idle delay period or monitoring delay period)\n- in response to receiving a downtime activity (e.g. shut down welding power source)\n- Wiryadinata states: “Upon receiving the high value weld signal 176 at time t6, the supervising circuitry transitions from the first monitoring mode 198 to the second welding mode 200”\n- Wiryadinata states: “the supervising circuitry in the second welding mode 200 distributes input power to turn on the power conversion circuitry, the welding accessory (e.g., wire feeder), the fan (e.g., conversion fan), and the tool (e.g., grinder) at t7”\n- Wiryadinata states: “the supervising circuitry 14 may close the weld switch 74 and re-enter the welding mode upon receipt of the weld signal”\n- Wiryadinata turns its power supplies on upon receipt of the weld signal, which the Office Action maps to the claimed welding data, and the cited passages do not describe turning them on in response to the shut down of the welding power source, which the Office Action maps to the claimed downtime activity.\n- in response to receiving a downtime activity, send an enable command (e.g. turning on power supply) to the welding device, via the communication circuitry (e.g. ¶36 and 45)\n- receive welding data (e.g. weld signal) from the welding device during a first time period (e.g. idle delay period or monitoring delay period)\n- in response to receiving a downtime activity (e.g. shut down welding power source)\n- Wiryadinata states: “Upon receiving the high value weld signal 176 at time t6, the supervising circuitry transitions from the first monitoring mode 198 to the second welding mode 200”\n- Wiryadinata states: “the supervising circuitry in the second welding mode 200 distributes input power to turn on the power conversion circuitry, the welding accessory (e.g., wire feeder), the fan (e.g., conversion fan), and the tool (e.g., grinder) at t7”\n- Wiryadinata states: “the supervising circuitry 14 may close the weld switch 74 and re-enter the welding mode upon receipt of the weld signal”",
+   "flag": false,
+   "prompt_version": "patents-judge/0.2"
+  },
+  {
+   "target": {
+    "kind": "inference",
+    "id": "i6"
+   },
+   "by": {
+    "kind": "model",
+    "name": "claude-sonnet-5-5 adapt-judge/0.5"
+   },
+   "answer": "supported: The statement from ¶45 describes the supervising circuitry, on receiving a high value weld signal, transitioning to the welding mode and turning on power conversion circuitry and other components, which is the very passage the examiner cites as the 'enable command (turning on power supply)' sent in response to a trigger, so it bears directly on whether claim 20 element b is met.",
+   "shown": "CLAIM LIMITATION (claim 20, element b): in response to receiving a downtime activity, send an enable command to the welding device, via the communication circuitry\nTHE EXAMINER'S MAPPING (Office Action): Wiryadinata, turning on power supply (¶36 and 45); the examiner's words: in response to receiving a downtime activity, send an enable command (e.g. turning on power supply) to the welding device, via the communication circuitry (e.g. ¶36 and 45)\n  [Wiryadinata, [0036]] The supervising circuitry 14 transitions between modes in different orders based at least in part on the current application of the welding power source 12. In some situations, the operator may form welds intermittently with relatively long periods between welds. In other situations, the operator may form many welds in a short period of time with relatively small periods between welds. The supervising circuitry 14 may enable the welding power source 12 to reduce power consumption and/or EMI by turning off power supplies 24 and the power conversion circuitry 22 when each is not currently being \n  [Wiryadinata, [0045]] Upon receiving the high value weld signal 176 at time t6, the supervising circuitry transitions from the first monitoring mode 198 to the second welding mode 200. As described above with the first welding mode 178, the supervising circuitry in the second welding mode 200 distributes input power to turn on the power conversion circuitry, the welding accessory (e.g., wire feeder), the fan (e.g., conversion fan), and the tool (e.g., grinder) at t7. A charge delay 201 between t6 and t7 may be less than or equal to approximately 1, 0.5, 0.2, or 0.08 seconds. In some embodiments, the bus capacitor o\nINHERITED (claim 15, “a welding device having one or more sensors configured to detect welding data relating to a welding-type operation of th”): Wiryadinata, not specified; the examiner's words: Regarding claims 1, 8 and 15, Wiryadinata discloses a weld monitoring station\nINHERITED (claim 15, “the welding device comprising a gas supply”): Wiryadinata, Fig. 1, #46; the examiner's words: the welding device comprising a gas supply (e.g. Fig. 1, #46)\nINHERITED (claim 15, “a wire feeder”): Wiryadinata, ¶26; the examiner's words: a wire feeder (e.g. ¶26)\nINHERITED (claim 15, “a welding torch”): Wiryadinata, Fig. 1-2, #16; the examiner's words: a welding torch (e.g. Fig. 1-2, #16))\nINHERITED (claim 15, “or a welding-type power supply”): Wiryadinata, Fig. 1-2, #24, 26, 34 and 38; the examiner's words: or a welding-type power supply (e.g. Fig. 1-2, #24, 26, 34 and 38)\nINHERITED (claim 15, “configured to receive input power and convert the input power to welding-type output power for use by the welding torch ”): Wiryadinata, ¶11-12, 14-17 and 34-35; Fig. 1-2; the examiner's words: configured to receive input power and convert the input power to welding-type output power for use by the welding torch in a welding-type operation (e.g. ¶11-12, 14-17 and 34-35; Fig. 1-2)\nINHERITED (claim 15, “a weld monitoring station in communication with the welding device”): Wiryadinata, not specified; the examiner's words: Wiryadinata discloses a weld monitoring station\nINHERITED (claim 15, “the weld monitoring station comprising communication circuitry configured for communication with the welding device”): Wiryadinata, Fig. 1-2; the examiner's words: communication circuitry configured for communication with a welding device (e.g. Fig. 1-2)\nINHERITED (claim 15, “processing circuitry”): Wiryadinata, supervisory circuitry (¶11-12, 14-17 and 34-35; Fig. 1-2); the examiner's words: processing circuitry (e.g. supervisory circuitry) (e.g. ¶11-12, 14-17 and 34-35; Fig. 1-2)\nINHERITED (claim 15, “memory circuitry comprising computer readable instructions which, when executed, cause the processing circuitry to:”): Wiryadinata, ¶11-12, 14-17 and 34-35; Fig. 1-2; the examiner's words: memory circuitry comprising computer readable instructions which (e.g. ¶11-12, 14-17 and 34-35; Fig. 1-2)\nINHERITED (claim 15, “receive the welding data from the welding device during a first time period, via the communication circuitry”): Wiryadinata, weld signal (¶36, 39, 40 and 47; Fig. 1-2); idle delay period or monitoring delay period (¶36, 39, 40 and 47; Fig. 1-2); the examiner's words: receive welding data (e.g. weld signal) from the welding device during a first time period (e.g. idle delay period or monitoring delay period), via the communication circuitry (e.g. ¶36, 39, 40 and 47; Fig. 1-2)\nINHERITED (claim 15, “determine whether a threshold amount of time has passed since an end of the first time period with no further welding da”): Wiryadinata, idle delay period or monitoring delay period of time exceeded (¶36, 39, 40 and 47; Fig. 1-2); the examiner's words: determine whether a threshold amount of time has passed since an end of the first time period (e.g. idle delay period or monitoring delay period of time exceeded) with no further welding data being received (e.g. ¶36, 39, 40 and 47; Fig. 1-2)\nINHERITED (claim 15, “in response to determining the threshold amount of time has passed, send a disable command to the welding device, via th”): Wiryadinata, shut down command (¶36, 39, 40 and 47; Fig. 1-2); the examiner's words: in response to determining the threshold amount of time has passed, send a disable command (e.g. shut down command) to the welding device, via the communication circuitry (e.g. ¶36, 39, 40 and 47; Fig. 1-2)\nTHE ARGUMENT: The cited passage of Wiryadinata does not disclose “in response to receiving a downtime activity, send an enable command to the welding device, via the communication circuitry” as recited in claim 20\nTHE FACT IS FROM: [Wiryadinata, [0045]]",
+   "flag": false,
+   "prompt_version": "patents-judge/0.2"
+  },
+  {
+   "target": {
+    "kind": "inference",
+    "id": "i6"
+   },
+   "by": {
+    "kind": "model",
+    "name": "claude-sonnet-5-5 adapt-judge/0.5"
+   },
+   "answer": "supported: The statement describes the supervising circuitry turning on power conversion circuitry and accessories upon receiving a weld signal, which is the examiner's cited basis (¶45, turning on power supply) for the 'enable command' in response to a downtime activity, so it bears directly on that limitation and the argument about it.",
+   "shown": "CLAIM LIMITATION (claim 20, element b): in response to receiving a downtime activity, send an enable command to the welding device, via the communication circuitry\nTHE EXAMINER'S MAPPING (Office Action): Wiryadinata, turning on power supply (¶36 and 45); the examiner's words: in response to receiving a downtime activity, send an enable command (e.g. turning on power supply) to the welding device, via the communication circuitry (e.g. ¶36 and 45)\n  [Wiryadinata, [0036]] The supervising circuitry 14 transitions between modes in different orders based at least in part on the current application of the welding power source 12. In some situations, the operator may form welds intermittently with relatively long periods between welds. In other situations, the operator may form many welds in a short period of time with relatively small periods between welds. The supervising circuitry 14 may enable the welding power source 12 to reduce power consumption and/or EMI by turning off power supplies 24 and the power conversion circuitry 22 when each is not currently being \n  [Wiryadinata, [0045]] Upon receiving the high value weld signal 176 at time t6, the supervising circuitry transitions from the first monitoring mode 198 to the second welding mode 200. As described above with the first welding mode 178, the supervising circuitry in the second welding mode 200 distributes input power to turn on the power conversion circuitry, the welding accessory (e.g., wire feeder), the fan (e.g., conversion fan), and the tool (e.g., grinder) at t7. A charge delay 201 between t6 and t7 may be less than or equal to approximately 1, 0.5, 0.2, or 0.08 seconds. In some embodiments, the bus capacitor o\nINHERITED (claim 15, “a welding device having one or more sensors configured to detect welding data relating to a welding-type operation of th”): Wiryadinata, not specified; the examiner's words: Regarding claims 1, 8 and 15, Wiryadinata discloses a weld monitoring station\nINHERITED (claim 15, “the welding device comprising a gas supply”): Wiryadinata, Fig. 1, #46; the examiner's words: the welding device comprising a gas supply (e.g. Fig. 1, #46)\nINHERITED (claim 15, “a wire feeder”): Wiryadinata, ¶26; the examiner's words: a wire feeder (e.g. ¶26)\nINHERITED (claim 15, “a welding torch”): Wiryadinata, Fig. 1-2, #16; the examiner's words: a welding torch (e.g. Fig. 1-2, #16))\nINHERITED (claim 15, “or a welding-type power supply”): Wiryadinata, Fig. 1-2, #24, 26, 34 and 38; the examiner's words: or a welding-type power supply (e.g. Fig. 1-2, #24, 26, 34 and 38)\nINHERITED (claim 15, “configured to receive input power and convert the input power to welding-type output power for use by the welding torch ”): Wiryadinata, ¶11-12, 14-17 and 34-35; Fig. 1-2; the examiner's words: configured to receive input power and convert the input power to welding-type output power for use by the welding torch in a welding-type operation (e.g. ¶11-12, 14-17 and 34-35; Fig. 1-2)\nINHERITED (claim 15, “a weld monitoring station in communication with the welding device”): Wiryadinata, not specified; the examiner's words: Wiryadinata discloses a weld monitoring station\nINHERITED (claim 15, “the weld monitoring station comprising communication circuitry configured for communication with the welding device”): Wiryadinata, Fig. 1-2; the examiner's words: communication circuitry configured for communication with a welding device (e.g. Fig. 1-2)\nINHERITED (claim 15, “processing circuitry”): Wiryadinata, supervisory circuitry (¶11-12, 14-17 and 34-35; Fig. 1-2); the examiner's words: processing circuitry (e.g. supervisory circuitry) (e.g. ¶11-12, 14-17 and 34-35; Fig. 1-2)\nINHERITED (claim 15, “memory circuitry comprising computer readable instructions which, when executed, cause the processing circuitry to:”): Wiryadinata, ¶11-12, 14-17 and 34-35; Fig. 1-2; the examiner's words: memory circuitry comprising computer readable instructions which (e.g. ¶11-12, 14-17 and 34-35; Fig. 1-2)\nINHERITED (claim 15, “receive the welding data from the welding device during a first time period, via the communication circuitry”): Wiryadinata, weld signal (¶36, 39, 40 and 47; Fig. 1-2); idle delay period or monitoring delay period (¶36, 39, 40 and 47; Fig. 1-2); the examiner's words: receive welding data (e.g. weld signal) from the welding device during a first time period (e.g. idle delay period or monitoring delay period), via the communication circuitry (e.g. ¶36, 39, 40 and 47; Fig. 1-2)\nINHERITED (claim 15, “determine whether a threshold amount of time has passed since an end of the first time period with no further welding da”): Wiryadinata, idle delay period or monitoring delay period of time exceeded (¶36, 39, 40 and 47; Fig. 1-2); the examiner's words: determine whether a threshold amount of time has passed since an end of the first time period (e.g. idle delay period or monitoring delay period of time exceeded) with no further welding data being received (e.g. ¶36, 39, 40 and 47; Fig. 1-2)\nINHERITED (claim 15, “in response to determining the threshold amount of time has passed, send a disable command to the welding device, via th”): Wiryadinata, shut down command (¶36, 39, 40 and 47; Fig. 1-2); the examiner's words: in response to determining the threshold amount of time has passed, send a disable command (e.g. shut down command) to the welding device, via the communication circuitry (e.g. ¶36, 39, 40 and 47; Fig. 1-2)\nTHE ARGUMENT: The cited passage of Wiryadinata does not disclose “in response to receiving a downtime activity, send an enable command to the welding device, via the communication circuitry” as recited in claim 20\nTHE FACT IS FROM: [Wiryadinata, [0045]]",
+   "flag": false,
+   "prompt_version": "patents-judge/0.2"
+  },
+  {
+   "target": {
+    "kind": "inference",
+    "id": "i6"
+   },
+   "by": {
+    "kind": "model",
+    "name": "claude-sonnet-5-5 adapt-judge/0.5"
+   },
+   "answer": "supported: The statement says the supervising circuitry closes the weld switch and re-enters welding mode upon receipt of the weld signal, which bears on whether Wiryadinata discloses sending an enable command in response to a trigger event (the examiner's mapping to turning on power upon the weld signal), so it relates directly to the limitation and the dispute over it.",
+   "shown": "CLAIM LIMITATION (claim 20, element b): in response to receiving a downtime activity, send an enable command to the welding device, via the communication circuitry\nTHE EXAMINER'S MAPPING (Office Action): Wiryadinata, turning on power supply (¶36 and 45); the examiner's words: in response to receiving a downtime activity, send an enable command (e.g. turning on power supply) to the welding device, via the communication circuitry (e.g. ¶36 and 45)\n  [Wiryadinata, [0036]] The supervising circuitry 14 transitions between modes in different orders based at least in part on the current application of the welding power source 12. In some situations, the operator may form welds intermittently with relatively long periods between welds. In other situations, the operator may form many welds in a short period of time with relatively small periods between welds. The supervising circuitry 14 may enable the welding power source 12 to reduce power consumption and/or EMI by turning off power supplies 24 and the power conversion circuitry 22 when each is not currently being \n  [Wiryadinata, [0045]] Upon receiving the high value weld signal 176 at time t6, the supervising circuitry transitions from the first monitoring mode 198 to the second welding mode 200. As described above with the first welding mode 178, the supervising circuitry in the second welding mode 200 distributes input power to turn on the power conversion circuitry, the welding accessory (e.g., wire feeder), the fan (e.g., conversion fan), and the tool (e.g., grinder) at t7. A charge delay 201 between t6 and t7 may be less than or equal to approximately 1, 0.5, 0.2, or 0.08 seconds. In some embodiments, the bus capacitor o\nINHERITED (claim 15, “a welding device having one or more sensors configured to detect welding data relating to a welding-type operation of th”): Wiryadinata, not specified; the examiner's words: Regarding claims 1, 8 and 15, Wiryadinata discloses a weld monitoring station\nINHERITED (claim 15, “the welding device comprising a gas supply”): Wiryadinata, Fig. 1, #46; the examiner's words: the welding device comprising a gas supply (e.g. Fig. 1, #46)\nINHERITED (claim 15, “a wire feeder”): Wiryadinata, ¶26; the examiner's words: a wire feeder (e.g. ¶26)\nINHERITED (claim 15, “a welding torch”): Wiryadinata, Fig. 1-2, #16; the examiner's words: a welding torch (e.g. Fig. 1-2, #16))\nINHERITED (claim 15, “or a welding-type power supply”): Wiryadinata, Fig. 1-2, #24, 26, 34 and 38; the examiner's words: or a welding-type power supply (e.g. Fig. 1-2, #24, 26, 34 and 38)\nINHERITED (claim 15, “configured to receive input power and convert the input power to welding-type output power for use by the welding torch ”): Wiryadinata, ¶11-12, 14-17 and 34-35; Fig. 1-2; the examiner's words: configured to receive input power and convert the input power to welding-type output power for use by the welding torch in a welding-type operation (e.g. ¶11-12, 14-17 and 34-35; Fig. 1-2)\nINHERITED (claim 15, “a weld monitoring station in communication with the welding device”): Wiryadinata, not specified; the examiner's words: Wiryadinata discloses a weld monitoring station\nINHERITED (claim 15, “the weld monitoring station comprising communication circuitry configured for communication with the welding device”): Wiryadinata, Fig. 1-2; the examiner's words: communication circuitry configured for communication with a welding device (e.g. Fig. 1-2)\nINHERITED (claim 15, “processing circuitry”): Wiryadinata, supervisory circuitry (¶11-12, 14-17 and 34-35; Fig. 1-2); the examiner's words: processing circuitry (e.g. supervisory circuitry) (e.g. ¶11-12, 14-17 and 34-35; Fig. 1-2)\nINHERITED (claim 15, “memory circuitry comprising computer readable instructions which, when executed, cause the processing circuitry to:”): Wiryadinata, ¶11-12, 14-17 and 34-35; Fig. 1-2; the examiner's words: memory circuitry comprising computer readable instructions which (e.g. ¶11-12, 14-17 and 34-35; Fig. 1-2)\nINHERITED (claim 15, “receive the welding data from the welding device during a first time period, via the communication circuitry”): Wiryadinata, weld signal (¶36, 39, 40 and 47; Fig. 1-2); idle delay period or monitoring delay period (¶36, 39, 40 and 47; Fig. 1-2); the examiner's words: receive welding data (e.g. weld signal) from the welding device during a first time period (e.g. idle delay period or monitoring delay period), via the communication circuitry (e.g. ¶36, 39, 40 and 47; Fig. 1-2)\nINHERITED (claim 15, “determine whether a threshold amount of time has passed since an end of the first time period with no further welding da”): Wiryadinata, idle delay period or monitoring delay period of time exceeded (¶36, 39, 40 and 47; Fig. 1-2); the examiner's words: determine whether a threshold amount of time has passed since an end of the first time period (e.g. idle delay period or monitoring delay period of time exceeded) with no further welding data being received (e.g. ¶36, 39, 40 and 47; Fig. 1-2)\nINHERITED (claim 15, “in response to determining the threshold amount of time has passed, send a disable command to the welding device, via th”): Wiryadinata, shut down command (¶36, 39, 40 and 47; Fig. 1-2); the examiner's words: in response to determining the threshold amount of time has passed, send a disable command (e.g. shut down command) to the welding device, via the communication circuitry (e.g. ¶36, 39, 40 and 47; Fig. 1-2)\nTHE ARGUMENT: The cited passage of Wiryadinata does not disclose “in response to receiving a downtime activity, send an enable command to the welding device, via the communication circuitry” as recited in claim 20\nTHE FACT IS FROM: [Wiryadinata, [0036]]",
+   "flag": false,
+   "prompt_version": "patents-judge/0.2"
+  },
+  {
+   "target": {
+    "kind": "inference",
+    "id": "i6"
+   },
+   "by": {
+    "kind": "model",
+    "name": "claude-sonnet-5-5 adapt-judge/0.5"
+   },
+   "answer": "supported: The mapped passages (¶36, ¶45) turn power supplies on in response to the weld signal, as the supervising circuitry moves from the monitoring mode to the welding mode, not in response to the shut-down the examiner maps to 'downtime activity'; the quoted text shows no other disclosure and no wording-only equivalence, though ¶36 is truncated.",
+   "shown": "RULE:\n- A claim is anticipated only if each and every element as set forth in the claim is found, either expressly or inherently described, in a single prior art reference (Verdegaal Bros. v. Union Oil Co. of Cal., 814 F.2d 628, 631 (Fed. Cir. 1987); MPEP 2131)\nPREMISES:\n- Claim 20 recites “in response to receiving a downtime activity, send an enable command to the welding device, via the communication circuitry”\n- THE EXAMINER'S MAPPING (Office Action): Wiryadinata, turning on power supply (¶36 and 45); the examiner's words: in response to receiving a downtime activity, send an enable command (e.g. turning on power supply) to the welding device, via the communication circuitry (e.g. ¶36 and 45)\n-   [Wiryadinata, [0036]] The supervising circuitry 14 transitions between modes in different orders based at least in part on the current application of the welding power source 12. In some situations, the operator may form welds intermittently with relatively long periods between welds. In other situations, the operator may form many welds in a short period of time with relatively small periods between welds. The supervising circuitry 14 may enable the welding power source 12 to reduce power consumption and/or EMI by turning off power supplies 24 and the power conversion circuitry 22 when each is not currently being \n-   [Wiryadinata, [0045]] Upon receiving the high value weld signal 176 at time t6, the supervising circuitry transitions from the first monitoring mode 198 to the second welding mode 200. As described above with the first welding mode 178, the supervising circuitry in the second welding mode 200 distributes input power to turn on the power conversion circuitry, the welding accessory (e.g., wire feeder), the fan (e.g., conversion fan), and the tool (e.g., grinder) at t7. A charge delay 201 between t6 and t7 may be less than or equal to approximately 1, 0.5, 0.2, or 0.08 seconds. In some embodiments, the bus capacitor o\n- Claim 20 recites “in response to receiving a downtime activity, send an enable command to the welding device, via the communication circuitry”\n- in response to receiving a downtime activity, send an enable command (e.g. turning on power supply) to the welding device, via the communication circuitry (e.g. ¶36 and 45)\n- receive welding data (e.g. weld signal) from the welding device during a first time period (e.g. idle delay period or monitoring delay period)\n- in response to receiving a downtime activity (e.g. shut down welding power source)\n- Wiryadinata states: “Upon receiving the high value weld signal 176 at time t6, the supervising circuitry transitions from the first monitoring mode 198 to the second welding mode 200”\n-   PASSAGE [Wiryadinata, [0045]] Upon receiving the high value weld signal 176 at time t6, the supervising circuitry transitions from the first monitoring mode 198 to the second welding mode 200. As described above with the first welding mode 178, the supervising circuitry in the second welding mode 200 distributes input power to turn on the power conversion circuitry, the welding accessory (e.g., wire feeder), the fan (e.g., conversion fan), and the tool (e.g., grinder) at t7. A charge delay 201 between t6 and t7 may be less than or equal to approximately 1, 0.5, 0.2, or 0.08 seconds. In some embodiments, the bus capacitor of the power conversion circuitry is charged between t6 and t7. The operator may resume welding operations and/or resume using the accessory (e.g., tool) after time t7. The supervising circuitry in the second welding mode 200 continues to distribute the input power to the background power supply and to the light.\n- Wiryadinata states: “the supervising circuitry in the second welding mode 200 distributes input power to turn on the power conversion circuitry, the welding accessory (e.g., wire feeder), the fan (e.g., conversion fan), and the tool (e.g., grinder) at t7”\n-   PASSAGE [Wiryadinata, [0045]] Upon receiving the high value weld signal 176 at time t6, the supervising circuitry transitions from the first monitoring mode 198 to the second welding mode 200. As described above with the first welding mode 178, the supervising circuitry in the second welding mode 200 distributes input power to turn on the power conversion circuitry, the welding accessory (e.g., wire feeder), the fan (e.g., conversion fan), and the tool (e.g., grinder) at t7. A charge delay 201 between t6 and t7 may be less than or equal to approximately 1, 0.5, 0.2, or 0.08 seconds. In some embodiments, the bus capacitor of the power conversion circuitry is charged between t6 and t7. The operator may resume welding operations and/or resume using the accessory (e.g., tool) after time t7. The supervising circuitry in the second welding mode 200 continues to distribute the input power to the background power supply and to the light.\n- Wiryadinata states: “the supervising circuitry 14 may close the weld switch 74 and re-enter the welding mode upon receipt of the weld signal”\n-   PASSAGE [Wiryadinata, [0036], an excerpt] ... 12 to reduce power consumption and/or EMI by turning off power supplies 24 and the power conversion circuitry 22 when each is not currently being utilized, thereby not disrupting the operator's use of the welding power source 12. The supervising circuitry 14 may transition between modes to turn on or turn off various power supplies 24 based at least in part on a value of a timer. The timer may be reset by the weld signal. For example, the supervising circuitry 14 may close the weld switch 74 and re-enter the welding mode upon receipt of the weld signal. In some embodiment, the supervising circuitry 14 progressively turns off more components of the welding power source 12 as the value of the timer increases. For example, the supervising circuitry 14 may enter the accessory mode when the weld signal stops, enter the monitoring mode after an idle delay period has elapsed since entering the accessory mode, and enter a shut down mode to shut down the welding power source after a monitorin...\n- (the applicant's own inference, attorney argument, unbacked; it rests on the 6 line(s) that follow) Wiryadinata turns its power supplies on upon receipt of the weld signal, which the Office Action maps to the claimed welding data, and the cited passages do not describe turning them on in response to the shut down of the welding power source, which the Office Action maps to the claimed downtime activity.\n- in response to receiving a downtime activity, send an enable command (e.g. turning on power supply) to the welding device, via the communication circuitry (e.g. ¶36 and 45)\n- receive welding data (e.g. weld signal) from the welding device during a first time period (e.g. idle delay period or monitoring delay period)\n- in response to receiving a downtime activity (e.g. shut down welding power source)\n- Wiryadinata states: “Upon receiving the high value weld signal 176 at time t6, the supervising circuitry transitions from the first monitoring mode 198 to the second welding mode 200”\n-   PASSAGE [Wiryadinata, [0045]] Upon receiving the high value weld signal 176 at time t6, the supervising circuitry transitions from the first monitoring mode 198 to the second welding mode 200. As described above with the first welding mode 178, the supervising circuitry in the second welding mode 200 distributes input power to turn on the power conversion circuitry, the welding accessory (e.g., wire feeder), the fan (e.g., conversion fan), and the tool (e.g., grinder) at t7. A charge delay 201 between t6 and t7 may be less than or equal to approximately 1, 0.5, 0.2, or 0.08 seconds. In some embodiments, the bus capacitor of the power conversion circuitry is charged between t6 and t7. The operator may resume welding operations and/or resume using the accessory (e.g., tool) after time t7. The supervising circuitry in the second welding mode 200 continues to distribute the input power to the background power supply and to the light.\n- Wiryadinata states: “the supervising circuitry in the second welding mode 200 distributes input power to turn on the power conversion circuitry, the welding accessory (e.g., wire feeder), the fan (e.g., conversion fan), and the tool (e.g., grinder) at t7”\n-   PASSAGE [Wiryadinata, [0045]] Upon receiving the high value weld signal 176 at time t6, the supervising circuitry transitions from the first monitoring mode 198 to the second welding mode 200. As described above with the first welding mode 178, the supervising circuitry in the second welding mode 200 distributes input power to turn on the power conversion circuitry, the welding accessory (e.g., wire feeder), the fan (e.g., conversion fan), and the tool (e.g., grinder) at t7. A charge delay 201 between t6 and t7 may be less than or equal to approximately 1, 0.5, 0.2, or 0.08 seconds. In some embodiments, the bus capacitor of the power conversion circuitry is charged between t6 and t7. The operator may resume welding operations and/or resume using the accessory (e.g., tool) after time t7. The supervising circuitry in the second welding mode 200 continues to distribute the input power to the background power supply and to the light.\n- Wiryadinata states: “the supervising circuitry 14 may close the weld switch 74 and re-enter the welding mode upon receipt of the weld signal”\n-   PASSAGE [Wiryadinata, [0036], an excerpt] ... 12 to reduce power consumption and/or EMI by turning off power supplies 24 and the power conversion circuitry 22 when each is not currently being utilized, thereby not disrupting the operator's use of the welding power source 12. The supervising circuitry 14 may transition between modes to turn on or turn off various power supplies 24 based at least in part on a value of a timer. The timer may be reset by the weld signal. For example, the supervising circuitry 14 may close the weld switch 74 and re-enter the welding mode upon receipt of the weld signal. In some embodiment, the supervising circuitry 14 progressively turns off more components of the welding power source 12 as the value of the timer increases. For example, the supervising circuitry 14 may enter the accessory mode when the weld signal stops, enter the monitoring mode after an idle delay period has elapsed since entering the accessory mode, and enter a shut down mode to shut down the welding power source after a monitorin...\n- THE EXAMINER'S MAPPING OF ANOTHER ELEMENT (claim 15, element b, “a welding device having one or more sensors configured to detect welding data relating to a welding-type operation of th”): Wiryadinata, not specified; the examiner's words: Regarding claims 1, 8 and 15, Wiryadinata discloses a weld monitoring station\n- THE EXAMINER'S MAPPING OF ANOTHER ELEMENT (claim 15, element d, “the welding device comprising a gas supply”): Wiryadinata, Fig. 1, #46; the examiner's words: the welding device comprising a gas supply (e.g. Fig. 1, #46)\n- THE EXAMINER'S MAPPING OF ANOTHER ELEMENT (claim 15, element f, “a welding torch”): Wiryadinata, Fig. 1-2, #16; the examiner's words: a welding torch (e.g. Fig. 1-2, #16))\n- THE EXAMINER'S MAPPING OF ANOTHER ELEMENT (claim 15, element h, “configured to receive input power and convert the input power to welding-type output power for use by the welding torch ”): Wiryadinata, ¶11-12, 14-17 and 34-35; Fig. 1-2; the examiner's words: configured to receive input power and convert the input power to welding-type output power for use by the welding torch in a welding-type operation (e.g. ¶11-12, 14-17 and 34-35; Fig. 1-2)\n- THE EXAMINER'S MAPPING OF ANOTHER ELEMENT (claim 15, element i, “a weld monitoring station in communication with the welding device”): Wiryadinata, not specified; the examiner's words: Wiryadinata discloses a weld monitoring station\n- THE EXAMINER'S MAPPING OF ANOTHER ELEMENT (claim 15, element j, “the weld monitoring station comprising communication circuitry configured for communication with the welding device”): Wiryadinata, Fig. 1-2; the examiner's words: communication circuitry configured for communication with a welding device (e.g. Fig. 1-2)\n- THE EXAMINER'S MAPPING OF ANOTHER ELEMENT (claim 15, element k, “processing circuitry”): Wiryadinata, supervisory circuitry (¶11-12, 14-17 and 34-35; Fig. 1-2); the examiner's words: processing circuitry (e.g. supervisory circuitry) (e.g. ¶11-12, 14-17 and 34-35; Fig. 1-2)\n- THE EXAMINER'S MAPPING OF ANOTHER ELEMENT (claim 15, element l, “memory circuitry comprising computer readable instructions which, when executed, cause the processing circuitry to:”): Wiryadinata, ¶11-12, 14-17 and 34-35; Fig. 1-2; the examiner's words: memory circuitry comprising computer readable instructions which (e.g. ¶11-12, 14-17 and 34-35; Fig. 1-2)",
+   "flag": false,
+   "prompt_version": "patents-judge/0.2"
+  }
+ ]
+}
