@@ -92,6 +92,8 @@ and items frozen and timestamped by outside authorities before the first model c
 kept). The working paper `papers/what-can-be-checked.pdf` reports them, together with a pre-registered null
 result on predicting the examiner's next action. The library was named `patents` when it was measured.
 
+Why the measurements decide what "compiles" means, which rates are still assumed, which studies are most needed, and how to run and contribute one: [`docs/MEASUREMENTS.md`](docs/MEASUREMENTS.md). See also [`CONTRIBUTING.md`](CONTRIBUTING.md).
+
 ## Examples
 
 | Folder | What it shows |

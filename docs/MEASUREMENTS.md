@@ -1,0 +1,137 @@
+# Measurements: why the library needs them, what exists, what is missing, and how to add one
+
+Lexpile's office action package says a response *compiles* when its structure is sound and an
+estimated integrity figure is at least 0.99. That figure is only as good as the error rates behind it.
+This page explains where those rates come from, which are measured and which are guesses, which
+studies would improve the library most, and how to run one and publish it.
+
+The record of every study run so far is in [`studies/`](../studies/README.md). The working paper is
+[`papers/what-can-be-checked.pdf`](../papers/what-can-be-checked.pdf).
+
+## Why measurements decide what "compiles" means
+
+A response program makes statements about the record: a reference says this, a passage does not
+disclose that, a sentence of the author's own stays within what the quotations show. Code checks what
+code can check exactly (a quotation is in the text at the cited place). Everything that needs reading
+is put to a model as one narrow question, and the model's answer is called a *judgment*.
+
+A judge can be wrong in two ways:
+
+- **false accept**: it passes a statement that is bad;
+- **false reject**: it refuses a statement that is sound.
+
+For each accepted judgment the library estimates the chance that the statement is bad anyway:
+
+    q = p·a / (p·a + (1 − p)·(1 − b))
+
+where `a` is the judge's false-accept rate, `b` its false-reject rate, and `p` the chance that a
+drafter's statement of that kind is bad before anyone checks it. Integrity is the chance that no
+accepted statement is bad, the product of `(1 − q)` over all judgments. The gate is 0.99.
+
+So three numbers per kind of question carry the whole claim:
+
+| Number | Where it comes from today |
+|---|---|
+| `a`, false-accept rate | measured for two kinds on one model; assumed 0.02 for the rest (0.05 for drawings) |
+| `b`, false-reject rate | measured for the same two kinds; assumed 0.05 for the rest (0.10 for drawings) |
+| `p`, how often a drafter errs | assumed 0.05 for every kind; never measured |
+
+When a rate is measured, the library uses the one-sided 95% upper bound of the count, not the point
+estimate, and a record applies only to the exact judge that was measured: model, prompt version,
+number of reads, look-ups, effort. Change any of these and the library falls back to assumed rates
+and the report says "compiles on assumed rates".
+
+An assumed rate is a guess. A response that compiles on assumed rates has passed every check, but
+the 0.99 is not yet a measured statement about anything.
+
+## What is measured
+
+All on planted faults, on three public US applications. Details and files: `studies/README.md`.
+
+| Check | Planted fault passed | Sound item refused | In the shipped rates file? |
+|---|---|---|---|
+| Citation code checks (6,472 faults) | 99–100% caught; one known gap in pinpoint forms | 0 after Unicode folding | not a rate: these are exact checks |
+| `supports` (Sonnet 5.5, one read) | 1/600 | 1/200 | yes |
+| `absent` (Sonnet 5.5, one read) | 0/300 | 0/60 | yes |
+| `guard` (Sonnet 5.5, one read) | 8/300 | 10/150 | **no** |
+
+## What is not measured, and what it costs
+
+Ranked by how much each one limits the library today.
+
+1. **`guard` is measured but not applied.** The guard question checks that a sentence of the
+   author's own says no more than its quoted premises. Its measured false-accept bound (4.76%) is
+   worse than the assumed 2%. With the measured rates, each guard judgment costs about 0.3% of
+   integrity instead of about 0.1%, and a response with four or more guard sentences would not reach
+   0.99. Every drafted example in this repository has three to six. Needed: a better guard question
+   (the study's error cases are in `studies/judge_guard`), re-measured, then entered in the rates file.
+2. **The drafter's own error rate `p`.** Assumed 0.05 for every kind. Needed: a set of drafted
+   programs whose every statement is labelled sound or bad by people who read the record, giving the
+   rate per kind. This is the least glamorous and most valuable study: it scales every `q`.
+3. **`described` and `same-passage`.** Integrity kinds with no study at all. They decide whether the
+   specification supports an amendment and whether a quotation found elsewhere is the passage the
+   examiner cited.
+4. **`figure`.** Judgments that read a drawing. Assumed 0.05 / 0.10, no study.
+5. **Overstatement.** A drafter's sentence can say more about a reference than the quotations show
+   ("the single radar", when the reference has several) and pass, because the question asked is
+   whether the conclusion follows from the premises. No check and no study covers it.
+6. **The reader of the Office Action.** The record a response is checked against is itself produced
+   by a model reading the action. Drafts on prosecuted cases found wrong entries (a mapping to the
+   wrong reference, a heading read as an item). Needed: reader output compared with hand-made
+   records, per field.
+7. **Other models and configurations.** Rates bind to one model and one prompt version. Any other
+   judge (another provider, a panel, look-ups enabled) runs on assumed rates until measured.
+8. **Faults that are not planted.** Every study so far plants faults by rule. Needed: a study on
+   errors that drafters actually made.
+9. **Persuasion.** Whether an argument persuades an examiner is advice in this library, not part of
+   the gate, and is not measured. The paper's Part I reports a pre-registered attempt to predict
+   examiner outcomes that found nothing; treat any persuasion score as unvalidated.
+
+## How to run a study and contribute it
+
+A study is useful to others only if they can check it without trusting you. The runs in `studies/`
+follow one pattern; copy it.
+
+1. **Say what you will measure before you measure it.** Write a short plan: the kind of check, the
+   exact judge configuration (model identifier, prompt version, reads, look-ups, effort), the items,
+   the fault types, the counts, and what result would change a shipped rate. Hash the plan and get an
+   outside timestamp for the hash (the runs here use an RFC 3161 timestamp) before the first model
+   call.
+2. **Use public material only.** Published applications and their public file wrappers. No client
+   matter, nothing confidential.
+3. **Build items with known answers.** For a false-accept rate: take sound statements and plant one
+   defined fault in each (wrong pinpoint, altered word, statement broader than the passage). For a
+   false-reject rate: sound statements, verified by a person against the record. Keep the item
+   builder in the run folder so anyone can regenerate the items.
+4. **Run the judge exactly as the library runs it.** One call per item, the shipped prompt, no
+   retries that pick the better answer. Keep every raw answer.
+5. **Report counts, not impressions.** For each kind: faults passed out of faults planted, sound
+   items refused out of sound items, and the exact one-sided 95% upper bound of each. Report every
+   run, including the ones that came out badly, and list each error case.
+6. **Freeze the library copy.** Record the commit you measured. A rate belongs to that prompt
+   version; if the prompt changes, the rate no longer applies.
+7. **Publish the folder.** Plan, item builder, items, raw answers, tables, a short report, and a
+   manifest of SHA-256 hashes. Open a pull request that adds the folder under `studies/` and, if the
+   result should change a shipped rate, a proposed record for
+   `src/lexpile/patentprosecution/officeaction/data/measured-rates.json` with every configuration
+   field filled in.
+
+A rate is entered in the shipped file only when the run folder is in the repository, the hashes
+verify, and the configuration matches a judge the library can actually build.
+
+### Smaller contributions that still help
+
+- **Run a draft and report where it broke.** Write a response program for a public application and
+  send the frictions: checks that refused something true, sentences that printed something false,
+  records the loader got wrong. The drafted examples in `examples/` each carry such a list
+  (`examples/real_<case>/drafted/NOTES-DRAFT.md`); most fixes in the library started there.
+- **Label one drafted example.** Read one printed response against its record and mark each
+  statement sound or bad. A few hundred labelled statements would give the first real figure for `p`.
+- **Repeat a study.** Re-run an existing run folder on the same or another model and report whether
+  the counts hold.
+
+## Limits to state whenever a figure is quoted
+
+Three public applications; planted faults; one model version and one prompt version per rate; no
+measurement of how often drafters err; no measurement of persuasion. A figure quoted without these
+limits claims more than the studies show.
