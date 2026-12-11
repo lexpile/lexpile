@@ -1043,9 +1043,13 @@ def fits(scheme: str, ground: str, *bases: str) -> bool:
 def find_authority(quote: str, section: str = "") -> str:
     """Where an exact quotation is found: a pinned extract shipped with the package, or (if the environment
     names it in PATENTS_MPEP_CACHE) the local verbatim MPEP cache. Typography and spacing are folded. Returns a
-    description of the copy, or "" when no copy holds it. No network."""
+    description of the copy, or "" when no copy holds it. No network.
+
+    Terminal punctuation is folded at the end of the quotation (lane REVIEW): a quotation copied as “... reference.”
+    is found whether the authority puts the period inside its own closing mark (US style, which ``fold`` drops) or
+    outside it, and a quotation that leaves the period off is found as before."""
     import os
-    want = fold(quote)
+    want = fold(quote).strip(" '.,;:!?")
     if not want:
         return ""
     for f in sorted(AUTHORITY.glob("*.txt")):

@@ -132,6 +132,143 @@
         },
         "advisories": []
       },
+      "amendment": {
+        "title": "AMENDMENT (computed by code, not judged; not a forecast)",
+        "what_it_is": "counts from code over the claims as examined and as amended; they do not predict the examiner. In public data, amended claims were more often rejected again than unamended ones, and a claim that took in an allowable claim in full was almost always allowed (studies/examiner-prediction, working paper sections 8.10 and 16.4; exploratory findings, not performance figures).",
+        "role": "reported only: gates nothing, not a persuasion score, not a forecast",
+        "claims": {
+          "1": {
+            "claim": 1,
+            "new": false,
+            "cancelled": false,
+            "rejections": [
+              "R1"
+            ],
+            "amended": false,
+            "words_examined": 122,
+            "words_amended": 122,
+            "words_added": 0,
+            "words_deleted": 0,
+            "elements": {
+              "added": [],
+              "changed": [],
+              "removed": []
+            },
+            "added_text": [],
+            "source": "none"
+          }
+        },
+        "rejections": {
+          "R1": {
+            "ground": "odp",
+            "references": [
+              "wang"
+            ],
+            "independent_claims": [
+              1
+            ],
+            "independent_claims_amended": [],
+            "words_added": 0,
+            "words_deleted": 0
+          },
+          "X1": {
+            "ground": "objection",
+            "references": [],
+            "independent_claims": [],
+            "independent_claims_amended": [],
+            "words_added": 0,
+            "words_deleted": 0
+          },
+          "X2": {
+            "ground": "objection",
+            "references": [],
+            "independent_claims": [],
+            "independent_claims_amended": [],
+            "words_added": 0,
+            "words_deleted": 0
+          }
+        },
+        "response": {
+          "independent_claims_examined": 1,
+          "independent_claims_amended": [],
+          "new_independent_claims": [],
+          "words_added": 0,
+          "words_deleted": 0,
+          "claims_cancelled": [],
+          "claims_added": [],
+          "dependent_claims_repointed": [],
+          "independent_claims_cancelled": []
+        },
+        "allowable": {
+          "indicated_allowable": [
+            20
+          ],
+          "claims": {
+            "1": {
+              "result": "not taken",
+              "allowable_claim": 20,
+              "intervening": [
+                19
+              ],
+              "into": 1,
+              "share": 0.0,
+              "missing": [
+                {
+                  "element": "19.a",
+                  "text": "The aperture unit as claimed in claim 1"
+                },
+                {
+                  "element": "19.b",
+                  "text": "when the driving assembly drives the guiding element to move relative to the fixed portion in a first moving dimension"
+                },
+                {
+                  "element": "19.c",
+                  "text": "the first blade is driven by the guiding element to move relative to the fixed portion in a second moving dimension that is different from the first moving dimension"
+                },
+                {
+                  "element": "20.a",
+                  "text": "a second blade movably connected to the guiding element and the fixed portion, wherein the first blade and the second blade have a shape like a plate, and the first blade and the second blade are positioned on different planes"
+                }
+              ],
+              "indicated": [
+                20
+              ],
+              "each": [
+                {
+                  "result": "not taken",
+                  "allowable_claim": 20,
+                  "intervening": [
+                    19
+                  ],
+                  "into": 1,
+                  "share": 0.0,
+                  "missing": [
+                    {
+                      "element": "19.a",
+                      "text": "The aperture unit as claimed in claim 1"
+                    },
+                    {
+                      "element": "19.b",
+                      "text": "when the driving assembly drives the guiding element to move relative to the fixed portion in a first moving dimension"
+                    },
+                    {
+                      "element": "19.c",
+                      "text": "the first blade is driven by the guiding element to move relative to the fixed portion in a second moving dimension that is different from the first moving dimension"
+                    },
+                    {
+                      "element": "20.a",
+                      "text": "a second blade movably connected to the guiding element and the fixed portion, wherein the first blade and the second blade have a shape like a plate, and the first blade and the second blade are positioned on different planes"
+                    }
+                  ]
+                }
+              ]
+            }
+          },
+          "every_rejected_independent_took_allowable_in_full": false,
+          "why": "not taken in full: claim 1 (not taken)",
+          "rule": "taken in full = every element of the allowable claim and of each intervening claim is carried by the amended base claim, or by a new independent claim that also carries every element of the base claim (same element, or its words as whole tokens after normalization)"
+        }
+      },
       "scores": {
         "gate": "passed",
         "persuasiveness": {

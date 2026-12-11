@@ -754,7 +754,9 @@ def _confidence_note(report) -> dict:
                 "other": fig(est.get("other")),
                 "advisories": [{k: a.get(k) for k in ("code", "bucket", "all_correct", "threshold")}
                                for a in g.get("advisories") or []]} if g else None
+    # lane COST: amendment cost and allowable claims taken in full, by code; reported only (not a forecast)
     return {"note": c.get("note", ""), "gate": c.get("gate"), "integrity_estimate": estimate,
+            "amendment": c.get("amendment"),
             "scores": {k: ({"score": v.get("score"), "status": v.get("status", "estimate"), "label": v.get("label")}
                            if isinstance(v, dict) else v) for k, v in sc.items()},
             "integrity": {**{k: i.get(k) for k in ikeep}, "exact_checks": c.get("exact_checks"),

@@ -117,6 +117,48 @@ Ranked by how much each one limits the library today.
     that should not matter (order, headers, whitespace). Needed: each item asked under several such
     variations, reporting the share of items whose verdict changes.
 
+## When a measurement must be done
+
+No study is running at present, and none is scheduled: the register below records what is owed and
+what triggers it. Until an item is measured, the library keeps saying so in its output ("assumed
+rates", "advisory", "unmeasured"), and nothing in this repository should be read as claiming more.
+
+A measurement is REQUIRED before any of the following. Each is a rule for maintainers and
+contributors, not a suggestion.
+
+| Before this happens | This must have been measured | Why |
+|---|---|---|
+| The integrity estimate is enforced again as a compile condition | Every integrity kind that can appear in a response has a measured rate for the judge in use, and the drafter error rate `p` has at least one measured figure | A threshold on guessed rates gates on a guess |
+| A new or reworded judge question ships as an integrity check (for example the revised guard questions) | That exact prompt version, on held-out items it was not written against | A changed prompt has no rate; development counts are optimistic |
+| A measured rate is entered in `data/measured-rates.json` | The run folder is in `studies/`, hashes verify, the configuration matches a judge the library can build | So the number can be checked by someone else |
+| A different model, a panel, look-ups or another effort setting is described as measured | The same items re-run in that configuration | Rates bind to one configuration |
+| Any statement that a response "is X% likely to be free of error" is made outside this repository's own labelled output | `p`, and repeat-read disagreement on hard items | The Crouch case: a false statement was passed twice and counted as sound |
+| A persuasion or examiner-outcome number is shown as a forecast | A back-test against the examiner's next action that beats the posture-only baseline on held-out events; and, for any use inside a revision loop, evidence that the number changes when the reply is changed | The pre-registered test found that reading the reply did not beat the baseline, and the baseline moved 0 of 7 calls when the reply was replaced by a bare disagreement |
+| The column-and-line estimator is used by any check | Validation against printed patent text on cases with anchors | It is uncalibrated today |
+| A review certificate is described as covering every statement in a reply | Reader recall and precision measured on hand-marked or examiner-marked replies | The review checks only what the reader found; a sentence it did not place is listed as unread, and nothing today says how many statements a reading misses |
+
+A measurement is NOT required for: fixes to code checks that are exact (quotation at a pinpoint,
+claim wording, record repairs with a caveat); changes to printed wording that is not a judge
+premise; removing a question; putting the text shown to a judge into one fixed form in code (headers out,
+fixed order and whitespace); documentation.
+
+### Deferred register (as of 9 December 2026)
+
+Nothing below is to be run until its design has been reviewed and a budget is set. The design
+draft and its review are kept with the maintainers' notes; the reviewed form will be published
+here before any run starts.
+
+| Item | What is owed | Rough size | Blocked on |
+|---|---|---|---|
+| Guard, revised into three questions | False-accept and false-reject rates per question, on new items with truth rules fixed first: "said" items verified by code against the passage before the freeze, strict and lenient scoring of span answers, disputed items kept as a third stratum; the old held-out items serve only as a regression check | about 75 items for the fault type that failed (own document restated as a pointer), 20 to 30 for the others; sound items read twice | Three rulings on what counts as a fault; design revision |
+| `absence-hit`, `described`, `same-passage` | First rates | at least 300 bad items each for a bound near 1% (150 matches the assumed 2%; 100 gives about 3%, worse than it) | Design revision |
+| Absence on hard items | Faults built from examiners' own mappings in public office actions, not planted by rule: the examiner says a reference teaches an element, and the applicant did not argue that element in the reply or amended around it. Includes a re-test of `absent` on the whole reference | about 150 faults | Design |
+| Repeat-read disagreement | Share of bad items that pass on at least one of three askings, and of sound items refused on at least one of three, on hard items. The 1,160 frozen items are easy for `absent` and are not the place to measure this | to be sized | Design |
+| Regression after a change | After any change to judge wording, answer format or model version for `supports` or `absent`: re-read the 1,160 frozen items | about ten minutes of calls | The change itself |
+| Drafter error rate `p` | A first estimate without a labeller: (i) from drafting logs, the share of judgments refused per kind, which with the measured false-accept and false-reject rates gives `p`; (ii) public file histories where the examiner's next action says the applicant misdescribed a reference | logs on disk; no model calls for (i) | Design |
+| Action reader | Reader output against hand-made records, per field | to be sized | Design |
+| Persuasion | See the examiner prediction study; no forecast is offered. The design on file for when there is budget: balanced pairs matched on examiner and posture, scoring a reader's margin over the posture baseline | new events from the unused frame; pre-registration | Budget; a candidate that might beat the baseline |
+
 ## How to run a study and contribute it
 
 A study is useful to others only if they can check it without trusting you. The runs in `studies/`

@@ -18,7 +18,8 @@ This repository holds two things:
 
 ## Status
 
-Version 0.3, pre-alpha, first public release in December 2026. Read this before relying on it.
+Version 0.3.1, pre-alpha (0.3.0, the first public release, was in December 2026; changes are in
+`CHANGELOG.md`). Read this before relying on it.
 
 - **As a checker it is close to useful.** Citation checks are exact: a quotation is matched
   word for word at a resolved pinpoint. A response that fails does not produce a document.
@@ -98,6 +99,25 @@ can be turned back on with `check(enforce_estimate=True)` once rates are measure
 Whether the arguments will persuade the examiner is a separate estimate. It is reported as
 advice and never decides whether a response compiles.
 
+The report also gives counts from code that decide nothing: what each amendment costs (words added
+and deleted per independent claim, and where the new words came from), and whether each rejected
+independent claim took in a claim the action called allowable, in full (`Response.amendment_cost()`).
+These are not a forecast of the examiner.
+
+## Reviewing someone else's response
+
+`review(reply_text, matter, reader)` checks a reply that someone else wrote against the record. On the command
+line, `lexpile oa review matter.json reply.md --no-model` runs the code checks and calls no model; a run that
+calls models needs a call limit, `--max-calls N`. Every sentence of the reply gets one disposition (exact, supported, defect,
+not checked, boilerplate or unread), and each integrity defect is shown with the reply's sentence, the record
+passage and a one-sentence reason: a misquotation, a wrong pinpoint, a statement the cited passage does not
+support, an absence that a quoted passage contradicts, an examiner statement not in the action, or claim words
+not in the claim. The review certificate says what was checked and with which reader and judge. Its wording is
+provisional. It does not say the reader found every statement, because reader recall is not measured. Quotation and pinpoint checks run by
+code with no model. Reading one long reply (about 250 sentences, three rejections) with `exegize`, the
+same reading a review does, took 3 reader calls and about 300 judge calls; no live review has been run, so a
+review's own call count is not measured. See [`docs/OFFICEACTION.md`](docs/OFFICEACTION.md#reviewing-someone-elses-response).
+
 ## Measurements
 
 The error rates behind "compiles" were measured with planted faults, and the full record is in this
@@ -117,10 +137,10 @@ Why the measurements decide what "compiles" means, which rates are still assumed
 | `examples/real_18411942` | A real application. The reply as filed compiles at draft level; the Office allowed the application. |
 | `examples/drafted_19082775_response.py` | A real application, answered by a fresh drafting session (a language model given the package, its README and the file wrapper). Four strategies over the same facts; all four compile from the cached verdicts (integrity 0.9934 to 0.9978 on assumed and measured rates). |
 | `examples/drafted_19658292_response.py` | A second real application, answered the same way from a two-sentence brief. It compiles (integrity 0.9967) and answers every rejection. |
-| `examples/drafted_18449618_response.py` | A prosecuted application at final rejection (§103), answered by a fresh drafting session that saw the file wrapper only up to the action. No amendment; compiles (integrity 0.9918). One absence that the judge had passed twice, on two versions of the reference text, was refused on a later re-ask and withdrawn as untrue: see the drafter's notes, Round 4. Known defect in the record: the claim listing still carries words struck by an earlier amendment. |
+| `examples/drafted_18449618_response.py` | A prosecuted application at final rejection (§103), answered by a fresh drafting session that saw the file wrapper only up to the action. No amendment; compiles (integrity 0.9918). One absence that the judge had passed twice, on two versions of the reference text, was refused on a later re-ask and withdrawn as untrue: see the drafter's notes, Round 4. The claims as examined are now rebuilt from the marked amendment, so words struck by an earlier amendment no longer print in the claim listing. |
 | `examples/drafted_18695072_response.py` | A prosecuted application (§101 and §103), answered the same way without amendment; compiles (integrity 0.9912). The judge doubts most of the §101 arguments, which is advice and not a gate. |
 | `examples/drafted_18646573_response.py` | A prosecuted application (§112(b) and §102), answered the same way with an amendment and a new claim; compiles (integrity 0.9912). |
-| `examples/drafted_18746849_response.py` | A prosecuted application at final rejection (double patenting and §102): a terminal disclaimer and dependent claims pulled up into the independents; compiles (integrity 0.9989, almost all exact quotation). The claim listing carries struck words in four claims. |
+| `examples/drafted_18746849_response.py` | A prosecuted application at final rejection (double patenting and §102): a terminal disclaimer and dependent claims pulled up into the independents; compiles (integrity 0.9989, almost all exact quotation). |
 | `examples/drafted_18792139_response.py` | A prosecuted application with five rejections (§112(b), §102, three §103); compiles (integrity 0.9912). Drafted under the earlier whole-paper 0.99 rule, which kept arguments about one secondary reference out of the paper: the drafter's notes give the figures. |
 | `examples/real_19082775_response.py`, `examples/real_19658292_response.py` | Early hand-written programs for the same two applications. They do not compile under the current checks on printed text and are kept as regression fixtures, not as models. |
 

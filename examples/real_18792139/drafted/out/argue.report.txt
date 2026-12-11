@@ -18,6 +18,11 @@ amend-1-with-3-and-4 [draft]: compiles (integrity estimate on partly measured ra
     R2: quoted only 1, paraphrased 0, absences 1, arguments 2, inferences 0 (backed 0, unbacked 0)
     R3: quoted only 3, paraphrased 0, absences 1, arguments 3, inferences 0 (backed 0, unbacked 0)
     R4: quoted only 0, paraphrased 0, absences 2, arguments 1, inferences 0 (backed 0, unbacked 0)
+  AMENDMENT (computed by code, not judged; not a forecast): counts from code over the claims as examined and as amended; they do not predict the examiner. In public data, amended claims were more often rejected again than unamended ones, and a claim that took in an allowable claim in full was almost always allowed (the examiner prediction study, not yet published; exploratory findings, not performance figures).
+    whole response: independent claims amended 1 of 1 (claim 1); new independent claims none; words added 43, deleted 0; claims cancelled 3, 4; added none; dependent claims re-pointed 5 (claim 4 -> 1), 6 (claim 3 -> 1), 8 (claim 3 -> 1)
+    claim 1 (R2): 52 -> 95 words (+43, -0); elements added 3.a, 3.b, 4.a; added text from: claim 3 in full (rejected in R2; same references as claim 1); claim 4 in full (rejected in R2; same references as claim 1)
+    R2: independent claim 1, amended 1; words +43, -0
+    ALLOWABLE CLAIM TAKEN IN FULL: no allowable claim indicated in the action (rejected independent claim 1); every rejected independent claim took in an allowable claim in full: no
   R1 (§112(b)): claims 12–14 overcome
   R2 (§102, Koga): claims 1–2, 6, 9–16, 18 and 24–25 overcome
   R3 (§103, Koga): claims 5, 7 and 17 overcome

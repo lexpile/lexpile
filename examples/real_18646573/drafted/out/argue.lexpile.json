@@ -6,7 +6,7 @@
  "metadata": {
   "application": "18646573",
   "strategy": "response_18646573",
-  "generator": "lexpile 0.3.0",
+  "generator": "lexpile 0.3.1",
   "compiled_with_errors": false,
   "confidence": {
    "note": "Two figures, never multiplied together. INTEGRITY estimates P(no bad item | every integrity check accepted): citations, quotations, absences, figure readings and amendment support good, the prose saying what the program says, and no sentence characterizing our own specification or claims. PERSUASION is the judge-only estimate that the persuasion points hold; whether the examiner agrees is decided by the examiner's next action, which judge rates alone do not give. Neither covers whether the office action was read into the record correctly.",
@@ -139,6 +139,169 @@
      "assumed": 3
     },
     "advisories": []
+   },
+   "amendment": {
+    "title": "AMENDMENT (computed by code, not judged; not a forecast)",
+    "what_it_is": "counts from code over the claims as examined and as amended; they do not predict the examiner. In public data, amended claims were more often rejected again than unamended ones, and a claim that took in an allowable claim in full was almost always allowed (the examiner prediction study, not yet published; exploratory findings, not performance figures).",
+    "role": "reported only: gates nothing, not a persuasion score, not a forecast",
+    "claims": {
+     "1": {
+      "claim": 1,
+      "new": false,
+      "cancelled": false,
+      "rejections": [
+       "R1",
+       "R2"
+      ],
+      "amended": true,
+      "words_examined": 85,
+      "words_amended": 90,
+      "words_added": 6,
+      "words_deleted": 1,
+      "elements": {
+       "added": [],
+       "changed": [
+        {
+         "from": "1.e",
+         "to": "1.e'"
+        },
+        {
+         "from": "1.f",
+         "to": "1.f'"
+        }
+       ],
+       "removed": []
+      },
+      "added_text": [
+       {
+        "amendment": "replace",
+        "words": 8,
+        "text": "wherein the memory stores a phase adjusting logic",
+        "source": "formal only",
+        "answers": [
+         "R1"
+        ],
+        "reason": "used only by answers to R1 (112b)"
+       },
+       {
+        "amendment": "replace",
+        "words": 9,
+        "text": "that, when executed by the processor, is configured to",
+        "source": "formal only",
+        "answers": [
+         "R1"
+        ],
+        "reason": "used only by answers to R1 (112b)"
+       }
+      ],
+      "source": "formal only"
+     },
+     "13": {
+      "claim": 13,
+      "new": false,
+      "cancelled": false,
+      "rejections": [
+       "R2"
+      ],
+      "amended": false,
+      "words_examined": 104,
+      "words_amended": 104,
+      "words_added": 0,
+      "words_deleted": 0,
+      "elements": {
+       "added": [],
+       "changed": [],
+       "removed": []
+      },
+      "added_text": [],
+      "source": "none"
+     },
+     "19": {
+      "claim": 19,
+      "new": false,
+      "cancelled": false,
+      "rejections": [
+       "R2"
+      ],
+      "amended": false,
+      "words_examined": 51,
+      "words_amended": 51,
+      "words_added": 0,
+      "words_deleted": 0,
+      "elements": {
+       "added": [],
+       "changed": [],
+       "removed": []
+      },
+      "added_text": [],
+      "source": "none"
+     }
+    },
+    "rejections": {
+     "R1": {
+      "ground": "112b",
+      "references": [],
+      "independent_claims": [
+       1
+      ],
+      "independent_claims_amended": [
+       1
+      ],
+      "words_added": 6,
+      "words_deleted": 1
+     },
+     "R2": {
+      "ground": "102",
+      "references": [
+       "sarda"
+      ],
+      "independent_claims": [
+       1,
+       13,
+       19
+      ],
+      "independent_claims_amended": [
+       1
+      ],
+      "words_added": 6,
+      "words_deleted": 1
+     }
+    },
+    "response": {
+     "independent_claims_examined": 3,
+     "independent_claims_amended": [
+      1
+     ],
+     "new_independent_claims": [],
+     "words_added": 6,
+     "words_deleted": 1,
+     "claims_cancelled": [],
+     "claims_added": [
+      21
+     ],
+     "dependent_claims_repointed": [],
+     "independent_claims_cancelled": []
+    },
+    "allowable": {
+     "indicated_allowable": [],
+     "claims": {
+      "1": {
+       "result": "no allowable claim indicated in the action",
+       "indicated": []
+      },
+      "13": {
+       "result": "no allowable claim indicated in the action",
+       "indicated": []
+      },
+      "19": {
+       "result": "no allowable claim indicated in the action",
+       "indicated": []
+      }
+     },
+     "every_rejected_independent_took_allowable_in_full": false,
+     "why": "no allowable claim indicated in the action",
+     "rule": "taken in full = every element of the allowable claim and of each intervening claim is carried by the amended base claim, or by a new independent claim that also carries every element of the base claim (same element, or its words as whole tokens after normalization)"
+    }
    },
    "scores": {
     "gate": "passed",

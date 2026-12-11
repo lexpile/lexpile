@@ -8,6 +8,11 @@ as-filed-2025-03-13 [draft]: compiles (no model judgments were made) (0 errors, 
     R1: quoted only 0, paraphrased 0, absences 0, arguments 1, inferences 0 (backed 0, unbacked 0)
     X1: quoted only 0, paraphrased 0, absences 0, arguments 1, inferences 0 (backed 0, unbacked 0)
     X2: quoted only 0, paraphrased 0, absences 0, arguments 1, inferences 0 (backed 0, unbacked 0)
+  AMENDMENT (computed by code, not judged; not a forecast): counts from code over the claims as examined and as amended; they do not predict the examiner. In public data, amended claims were more often rejected again than unamended ones, and a claim that took in an allowable claim in full was almost always allowed (studies/examiner-prediction, working paper sections 8.10 and 16.4; exploratory findings, not performance figures).
+    whole response: independent claims amended 0 of 1; new independent claims none; words added 0, deleted 0; claims cancelled none; added none; dependent claims re-pointed none
+    independent claims not amended: claim 1
+    R1: independent claim 1, amended none; words +0, -0
+    ALLOWABLE CLAIM TAKEN IN FULL: indicated allowable in the action: claim 20; claim 1 not taken (claim 20 with intervening 19, into claim 1); every rejected independent claim took in an allowable claim in full: no (not taken in full: claim 1 (not taken))
   R1 (double patenting, Wang): claims 1–19 overcome
   X1 (objection): claim 10 overcome
   X2 (objection): claim 20 overcome
@@ -39,6 +44,11 @@ as-filed-2025-03-13 [file]: DOES NOT COMPILE (integrity errors 2: unsound, refus
     R1: quoted only 0, paraphrased 0, absences 0, arguments 1, inferences 0 (backed 0, unbacked 0)
     X1: quoted only 0, paraphrased 0, absences 0, arguments 1, inferences 0 (backed 0, unbacked 0)
     X2: quoted only 0, paraphrased 0, absences 0, arguments 1, inferences 0 (backed 0, unbacked 0)
+  AMENDMENT (computed by code, not judged; not a forecast): counts from code over the claims as examined and as amended; they do not predict the examiner. In public data, amended claims were more often rejected again than unamended ones, and a claim that took in an allowable claim in full was almost always allowed (studies/examiner-prediction, working paper sections 8.10 and 16.4; exploratory findings, not performance figures).
+    whole response: independent claims amended 0 of 1; new independent claims none; words added 0, deleted 0; claims cancelled none; added none; dependent claims re-pointed none
+    independent claims not amended: claim 1
+    R1: independent claim 1, amended none; words +0, -0
+    ALLOWABLE CLAIM TAKEN IN FULL: indicated allowable in the action: claim 20; claim 1 not taken (claim 20 with intervening 19, into claim 1); every rejected independent claim took in an allowable claim in full: no (not taken in full: claim 1 (not taken))
   R1 (double patenting, Wang): claims 1–19 overcome
   X1 (objection): claim 10 overcome
   X2 (objection): claim 20 overcome

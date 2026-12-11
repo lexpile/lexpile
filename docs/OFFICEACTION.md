@@ -4,7 +4,8 @@ Write an office action response as a short Python program. The program is the do
 Running it checks it. If it compiles, it produces an Lexpile document and a certificate of
 what was checked.
 
-Status: version 0.3, 8 December 2026 (0.1 was the morning's first build). Licensed under Apache 2.0
+Status: version 0.3.1, 11 December 2026 (0.3.0, 9 December 2026, was the first public release; the changes are
+listed in `CHANGELOG.md`). Licensed under Apache 2.0
 (see LICENSE); copyright 2026 Benjamin Van Adrichem. The `hinge` example is fictional. The `real_18958372` example models a
 real office action from a third-party copy; read its caveats before relying on anything in it.
 Three more real actions (`real_19082775`, `real_19658292`, `real_18411942`) were loaded by
@@ -651,6 +652,42 @@ The combination logit(p) = c0 + c1*logit(prior) + c2*judge_score has no coeffici
 judge score are shown side by side, uncombined. `compare()` shows integrity (estimate, advisory or enforced) and
 the three scores.
 
+### Amendment cost and allowable claims taken in full (lane COST, 9 December 2026)
+
+Code computes two things from the response and the record. Both are reported only: they raise no issue, ask the
+judge nothing, gate nothing, and are not persuasion scores. `Response.amendment_cost()` returns them (module
+`cost.py`). `check()` stores them in `report.confidence["amendment"]` and prints a short report section headed
+"AMENDMENT (computed by code, not judged; not a forecast)". The certificate carries them as `amendment`, and the
+compiled document carries them as `metadata.confidence.amendment`.
+
+- **Amendment cost.** These figures cover each independent claim the response amends and each new independent
+  claim. The word counts compare the claim as examined with `claim_text(n)`: words before and after, and words
+  added and deleted by a word-level diff. Element ids are listed as added, changed (`1.c -> 1.c'`) or removed.
+  Each piece of added text gets a source, using the classes of the study's fact card
+  (`studies/examiner-prediction/harness/prompts/H3_card.md`):
+  - `dependent claim in full` or `in part`: every element of an examined dependent claim, or some of them, occurs
+    in the added words, compared as whole tokens. An incorporation counts as in full. The entry also says what the
+    action said about that dependent claim: allowable, or rejected in which rejections, and whether on the same
+    references as the independent claim.
+  - `formal only`: only answers to 112(b) or objection items use the amendment.
+  - `description`: the support pinpoint is in the specification, and no dependent claim's element is in the words.
+  - `undetermined`, with the reason: for example, no support pinpoint, or words that sit inside a claim's text but
+    match none of its elements whole.
+
+  The response also lists claims cancelled, claims added and dependent claims re-pointed, and gives totals per
+  rejection and for the whole response.
+- **Allowable claim taken in full.** This covers each rejected independent claim and each claim the action
+  indicated allowable (status `objected-allowable`). Every element of the allowable claim and of each intervening
+  claim must be carried. It can be carried by the amended base claim, or by a new independent claim that also
+  carries the base claim's elements: either the same element object or its words as whole tokens. The result is
+  one of: taken in full; in part (with the missing element ids); not taken; or no allowable claim indicated in the
+  action. `every_rejected_independent_took_allowable_in_full` is the paper-level flag.
+
+What these are and are not: counts from code, which do not predict the examiner. In public data, amended claims
+were more often rejected again than unamended ones. A claim that took in an allowable claim in full was almost
+always allowed. Both are exploratory findings of the examiner prediction study, which is not yet published,
+and are not performance figures.
+
 ### Quoting (operator, 8 December 2026)
 
 - **Our own documents** (specification, drawings, claims): quotation only. A fact is
@@ -1043,6 +1080,55 @@ validator and skips unless LEXPILE_ROOT holds 0.3.5.
 | A 112(a) point says whether it is written description or enablement (info only) | `basis-not-recorded` |
 | A fact passed only on a passage the judge looked up elsewhere is cited to the wrong place | `wrong-pinpoint` |
 | Finality is contested only for a final action | `not-final` |
+| A statement attributed to the examiner (`ExaminerSays`, and the examiner's words in printed positions) is in the action's text, verbatim; at the page named; with the action's text loaded (lane SAYFIX) | `examiner-statement-not-in-action` (error), `examiner-page-off`, `examiner-statement-unchecked` (warning at draft, error at file) |
+| The printed sentence naming the reference the examiner relied on for a limitation has a mapping in the record behind it (lane PRINTFIX) | `position-not-in-record` |
+| "Claim N recites “…”" in the printed text quotes claim N as amended by this response, and N is not cancelled (lane RECFIX) | `claim-recites-not-in-claim` |
+| An art rejection (102, 103, double patenting) has at least one reference in the record, so its heading does not print with none (lane LOADFIX) | `art-rejection-no-references` |
+| A terminal disclaimer's statement of common ownership is the applicant's own statement: reported, not checked against the record | `ownership-taken-as-given` (info) |
+| An integrity estimate (per rejection, `other`, whole paper) under `integrity_threshold`: advice, not a compile condition (ruling 9 December 2026); under `enforce_estimate=True` the whole-paper figure is an error instead | `integrity-estimate-low` (advice), `integrity-below-threshold` (error, enforced only) |
+
+### Every issue code, by where it is raised (release 0.3.1)
+
+Every code that `check()`, `m.audit()`, `exegize()`, the printed-text check and `review()` can raise today is
+named in this document; a test (`tests/test_release.py`) reads the source and fails when a new code is not. The
+codes not described in the table above or in their own sections are these:
+
+| Code | Raised by | Meaning |
+| --- | --- | --- |
+| `absence-contradicted-cleared`, `absence-term-found-cleared` | `check()` | The judge read the passage that holds a search term (or a quotation) and found it does not disclose what the absence denies (info) |
+| `art-rejection-no-references` | `check()` | An art rejection with no reference in the matter |
+| `attorney-argument` | `check()` | Persuasion advice: the argument rests on the applicant's reading alone |
+| `bad-by-reference`, `bad-claim-status`, `bad-dependency`, `bad-feature-kind`, `bad-incorporation` | `m.audit()` / `check()` | Record faults: a claim rejected "as claim N" where N is not in the claim set; a claim status outside the list; a dependency on a missing claim; an unknown feature kind on a mapping; an incorporated claim that does not depend from the claim it goes into |
+| `bad-item`, `draft-sentence-unread`, `misread`, `no-anchor`, `quote-not-carried`, `source-not-in-draft`, `unknown-rejection`, `unmapped-statement` | `exegize()` | A malformed reader item; a draft sentence no item accounts for; a reading the restates judge refused; a paraphrase with no words of the reference to carry it; a quotation of the draft in no item; an item quoting words the draft does not contain; an answer to a rejection not in the action; a statement the package cannot express |
+| `change-unsupported` | `check()` | An amendment cites no place in the application as filed (warning: check it adds no new matter) |
+| `claim-status-conflict`, `stated-claims-differ`, `item-outside-rejection`, `mapping-outside-rejection`, `mapped-by-reference`, `partly-mapped`, `unmapped-element`, `unmapped-part-not-in-element`, `conceded-unmapped`, `conceded-supplied-by-rationale`, `reference-date`, `no-translation`, `reply-to-unknown-argument`, `unknown-claim`, `unknown-ground` | `m.audit()` | What the audit of the office action reports (the paragraph after this table) |
+| `concession-not-used` | `check()` | An examiner's statement offered as a concession does not cover the reference for this limitation (it names no reference of the rejection, for example); the note says why (info) |
+| `confirm-highest-claim` | `check()` | New claims follow the highest claim loaded and no earlier claims version is in the record: confirm no higher number exists (info) |
+| `delete-not-in-claim` | `check()` | Words an amendment deletes are not in the claim |
+| `does-not-compile` | `check()` | `compile()` raised; the exception is the message |
+| `element-not-in-claim` | `m.audit()` | A claim element is not the wording of its claim |
+| `examiner-did-not-answer`, `item-left`, `no-mapping-to-attack`, `no-rationale-recorded`, `inference-no-premise`, `traverse-needs-spec` | `check()` | Persuasion advice (`response.ISSUE_FIGURE` gives the reason for each) |
+| `examiner-page-off`, `examiner-statement-unchecked`, `examiner-statement-not-in-action` | `check()` | See the table above |
+| `figure-not-of-record` | `check()` | A fact names a figure the reference does not have in the record |
+| `finding-unaddressed` | `check()` | A finding of the action is left unanswered (persuasion) |
+| `integrity-not-measured` | `check(require_measured=True)` | An integrity kind was judged at an assumed rate |
+| `interview-substance-needed` | `check()` | The record holds an interview summary; the reply needs the applicant's statement of its substance, which this library does not write (info) |
+| `judge-unproven`, `no-judge` | `check("file")` | The judge has no measured record for a kind it answered (under `require`); no judge is installed |
+| `not-supported` | `check()` | A fact (or a figure reading) the judge refused; the judge's reason is the message |
+| `objection-correction-nothing-quoted`, `objection-correction-place-unknown`, `objection-dependent-adds`, `objection-dependent-form-quotations`, `objection-duplicate-claim-allowed`, `objection-duplicate-no-disposition`, `objection-title-not-recorded`, `objection-title-quotations`, `objection-title-shares`, `objection-title-shares-nothing` | `check()` | Objection answers (lane OBJ): a record correction with nothing quoted or a place that is not a claim; the words a dependent claim adds (info); dependent form without a dependent claim; duplicate claims where one is allowed, or without the action's disposition quoted; a title objection without the title of record, without a quoted preamble, or with a title that shares no words with it |
+| `output-pass-failed` | `check()` | The code rendering of the compiled document raised, so the printed text was not checked (warning) |
+| `ownership-taken-as-given` | `check()` | See the table above |
+| `bare-traversal` | `check()` | An answer that points to no fact, rule, amendment, filed paper or inference: a bare traversal, refused under 37 CFR 1.111(b) (lane OUTPUT) |
+| `pinpoint-form-unresolvable` | `check()` | The pinpoint's form cannot name a passage of the reference ("passim", an unknown locator) |
+| `pinpoint-may-cover` | `check()` | The examiner gave one pinpoint for several clauses; it may cover the limitation argued as unmapped (warning) |
+| `unchecked-absence` | `check("file")` | An absence over a reference whose text is not loaded |
+| `unknown-amendment`, `unknown-finding`, `unknown-rationale` | `check()` | The argued amendment is not in this response; no such finding in the record; the reason attacked is not one the examiner stated |
+| `printed-quotation-altered`, `empty-slot`, `internal-label`, `bad-page-range`, `claim-recites-not-in-claim` | printed-text check (`prose.output_issues`, run by `check()`) | The printed text of the response, checked by code (lane OUTPUT) |
+
+`review()` raises no issue codes of its own. It sorts the codes above into integrity defects, house-rule flags,
+not-checked reasons and tool notes (`review.ISSUE_CLASS`; a code not listed there is a tool note) and adds one
+tool note, `unattributed` (a reader item whose source words are not in the reply). Its code-only quotation pass
+labels each row in the JSON `code_checks` with `claim-words`, `examiner-words` or `wrong-pinpoint`.
 
 `m.audit()` checks the office action itself: elements the examiner mapped to nothing (only under
 102, 103 and double patenting), parts of elements mapped to nothing, concessions nothing supplies,
@@ -1094,6 +1180,89 @@ confirm every support link. This package's `file` level accepts a judge's verdic
 compiles it as `hunch`. A document that compiles here is still held at `review` by Lexpile as
 SPEC.md v0.3 stands. The spec has not been changed.
 
+## Reviewing someone else's response
+
+Lane REVIEW, 10 December 2026. `review(reply_text, matter, reader=None, *, sections="auto", house_rules=False,
+...)` in `officeaction/review.py` (exported from the package; `lexpile oa review` on the command line) checks a
+reply that someone else wrote against the record in `matter` and returns a `Review`. The reply is not compiled:
+it is read, and each of its own sentences is given one disposition.
+
+Steps:
+
+1. **Normalize, only where it is safe.** The "Â§" mojibake (and its relatives), HTML entities and markdown
+   emphasis are folded by code; every change is recorded (`Review.normalized.changes`) and a map leads back to
+   the characters as given. Nothing else is rewritten.
+2. **Split into sentences and sections, by code.** Headings, statute and ground words, claim numbers and
+   reference names place each sentence under the rejection it answers. Text that answers no single rejection
+   goes to an `unassigned` bucket (a heading over several rejections gets a combined label such as `R2+R3`),
+   and a claim listing to a `claim listing` bucket. No text is dropped; the split is reported.
+3. **Code checks, with no model.** `check_citations` and a per-sentence pass find each quotation and pair it
+   with its citation (a parenthetical right after it, a pinpointed citation closing the same clause, or the
+   reference named before it). A quotation is checked at its pinpoint, in the action's text when the reply
+   attributes it to the action, against the claim text when it is given as claim words, and in the pinned
+   authority extracts when it is quoted from the MPEP. Quotation conventions (brackets, ellipses, nested
+   marks, moved punctuation) are allowed; a changed word is not.
+4. **One reading.** With a reader, `exegize` runs once over all sections (sections mode). Only integrity kinds
+   are asked; persuasion kinds are never asked and never required.
+5. **One disposition per sentence**: `exact`, `supported` (with the judgment kind and whether its rate is
+   measured or assumed), `defect`, `not-checked` (with a reason), `boilerplate` or `unread`.
+
+Findings are kept in three lists that never mix:
+
+- **Integrity defects** (`Review.findings`), each with the sentence verbatim, its class, the record passage
+  (reference, pinpoint, words) and a one-sentence reason. Classes, most serious first: misquotation; examiner
+  statement not in the action; claim words not in the claim; absence contradicted by a quoted passage; wrong
+  pinpoint (and where the words are); statement not supported by the cited passage.
+- **House-rule flags** (`Review.house`), off in the report unless `house_rules=True`: claim-scope
+  characterization, "conventional", interview mentions, own-specification paraphrase, citation without
+  quotation. They are style rules of this library, not defects of the reply.
+- **Tool notes** (`Review.tool_notes`): the library's own artefacts (its re-rendered prose:
+  `printed-quotation-altered`, `claim-recites-not-in-claim`, `position-not-in-record`; reader items such as
+  `unclaimed-feature`; `bad-page-range` on generated text). They are never findings. `bad-page-range` counts
+  as a wrong pinpoint only when the backwards range is in the reply's own text. The full mapping of issue codes
+  is `review.ISSUE_CLASS`.
+
+The report gives, in order: a summary line; the integrity defects, most serious first; what was not checked,
+grouped by reason; the integrity questions left unjudged; coverage (sentences by disposition, and the share of
+citation-bearing sentences checked); house-rule flags only if asked; sound statements in an appendix.
+
+**The review certificate** (`Review.certificate()`) is a new type, not a response certificate. Its wording is
+held in one constant, `REVIEW_CERTIFICATE_WORDING`, and is marked *proposed* until the operator rules on it.
+It attests, for the reply sha256 and the record sha256, each sentence's disposition as found by this library
+version with the named reader and judge. It does not attest reader recall (not measured), that a person
+confirmed the record (it names `parse_confirmed_by` or says the record is unconfirmed), that sentences not
+checked are true, or anything about persuasion or legal sufficiency. Its result line is `findings: N integrity
+defects among M statements checked; K sentences not checked`, with each noun singular when its count is 1. N
+counts defects, once each; M and K count sentences. A quotation that runs over several sentences is one defect
+in several sentences, and the line then says so: `findings: 1 integrity defect (in 3 sentences) among 3
+statements checked; ...`. The report's COVERAGE section counts sentences by disposition (its "defect" figure is
+the number of sentences in a defect) and gives the defect count beside it, so the two agree. `clean` is true only
+if N is 0, no integrity question was left unjudged, and every citation-bearing sentence was checked.
+
+Debris that USPTO full-text XML leaves in a reply's text is cut out by two narrow code rules and marked
+`boilerplate` with its reason, never dropped: an image element flattened to a line
+(`SVG <file>.svg 2.177 4.483 Chemistry Black and white`) and the document header at the very start of the reply
+(`REM <application number> <figures> <date> <number>`). The text around them stays in sentences of its own.
+Figure labels printed inside an image ("FIG.3") are not removed; they stay in the text as sentences.
+
+Command line:
+
+    lexpile oa review matter.json reply.md [--cache verdicts.json] [--reader-cache readings.json]
+                      [--no-model] [--max-calls N] [--house-rules] [--json out.json] [--report out.txt]
+
+The reply may be .txt, .md, .pdf (through the record loader's page reader) or .docx (read with the standard
+library). `--no-model` calls nothing: readings and verdicts come from the caches, and what would have been asked
+is listed by kind and count. A live run requires `--max-calls`, and every model call is counted against it.
+
+Cost: no live review has been run. The same reading of the 19/082,775 draft by `exegize` (about 250 sentences
+over three rejections) took 3 reader calls and about 300 judge calls. A review's own call count is not measured. A reply read with no reader gets the code
+checks only: quotations at pinpoints, the action's words and claim words. Its other citation-bearing sentences
+are listed as not checked.
+
+Limits: reader recall and precision are not measured (see `docs/MEASUREMENTS.md`), so a sentence the reader did
+not place is `unread`, not sound. The section split and the quotation-to-citation pairing are heuristics in
+code; each pairing is shown in the JSON output (`code_checks`) so it can be checked.
+
 ## Not done, or not verified
 
 - The compiled documents pass the Lexpile v0.3 validator at **draft** only. Lane FIXES found a class
@@ -1110,9 +1279,9 @@ SPEC.md v0.3 stands. The spec has not been changed.
 - Judges with look-ups: the store and the protocol exist; **code modules do not yet read the
   record** (e.g. `already-answered` still needs `prior_rounds` written in; it does not parse
   earlier responses from `m.record`). Whether look-ups change verdicts is unmeasured.
-- **No judge kind has been measured.** Every rate is an assumed placeholder (0.02 false accept /
-  0.05 false reject, `judge.rates`). Twelve kinds have now been asked live on three real cases;
-  nothing was measured from those runs.
+- **Two judge kinds are measured, the rest are not.** `supports` and `absent` have measured rates for one
+  exact judge configuration (`data/measured-rates.json`, see "Measured rates, shipped" above); every other
+  rate is an assumed placeholder (0.02 false accept / 0.05 false reject, `judge.rates`).
 - The 58 rule sentences were matched to their authority **by a model, not a person** (lane RULES,
   then re-matched by lane APPLY's code against the local cache), and are counted as verified only
   under the operator's accepted-risk ruling. The cache is MPEP R-01.2024 as saved on this machine;

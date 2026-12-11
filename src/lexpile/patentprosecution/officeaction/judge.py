@@ -735,10 +735,11 @@ def _not_judged(key: str, question: Question, why: str, recheck=None) -> None:
     return None
 
 
-def lookup_summary() -> dict:
+def lookup_summary(keys=None) -> dict:
     """Lane FRICTION2: the look-up bound as installed and the look-ups the verdicts used this run (each question
-    once): {"record": bool, "bound", "off", "used", "refused", "judgments_with_lookups"}."""
-    seen = {j["key"]: j for j in config.log}.values()
+    once): {"record": bool, "bound", "off", "used", "refused", "judgments_with_lookups"}. ``keys`` (lane REVIEW): count
+    only these judgments (one response's own), not every verdict given this run."""
+    seen = {j["key"]: j for j in config.log if keys is None or j["key"] in keys}.values()
     used = sum(1 for j in seen for x in j.get("lookups", ()) if isinstance(x, dict) and not x.get("refused"))
     refused = sum(1 for j in seen for x in j.get("lookups", ()) if isinstance(x, dict) and x.get("refused"))
     return {"record": config.record is not None, "bound": config.bound,
@@ -746,11 +747,11 @@ def lookup_summary() -> dict:
             "judgments_with_lookups": sum(1 for j in seen if j.get("lookups"))}
 
 
-def recheck_summary() -> dict:
+def recheck_summary(keys=None) -> dict:
     """Lane OBJ: escalations per kind among the recheck-format verdicts used this run (each question once): asked,
-    label/ok mismatches, escalations, escalations whose read was final, and not judged."""
+    label/ok mismatches, escalations, escalations whose read was final, and not judged. ``keys``: as lookup_summary."""
     out: dict = {}
-    for r in {x["key"]: x for x in config.recheck_log}.values():
+    for r in {x["key"]: x for x in config.recheck_log if keys is None or x["key"] in keys}.values():
         d = out.setdefault(r["kind"], {"asked": 0, "mismatch": 0, "escalated": 0, "escalation_final": 0,
                                        "not_judged": 0})
         d["asked"] += 1

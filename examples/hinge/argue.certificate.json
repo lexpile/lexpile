@@ -1,6 +1,6 @@
 {
-  "package": "lexpile 0.3.0",
-  "built": "2026-12-09T23:13:28+00:00",
+  "package": "lexpile 0.3.1",
+  "built": "2026-12-11T15:54:49+00:00",
   "strategy": "argue",
   "level": "draft",
   "compiles": true,
@@ -751,6 +751,80 @@
       },
       "advisories": []
     },
+    "amendment": {
+      "title": "AMENDMENT (computed by code, not judged; not a forecast)",
+      "what_it_is": "counts from code over the claims as examined and as amended; they do not predict the examiner. In public data, amended claims were more often rejected again than unamended ones, and a claim that took in an allowable claim in full was almost always allowed (the examiner prediction study, not yet published; exploratory findings, not performance figures).",
+      "role": "reported only: gates nothing, not a persuasion score, not a forecast",
+      "claims": {
+        "1": {
+          "claim": 1,
+          "new": false,
+          "cancelled": false,
+          "rejections": [
+            "rej-102"
+          ],
+          "amended": false,
+          "words_examined": 17,
+          "words_amended": 17,
+          "words_added": 0,
+          "words_deleted": 0,
+          "elements": {
+            "added": [],
+            "changed": [],
+            "removed": []
+          },
+          "added_text": [],
+          "source": "none"
+        }
+      },
+      "rejections": {
+        "rej-102": {
+          "ground": "102",
+          "references": [
+            "smith"
+          ],
+          "independent_claims": [
+            1
+          ],
+          "independent_claims_amended": [],
+          "words_added": 0,
+          "words_deleted": 0
+        },
+        "rej-103": {
+          "ground": "103",
+          "references": [
+            "jones"
+          ],
+          "independent_claims": [],
+          "independent_claims_amended": [],
+          "words_added": 0,
+          "words_deleted": 0
+        }
+      },
+      "response": {
+        "independent_claims_examined": 1,
+        "independent_claims_amended": [],
+        "new_independent_claims": [],
+        "words_added": 0,
+        "words_deleted": 0,
+        "claims_cancelled": [],
+        "claims_added": [],
+        "dependent_claims_repointed": [],
+        "independent_claims_cancelled": []
+      },
+      "allowable": {
+        "indicated_allowable": [],
+        "claims": {
+          "1": {
+            "result": "no allowable claim indicated in the action",
+            "indicated": []
+          }
+        },
+        "every_rejected_independent_took_allowable_in_full": false,
+        "why": "no allowable claim indicated in the action",
+        "rule": "taken in full = every element of the allowable claim and of each intervening claim is carried by the amended base claim, or by a new independent claim that also carries every element of the base claim (same element, or its words as whole tokens after normalization)"
+      }
+    },
     "stages": "no model stage recorded (the record was written by hand or its reader is not logged)"
   },
   "rules": [
@@ -1039,6 +1113,80 @@
       "score": null,
       "status": "not estimated (deferred)",
       "note": "deferred by the operator, 8 Dec 2026: another major undertaking"
+    }
+  },
+  "amendment": {
+    "title": "AMENDMENT (computed by code, not judged; not a forecast)",
+    "what_it_is": "counts from code over the claims as examined and as amended; they do not predict the examiner. In public data, amended claims were more often rejected again than unamended ones, and a claim that took in an allowable claim in full was almost always allowed (the examiner prediction study, not yet published; exploratory findings, not performance figures).",
+    "role": "reported only: gates nothing, not a persuasion score, not a forecast",
+    "claims": {
+      "1": {
+        "claim": 1,
+        "new": false,
+        "cancelled": false,
+        "rejections": [
+          "rej-102"
+        ],
+        "amended": false,
+        "words_examined": 17,
+        "words_amended": 17,
+        "words_added": 0,
+        "words_deleted": 0,
+        "elements": {
+          "added": [],
+          "changed": [],
+          "removed": []
+        },
+        "added_text": [],
+        "source": "none"
+      }
+    },
+    "rejections": {
+      "rej-102": {
+        "ground": "102",
+        "references": [
+          "smith"
+        ],
+        "independent_claims": [
+          1
+        ],
+        "independent_claims_amended": [],
+        "words_added": 0,
+        "words_deleted": 0
+      },
+      "rej-103": {
+        "ground": "103",
+        "references": [
+          "jones"
+        ],
+        "independent_claims": [],
+        "independent_claims_amended": [],
+        "words_added": 0,
+        "words_deleted": 0
+      }
+    },
+    "response": {
+      "independent_claims_examined": 1,
+      "independent_claims_amended": [],
+      "new_independent_claims": [],
+      "words_added": 0,
+      "words_deleted": 0,
+      "claims_cancelled": [],
+      "claims_added": [],
+      "dependent_claims_repointed": [],
+      "independent_claims_cancelled": []
+    },
+    "allowable": {
+      "indicated_allowable": [],
+      "claims": {
+        "1": {
+          "result": "no allowable claim indicated in the action",
+          "indicated": []
+        }
+      },
+      "every_rejected_independent_took_allowable_in_full": false,
+      "why": "no allowable claim indicated in the action",
+      "rule": "taken in full = every element of the allowable claim and of each intervening claim is carried by the amended base claim, or by a new independent claim that also carries every element of the base claim (same element, or its words as whole tokens after normalization)"
     }
   },
   "composition": {

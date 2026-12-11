@@ -16,6 +16,11 @@ amend_and_argue [draft]: compiles (integrity estimate on assumed rates: advisory
     R1: quoted only 2, paraphrased 0, absences 1, arguments 2, inferences 0 (backed 0, unbacked 0)
     R2: quoted only 3, paraphrased 0, absences 0, arguments 1, inferences 1 (backed 0, unbacked 1)
     R3: quoted only 0, paraphrased 0, absences 0, arguments 1, inferences 1 (backed 0, unbacked 1)
+  AMENDMENT (computed by code, not judged; not a forecast): counts from code over the claims as examined and as amended; they do not predict the examiner. In public data, amended claims were more often rejected again than unamended ones, and a claim that took in an allowable claim in full was almost always allowed (the examiner prediction study, not yet published; exploratory findings, not performance figures).
+    whole response: independent claims amended 1 of 1 (claim 1); new independent claims none; words added 105, deleted 0; claims cancelled 6, 7, 8, 9, 10; added none; dependent claims re-pointed 11 (claim 6 -> 1), 12 (claim 7 -> 2), 13 (claim 8 -> 3), 14 (claim 9 -> 4), 15 (claim 10 -> 5)
+    claim 1 (R1): 206 -> 311 words (+105, -0); elements added 6.a, 6.b, 6.c, 6.d; added text from: claim 6 in full (rejected in R1; same references as claim 1)
+    R1: independent claim 1, amended 1; words +105, -0
+    ALLOWABLE CLAIM TAKEN IN FULL: no allowable claim indicated in the action (rejected independent claim 1); every rejected independent claim took in an allowable claim in full: no
   R1 (§102(a)(1), Strempke): claims 1–5 and 20 overcome
   R2 (§103, Strempke in view of Friedebach): claims 11–18 overcome
   R3 (§103, Strempke): claim 19 overcome

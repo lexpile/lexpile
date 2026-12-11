@@ -21,6 +21,14 @@ argue-as-filed [draft]: compiles (integrity estimate on partly measured rates: a
     R4: quoted only 3, paraphrased 0, absences 0, arguments 3, inferences 0 (backed 0, unbacked 0)
     R5: quoted only 1, paraphrased 0, absences 0, arguments 1, inferences 0 (backed 0, unbacked 0)
     R6: quoted only 0, paraphrased 0, absences 2, arguments 2, inferences 0 (backed 0, unbacked 0)
+  AMENDMENT (computed by code, not judged; not a forecast): counts from code over the claims as examined and as amended; they do not predict the examiner. In public data, amended claims were more often rejected again than unamended ones, and a claim that took in an allowable claim in full was almost always allowed (the examiner prediction study, not yet published; exploratory findings, not performance figures).
+    whole response: independent claims amended 0 of 3; new independent claims none; words added 0, deleted 0; claims cancelled none; added none; dependent claims re-pointed none
+    independent claims not amended: claims 1, 19, 20
+    R1: independent claims 1, 19, 20, amended none; words +0, -0
+    R2: independent claims 1, 19, 20, amended none; words +0, -0
+    R3: independent claims 1, 19, 20, amended none; words +0, -0
+    R4: independent claims 1, 19, 20, amended none; words +0, -0
+    ALLOWABLE CLAIM TAKEN IN FULL: no allowable claim indicated in the action (rejected independent claims 1, 19, 20); every rejected independent claim took in an allowable claim in full: no
   R1 (§101): claims 1–20 overcome
   R2 (§112(a)): claims 1–20 overcome
   R3 (§112(b)): claims 1–20 overcome

@@ -13,6 +13,14 @@ td-plus-pull-up-7 [draft]: compiles (integrity estimate on assumed rates: adviso
   COMPOSITION: facts quoted only 3, paraphrased 0, absences 0, claim recitations 3, figure readings 0, authorities 0, filed 0; arguments 4 (no-anticipation-mischaracterized 3, terminal-disclaimer-filed 1); INFERENCES (the author's own sentences) 1: backed 0, unbacked 1
     R1: quoted only 0, paraphrased 0, absences 0, arguments 1, inferences 0 (backed 0, unbacked 0)
     R2: quoted only 3, paraphrased 0, absences 0, arguments 3, inferences 1 (backed 0, unbacked 1)
+  AMENDMENT (computed by code, not judged; not a forecast): counts from code over the claims as examined and as amended; they do not predict the examiner. In public data, amended claims were more often rejected again than unamended ones, and a claim that took in an allowable claim in full was almost always allowed (the examiner prediction study, not yet published; exploratory findings, not performance figures).
+    whole response: independent claims amended 3 of 3 (claims 1, 8, 15); new independent claims none; words added 102, deleted 0; claims cancelled 7, 14, 20; added none; dependent claims re-pointed none
+    claim 1 (R1, R2): 137 -> 171 words (+34, -0); elements added 7.a, 7.b; added text from: claim 7 in full (rejected in R1, R2; same references as claim 1)
+    claim 8 (R1, R2): 122 -> 156 words (+34, -0); elements added 14.a, 14.b; added text from: claim 14 in full (rejected in R1, R2; same references as claim 8)
+    claim 15 (R1, R2): 176 -> 210 words (+34, -0); elements added 20.a, 20.b; added text from: claim 20 in full (rejected in R1, R2; same references as claim 15)
+    R1: independent claims 1, 8, 15, amended 1, 8, 15; words +102, -0
+    R2: independent claims 1, 8, 15, amended 1, 8, 15; words +102, -0
+    ALLOWABLE CLAIM TAKEN IN FULL: no allowable claim indicated in the action (rejected independent claims 1, 8, 15); every rejected independent claim took in an allowable claim in full: no
   R1 (double patenting, US12042887): claims 1–3, 5–6, 8–10, 12–13, 15–17 and 19 overcome
   R2 (§102(a)(1), Wiryadinata): claims 1–6, 8–13 and 15–19 overcome
   integrity (citations, quotations, support, no characterization of our own specification or claims; its errors stop compiling, its estimate is advisory): 0 error(s), 0 advice

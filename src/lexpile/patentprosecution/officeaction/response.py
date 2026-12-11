@@ -755,6 +755,8 @@ class Report:
             lines[-1] += "; robustness not estimated (deferred); assertiveness not estimated (deferred)"
         lines += persuasion_view_lines(self.confidence.get("persuasion_by_rejection") or {})
         lines += composition_lines(self.confidence.get("composition") or {})
+        from .cost import amendment_lines  # lane COST: reported only, not a forecast
+        lines += amendment_lines(self.confidence.get("amendment"))
         for r in self.rejections:
             mine = [s for s in self.standing if s.rejection == r.id]
             won = [s.claim for s in mine if s.overcome]
@@ -3572,7 +3574,7 @@ class Response:
             _judge.config.bound = lookup_bound
         try:
             report = self._check(level)
-            report.confidence["lookups"] = _judge.lookup_summary()
+            report.confidence["lookups"] = _judge.lookup_summary(self.judgment_keys())
             self._answer_issues(report)  # lane OUTPUT: bare-traversal; answers with substance / left / derivative
             if OUTPUT_PASS:
                 report.issues += self._output_issues(report)  # lane OUTPUT: the printed text, by code
@@ -3590,7 +3592,25 @@ class Response:
         self._gate(report, threshold, REQUIRE_MEASURED if require_measured is None else require_measured,
                    report.enforce_estimate)
         report.scores = self._scores(report)
+        # lane COST: amendment cost and allowable claims taken in full, computed by code; reported only (no issue,
+        # no judge question, not a persuasion score)
+        try:
+            report.confidence["amendment"] = self.amendment_cost()
+        except Exception as e:  # reported, never silent: the report line says it was not computed and why
+            report.confidence["amendment"] = {"error": f"{type(e).__name__}: {e}"}
         return report
+
+    def amendment_cost(self) -> dict:
+        """Lane COST: what the amendment costs and whether an allowable claim was taken in full, by code from this
+        response and the record (``cost.amendment_cost``). Per independent claim amended or added: words as examined
+        and as amended, words added and deleted, elements added/changed/removed, and where the added text came from
+        (none; formal only; a dependent claim in full or in part, with what the action said about it; the
+        description; or undetermined, with the reason). Per rejection and whole response: totals, claims cancelled,
+        added and re-pointed. ``["allowable"]``: per rejected independent claim, taken in full / in part (missing
+        ...) / not taken / no allowable claim indicated. Reported only: it gates nothing and is not a forecast."""
+        from .cost import amendment_cost
+
+        return amendment_cost(self)
 
     def _answer_issues(self, report: Report) -> None:
         """Lane OUTPUT: what counts as an answer. Every answer to an item, a finding or a whole non-art ground is
@@ -3705,8 +3725,26 @@ class Response:
                 + (f"; allowance classes: {json_compact(cls)}" if cls else "")))
         report.confidence["errors"] = report.errors_by_figure()
 
+    def judgment_keys(self) -> set:
+        """Lane REVIEW: the keys of the judgments THIS response rests on or asked (its facts' own judgments, what its
+        last check asked, what an exegesis asked while reading it). The certificate lists only these: the judge's log
+        is global and holds every other response's judgments of the same run."""
+        keys = set(getattr(self, "_used", None) or ())
+        for d in ("_attack_keys", "_other_keys", "_amend_keys", "_fact_keys"):
+            for v in (getattr(self, d, None) or {}).values():
+                keys.update(v)
+        for _, a in list(self.attacks) + list(self.others):
+            for f in a.all_facts():
+                if getattr(f, "judgment", None):
+                    keys.add(f.judgment)
+        for i in list(getattr(self, "extra_issues", None) or ()):
+            keys.update(i.rests_on or ())
+        keys.update(getattr(self, "extra_keys", None) or ())
+        keys.discard(None)
+        return keys
+
     def _check(self, level: str) -> Report:
-        self._unjudged: list[tuple[str, str]] = []
+        self._unjudged: list[tuple[str, str]] = list(getattr(self, "extra_unjudged", None) or ())
         self._used: list[str] = []
         self._figure_flags: list[str] = []
         self._fig_reads: dict[tuple, list[dict]] = {}  # (rejection id, element id) -> figure judgments (FIGURE)
@@ -4686,7 +4724,9 @@ class Response:
                              "statement": f"{x['reference']} does not teach {x['limitation']} ({x['rejection']})",
                              "quote": x.get("words"), "quote_check": x.get("quote_check"),
                              "status": x["status"], "note": x["decided_by"]})
-        used_kinds = sorted({j["kind"] for j in _judge.config.log})
+        mine = self.judgment_keys()  # lane REVIEW: this response's judgments only, never the whole run's log
+        log = list({j["key"]: j for j in _judge.config.log if j["key"] in mine}.values())
+        used_kinds = sorted({j["kind"] for j in log})
         cert = {
             "package": f"lexpile {__version__}",
             "built": datetime.now(timezone.utc).isoformat(timespec="seconds"),
@@ -4697,12 +4737,12 @@ class Response:
             "structural_checks": [{"check": code, "what": what, "result": "fail" if code in failed else "pass"}
                                   for code, what in STRUCTURAL_CHECKS],
             "facts": pincites,
-            "judgments": list({j["key"]: j for j in _judge.config.log}.values()),
+            "judgments": log,
             # lane FIGURE: every judgment that was shown drawing sheets, with the sheets (label and sha256)
             "figure_judgments": [{"key": j["key"], "label": j["label"], "statement": j["statement"], "ok": j["ok"],
                                   "value": j.get("value", ""), "split": "SPLIT" in (j.get("reason") or ""),
                                   "sheets_shown": j["sheets"], "reason": j["reason"], "by": j["by"]}
-                                 for j in {j["key"]: j for j in _judge.config.log}.values() if j.get("sheets")],
+                                 for j in log if j.get("sheets")],
             # lane FIG2: the human review notice (check(..., figure_review=True))
             **({"figure_readings_for_human_review": self.figure_readings()} if getattr(self, "_figure_review", False)
                else {}),
@@ -4729,7 +4769,7 @@ class Response:
                 "recheck": ({"on": True, "format": next(iter({r.get("format") for r in _judge.config.recheck_log})),
                              "escalation_model": next((r["escalation"]["model"] for r in _judge.config.recheck_log
                                                        if r.get("escalation")), None),
-                             "by_kind": _judge.recheck_summary(),
+                             "by_kind": _judge.recheck_summary(mine),
                              "note": "measured rates were measured without this format: supports and absent use "
                                      "assumed rates under it"}
                             if _judge.config.recheck_log else {"on": bool(getattr(_judge.config.judge, "recheck",
@@ -4786,6 +4826,8 @@ class Response:
                               "level, unjudged) integrity judgment; the integrity estimate is advisory "
                               "(ruling 2026-12-09)")},
             "scores": report.scores,
+            # lane COST: amendment cost and allowable claims taken in full (code only; reported, gates nothing)
+            "amendment": report.confidence.get("amendment"),
             # lane INFER: what the response is made of, and every sentence of the author's own reasoning
             "composition": {k: v for k, v in (report.confidence.get("composition") or {}).items() if k != "inferences"},
             "inferences": (report.confidence.get("composition") or {}).get("inferences", []),

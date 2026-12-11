@@ -190,8 +190,11 @@ def test_certificate_counts_escalations_per_kind(tmp_path):
     runner = lambda argv, stdin, timeout: RunResult(0, envelope(next(answers), argv[argv.index("--model") + 1]))
     use_judge(ad.claude_judge(runner=runner, recheck=True), strict=False)
     J.ask(Question("supports", "x", "y"))
+    k1 = J.config.last_key
     J.ask(Question("guard", "", "a sentence"))
+    k2 = J.config.last_key
     r = m.respond(name="t")
+    r.extra_keys = [k1, k2]  # lane REVIEW: a certificate counts only its own response's judgments
     cert = r.certificate("draft")
     rc = cert["judge"]["recheck"]
     assert rc["on"] and rc["format"] == ad.RECHECK_PROMPT and rc["escalation_model"] == OPUS

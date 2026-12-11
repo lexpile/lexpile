@@ -188,6 +188,31 @@ def _cmd_schema(args) -> int:
     return 0
 
 
+def _cmd_oa_review(args) -> int:
+    from .patentprosecution.officeaction import review_cli  # imported only when used
+    return review_cli.run(args)
+
+
+def _add_oa(sub) -> None:
+    """``lexpile oa review``: review a reply written by someone else against the record (lane REVIEW)."""
+    oa = sub.add_parser("oa", help="office action tools (patent prosecution)")
+    oasub = oa.add_subparsers(dest="oa_cmd", required=True)
+    r = oasub.add_parser("review", help="review a reply written by someone else against the record")
+    r.add_argument("matter", help="the matter JSON (the record)")
+    r.add_argument("reply", help="the reply: .txt, .md, .pdf or .docx")
+    r.add_argument("--cache", metavar="VERDICTS.json", help="the judge's verdict cache")
+    r.add_argument("--reader-cache", metavar="FILE", help="the reader's section readings (JSON)")
+    r.add_argument("--no-model", action="store_true", help="call no model; list what would have been asked")
+    r.add_argument("--max-calls", type=int, metavar="N", help="required for a live run: the most model calls")
+    r.add_argument("--house-rules", action="store_true", help="also show the house-rule flags")
+    r.add_argument("--json", metavar="OUT", help="write the review and its certificate as JSON")
+    r.add_argument("--report", metavar="OUT", help="write the text report")
+    r.add_argument("--judge-model", help="judge model (default the library's)")
+    r.add_argument("--reader-model", help="reader model (default the library's)")
+    r.add_argument("--bound", type=int, default=2, help="record look-ups the judge may make per question")
+    r.set_defaults(fn=_cmd_oa_review)
+
+
 def main(argv: list[str] | None = None) -> int:
     p = argparse.ArgumentParser(prog="lexpile", description="Typed-sentence documents for rigorous writing.")
     sub = p.add_subparsers(dest="cmd", required=True)
@@ -236,6 +261,8 @@ def main(argv: list[str] | None = None) -> int:
 
     s = sub.add_parser("schema", help="print the document JSON Schema")
     s.set_defaults(fn=_cmd_schema)
+
+    _add_oa(sub)
 
     args = p.parse_args(argv)
     return args.fn(args)

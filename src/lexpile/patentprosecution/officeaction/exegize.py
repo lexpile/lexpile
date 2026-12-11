@@ -59,6 +59,26 @@ def _quotes(text: str) -> list:
     return [(q.start(), q.end(), q[1] if q[1] is not None else q[2]) for q in _QUOTE.finditer(text)]
 
 
+# lane REVIEW: markdown emphasis marks ("**", "__") are not words of the draft: a reader that drops them, or keeps
+# them, reads the same sentence
+_EMPHASIS = re.compile(r"\*+|__+")
+
+
+def _plain(s: str) -> str:
+    return re.sub(r"\s+", " ", _EMPHASIS.sub("", s)).strip()
+
+
+def _authority_section(it: dict) -> str:
+    """The MPEP section to narrow an authority search to: the reader's own "section" when it is a section number,
+    else the number in the citation ("MPEP 2143.01, subsection VI" -> "2143.01"), else none (lane REVIEW: a sectioned
+    reading put the rejection id there, so every authority search failed)."""
+    sec = str((it["reader_section"] if "reader_section" in it else it.get("section")) or "")
+    if re.fullmatch(r"\d{3,4}(?:\.\d+)*", sec.strip()):
+        return sec.strip()
+    m = re.search(r"MPEP\s*(?:\u00a7+\s*)?(\d{3,4}(?:\.\d+)*)", str(it.get("cite") or ""))
+    return m[1] if m else ""
+
+
 def sentences(text: str) -> list[str]:
     """Split prose into sentences, keeping citation sentences with what they cite."""
     flat = re.sub(r"\s+", " ", text).strip()
@@ -180,6 +200,10 @@ class Exegesis:
     grades: list[dict] = field(default_factory=list)  # lane EXEG: one row per cited statement (see GRADES)
     unplaced: list[dict] = field(default_factory=list)  # lane EXEG: paragraphs no valid scheme could express
     extra_keys: list[str] = field(default_factory=list)  # lane EXEG: guard keys asked of graded statements
+    facts: dict = field(default_factory=dict)  # lane REVIEW: item id -> the fact built from it
+    amendments: dict = field(default_factory=dict)  # lane REVIEW: item id -> the amendment built from it
+    restates_unjudged: list[dict] = field(default_factory=list)  # lane REVIEW: restates questions not answered
+    groundings: dict = field(default_factory=dict)  # lane REVIEW: item id -> what the grounding step found
 
     def check(self, level: str = "draft"):
         return self.response.check(level)
@@ -260,6 +284,11 @@ class Exegesis:
                                                            or "none")
                + (f"; flagged regardless of accuracy {len(flagged)}" if flagged else ""),
                f"  unplaced paragraphs {len(self.unplaced)}"]
+        if self.restates_unjudged:  # lane REVIEW: never silently skipped
+            out.append(f"  restates questions NOT JUDGED {len(self.restates_unjudged)} (whether the code version says "
+                       f"what the draft says was not asked): "
+                       + "; ".join(f"{u['label']} ({u['why']})" for u in self.restates_unjudged[:6])
+                       + (" ..." if len(self.restates_unjudged) > 6 else ""))
         good = [g for g in self.grades if g["grade"] in SOUND_GRADES and not g["flags"]]
         body = self.grades if list == "all" else [g for g in self.grades if g not in good]
         if list == "defects":
@@ -297,6 +326,8 @@ class Exegesis:
             "boilerplate": [i["source"] for i in self.items if i["kind"] == "boilerplate"],
             "unmapped": [i["source"] for i in self.items if i["kind"] == "unmapped"],
             "unread": self.unread,
+            "restates_not_judged": [{"reading": u["label"], "why": u["why"], "source": u["source"]}
+                                    for u in self.restates_unjudged],
             "code": self.code,
         }
         return cert
@@ -353,6 +384,8 @@ def _prefix(items: list, tag: str, rid: str) -> list:
         for k in ("backing", "amendment"):
             if it.get(k):
                 it[k] = tag + str(it[k])
+        if "section" in it:  # lane REVIEW: the reader's own "section" (an authority's MPEP section) is kept apart
+            it["reader_section"] = it["section"]
         it["section"] = rid
         out.append(it)
     return out
@@ -628,7 +661,7 @@ def exegize(text: str, matter: Matter, reader: Callable[[str], list | str], *, n
         items = json.loads(raw) if isinstance(raw, str) else list(raw)
         items = [dict(x) if isinstance(x, dict) else x for x in items]  # the reader's own items are never changed
     issues: list[Issue] = []
-    flat = normalize(text)
+    flat = _plain(normalize(text))
 
     def err(code, msg):
         issues.append(Issue(code, "warning" if code in FIDELITY and not faithful else "error", msg))
@@ -653,13 +686,13 @@ def exegize(text: str, matter: Matter, reader: Callable[[str], list | str], *, n
             err("bad-item", f"unknown item kind {it.get('kind')!r}")
             it["kind"] = "unmapped"
         src = it.get("source", "")
-        if not src or normalize(src) not in flat:
+        if not src or _plain(normalize(src)) not in flat:
             err("source-not-in-draft", f"an item claims to read words the draft does not contain: \"{src[:80]}\"")
-        covered += " " + normalize(src)
+        covered += " " + _plain(normalize(src))
         if it["kind"] == "unmapped":
             err("unmapped-statement", f"the draft says something this package cannot express: \"{src[:100]}\""
                                       + (f" ({it['why']})" if it.get("why") else ""))
-    unread = [s for s in sentences(text) if normalize(s) not in covered]
+    unread = [s for s in sentences(text) if _plain(normalize(s)) not in covered]
     for s in unread:
         err("draft-sentence-unread", f"no item accounts for: \"{s[:100]}\"")
     carried = normalize(" ".join(str(it.get(k, "")) for it in items
@@ -729,6 +762,8 @@ def exegize(text: str, matter: Matter, reader: Callable[[str], list | str], *, n
 
     facts: dict[str, tuple[object, str]] = {}
     amendments: dict[str, tuple[object, str]] = {}
+    judged_keys: list[str] = []  # lane REVIEW: every judgment this reading asked (scopes the certificate)
+    restates_unjudged: list[dict] = []
     groundings: dict[str, dict] = {}  # lane EXEG: item id -> what the grounding step found
     resp = Response(matter, name)
     body: list[str] = [f'r = m.respond(name="{name}")']
@@ -800,7 +835,7 @@ def exegize(text: str, matter: Matter, reader: Callable[[str], list | str], *, n
                              + (f', ownership={it["ownership"]!r})' if it.get("ownership") else ")"))
             elif kind == "authority":
                 facts[it["id"]] = (Authority(it.get("cite", ""), it.get("proposition", ""), quote=it.get("quote") or "",
-                                             section=it.get("section") or ""), it["id"])
+                                             section=_authority_section(it)), it["id"])
                 lines.append(f'{it["id"]} = Authority({it.get("cite", "")!r}, {it.get("proposition", "")!r}, '
                              f'quote={it.get("quote") or ""!r})')
             elif kind == "amend":
@@ -918,10 +953,20 @@ def exegize(text: str, matter: Matter, reader: Callable[[str], list | str], *, n
             by_id = {x.get("id"): x for x in items if x.get("id")}
             shown = " ".join([it.get("source", "")] + [by_id[f].get("source", "") for f in it.get("facts", [])
                                                        if f in by_id])
-            v = _judge.ask(_judge.Question("restates", resp.argument_text(rej, arg), shown,
-                                           label=f"reading of {it['rejection']} {it['argument']}"))
-            if v is not None and not v.ok:
-                err("misread", f"the item does not say what the draft says: {v.reason}")
+            label = f"reading of {it['rejection']} {it['argument']}"
+            v = _judge.ask(_judge.Question("restates", resp.argument_text(rej, arg), shown, label=label))
+            if v is not None:
+                if _judge.config.last_key:
+                    judged_keys.append(_judge.config.last_key)
+                if not v.ok:
+                    err("misread", f"the item does not say what the draft says: {v.reason}")
+            elif _judge.config.judge is not None:
+                # lane REVIEW: an unanswered restates question is recorded as not judged (it was silently skipped)
+                why = _judge.config.last_not_judged
+                restates_unjudged.append({"label": label, "source": it.get("source", ""),
+                                          "why": why or ("the installed judge asks only "
+                                                         + ", ".join(sorted(_judge.config.only))
+                                                         if _judge.config.only is not None else "no verdict returned")})
 
     # a fact the draft states that no argument relies on is a statement the code version leaves out
     used = {f for it in items if it["kind"] in ("attack", "inference")
@@ -949,6 +994,12 @@ def exegize(text: str, matter: Matter, reader: Callable[[str], list | str], *, n
         grades.append(row)
     resp.source = "exegized attorney draft"
     resp.extra_issues = issues
+    # lane REVIEW: the judgments this reading asked, so the certificate lists this response's judgments only; and the
+    # restates questions left unanswered, reported as not judged by check() (info at draft, error at file)
+    judged_keys += [f.judgment for f, _ in facts.values() if getattr(f, "judgment", None)]
+    judged_keys += [g["key"] for g in groundings.values() if g.get("key")] + list(extra_keys)
+    resp.extra_keys = list(dict.fromkeys(k for k in judged_keys if k))
+    resp.extra_unjudged = [("restates", u["label"] + (f"; {u['why']}" if u["why"] else "")) for u in restates_unjudged]
     # the reading is a model stage the code version rests on; the certificate's confidence section lists it
     from .model import StageRecord
     resp.stages.append(StageRecord(
@@ -959,7 +1010,8 @@ def exegize(text: str, matter: Matter, reader: Callable[[str], list | str], *, n
               + ("measured" if reader_record is not None else
                  "error rate assumed" if reader_assumed is not None else "unmeasured"))))
     return Exegesis(text, items, "\n".join(lines + [""] + body) + "\n", resp, issues, reader_name, unread,
-                    grades, unplaced, extra_keys)
+                    grades, unplaced, extra_keys, {k: f for k, (f, _) in facts.items()},
+                    {k: a for k, (a, _) in amendments.items()}, restates_unjudged, groundings)
 
 
 def _quotation_form(ref, words: str, where: str) -> str:
@@ -1234,9 +1286,12 @@ def check_citations(text: str, matter: Matter, reader: Callable[[str], list | st
         pick = after[0] if after else before[-1] if before else None
         prev_end = max(end, pick[1]) if pick else end
         if pick is None:
-            rows.append({"reference": r.short, "where": where, "quote": None, "result": "no quotation to check"})
+            rows.append({"reference": r.short, "where": where, "quote": None, "result": "no quotation to check",
+                         "cite_span": (start, end)})
             continue
         with _judge.lenient():
             c = Pincite(r, where, pick[2])
-        rows.append({"reference": r.short, "where": where, "quote": pick[2], "result": c.status, "note": c.note})
+        # lane REVIEW: where the citation and the quotation are in the whitespace-collapsed text, and how it failed
+        rows.append({"reference": r.short, "where": where, "quote": pick[2], "result": c.status, "note": c.note,
+                     "code": c.code, "keys": list(c.keys), "cite_span": (start, end), "quote_span": (pick[0], pick[1])})
     return rows

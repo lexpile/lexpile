@@ -13,6 +13,11 @@ traverse [draft]: compiles (integrity estimate on partly measured rates: advisor
   COMPOSITION: facts quoted only 11, paraphrased 0, absences 7, claim recitations 3, figure readings 0, authorities 0, filed 0; arguments 5 (no-obviousness-missing-limitation 3, no-rationale-to-combine 1, prima-facie-case-not-made 1); INFERENCES (the author's own sentences) 4: backed 0, unbacked 4
     R1: quoted only 11, paraphrased 0, absences 4, arguments 3, inferences 3 (backed 0, unbacked 3)
     R2: quoted only 0, paraphrased 0, absences 3, arguments 2, inferences 1 (backed 0, unbacked 1)
+  AMENDMENT (computed by code, not judged; not a forecast): counts from code over the claims as examined and as amended; they do not predict the examiner. In public data, amended claims were more often rejected again than unamended ones, and a claim that took in an allowable claim in full was almost always allowed (the examiner prediction study, not yet published; exploratory findings, not performance figures).
+    whole response: independent claims amended 0 of 3; new independent claims none; words added 0, deleted 0; claims cancelled none; added none; dependent claims re-pointed none
+    independent claims not amended: claims 1, 10, 18
+    R1: independent claim 18, amended none; words +0, -0
+    ALLOWABLE CLAIM TAKEN IN FULL: no allowable claim indicated in the action (rejected independent claim 18); every rejected independent claim took in an allowable claim in full: no
   R1 (§103, Crouch in view of Krishnan): claims 18–20 overcome
   R2 (§103, Crouch in view of Krishnan): claim 20 overcome
   integrity (citations, quotations, support, no characterization of our own specification or claims; its errors stop compiling, its estimate is advisory): 0 error(s), 0 advice

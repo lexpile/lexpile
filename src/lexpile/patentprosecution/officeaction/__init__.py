@@ -26,8 +26,9 @@ from .model import (Claim, Element, Record, ExaminerReply, ExaminerSays, Feature
 from .parse import NotClaimWording, coverage, parse, parse_claims
 from .prose import prose
 from .response import Issue, Report, Response, SurveyResult, pull_up_options
+from .review import REVIEW_CERTIFICATE_WORDING, Review, normalize_reply, review  # noqa: E402  lane REVIEW
 
-__version__ = "0.3.0"
+__version__ = "0.3.1"
 
 __all__ = [
     "Absent", "Asserted", "ByAmendment", "Claim", "DefeatsReference", "DoesNotCompile", "Element",
@@ -43,4 +44,5 @@ __all__ = [
     "IndefinitenessCured", "MeansPlusFunctionSupported", "ObjectionCured", "ObjectionTraversed", "PatentablyDistinct",
     "PrimaFacieNotMade", "TerminalDisclaimerFiled", "WrittenDescriptionShown", "Definition", "Inference",
     "check_citations", "compare", "coverage", "exegize", "Exegesis", "lenient", "NotClaimWording", "parse", "parse_claims", "pincite", "prose", "register_estimator", "table", "use_judge", "wilson",
+    "review", "Review", "normalize_reply", "REVIEW_CERTIFICATE_WORDING",
 ]
