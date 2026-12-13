@@ -1,0 +1,110 @@
+packet	case	arm	scorer_row	reference_row	reader_item	reference_source
+packet-3-1	18695072	baseline	1	22	1.7	Prior claims
+packet-3-1	18695072	baseline	2	23	1.7	Prior claims
+packet-3-1	18695072	baseline	3	24	1.7	Prior claims
+packet-3-1	18695072	baseline	4	25	1.7	Prior claims
+packet-3-1	18695072	baseline	5	26	1.7	Prior claims
+packet-3-1	18695072	baseline	24	35	1.14	Office Action
+packet-3-1	18695072	baseline	25	36	1.14	Office Action
+packet-3-1	18695072	baseline	37	50	1.20	Present specification
+packet-3-1	18695072	baseline	38	51	1.20	Present specification
+packet-3-1	18695072	baseline	39	52	1.20	Present specification
+packet-3-1	18695072	baseline	40	53	1.20	Present specification
+packet-3-1	18695072	baseline	41	54	1.20	Present specification
+packet-3-1	18695072	baseline	42	55	1.22	Office Action
+packet-3-1	18695072	baseline	47	61	2.3	U.S. Pat. Pub. No. 2023/0073260 (Fujiwara)
+packet-3-1	18695072	baseline	48	62	2.3	U.S. Pat. Pub. No. 2023/0073260 (Fujiwara)
+packet-3-1	18695072	baseline	49	63	2.3	U.S. Pat. Pub. No. 2023/0073260 (Fujiwara)
+packet-3-1	18695072	baseline	50	64	2.4	U.S. Pat. Pub. No. 2023/0073260 (Fujiwara)
+packet-3-1	18695072	baseline	51	65	2.4	U.S. Pat. Pub. No. 2023/0073260 (Fujiwara)
+packet-3-1	18695072	baseline	52	66	2.4	U.S. Pat. Pub. No. 2023/0073260 (Fujiwara)
+packet-3-1	18695072	baseline	53	67	2.5	U.S. Pat. Pub. No. 2023/0073260 (Fujiwara)
+packet-3-1	18695072	baseline	54	68	2.5	U.S. Pat. Pub. No. 2023/0073260 (Fujiwara)
+packet-3-1	18695072	baseline	55	69	2.5	U.S. Pat. Pub. No. 2023/0073260 (Fujiwara)
+packet-3-1	18695072	baseline	56	70	2.6	U.S. Pat. Pub. No. 2023/0073260 (Fujiwara)
+packet-3-1	18695072	baseline	57	71	2.7	U.S. Pat. Pub. No. 2023/0073260 (Fujiwara)
+packet-3-1	18695072	baseline	58	72	2.9	U.S. Pat. Pub. No. 2014/0219235 (Kimura)
+packet-3-1	18695072	baseline	59	73	2.10	U.S. Pat. Pub. No. 2014/0219235 (Kimura)
+packet-3-1	18695072	baseline	60	74	2.10	U.S. Pat. Pub. No. 2014/0219235 (Kimura)
+packet-3-1	18695072	baseline	61	75	2.10	U.S. Pat. Pub. No. 2014/0219235 (Kimura)
+packet-3-1	18695072	baseline	62	76	2.10	U.S. Pat. Pub. No. 2014/0219235 (Kimura)
+packet-3-1	18695072	baseline	63	77	2.11	U.S. Pat. Pub. No. 2014/0219235 (Kimura)
+packet-3-1	18695072	baseline	64	78	2.12	U.S. Pat. Pub. No. 2014/0219235 (Kimura)
+packet-3-1	18695072	baseline	65	79	2.12	U.S. Pat. Pub. No. 2014/0219235 (Kimura)
+packet-3-1	18695072	baseline	66	80	2.12	U.S. Pat. Pub. No. 2014/0219235 (Kimura)
+packet-3-1	18695072	baseline	67	81	2.13	U.S. Pat. Pub. No. 2014/0219235 (Kimura)
+packet-3-1	18695072	baseline	68	82	2.14	U.S. Pat. Pub. No. 2014/0219235 (Kimura)
+packet-3-1	18695072	baseline	69	83	2.14	U.S. Pat. Pub. No. 2014/0219235 (Kimura)
+packet-3-2	18695072	ordered	19	31	1.29	Foregoing Amendment
+packet-3-2	18695072	ordered	20	32	1.29	Foregoing Amendment
+packet-3-2	18695072	ordered	21	33	1.29	Foregoing Amendment
+packet-3-2	18695072	ordered	22	35	1.30	Office Action
+packet-3-2	18695072	ordered	23	36	1.30	Office Action
+packet-3-2	18695072	ordered	35	50	1.36	Present specification
+packet-3-2	18695072	ordered	36	51	1.36	Present specification
+packet-3-2	18695072	ordered	37	52	1.36	Present specification
+packet-3-2	18695072	ordered	38	53	1.36	Present specification
+packet-3-2	18695072	ordered	39	54	1.36	Present specification
+packet-3-2	18695072	ordered	40	55	1.37	Office Action
+packet-3-2	18695072	ordered	48	61	2.5	U.S. Pat. Pub. No. 2023/0073260 (Fujiwara)
+packet-3-2	18695072	ordered	49	62	2.5	U.S. Pat. Pub. No. 2023/0073260 (Fujiwara)
+packet-3-2	18695072	ordered	50	63	2.5	U.S. Pat. Pub. No. 2023/0073260 (Fujiwara)
+packet-3-2	18695072	ordered	51	64	2.6	U.S. Pat. Pub. No. 2023/0073260 (Fujiwara)
+packet-3-2	18695072	ordered	52	65	2.6	U.S. Pat. Pub. No. 2023/0073260 (Fujiwara)
+packet-3-2	18695072	ordered	53	66	2.6	U.S. Pat. Pub. No. 2023/0073260 (Fujiwara)
+packet-3-2	18695072	ordered	54	67	2.7	U.S. Pat. Pub. No. 2023/0073260 (Fujiwara)
+packet-3-2	18695072	ordered	55	68	2.7	U.S. Pat. Pub. No. 2023/0073260 (Fujiwara)
+packet-3-2	18695072	ordered	56	69	2.7	U.S. Pat. Pub. No. 2023/0073260 (Fujiwara)
+packet-3-2	18695072	ordered	57	70	2.8	U.S. Pat. Pub. No. 2023/0073260 (Fujiwara)
+packet-3-2	18695072	ordered	58	71	2.9	U.S. Pat. Pub. No. 2023/0073260 (Fujiwara)
+packet-3-2	18695072	ordered	59	73	2.10	U.S. Pat. Pub. No. 2014/0219235 (Kimura)
+packet-3-2	18695072	ordered	60	74	2.10	U.S. Pat. Pub. No. 2014/0219235 (Kimura)
+packet-3-2	18695072	ordered	61	75	2.10	U.S. Pat. Pub. No. 2014/0219235 (Kimura)
+packet-3-2	18695072	ordered	62	76	2.10	U.S. Pat. Pub. No. 2014/0219235 (Kimura)
+packet-3-2	18695072	ordered	63	77	2.11	U.S. Pat. Pub. No. 2014/0219235 (Kimura)
+packet-3-2	18695072	ordered	64	78	2.12	U.S. Pat. Pub. No. 2014/0219235 (Kimura)
+packet-3-2	18695072	ordered	65	79	2.12	U.S. Pat. Pub. No. 2014/0219235 (Kimura)
+packet-3-2	18695072	ordered	66	80	2.12	U.S. Pat. Pub. No. 2014/0219235 (Kimura)
+packet-3-2	18695072	ordered	67	81	2.13	U.S. Pat. Pub. No. 2014/0219235 (Kimura)
+packet-3-2	18695072	ordered	68	82	2.14	U.S. Pat. Pub. No. 2014/0219235 (Kimura)
+packet-3-2	18695072	ordered	69	83	2.14	U.S. Pat. Pub. No. 2014/0219235 (Kimura)
+packet-3-2	18695072	ordered	70	84	2.15	U.S. Pat. Pub. No. 2023/0073260 (Fujiwara)
+packet-3-2	18695072	ordered	71	86	2.15	U.S. Pat. Pub. No. 2023/0073260 (Fujiwara)
+packet-3-2	18695072	ordered	72	88	2.15	U.S. Pat. Pub. No. 2023/0073260 (Fujiwara)
+packet-3-2	18695072	ordered	73	90	2.15	U.S. Pat. Pub. No. 2023/0073260 (Fujiwara)
+packet-3-2	18695072	ordered	74	92	2.15	U.S. Pat. Pub. No. 2023/0073260 (Fujiwara)
+packet-3-2	18695072	ordered	75	94	2.15	U.S. Pat. Pub. No. 2023/0073260 (Fujiwara)
+packet-3-2	18695072	ordered	76	85	2.16	U.S. Pat. Pub. No. 2014/0219235 (Kimura)
+packet-3-2	18695072	ordered	77	87	2.16	U.S. Pat. Pub. No. 2014/0219235 (Kimura)
+packet-3-2	18695072	ordered	78	89	2.16	U.S. Pat. Pub. No. 2014/0219235 (Kimura)
+packet-3-2	18695072	ordered	79	91	2.16	U.S. Pat. Pub. No. 2014/0219235 (Kimura)
+packet-3-2	18695072	ordered	80	93	2.16	U.S. Pat. Pub. No. 2014/0219235 (Kimura)
+packet-3-2	18695072	ordered	81	95	2.16	U.S. Pat. Pub. No. 2014/0219235 (Kimura)
+packet-3-2	18695072	ordered	82	98	2.17	Office Action
+packet-3-2	18695072	ordered	83	105	2.18	U.S. Pat. Pub. No. 2023/0073260 (Fujiwara)
+packet-3-2	18695072	ordered	84	106	2.18	U.S. Pat. Pub. No. 2023/0073260 (Fujiwara)
+packet-3-2	18695072	ordered	85	107	2.18	U.S. Pat. Pub. No. 2023/0073260 (Fujiwara)
+packet-3-2	18695072	ordered	86	110	2.20	U.S. Pat. Pub. No. 2023/0073260 (Fujiwara)
+packet-3-2	18695072	ordered	87	111	2.21	U.S. Pat. Pub. No. 2014/0219235 (Kimura)
+packet-3-2	18695072	ordered	88	113	2.22	U.S. Pat. Pub. No. 2023/0073260 (Fujiwara)
+packet-3-2	18695072	ordered	89	114	2.23	U.S. Pat. Pub. No. 2014/0219235 (Kimura)
+packet-3-2	18695072	ordered	90	118	2.24	U.S. Pat. Pub. No. 2023/0073260 (Fujiwara)
+packet-3-2	18695072	ordered	91	119	2.25	U.S. Pat. Pub. No. 2014/0219235 (Kimura)
+packet-3-2	18695072	ordered	92	120	2.26	U.S. Pat. Pub. No. 2023/0073260 (Fujiwara)
+packet-3-2	18695072	ordered	93	121	2.27	U.S. Pat. Pub. No. 2014/0219235 (Kimura)
+packet-3-2	18695072	ordered	94	126	2.28	U.S. Pat. Pub. No. 2023/0073260 (Fujiwara)
+packet-3-2	18695072	ordered	95	127	2.29	U.S. Pat. Pub. No. 2023/0073260 (Fujiwara)
+packet-3-2	18695072	ordered	96	128	2.30	U.S. Pat. Pub. No. 2014/0219235 (Kimura)
+packet-3-2	18695072	ordered	97	72	2.33	U.S. Pat. Pub. No. 2014/0219235 (Kimura)
+packet-4-2	18746849	baseline	3	10	1.19	Office Action
+packet-4-2	18746849	baseline	4	11	1.19	Office Action
+packet-4-2	18746849	baseline	5	13	1.20	Wiryadinata (US20140251965)
+packet-4-2	18746849	baseline	6	14	1.20	Wiryadinata (US20140251965)
+packet-4-2	18746849	baseline	7	15	1.20	Wiryadinata (US20140251965)
+packet-4-2	18746849	baseline	21	29	1.30	U.S. Application Serial No. 18/746,849
+packet-4-2	18746849	baseline	23	32	1.33	Office Action
+packet-4-2	18746849	baseline	25	34	1.37	Office Action
+packet-4-2	18746849	baseline	26	35	1.37	Wiryadinata (US20140251965)
+packet-4-2	18746849	baseline	33	43	1.39	Wiryadinata (US20140251965)
+packet-4-2	18746849	baseline	44	57	1.45	Wiryadinata (US20140251965)
+packet-4-2	18746849	baseline	48	66	1.57	Terminal disclaimer submitted with the response

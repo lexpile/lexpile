@@ -1,0 +1,1024 @@
+[
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "with claims 1 and 13 being independent",
+    "source": "Foregoing Amendment",
+    "pinpoint": "claim 1"
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "with claims 1 and 13 being independent",
+    "source": "Foregoing Amendment",
+    "pinpoint": "claim 13"
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "Claims 1-13 have been amended.",
+    "source": "Foregoing Amendment",
+    "pinpoint": "claims 1-13"
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "New claims 14-20 have been added.",
+    "source": "Foregoing Amendment",
+    "pinpoint": "claims 14-20"
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "Support for the above amendments can be found throughout the original specification",
+    "source": "Original specification",
+    "pinpoint": null
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "Support for the above amendments can be found",
+    "source": "Publication of the original specification",
+    "pinpoint": "[0008]"
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "Support for the above amendments can be found",
+    "source": "Publication of the original specification",
+    "pinpoint": "[0041]-[0049]"
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "Support for the above amendments can be found",
+    "source": "Publication of the original specification",
+    "pinpoint": "[0051]-[0057]"
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "Support for the above amendments can be found",
+    "source": "Publication of the original specification",
+    "pinpoint": "[0062]"
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "Support for the above amendments can be found",
+    "source": "Publication of the original specification",
+    "pinpoint": "[0068]-[0069]"
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "Support for the above amendments can be found",
+    "source": "Publication of the original specification",
+    "pinpoint": "[0072]"
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "Support for the above amendments can be found",
+    "source": "Publication of the original specification",
+    "pinpoint": "[0078]"
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "Support for the above amendments can be found",
+    "source": "Publication of the original specification",
+    "pinpoint": "[0081]"
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "Support for the above amendments can be found",
+    "source": "Publication of the original specification",
+    "pinpoint": "[0083]"
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "Support for the above amendments can be found",
+    "source": "Publication of the original specification",
+    "pinpoint": "[0085-0092]"
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "Support for the above amendments can be found",
+    "source": "Publication of the original specification",
+    "pinpoint": "[0094]"
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "Support for the above amendments can be found",
+    "source": "Publication of the original specification",
+    "pinpoint": "[0099]-[0105]"
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "Support for the above amendments can be found",
+    "source": "Publication of the original specification",
+    "pinpoint": "[0110]- [0111]"
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "Support for the above amendments can be found",
+    "source": "Publication of the original specification",
+    "pinpoint": "[0131]"
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "Support for the above amendments can be found",
+    "source": "Publication of the original specification",
+    "pinpoint": "[0135]"
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "The Office Action does not expressly reject the claims under 35 U.S.C. § 112(f).",
+    "source": "Office Action",
+    "pinpoint": null
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "a search unit",
+    "source": "Prior claims",
+    "pinpoint": null
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "a notification unit",
+    "source": "Prior claims",
+    "pinpoint": null
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "a model generation unit",
+    "source": "Prior claims",
+    "pinpoint": null
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "a selection unit",
+    "source": "Prior claims",
+    "pinpoint": null
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "a search problem setting unit",
+    "source": "Prior claims",
+    "pinpoint": null
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "a communication interface",
+    "source": "Foregoing Amendment",
+    "pinpoint": "claim 1"
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "a memory storing instructions",
+    "source": "Foregoing Amendment",
+    "pinpoint": "claim 1"
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "one or more processors configured to execute the recited operations",
+    "source": "Foregoing Amendment",
+    "pinpoint": "claim 1"
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "Dependent claims 2-13 have been conformed accordingly.",
+    "source": "Foregoing Amendment",
+    "pinpoint": "claims 2-13"
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "The claims now recite concrete structural components",
+    "source": "Foregoing Amendment",
+    "pinpoint": null
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "processor-executed operations",
+    "source": "Foregoing Amendment",
+    "pinpoint": null
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "rather than generalized \"unit\" language",
+    "source": "Foregoing Amendment",
+    "pinpoint": null
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "Claims 1-12 stand rejected under 35 U.S.C. § 101.",
+    "source": "Office Action",
+    "pinpoint": null
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "The Office Action characterized prior claim 1 as reciting searching and deciding steps that allegedly could be performed in the human mind using pen and paper",
+    "source": "Office Action",
+    "pinpoint": null
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "further characterized notification as insignificant extra-solution activity",
+    "source": "Office Action",
+    "pinpoint": null
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "amended claim 1 now recites a specific processor-implemented cooperative management system",
+    "source": "Foregoing Amendment",
+    "pinpoint": "claim 1"
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "acquires values of candidate individual indicators and candidate operating parameters from a plurality of communicating individual systems",
+    "source": "Foregoing Amendment",
+    "pinpoint": "claim 1"
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "selects a subset to be used for management of an overall indicator",
+    "source": "Foregoing Amendment",
+    "pinpoint": "claim 1"
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "generates and stores a relational model between the overall indicator and the selected subset",
+    "source": "Foregoing Amendment",
+    "pinpoint": "claim 1"
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "sets a search problem using the relational model and current values of the selected subset",
+    "source": "Foregoing Amendment",
+    "pinpoint": "claim 1"
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "executes the search problem to determine conditions that improve the overall indicator",
+    "source": "Foregoing Amendment",
+    "pinpoint": "claim 1"
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "transmits those determined conditions back to the respective individual systems",
+    "source": "Foregoing Amendment",
+    "pinpoint": "claim 1"
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "it is a concrete machine-implemented control architecture for coordinated operation of multiple communicating systems",
+    "source": "Foregoing Amendment",
+    "pinpoint": "claim 1"
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "They use acquired information from a plurality of individual systems to generate and store a relational model",
+    "source": "Foregoing Amendment",
+    "pinpoint": "claim 1"
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "use that stored model to set and execute a search problem",
+    "source": "Foregoing Amendment",
+    "pinpoint": "claim 1"
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "then transmit the resulting conditions to the individual systems",
+    "source": "Foregoing Amendment",
+    "pinpoint": "claim 1"
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "so that the plurality of individual systems operate in cooperation as one overall system",
+    "source": "Foregoing Amendment",
+    "pinpoint": "claim 1"
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "The communication and transmission recited in the claim are therefore not peripheral post-solution activity, but rather part of the operative inter-system control loop itself.",
+    "source": "Foregoing Amendment",
+    "pinpoint": "claim 1"
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "The present specification describes this architecture in concrete technical terms",
+    "source": "Present specification",
+    "pinpoint": null
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "model generation",
+    "source": "Present specification",
+    "pinpoint": null
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "selection of influential indicators or operating parameters",
+    "source": "Present specification",
+    "pinpoint": null
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "search-problem setting",
+    "source": "Present specification",
+    "pinpoint": null
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "iterative coordination with the individual systems",
+    "source": "Present specification",
+    "pinpoint": null
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "the Office Action's concern that the claims were previously recited at too high a level of generality",
+    "source": "Office Action",
+    "pinpoint": null
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "Amended claim 1 now recites specific structural components",
+    "source": "Foregoing Amendment",
+    "pinpoint": "claim 1"
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "a specific ordered sequence of processor- executed operations",
+    "source": "Foregoing Amendment",
+    "pinpoint": "claim 1"
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "selecting a subset of candidate indicators or candidate operating parameters for management of the overall indicator",
+    "source": "Foregoing Amendment",
+    "pinpoint": "claim 1"
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "generating a relational model from that selected subset before setting and executing the search problem",
+    "source": "Foregoing Amendment",
+    "pinpoint": "claim 1"
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "Claims 1-6, 8-9, and 12-13 stand rejected under 35 U.S.C. § 103 over U.S. Pat. Pub. No. 2023/0073260 to Fujiwara (hereinafter Fujiwara) in view of U.S. Pat. Pub. No. 2014/0219235 to Kimura (hereinafter Kimura).",
+    "source": "Office Action",
+    "pinpoint": null
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "Fujiwara discloses an optimization system having a host system",
+    "source": "U.S. Pat. Pub. No. 2023/0073260 (Fujiwara)",
+    "pinpoint": null
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "a plurality of individual systems",
+    "source": "U.S. Pat. Pub. No. 2023/0073260 (Fujiwara)",
+    "pinpoint": null
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "in an energy-management context",
+    "source": "U.S. Pat. Pub. No. 2023/0073260 (Fujiwara)",
+    "pinpoint": null
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "each individual system executes optimization calculation based on an objective function and constraint condition",
+    "source": "U.S. Pat. Pub. No. 2023/0073260 (Fujiwara)",
+    "pinpoint": null
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "the host system derives an incentive from optimization calculation results and a total imbalance amount",
+    "source": "U.S. Pat. Pub. No. 2023/0073260 (Fujiwara)",
+    "pinpoint": null
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "the individual systems again execute optimization calculation based on the incentive",
+    "source": "U.S. Pat. Pub. No. 2023/0073260 (Fujiwara)",
+    "pinpoint": null
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "the electricity price",
+    "source": "U.S. Pat. Pub. No. 2023/0073260 (Fujiwara)",
+    "pinpoint": null
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "the number of charge/discharge cycles",
+    "source": "U.S. Pat. Pub. No. 2023/0073260 (Fujiwara)",
+    "pinpoint": null
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "the state of charge (SOC) error",
+    "source": "U.S. Pat. Pub. No. 2023/0073260 (Fujiwara)",
+    "pinpoint": null
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "Fujiwara does not disclose or suggest the presently claimed cooperative management architecture in which candidate individual indicators and candidate operating parameters are acquired from the plurality of individual systems, a subset thereof is selected for management of an overall indicator, a relational model between the overall indicator and that selected subset is generated and stored, and a search problem is set and executed using that relational model and current values of the selected subset to determine conditions to be transmitted to the individual systems.",
+    "source": "U.S. Pat. Pub. No. 2023/0073260 (Fujiwara)",
+    "pinpoint": null
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "Fujiwara instead relies on a host-derived incentive that causes the individual systems to re-run their own local optimization.",
+    "source": "U.S. Pat. Pub. No. 2023/0073260 (Fujiwara)",
+    "pinpoint": null
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "Kimura does not cure those deficiencies.",
+    "source": "U.S. Pat. Pub. No. 2014/0219235 (Kimura)",
+    "pinpoint": null
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "Kimura is directed to communication control for secondary wireless systems",
+    "source": "U.S. Pat. Pub. No. 2014/0219235 (Kimura)",
+    "pinpoint": null
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "notifying a secondary system of a new transmission-power value depending on a previously notified value and a newly distributed value",
+    "source": "U.S. Pat. Pub. No. 2014/0219235 (Kimura)",
+    "pinpoint": null
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "in order to suppress signaling",
+    "source": "U.S. Pat. Pub. No. 2014/0219235 (Kimura)",
+    "pinpoint": null
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "while controlling interference",
+    "source": "U.S. Pat. Pub. No. 2014/0219235 (Kimura)",
+    "pinpoint": null
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "Kimura's disclosure is concerned with whether and when to notify a system of a changed transmission-power value in a wireless interference-control environment.",
+    "source": "U.S. Pat. Pub. No. 2014/0219235 (Kimura)",
+    "pinpoint": null
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "Kimura does not disclose or suggest selecting indicators or operating parameters for management of an overall indicator",
+    "source": "U.S. Pat. Pub. No. 2014/0219235 (Kimura)",
+    "pinpoint": null
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "generating a relational model between an overall indicator and a selected subset of indicators or operating parameters",
+    "source": "U.S. Pat. Pub. No. 2014/0219235 (Kimura)",
+    "pinpoint": null
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "setting and executing a search problem using such a relational model",
+    "source": "U.S. Pat. Pub. No. 2014/0219235 (Kimura)",
+    "pinpoint": null
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "At most, Kimura provides a selective-notification concept.",
+    "source": "U.S. Pat. Pub. No. 2014/0219235 (Kimura)",
+    "pinpoint": null
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "It does not supply the missing relational-model generation",
+    "source": "U.S. Pat. Pub. No. 2014/0219235 (Kimura)",
+    "pinpoint": null
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "search-problem features",
+    "source": "U.S. Pat. Pub. No. 2014/0219235 (Kimura)",
+    "pinpoint": null
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "The applied references do not disclose acquiring candidate individual indicators and candidate operating parameters from the plurality of individual systems",
+    "source": "U.S. Pat. Pub. No. 2023/0073260 (Fujiwara)",
+    "pinpoint": null
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "The applied references do not disclose acquiring candidate individual indicators and candidate operating parameters from the plurality of individual systems",
+    "source": "U.S. Pat. Pub. No. 2014/0219235 (Kimura)",
+    "pinpoint": null
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "selecting a subset therefrom for management of an overall indicator",
+    "source": "U.S. Pat. Pub. No. 2023/0073260 (Fujiwara)",
+    "pinpoint": null
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "selecting a subset therefrom for management of an overall indicator",
+    "source": "U.S. Pat. Pub. No. 2014/0219235 (Kimura)",
+    "pinpoint": null
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "generating and storing a relational model between the overall indicator and the selected subset",
+    "source": "U.S. Pat. Pub. No. 2023/0073260 (Fujiwara)",
+    "pinpoint": null
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "generating and storing a relational model between the overall indicator and the selected subset",
+    "source": "U.S. Pat. Pub. No. 2014/0219235 (Kimura)",
+    "pinpoint": null
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "setting a search problem using the relational model and current values of the selected subset",
+    "source": "U.S. Pat. Pub. No. 2023/0073260 (Fujiwara)",
+    "pinpoint": null
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "setting a search problem using the relational model and current values of the selected subset",
+    "source": "U.S. Pat. Pub. No. 2014/0219235 (Kimura)",
+    "pinpoint": null
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "executing the search problem to determine conditions that improve the overall indicator",
+    "source": "U.S. Pat. Pub. No. 2023/0073260 (Fujiwara)",
+    "pinpoint": null
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "executing the search problem to determine conditions that improve the overall indicator",
+    "source": "U.S. Pat. Pub. No. 2014/0219235 (Kimura)",
+    "pinpoint": null
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "transmitting the determined conditions to the respective individual systems",
+    "source": "U.S. Pat. Pub. No. 2023/0073260 (Fujiwara)",
+    "pinpoint": null
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "transmitting the determined conditions to the respective individual systems",
+    "source": "U.S. Pat. Pub. No. 2014/0219235 (Kimura)",
+    "pinpoint": null
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "Those limitations are neither taught by Fujiwara nor supplied by Kimura",
+    "source": "U.S. Pat. Pub. No. 2023/0073260 (Fujiwara)",
+    "pinpoint": null
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "Those limitations are neither taught by Fujiwara nor supplied by Kimura",
+    "source": "U.S. Pat. Pub. No. 2014/0219235 (Kimura)",
+    "pinpoint": null
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "the Office Action does not identify a persuasive reason why a person of ordinary skill in the art would have modified Fujiwara to arrive at the presently claimed cooperative management architecture",
+    "source": "Office Action",
+    "pinpoint": null
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "claim 13 is drafted in method form rather than system form",
+    "source": "Foregoing Amendment",
+    "pinpoint": "claim 13"
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "it recites the same substantive features as claim 1",
+    "source": "Foregoing Amendment",
+    "pinpoint": "claim 13"
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "it recites the same substantive features as claim 1",
+    "source": "Foregoing Amendment",
+    "pinpoint": "claim 1"
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "selecting indicators or operating parameters based on their ability to control the overall indicator",
+    "source": "Foregoing Amendment",
+    "pinpoint": "claim 3"
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "selecting indicators or operating parameters based on their ability to control the overall indicator",
+    "source": "Foregoing Amendment",
+    "pinpoint": "claim 4"
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "in claim 4, based on a correlation threshold",
+    "source": "Foregoing Amendment",
+    "pinpoint": "claim 4"
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "The portions of Fujiwara cited in the Office Action describe individual-system objective functions",
+    "source": "U.S. Pat. Pub. No. 2023/0073260 (Fujiwara)",
+    "pinpoint": null
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "host-side incentive derivation",
+    "source": "U.S. Pat. Pub. No. 2023/0073260 (Fujiwara)",
+    "pinpoint": null
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "not threshold-based selection of indicators or operating parameters according to a correlation with an overall indicator",
+    "source": "U.S. Pat. Pub. No. 2023/0073260 (Fujiwara)",
+    "pinpoint": null
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "Amended claim 5 now expressly requires setting the search problem by applying the relational model to at least one of an objective function, a constraint equation, or a simulator used to search for the conditions of the selected subset.",
+    "source": "Foregoing Amendment",
+    "pinpoint": "claim 5"
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "That limitation is supported by the present disclosure",
+    "source": "Present specification",
+    "pinpoint": null
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "is not taught or suggested by Fujiwara's incentive framework",
+    "source": "U.S. Pat. Pub. No. 2023/0073260 (Fujiwara)",
+    "pinpoint": null
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "is not taught or suggested by Fujiwara's incentive framework or Kimura's transmission- power notification logic",
+    "source": "U.S. Pat. Pub. No. 2014/0219235 (Kimura)",
+    "pinpoint": null
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "Amended claim 6 similarly recites selecting characteristics of the search problem in accordance with a formation method of the relational model",
+    "source": "Foregoing Amendment",
+    "pinpoint": "claim 6"
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "which is also not taught or suggested by the applied references",
+    "source": "U.S. Pat. Pub. No. 2023/0073260 (Fujiwara)",
+    "pinpoint": null
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "which is also not taught or suggested by the applied references",
+    "source": "U.S. Pat. Pub. No. 2014/0219235 (Kimura)",
+    "pinpoint": null
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "Amended claims 8 and 9 recite a plurality of overall indicators",
+    "source": "Foregoing Amendment",
+    "pinpoint": "claim 8"
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "Amended claims 8 and 9 recite a plurality of overall indicators",
+    "source": "Foregoing Amendment",
+    "pinpoint": "claim 9"
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "a priority-based limitation of a search range for lower-priority overall indicators",
+    "source": "Foregoing Amendment",
+    "pinpoint": "claim 9"
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "a plurality of overall indicators",
+    "source": "U.S. Pat. Pub. No. 2023/0073260 (Fujiwara)",
+    "pinpoint": null
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "a plurality of overall indicators",
+    "source": "U.S. Pat. Pub. No. 2014/0219235 (Kimura)",
+    "pinpoint": null
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "a priority-based limitation of a search range for lower-priority overall indicators, again not taught or suggested by Fujiwara and Kimura",
+    "source": "U.S. Pat. Pub. No. 2023/0073260 (Fujiwara)",
+    "pinpoint": null
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "a priority-based limitation of a search range for lower-priority overall indicators, again not taught or suggested by Fujiwara and Kimura",
+    "source": "U.S. Pat. Pub. No. 2014/0219235 (Kimura)",
+    "pinpoint": null
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "Amended claim 12 recites the display of the determined conditions of the selected subset in the context of the amended independent claim",
+    "source": "Foregoing Amendment",
+    "pinpoint": "claim 12"
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "The present Office Action does not expressly set forth a rejection under 35 U.S.C. § 102(a)(1).",
+    "source": "Office Action",
+    "pinpoint": null
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "no single cited reference reads on amended claim 1",
+    "source": "U.S. Pat. Pub. No. 2023/0073260 (Fujiwara)",
+    "pinpoint": null
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "no single cited reference reads on amended claim 1",
+    "source": "U.S. Pat. Pub. No. 2014/0219235 (Kimura)",
+    "pinpoint": null
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "Fujiwara does not disclose the claimed generation and storage of a relational model between an overall indicator and a selected subset of candidate individual indicators or candidate operating parameters",
+    "source": "U.S. Pat. Pub. No. 2023/0073260 (Fujiwara)",
+    "pinpoint": null
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "nor does Fujiwara disclose the setting and execution of a search problem using such a relational model to determine conditions to be transmitted to the individual systems",
+    "source": "U.S. Pat. Pub. No. 2023/0073260 (Fujiwara)",
+    "pinpoint": null
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "Kimura likewise does not disclose cooperative management of an overall indicator across a plurality of individual systems using a generated relational model and a search problem.",
+    "source": "U.S. Pat. Pub. No. 2014/0219235 (Kimura)",
+    "pinpoint": null
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "Applicant has added new method claims 14-20",
+    "source": "Foregoing Amendment",
+    "pinpoint": "claims 14-20"
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "method claim coverage corresponding to the previously presented system claim scope",
+    "source": "Foregoing Amendment",
+    "pinpoint": "claims 14-20"
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "method claim coverage corresponding to the previously presented system claim scope",
+    "source": "Prior claims",
+    "pinpoint": null
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "claims 14-20 mirror the subject matter of claims 2-8 in method form",
+    "source": "Foregoing Amendment",
+    "pinpoint": "claims 14-20"
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "claims 14-20 mirror the subject matter of claims 2-8 in method form",
+    "source": "Foregoing Amendment",
+    "pinpoint": "claims 2-8"
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "the dependent method claims recite substantially the same limitations as the corresponding dependent system claims",
+    "source": "Foregoing Amendment",
+    "pinpoint": "claims 14-20"
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "the dependent method claims recite substantially the same limitations as the corresponding dependent system claims",
+    "source": "Foregoing Amendment",
+    "pinpoint": "claims 2-8"
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "are directed to performance of the recited operations by the cooperative management method",
+    "source": "Foregoing Amendment",
+    "pinpoint": "claims 14-20"
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "structural components of the cooperative management system",
+    "source": "Foregoing Amendment",
+    "pinpoint": "claims 2-8"
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "relational-model generation based on operational data",
+    "source": "Foregoing Amendment",
+    "pinpoint": "claims 14-20"
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "selection of indicators or parameters capable of controlling the overall indicator",
+    "source": "Foregoing Amendment",
+    "pinpoint": "claims 14-20"
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "threshold-based correlation selection",
+    "source": "Foregoing Amendment",
+    "pinpoint": "claims 14-20"
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "application of the relational model to a search problem",
+    "source": "Foregoing Amendment",
+    "pinpoint": "claims 14-20"
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "selection of search problem characteristics in accordance with the relational model formation method",
+    "source": "Foregoing Amendment",
+    "pinpoint": "claims 14-20"
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "re-execution based on acceptability feedback and constraints",
+    "source": "Foregoing Amendment",
+    "pinpoint": "claims 14-20"
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "operation with a plurality of overall indicators",
+    "source": "Foregoing Amendment",
+    "pinpoint": "claims 14-20"
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "claim 20 corresponds to system claim 8",
+    "source": "Foregoing Amendment",
+    "pinpoint": "claim 20"
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "claim 20 corresponds to system claim 8",
+    "source": "Foregoing Amendment",
+    "pinpoint": "system claim 8"
+  }
+]

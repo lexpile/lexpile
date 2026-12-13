@@ -1,0 +1,111 @@
+{
+  "18449618-section-1": {
+    "expected": 17,
+    "accounted": 12,
+    "missing": [
+      "s001",
+      "s004",
+      "s011",
+      "s014",
+      "s017"
+    ]
+  },
+  "18449618-section-2": {
+    "expected": 4,
+    "accounted": 3,
+    "missing": [
+      "s001"
+    ]
+  },
+  "18646573-section-1": {
+    "expected": 19,
+    "accounted": 15,
+    "missing": [
+      "s001",
+      "s009",
+      "s015",
+      "s019"
+    ]
+  },
+  "18646573-section-2": {
+    "expected": 14,
+    "accounted": 12,
+    "missing": [
+      "s001",
+      "s002"
+    ]
+  },
+  "18695072-section-1": {
+    "expected": 43,
+    "accounted": 38,
+    "missing": [
+      "s001",
+      "s006",
+      "s012",
+      "s029",
+      "s034"
+    ]
+  },
+  "18695072-section-2": {
+    "expected": 35,
+    "accounted": 32,
+    "missing": [
+      "s001",
+      "s027",
+      "s032"
+    ]
+  },
+  "18746849-section-1": {
+    "expected": 53,
+    "accounted": 37,
+    "missing": [
+      "s001",
+      "s004",
+      "s006",
+      "s008",
+      "s009",
+      "s011",
+      "s017",
+      "s018",
+      "s024",
+      "s027",
+      "s033",
+      "s036",
+      "s039",
+      "s042",
+      "s045",
+      "s053"
+    ]
+  },
+  "18792139-section-1": {
+    "expected": 21,
+    "accounted": 12,
+    "missing": [
+      "s001",
+      "s005",
+      "s006",
+      "s015",
+      "s016",
+      "s017",
+      "s018",
+      "s019",
+      "s020"
+    ]
+  },
+  "18792139-section-2": {
+    "expected": 3,
+    "accounted": 2,
+    "missing": [
+      "s001"
+    ]
+  },
+  "18792139-section-3": {
+    "expected": 16,
+    "accounted": 13,
+    "missing": [
+      "s001",
+      "s010",
+      "s012"
+    ]
+  }
+}

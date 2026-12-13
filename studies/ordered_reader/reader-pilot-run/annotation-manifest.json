@@ -1,0 +1,13 @@
+{
+  "model": "gpt-6.2-sol",
+  "reasoning_effort": "medium",
+  "annotation_call_cap": 15,
+  "plan_sha256": "b8dc4ac60fff9767834271a8b9f5b8ed2cde4e871db43d0a322381ef63f23b41",
+  "sources": {
+    "C:\\dev\\patents\\examples\\real_18449618\\record\\reply-rem-3.txt": "3673e4a5f1b1aae197716395d5d56fa76ea5d25044d1e71ef7f8389b8d26fc80",
+    "C:\\dev\\patents\\examples\\real_18646573\\record\\reply-rem-3.txt": "be7d456f93c2cdbfa513f4a2d2d78321e8b4f3c823dd35311da3a2d0c83af388",
+    "C:\\dev\\patents\\examples\\real_18695072\\record\\reply-rem-3.txt": "8730ba17499e5fa78306152acfe14f4e77c0ed410d49f9a75f93f5b27ed3971d",
+    "C:\\dev\\patents\\examples\\real_18746849\\record\\reply-rem-3.txt": "711bfa8aedd4c3c525a305af7c5dd0e14f59db24b6d79154ca18aa1628ac7911",
+    "C:\\dev\\patents\\examples\\real_18792139\\record\\reply-rem-3.txt": "3b87c1c47ca3dbf1a48be39e01e91447e47703fd20dfd9e869fb6691a2b16267"
+  }
+}

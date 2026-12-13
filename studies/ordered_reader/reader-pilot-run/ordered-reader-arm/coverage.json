@@ -1,0 +1,92 @@
+{
+  "18449618-section-1": {
+    "expected": 17,
+    "accounted": 17,
+    "missing": [],
+    "mapped": 4,
+    "boilerplate": 12,
+    "unmapped": 1,
+    "issues": []
+  },
+  "18449618-section-2": {
+    "expected": 4,
+    "accounted": 4,
+    "missing": [],
+    "mapped": 2,
+    "boilerplate": 2,
+    "unmapped": 0,
+    "issues": []
+  },
+  "18646573-section-1": {
+    "expected": 19,
+    "accounted": 19,
+    "missing": [],
+    "mapped": 2,
+    "boilerplate": 16,
+    "unmapped": 1,
+    "issues": []
+  },
+  "18646573-section-2": {
+    "expected": 14,
+    "accounted": 14,
+    "missing": [],
+    "mapped": 12,
+    "boilerplate": 2,
+    "unmapped": 0,
+    "issues": []
+  },
+  "18695072-section-1": {
+    "expected": 43,
+    "accounted": 43,
+    "missing": [],
+    "mapped": 22,
+    "boilerplate": 21,
+    "unmapped": 0,
+    "issues": []
+  },
+  "18695072-section-2": {
+    "expected": 35,
+    "accounted": 35,
+    "missing": [],
+    "mapped": 31,
+    "boilerplate": 4,
+    "unmapped": 0,
+    "issues": []
+  },
+  "18746849-section-1": {
+    "expected": 53,
+    "accounted": 53,
+    "missing": [],
+    "mapped": 33,
+    "boilerplate": 20,
+    "unmapped": 0,
+    "issues": []
+  },
+  "18792139-section-1": {
+    "expected": 21,
+    "accounted": 21,
+    "missing": [],
+    "mapped": 0,
+    "boilerplate": 21,
+    "unmapped": 0,
+    "issues": []
+  },
+  "18792139-section-2": {
+    "expected": 3,
+    "accounted": 3,
+    "missing": [],
+    "mapped": 1,
+    "boilerplate": 2,
+    "unmapped": 0,
+    "issues": []
+  },
+  "18792139-section-3": {
+    "expected": 16,
+    "accounted": 16,
+    "missing": [],
+    "mapped": 13,
+    "boilerplate": 3,
+    "unmapped": 0,
+    "issues": []
+  }
+}

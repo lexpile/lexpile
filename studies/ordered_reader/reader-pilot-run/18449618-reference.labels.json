@@ -1,0 +1,121 @@
+[
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "Claims 1-17 remain unchanged",
+    "source": "present After-Final Amendment",
+    "pinpoint": null
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "Claims 18-20 have been canceled without prejudice",
+    "source": "present After-Final Amendment",
+    "pinpoint": null
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "An interview was conducted on June 10, 2026, between Examiner Kimberly Jenkins and the undersigned representative.",
+    "source": "June 10, 2026 interview",
+    "pinpoint": null
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "Claims 1-17 were indicated as allowable",
+    "source": "Final Office Action dated May 12, 2026",
+    "pinpoint": null
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "Claims 18-20 remained rejected",
+    "source": "Final Office Action dated May 12, 2026",
+    "pinpoint": null
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "the allowance of Claims 1-17",
+    "source": "Final Office Action dated May 12, 2026",
+    "pinpoint": null
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "the Examiner and the undersigned representative discussed Applicant's intention to proceed with Claims 1-17 and cancel Claims 18-20 without prejudice",
+    "source": "June 10, 2026 interview",
+    "pinpoint": null
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "A copy of the proposed After-Final Amendment was attached to the interview agenda",
+    "source": "agenda for the June 10, 2026 interview",
+    "pinpoint": null
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "The Examiner confirmed that the filing of an after-final response incorporating the proposed amendments-namely, to proceed with Claims 1-17 and cancel Claims 18-20 without prejudice-would place the application in condition for allowance.",
+    "source": "June 10, 2026 interview",
+    "pinpoint": null
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "incorporating the amendments discussed during the interview",
+    "source": "June 10, 2026 interview",
+    "pinpoint": null
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "The Examiner has rejected Claims 18-20 under 35 U.S.C. § 103 as being unpatentable over Crouch et al. (US 20220099817 Al) in view of Krishnan et al. (US 20210278511).",
+    "source": "Final Office Action dated May 12, 2026",
+    "pinpoint": null
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "Claims 1-17 were indicated as allowable",
+    "source": "Final Office Action dated May 12, 2026",
+    "pinpoint": "paragraph 5"
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "Claims 1-17 were indicated as allowable",
+    "source": "Final Office Action dated May 12, 2026",
+    "pinpoint": "paragraph 13"
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "Claims 18-20 were rejected",
+    "source": "Final Office Action dated May 12, 2026",
+    "pinpoint": "paragraph 5"
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "Claims 18-20 were rejected",
+    "source": "Final Office Action dated May 12, 2026",
+    "pinpoint": "paragraph 13"
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "Applicant has elected to proceed with allowable Claims 1-17 as presently pending",
+    "source": "June 10, 2026 interview",
+    "pinpoint": null
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "has canceled Claims 18-20 without prejudice",
+    "source": "present After-Final Amendment",
+    "pinpoint": null
+  }
+]

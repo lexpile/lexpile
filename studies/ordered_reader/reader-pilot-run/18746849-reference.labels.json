@@ -1,0 +1,471 @@
+[
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "the questions set forth in Applicant's interview agenda regarding the cited prior art reference and the pending claims",
+    "source": "Applicant's interview agenda",
+    "pinpoint": null
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "the differences between the cited prior art reference and the pending claims, such as, for example, delineated in the interview agenda questions",
+    "source": "Applicant's interview agenda",
+    "pinpoint": null
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "The Office Action rejected claims 1-20 under 35 U.S.C. § 102(a)(1) as anticipated by Wiryadinata (US20140251965).",
+    "source": "Office Action",
+    "pinpoint": null
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "supervising circuitry 14 of a welding power source 12",
+    "source": "Wiryadinata (US20140251965)",
+    "pinpoint": null
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "supervising circuitry 14 of a welding power source 12 that might receive a weld signal from a torch 16 when a trigger 56 of the torch 16 is activated",
+    "source": "Wiryadinata (US20140251965)",
+    "pinpoint": null
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "the supervising circuitry 14 might further \"turn off' (e.g., via a weld switch 74) the power conversion circuitry 22 that provides power to the torch 16 if some delay period passes with no further actuation of the torch trigger 56",
+    "source": "Wiryadinata (US20140251965)",
+    "pinpoint": null
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "the power conversion circuitry 22 that provides power to the torch 16",
+    "source": "Wiryadinata (US20140251965)",
+    "pinpoint": null
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "the Office Action does not appear to cite to any portion of Wiryadinata specifying that the supervising circuitry 14 sends a disable command to the torch 16 after the delay period passes with no further actuation of the torch trigger 56 (or at any other time).",
+    "source": "Office Action",
+    "pinpoint": null
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "claims 1-7 and 15-20 specify the disable command is sent to the same welding device from which welding data is received (due to the antecedent basis of \"welding device\" in the claims).",
+    "source": "U.S. Application Serial No. 18/746,849",
+    "pinpoint": "claims 1-7 and 15-20"
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "to the extent the Office Action alleges Wiryadinata's torch 16 is the claimed welding device",
+    "source": "Office Action",
+    "pinpoint": null
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "Wiryadinata's supervising circuitry 14 (alleged weld monitoring station)",
+    "source": "Office Action",
+    "pinpoint": null
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "the torch 16 (alleged welding device)",
+    "source": "Office Action",
+    "pinpoint": null
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "Wiryadinata's supervising circuitry 14 might send some signal to the weld switch 74 to \"turn off' the power conversion circuitry 22 that provides power to the torch 16",
+    "source": "Wiryadinata (US20140251965)",
+    "pinpoint": null
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "the power conversion circuitry 22 that provides power to the torch 16",
+    "source": "Wiryadinata (US20140251965)",
+    "pinpoint": null
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "thereby \"turning off' the torch 16 as well",
+    "source": "Wiryadinata (US20140251965)",
+    "pinpoint": null
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "FIG. 2 of Wiryadinata shows the weld switch 74 as being part of the welding power source 12 rather than being part of the torch 16.",
+    "source": "Wiryadinata (US20140251965)",
+    "pinpoint": "FIG. 2"
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "Nor has the Office Action cited to anything in Wiryadinata specifying that the weld switch 74 is actually part of Wiryadinata's torch 16 instead of the power source 12.",
+    "source": "Office Action",
+    "pinpoint": null
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "Nor has the Office Action cited to anything in Wiryadinata specifying that the supervising circuitry 14 sends some other disable signal to the torch 16.",
+    "source": "Office Action",
+    "pinpoint": null
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "a torch does not have to be part of the 'welding device'",
+    "source": "Office Action",
+    "pinpoint": "3"
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "the independent claims state a welding device 'compris[es] a gas supply, a wire feeder, a welding torch, or a welding-type power supply'",
+    "source": "Office Action",
+    "pinpoint": "3"
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "the Claim Rejections section of the Office Action seems to allege the opposite (i.e., that Wiryadinata's torch is the claimed welding device).",
+    "source": "Office Action",
+    "pinpoint": "Claim Rejections section"
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "the Office Action appears to cite Wiryadinata's weld signal as teaching the claimed welding data received from a welding device",
+    "source": "Office Action",
+    "pinpoint": "12-13"
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "Wiryadinata appears to refer to its weld signal as being transmitted by (and/or received from) Wiryadinata's torch 16.",
+    "source": "Wiryadinata (US20140251965)",
+    "pinpoint": "[0004]"
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "Wiryadinata appears to refer to its weld signal as being transmitted by (and/or received from) Wiryadinata's torch 16.",
+    "source": "Wiryadinata (US20140251965)",
+    "pinpoint": "[0016]"
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "Wiryadinata appears to refer to its weld signal as being transmitted by (and/or received from) Wiryadinata's torch 16.",
+    "source": "Wiryadinata (US20140251965)",
+    "pinpoint": "[0021]"
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "[the] welding torch [is] configured to transmit a weld signal....",
+    "source": "Wiryadinata (US20140251965)",
+    "pinpoint": "[0004]"
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "Wiryadinata discloses ... receiv[ing] welding data (e.g., weld signal) from [a] welding device....",
+    "source": "Office Action",
+    "pinpoint": "12-13"
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "the Office Action does not appear to cite to any paragraphs of Wiryadinata discussing the weld signal being received from some other device (e.g., a gas supply, a wire feeder, or a welding-type power supply).",
+    "source": "Office Action",
+    "pinpoint": null
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "Applicant's claims state that the recited welding device comprises a gas supply, a wire feeder, a welding torch, or a welding-type power supply",
+    "source": "U.S. Application Serial No. 18/746,849",
+    "pinpoint": null
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "the rationale of the Office Action's claim rejections seem to allege that Wiryadinata's torch teaches the recited welding device (rather than some other gas supply, wire feeder, or welding-type power supply).",
+    "source": "Office Action",
+    "pinpoint": "Claim Rejections section"
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "the Office Action does not appear to cite to any portion of Wiryadinata specifying that the supervising circuitry 14 sends a disable command to the torch 16 (as discussed above)",
+    "source": "Office Action",
+    "pinpoint": null
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "To the extent the Office Action alleges that Wiryadinata's shutdown mode is the claimed disable command",
+    "source": "Office Action",
+    "pinpoint": null
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "Nor does the Office Action appear to cite any discussion in Wiryadinata of the shutdown mode being sent or received.",
+    "source": "Office Action",
+    "pinpoint": null
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "To the extent the Office Action is alleging that the claimed disable command is taught by Wiryadinata's turning off each component of the welding power source during a shutdown mode",
+    "source": "Office Action",
+    "pinpoint": null
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "Wiryadinata's turning off each component of the welding power source during a shutdown mode",
+    "source": "Wiryadinata (US20140251965)",
+    "pinpoint": null
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "Wiryadinata appears to discuss turning off components by opening switches",
+    "source": "Wiryadinata (US20140251965)",
+    "pinpoint": "[0017]"
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "a welding device comprising a gas supply, a wire feeder, a welding torch, or a welding-type power supply, as set forth in Applicant's claims",
+    "source": "U.S. Application Serial No. 18/746,849",
+    "pinpoint": null
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "The supervising circuitry 14 is shown coupled to the power conversion circuitry 22 and power supplies 24 by a series of switches",
+    "source": "Wiryadinata (US20140251965)",
+    "pinpoint": "[0017]"
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "the supervising circuitry 14 may ... turn on",
+    "source": "Wiryadinata (US20140251965)",
+    "pinpoint": "[0017]"
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "turn off the power supplies 24.",
+    "source": "Wiryadinata (US20140251965)",
+    "pinpoint": "[0017]"
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "closing a switch turns a component on",
+    "source": "Wiryadinata (US20140251965)",
+    "pinpoint": "[0017]"
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "opening a switch turns a component off.",
+    "source": "Wiryadinata (US20140251965)",
+    "pinpoint": "[0017]"
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "Wiryadinata's switches are shown and discussed as being part of a welding power source 12",
+    "source": "Wiryadinata (US20140251965)",
+    "pinpoint": null
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "the Office Action appears to cite Wiryadinata's welding power source 12 as being the claimed weld monitoring station",
+    "source": "Office Action",
+    "pinpoint": "12"
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "a welding device comprising a gas supply, a wire feeder, a welding torch, or a welding-type power supply, as set forth in Applicant's claims",
+    "source": "U.S. Application Serial No. 18/746,849",
+    "pinpoint": null
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "the Office Action alleges FIGS. 1-2 of Wiryadinata show and/or teach the claimed communication circuitry of the claimed weld monitoring station",
+    "source": "Office Action",
+    "pinpoint": "12"
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "the communication circuitry 32 shown in FIGS. 1-2 of Wiryadinata is shown and discussed as being part of the welding power source 12.",
+    "source": "Wiryadinata (US20140251965)",
+    "pinpoint": "[0014]"
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "the communication circuitry 32 shown in FIGS. 1-2 of Wiryadinata is shown and discussed as being part of the welding power source 12.",
+    "source": "Wiryadinata (US20140251965)",
+    "pinpoint": "FIGS. 1-2"
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "Wiryadinata discloses a welding monitoring station, comprising: communication circuitry ... (e.g., FIGS. 1-2)....",
+    "source": "Office Action",
+    "pinpoint": "12"
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "The welding power source 12 may include ... communications circuitry 32",
+    "source": "Wiryadinata (US20140251965)",
+    "pinpoint": "[0014]"
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "the Office Action alleges Wiryadinata's supervising circuitry 14 teaches the claimed processing circuitry of the claimed weld monitoring station",
+    "source": "Office Action",
+    "pinpoint": "12"
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "Wiryadinata's supervising circuitry 14 is also shown and discussed as being part of the welding power source 12.",
+    "source": "Wiryadinata (US20140251965)",
+    "pinpoint": "[0017]"
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "Wiryadinata's supervising circuitry 14 is also shown and discussed as being part of the welding power source 12.",
+    "source": "Wiryadinata (US20140251965)",
+    "pinpoint": "FIGS. 1-2"
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "Wiryadinata discloses a welding monitoring station, comprising ... processing circuitry (e.g., supervis[ing] circuitry)....",
+    "source": "Office Action",
+    "pinpoint": "12"
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "FIG. 2 illustrates a block diagram of the welding power source 12 with the supervising circuitry 14.",
+    "source": "Wiryadinata (US20140251965)",
+    "pinpoint": "[0017]"
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "the Office Action cites Wiryadinata's welding power source 12 as being the alleged weld monitoring station",
+    "source": "Office Action",
+    "pinpoint": null
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "Wiryadinata's teaching of sending a (e.g., disable) command to the switches of its welding power source 12",
+    "source": "Wiryadinata (US20140251965)",
+    "pinpoint": null
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "a welding device comprising a gas supply, a wire feeder, a welding torch, or a welding-type power supply, as set forth in Applicant's claims",
+    "source": "U.S. Application Serial No. 18/746,849",
+    "pinpoint": null
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "[w]here a claim lists elements separately, 'the clear implication of the claim language' is that those elements are 'distinct component[s]' of the patented invention.",
+    "source": "Becton, Dickinson and Co. v. Tyco Healthcare Group, LP, 616 F.3d 1249 (Fed. Cir. 2010)",
+    "pinpoint": "1254"
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "[w]here a claim lists elements separately, 'the clear implication of the claim language' is that those elements are 'distinct component[s]' of the patented invention.",
+    "source": "Gaus v. Conair Corp., 363 F.3d 1284 (Fed.Cir.2004)",
+    "pinpoint": "1288"
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "[w]here a claim lists elements separately, 'the clear implication of the claim language' is that those elements are 'distinct component[s]' of the patented invention.",
+    "source": "Engel Indus., Inc. v. Lockformer Co., 96 F.3d 1398 (Fed.Cir.1996)",
+    "pinpoint": "1404- 05"
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "where a claim provides for two separate elements, a \"second portion\" and a \"return portion,\" these two elements \"logically cannot be one and the same.\"",
+    "source": "Engel Indus., Inc. v. Lockformer Co., 96 F.3d 1398 (Fed.Cir.1996)",
+    "pinpoint": "1404- 05"
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "Claims must be 'interpreted with an eye toward giving effect to all terms in the claim.",
+    "source": "Becton, Dickinson and Co. v. Tyco Healthcare Group, LP, 616 F.3d 1249 (Fed. Cir. 2010)",
+    "pinpoint": "1255"
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "The Office Action rejected claims 1-3, 5-10, 12-17, and 19-20 on the ground of alleged non-statutory double patenting over various claims of the parent patent US12042887.",
+    "source": "Office Action",
+    "pinpoint": null
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "the parent patent US12042887",
+    "source": "US12042887",
+    "pinpoint": null
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "With this response, Applicant has submitted a terminal disclaimer to address the double patenting rejections.",
+    "source": "Terminal disclaimer submitted with the response",
+    "pinpoint": null
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "the Office Action makes various assertions and/or implies certain facts regarding the claims at issue, the law, and/or the cited prior art references.",
+    "source": "Office Action",
+    "pinpoint": null
+  }
+]

@@ -1,0 +1,10 @@
+﻿# Astra retrospective pilot execution protocol
+
+Use all 14 B disagreements and 14 agreement controls matched on benchmark kind and truth class, selected by deterministic hash order. Balance order of the assessments within each group. Use anonymous labels. For each item record a blind Astra assessment and a separately started assisted Astra assessment. The assisted session is the production candidate for this pilot. Separate sessions avoid anchoring the assisted response on its own prior verdict. Keep the blind response as a diagnostic. This selects the separate direct assisted arm in the design draft.
+
+Use GPT-6.2 Astra with medium effort via ChatGPT subscription. Use the B question and supplied evidence. Treat absence as governed by the evidence actually supplied, including for incorporation-by-reference objections. No external evidence, tools or retries. Use four workers and a five-minute call timeout. Stop on explicit quota errors or above 5% failures after 24 calls. Maximum 56 calls.
+
+Primary is the error and unresolved count of the assisted panel across the full B benchmark, with the historical agreement decisions unchanged. Report standalone and consensus rules from B, assist-versus-blind results on the 14 disputes, and the agreement controls separately. Treat defensible unresolved decisions as review work, counting unresolved pessimistically for the upper error bound. A promising result resolves all disputes with no new errors or reports the explicit error and unresolved count. Neither establishes prospective performance.
+
+Freeze packet bytes, plan, runner, command and model configuration. Request an independent RFC 3161 timestamp over the freeze manifest before calls. The original sample and outcomes are already known, so this timestamps the retrospective protocol and is not prospective registration of the benchmark.
+`nIf both timestamp services are unreachable, retain the local pre-call freeze and failed timestamp evidence, and run as a retrospective pilot.

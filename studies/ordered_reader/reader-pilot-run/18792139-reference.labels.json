@@ -1,0 +1,212 @@
+[
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "Support for the amendments can be found throughout the application as originally filed.",
+    "source": "Application No. 18/792,139 as originally filed",
+    "pinpoint": null
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "Claims 12-14 stand rejected under 35 U.S.C. § 112(b) as allegedly indefinite for failing to particularly point out and distinctly claim the subject matter which the inventor or a joint inventor regards as the invention.",
+    "source": "Office Action",
+    "pinpoint": null
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "particularly point out and distinctly claim the subject matter which the inventor or a joint inventor regards as the invention",
+    "source": "35 U.S.C.",
+    "pinpoint": "§ 112(b)"
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "Claims 1-4, 6, 9-16, 18, 24, and 25 stand rejected under 35 U.S.C. § 102 as allegedly anticipated by U.S. Patent Publication No. 2022/0097633 (\"Koga\").",
+    "source": "Office Action",
+    "pinpoint": null
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "Claims 5, 7, and 17 stand rejected under 35 U.S.C. § 103 as allegedly unpatentable over Koga.",
+    "source": "Office Action",
+    "pinpoint": null
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "Claim 8 stands rejected under 35 U.S.C. § 103 as allegedly unpatentable over Koga in view of U.S. Patent Publication No. 2023/0016127 (\"Boivin\").",
+    "source": "Office Action",
+    "pinpoint": null
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "Claims 19-23 stand rejected under 35 U.S.C. § 103 as allegedly unpatentable over Koga in view of U.S. Patent No. 12502942 (\"Murphy\").",
+    "source": "Office Action",
+    "pinpoint": null
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "the Office Action has not shown that Koga teaches or suggests each and every feature of amended independent claim 1.",
+    "source": "Office Action",
+    "pinpoint": null
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "In rejecting previously presented independent claim 1, the Office Action maps Koga's energy storage and/or generation system 20 to the claimed \"at least one battery compartment.\"",
+    "source": "Office Action",
+    "pinpoint": "p. 5"
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "Koga describes the energy storage and/or generation system 20 in certain positions on the refuse vehicle.",
+    "source": "Koga",
+    "pinpoint": null
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "the energy storage and/or generation system 20 is coupled to a rearward top portion of the refuse vehicle 10",
+    "source": "Koga",
+    "pinpoint": "Figures 3-8"
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "the energy storage and/or generation system 20 is coupled to a rearward top portion of the refuse vehicle 10",
+    "source": "Koga",
+    "pinpoint": "paragraph [0037]"
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "e.g., above the refuse compartment 30, etc.",
+    "source": "Koga",
+    "pinpoint": "Figures 3-8"
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "e.g., above the refuse compartment 30, etc.",
+    "source": "Koga",
+    "pinpoint": "paragraph [0037]"
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "Locating the energy storage and/or generating system 20 on top of the body 14 facilitates easy access to the energy storage and/or generation system 20.",
+    "source": "Koga",
+    "pinpoint": "paragraph [0037]"
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "As shown in FIG. 4, the energy storage and/or generation system 20 is coupled between the cab 16 and the body 14.",
+    "source": "Koga",
+    "pinpoint": "FIG. 4"
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "As shown in FIG. 4, the energy storage and/or generation system 20 is coupled between the cab 16 and the body 14.",
+    "source": "Koga",
+    "pinpoint": "paragraph [0041]"
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "the energy storage and/or generation system 20 coupled on top of the body 14",
+    "source": "Koga",
+    "pinpoint": "FIGS. 3, 4, and 7"
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "on the sides of the body 14",
+    "source": "Koga",
+    "pinpoint": "FIGS. 3, 4, and 7"
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "between the cab 16 and body 14",
+    "source": "Koga",
+    "pinpoint": "FIGS. 3, 4, and 7"
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "Koga does not teach or suggest \"at least one battery compartment configured to receive one or more batteries, the at least one battery compartment positioned within the refuse collecting body such that no portion of the at least one battery compartment extends outwardly beyond any of (i) a lowermost extent of the floor, (ii) an uppermost extent of the roof, (iii) outermost lateral extents of the pair of opposing side walls, and (iv) a rearmost extent of the pair of oUosing side walls\"",
+    "source": "Koga",
+    "pinpoint": null
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "depict a refuse collection vehicle 100 with battery compartments 104, 105, 115",
+    "source": "Application No. 18/792,139",
+    "pinpoint": "FIGS. 1 and 4A"
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "battery compartments 104, 105, 115 positioned within the refuse collecting body 110",
+    "source": "Application No. 18/792,139",
+    "pinpoint": "FIGS. 1 and 4A"
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "no portion of the battery compartments 104, 150, 115 extend outwardly beyond any of (i) a lowermost extent of the floor 304",
+    "source": "Application No. 18/792,139",
+    "pinpoint": "FIGS. 1 and 4A"
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "(ii) an uppermost extent of the roof 312",
+    "source": "Application No. 18/792,139",
+    "pinpoint": "FIGS. 1 and 4A"
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "(iii) outermost lateral extents of the pair of opposing side walls 306, 310",
+    "source": "Application No. 18/792,139",
+    "pinpoint": "FIGS. 1 and 4A"
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "(iv) a rearmost extent of the pair of opposing side walls 306, 310",
+    "source": "Application No. 18/792,139",
+    "pinpoint": "FIGS. 1 and 4A"
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "the Office Action does not assert Boivin or Murphy as curing the above-described deficiencies of Koga.",
+    "source": "Office Action",
+    "pinpoint": null
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "the Office Action has not shown that Koga, Boivin, or Murphy, alone or in combination, teach or suggest each and every limitation of amended independent claim 1.",
+    "source": "Office Action",
+    "pinpoint": null
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "the Office Action has failed to show that independent claim 1, and all claims depending therefrom, are obvious over the cited art of record for at least the same above-described reasons.",
+    "source": "Office Action",
+    "pinpoint": null
+  }
+]

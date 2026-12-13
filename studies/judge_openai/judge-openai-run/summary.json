@@ -1,0 +1,63 @@
+{
+  "attempted": 1160,
+  "planned": 1160,
+  "status": "complete",
+  "groups": [
+    {
+      "kind": "supports",
+      "truth": "bad",
+      "planned": 600,
+      "attempted": 600,
+      "judged": 600,
+      "errors": 2,
+      "unresolved": 0,
+      "upper_95": 0.01045548938419677,
+      "worst_case_upper_95": 0.01045548938419677,
+      "openai_only_error": 2,
+      "sonnet_only_error": 1,
+      "both_error": 0
+    },
+    {
+      "kind": "supports",
+      "truth": "good",
+      "planned": 200,
+      "attempted": 200,
+      "judged": 200,
+      "errors": 0,
+      "unresolved": 0,
+      "upper_95": 0.01486703923127203,
+      "worst_case_upper_95": 0.01486703923127203,
+      "openai_only_error": 0,
+      "sonnet_only_error": 1,
+      "both_error": 0
+    },
+    {
+      "kind": "absent",
+      "truth": "bad",
+      "planned": 300,
+      "attempted": 300,
+      "judged": 300,
+      "errors": 0,
+      "unresolved": 0,
+      "upper_95": 0.009936081944457666,
+      "worst_case_upper_95": 0.009936081944457666,
+      "openai_only_error": 0,
+      "sonnet_only_error": 0,
+      "both_error": 0
+    },
+    {
+      "kind": "absent",
+      "truth": "good",
+      "planned": 60,
+      "attempted": 60,
+      "judged": 60,
+      "errors": 10,
+      "unresolved": 0,
+      "upper_95": 0.26629079837279435,
+      "worst_case_upper_95": 0.26629079837279435,
+      "openai_only_error": 10,
+      "sonnet_only_error": 0,
+      "both_error": 0
+    }
+  ]
+}

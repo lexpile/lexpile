@@ -1,0 +1,42 @@
+{
+  "time_utc": "2026-12-10T18:34:30.378151+00:00",
+  "auth": "Logged in using ChatGPT",
+  "cli_version": "codex-cli 0.175.0",
+  "command": [
+    "codex",
+    "--disable",
+    "shell_tool",
+    "--disable",
+    "hooks",
+    "-a",
+    "never",
+    "-c",
+    "web_search=\"disabled\"",
+    "exec",
+    "--ignore-user-config",
+    "--skip-git-repo-check",
+    "--sandbox",
+    "read-only",
+    "--ephemeral",
+    "--model",
+    "gpt-6.2-sol",
+    "-c",
+    "model_reasoning_effort=\"medium\"",
+    "--json",
+    "-"
+  ],
+  "sha256": {
+    "run_openai_judge.py": "908cd8850e27ae397cdae601701091d2e79ff06f27c1e4e3fe842553de05f614",
+    "PLAN-JUDGE-OPENAI.md": "05d27f8acef726e2018ab3dabc46cdcd264a12d6e54892d6232b55f677429d0b",
+    "run_reader_annotations.py": "c4272a7b73688c44c6cdb8e0b6f135ba312f6850edc3f6835391c43c6d40ec66",
+    "adapters.py": "9779b810acffd8f77cd4684ce501d1604d277681016db8e6009cfde86cbb7d30",
+    "judge.py": "11d339ead92b8b61a48882e488b244aff4615151f0d73b3c56d0a1d75fdeb269"
+  },
+  "system_sha256": "c64b4504b0cf98097c3a45b8eee66cb1b2a48d92b817771febaf697cbe10ffbc",
+  "item_file_sha256": {
+    "judge_expand": "0f350ba003b3be79caa9b630fa6970aacfdef901ea3624470370dd44448fa4a1",
+    "judge_expand2": "f1d021fc2192f8f100cb8feec44ccd6398647269406dec99a18a7827fc0acbcf"
+  },
+  "workers": 2,
+  "cap": 1160
+}

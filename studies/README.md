@@ -67,6 +67,36 @@ All faults are planted, on three public US applications (19/082,775, 19/658,292,
 prompt version and one model version. The rate at which a drafter makes such errors, and whether a response
 persuades an examiner, are not measured. See the paper, sections 8 and 9.
 
+## Development studies cited in Warranted Reliance
+
+Three later studies, run on 10 December 2026 with OpenAI models as a second provider, are cited in the working
+paper *Warranted Reliance on AI Professional Work* (draft 0.5, footnotes 10 to 12). They are development studies.
+They are not the source of `data/measured-rates.json`, and publishing them changes no shipped source and no
+measured rate.
+
+| Folder | What | Models | Pre-call record | Outside timestamp before the first model call |
+|---|---|---|---|---|
+| `ordered_reader` | Study A: reader pilot on five public filed replies, an ordered sentence reader, paired semantic scoring of both readers, and a post hoc scoring audit | GPT-6.2 Sol, medium, Codex CLI | local, four stages | no |
+| `judge_openai` | Study B: the 1,160 frozen items of `judge_expand` and `judge_expand2`, read once by Sol and compared with the original Sonnet 5.5 answers | GPT-6.2 Sol, medium, Codex CLI; Sonnet 5.5 from the earlier runs | local | no |
+| `panel_astra_pilot` | Retrospective pilot: the 14 Sol/Sonnet disagreements of B and 14 matched agreement controls, read blind and assisted by a third model | GPT-6.2 Astra, medium, Codex CLI | `freeze.json` | yes, Sectigo, for a retrospective protocol (the B outcomes were known) |
+
+These folders keep the layout of the working lane rather than the layout above, so that their scripts run
+unchanged: plans, reports, scripts and pre-call records are loose; every per-call file (prompt, Codex event log,
+stderr, raw output) is in `answers.zip`, to be unzipped in the folder. Each folder has:
+
+- `REPORT.md`: the report as written, a byte copy of the working file the paper cites.
+- `INVENTORY.md` and `INVENTORY.tsv`: every working file considered, where it went, what was redacted or omitted
+  and why, and the safety scan.
+- `VERIFY.md`: the commands that re-check the folder, their output when run, what cannot be checked, and the
+  caveats.
+- `verify/`: recount scripts that recompute every number in the report and the paper from the raw records.
+- `MANIFEST.sha256`: SHA-256 of every file in the folder, relative to the folder. Check it with
+  `sha256sum -c MANIFEST.sha256` from inside the folder.
+
+`WARRANTED-RELIANCE-VERIFICATION.md` gathers, for the paper, the model table, the recount of every cited number,
+the freeze and timestamp status, and the environment of the checks. In these folders "subsession" means a
+separate model session started by the session that ran the study, which the reports call "the parent".
+
 ## Vocabulary of the working files
 
 The reports were written during the work and are published unedited, because they are hashed and timestamped.

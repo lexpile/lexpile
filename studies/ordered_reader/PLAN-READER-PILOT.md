@@ -1,0 +1,23 @@
+﻿# Reader recall and precision pilot
+
+Design for approval. No reply text, baseline outputs, or sealed study data have been opened for this pilot. No model calls have been made.
+
+## Sample and question
+
+Use the filed remarks in `examples\real_<case>\record\reply-rem-3.txt` for cases 18449618, 18646573, 18695072, 18746849, and 18792139. These are the five filed cases listed in the REVIEW notes. Confirm that the paired matter records cover the same reply events and use only public development data. Record file hashes after design approval and before labeling. Keep all five cases, including replies with few or zero eligible statements. Flag any unusable input and report the reason.
+
+Measure whether the reader extracts checkable statements from the reply and assigns them to the cited source. The primary population is the eligible prose actually sent to the reader in normal review mode. Also count eligible statements excluded by sectioning to show what the full review pipeline exposes to the reader. Citation validity and downstream judge accuracy are outside the endpoint.
+
+## Reference and scoring
+
+- An item is an atomic checkable assertion paired with one cited source and pinpoint, if given. Include quotations, paraphrases, and factual descriptions of what cited material says. Include implicit citations only if the reply uniquely identifies the source. Split distinct assertions and count separate citations supporting the same assertion. Use source spans to distinguish repeated occurrences. Exclude bare citations, headings, standalone claim listings, and unsupported argument with no identifiable cited source.
+- Two fresh annotators independently mark items using only the reply and rubric. Give them numbered text and ask for the verbatim assertion span, source, and pinpoint as written. Adjudicate differences from the reply and rubric before any scored output is available. Prefer human adjudication if available. With model-only labeling, describe all scores as agreement with a model-annotated reference. Retain unresolved items and show sensitivity to their inclusion.
+- Convert reader records to the same units. Match one-to-one by source span, asserted proposition, and normalized citation. Allow punctuation and formatting variants. A different source or a missing or different explicit pinpoint fails the full match. Record span-and-proposition matches separately to distinguish omission from citation errors. Deduplicate repeat emissions of the same item. Report malformed or failed sections separately. A failed section contributes misses to end-to-end recall and has no predictions.
+- Report true positives, false positives, false negatives, precision and recall per reply and pooled. Report undefined denominators as unavailable. Show descriptive 95% intervals from resampling whole replies, plus the range when each reply is omitted in turn. Five convenience-sampled replies give limited information about performance on other filings.
+
+## Runner and comparison
+
+- Capture the exact extraction prompts from the local `review()` path using auto sectioning. Record which spans reach each prompt. Use the shipped reader instructions and parser. Disable downstream judge calls. Hash the runner and relevant library files. Do all writing in the OPENAI lane.
+- Run fresh Codex sessions through `codex exec` with ChatGPT sign-in, an explicit model and reasoning setting, read-only sandbox, ephemeral sessions, and no API key override. Pass just the extraction prompt and reader instructions. Check model identity and usage in the event logs and retain raw responses. Run sequentially with a 10-minute per-call timeout and one retry for transport failures only. Reserve calls before launching and stop at the agreed cap. Record parsing failures without re-asking. Keep model annotation sessions separate from the scored reader.
+- Primary arm is the subscription-backed Codex reader. Compare with the existing Claude reader only where cached outputs have verified prompt hashes, configuration, and complete coverage for that comparison. Score any partial verified overlap as a paired subset and state its size. A Claude run requires its own budget agreement. Report the reader configurations, including any differences in the CLI wrapper.
+- Before the first model invocation, record the chosen model and effort, the number of planned sections and annotation sessions, and a hard call cap. Proposed defaults are the same explicitly pinned Codex model and medium effort throughout, up to 15 annotation and adjudication calls plus one scored read per planned section and at most 5 transport retries across the pilot. Freeze the rubric and prompt inputs before annotation, then freeze adjudicated reference labels before scoring.

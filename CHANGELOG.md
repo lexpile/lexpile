@@ -1,5 +1,17 @@
 # Changelog
 
+## Unreleased (draft)
+
+- Three development studies added under `studies/`: `ordered_reader` (reader pilot, ordered sentence reader,
+  paired semantic scoring and a post hoc scoring audit), `judge_openai` (GPT-6.2 Sol on the 1,160 frozen judge
+  items, compared with the original Sonnet 5.5 answers) and `panel_astra_pilot` (retrospective adjudication of
+  the 14 Sol/Sonnet disagreements by GPT-6.2 Astra). Each has its report, plans, pre-call records, raw outputs,
+  recount scripts, an inventory with the safety scan, and verification notes.
+- `studies/WARRANTED-RELIANCE-VERIFICATION.md`: model table and number recount for the working manuscript
+  *Warranted Reliance* (draft 0.5).
+- The study index and `studies/MANIFEST.sha256` cover the new files.
+- No change to the library's source, tests, judge prompts or measured rates.
+
 ## 0.3.1 (11 December 2026)
 
 Changes since 0.3.0, the first public release (9 December 2026). Judge prompts, their version labels

@@ -1,0 +1,184 @@
+[
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "Claims 1, 7 were rejected under § 112(b), second paragraph",
+    "source": "Non-Final Office Action dated May 18, 2026",
+    "pinpoint": null
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "Claims 1-20 were rejected under §102 as being anticipated by U.S. Patent Publication No. 2023/0421345 to Sarda.",
+    "source": "Non-Final Office Action dated May 18, 2026",
+    "pinpoint": null
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "determine a delay skew associated with each of the plurality of components",
+    "source": "U.S. Patent Publication No. 2023/0421345 to Sarda",
+    "pinpoint": "claim 4"
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "the delay skew associated with each of the plurality of components is determined based on an input setting",
+    "source": "U.S. Patent Publication No. 2023/0421345 to Sarda",
+    "pinpoint": "claim 4"
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "\" wherein the delay skew associated with a component indicates a difference between the delay associated with the component and a reference delay\" would be disclosed by SARDA given the broadest reasonable interpretation",
+    "source": "U.S. Patent Publication No. 2023/0421345 to Sarda",
+    "pinpoint": null
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "the SYNC in SARDA would consider as a reference delay as being 0.",
+    "source": "U.S. Patent Publication No. 2023/0421345 to Sarda",
+    "pinpoint": null
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "the adjusting based on phase adjustment as in par. 7 4 of the pg pub",
+    "source": "Published patent application for Application No. 18/646,573",
+    "pinpoint": "par. 7 4"
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "the adjusting based on phase adjustment as in par. 7 4 of the pg pub as indicated by examiner would be disclosed by SARDA",
+    "source": "U.S. Patent Publication No. 2023/0421345 to Sarda",
+    "pinpoint": null
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "further determining delay skew with the reference delay as in par. 73 of the pgpub",
+    "source": "Published patent application for Application No. 18/646,573",
+    "pinpoint": "par. 73"
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "further determining delay skew with the reference delay as in par. 73 of the pgpub is different from the cited paragraph of SARDA.",
+    "source": "U.S. Patent Publication No. 2023/0421345 to Sarda",
+    "pinpoint": null
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "Claims 1-9 were rejected under § 112(b), second paragraph, as purportedly being indefinite for failing to particularly point out and distinctly claim the subject matter which the inventor or joint inventor (or for applications subject to pre-AIA 35 U.S.C. 112, the applicant), regards as the invention.",
+    "source": "Non-Final Office Action dated May 18, 2026",
+    "pinpoint": null
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "particularly point out and distinctly claim the subject matter which the inventor or joint inventor (or for applications subject to pre-AIA 35 U.S.C. 112, the applicant), regards as the invention",
+    "source": "35 U.S.C. § 112",
+    "pinpoint": "§ 112(b), second paragraph"
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "particularly point out and distinctly claim the subject matter which the inventor or joint inventor (or for applications subject to pre-AIA 35 U.S.C. 112, the applicant), regards as the invention",
+    "source": "pre-AIA 35 U.S.C. 112",
+    "pinpoint": null
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "memory is referenced consistently in the specification.",
+    "source": "Specification of Application No. 18/646,573",
+    "pinpoint": null
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "Claims 1-20 were rejected under § 102 as being anticipated by Sarda.",
+    "source": "Non-Final Office Action dated May 18, 2026",
+    "pinpoint": null
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "the prior art of record does not teach each and every limitation of these claims.",
+    "source": "U.S. Patent Publication No. 2023/0421345 to Sarda",
+    "pinpoint": null
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "To anticipate a claim, the reference must teach every element of the claim.",
+    "source": "Vergegaal Bros. v. Union Oil Co. of California, 814 F.2d 628 (Fed. Cir. 1987)",
+    "pinpoint": "631"
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "To anticipate a claim, the reference must teach every element of the claim.",
+    "source": "Vergegaal Bros. v. Union Oil Co. of California, 2 U.S.P.Q.2d 1051 (Fed. Cir. 1987)",
+    "pinpoint": "1053"
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "\"A claim is anticipated only if each and every element as set forth in the claim is found, either expressly or inherently described, in a single prior art reference.\"",
+    "source": "Vergegaal Bros. v. Union Oil Co. of California, 814 F.2d 628 (Fed. Cir. 1987)",
+    "pinpoint": "631"
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "\"A claim is anticipated only if each and every element as set forth in the claim is found, either expressly or inherently described, in a single prior art reference.\"",
+    "source": "Vergegaal Bros. v. Union Oil Co. of California, 2 U.S.P.Q.2d 1051 (Fed. Cir. 1987)",
+    "pinpoint": "1053"
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "\"The identical invention must be shown in as complete detail as is contained in the...claim.\"",
+    "source": "Richardson v. Suzuki Motor Co., 868 F.2d 1226 (Fed. Cir. 1989)",
+    "pinpoint": "1236"
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "\"The identical invention must be shown in as complete detail as is contained in the...claim.\"",
+    "source": "Richardson v. Suzuki Motor Co., 9 U.S.P.Q.2d 1913 (Fed. Cir. 1989)",
+    "pinpoint": "1920"
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "determining a delay value associated with each of the plurality of components",
+    "source": "Amendment dated August 11, 2026 for Application No. 18/646,573",
+    "pinpoint": "independent claims"
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "selecting a lowest delay value of the delay values as a reference delay value",
+    "source": "Amendment dated August 11, 2026 for Application No. 18/646,573",
+    "pinpoint": "independent claims"
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "determining a delay skew associated with each of the plurality of components based on a difference between the delay value associated with the respective component and the reference delay value.",
+    "source": "Amendment dated August 11, 2026 for Application No. 18/646,573",
+    "pinpoint": "independent claims"
+  },
+  {
+    "start_line": 1,
+    "end_line": 1,
+    "assertion": "the cited prior art is silent regarding these points.",
+    "source": "U.S. Patent Publication No. 2023/0421345 to Sarda",
+    "pinpoint": null
+  }
+]
