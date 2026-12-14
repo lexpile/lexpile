@@ -749,7 +749,8 @@ def exegize(text: str, matter: Matter, reader: Callable[[str], list | str], *, n
         if len(hits) == 1:
             e = hits[0]
             if id(e) not in var:
-                var[id(e)] = f"e{len([1 for k in var.values() if re.fullmatch(r'e\\d+', k)]) + 1}"
+                taken = len([1 for k in var.values() if re.fullmatch(r"e\d+", k)])
+                var[id(e)] = f"e{taken + 1}"
                 owner = next((v for a, v in amendments.values() if e in a.new_elements and a.add), None)
                 lines.append(f"{var[id(e)]} = {owner}.new_elements[0]" if owner else
                              f'{var[id(e)]} = m.claims[{e.claim}].element("{e.label}")   # {e.text}')

@@ -4,7 +4,7 @@ Write an office action response as a short Python program. The program is the do
 Running it checks it. If it compiles, it produces an Lexpile document and a certificate of
 what was checked.
 
-Status: version 0.3.1, 11 December 2026 (0.3.0, 9 December 2026, was the first public release; the changes are
+Status: version 0.3.2, 14 December 2026 (0.3.1 of 11 December 2026 with four lines corrected so the package imports on Python 3.10 and 3.11; 0.3.0, 9 December 2026, was the first public release; the changes are
 listed in `CHANGELOG.md`). Licensed under Apache 2.0
 (see LICENSE); copyright 2026 Benjamin Van Adrichem. The `hinge` example is fictional. The `real_18958372` example models a
 real office action from a third-party copy; read its caveats before relying on anything in it.

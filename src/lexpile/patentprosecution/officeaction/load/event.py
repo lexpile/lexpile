@@ -308,7 +308,7 @@ def publication_text(*, label: str, number: str, published: str | None, source: 
     if abstract:
         lines += [f"=== ABST ({where}) ===", re.sub(r"\s+", " ", abstract).strip(), ""]
     lines += [f"=== SPEC ({where}) ==="]
-    lines += [f"{lab} {re.sub(r'\s+', ' ', t).strip()}" for lab, t in paragraphs]
+    lines += [f"{lab} " + " ".join(t.split()) for lab, t in paragraphs]
     lines += [""]
     if claims:
         lines += [f"=== CLM ({where}) ==="]
@@ -380,7 +380,7 @@ def patent_text(*, label: str, number: str, application: str, issued: str | None
     if abstract:
         lines += [f"=== ABST (patent {number}) ===", re.sub(r"\s+", " ", abstract).strip(), ""]
     lines += [f"=== SPEC ({re.sub(r'[()]', '', paragraph_source)}) ==="]  # no parentheses inside a heading
-    lines += [f"{lab} {re.sub(r'\s+', ' ', t).strip()}" for lab, t in paragraphs] + [""]
+    lines += [f"{lab} " + " ".join(t.split()) for lab, t in paragraphs] + [""]
     lines += [f"=== CLM (patent {number}" + (f", issued {issued}" if issued else "") + ": the claims as issued) ==="]
     for n, t in claims:
         t = re.sub(r"\s+", " ", t).strip()

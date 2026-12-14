@@ -47,7 +47,7 @@ def grant_text(*, number: str, application: str, issued: str | None, source: str
     last = None
     for head, text in paragraphs:
         if head and head != last:
-            lines.append(f"## {re.sub(r'\s+', ' ', head).strip()}")
+            lines.append("## " + " ".join(head.split()))
             last = head
         lines.append("¶ " + re.sub(r"\s+", " ", text).strip())
     return "\n".join(lines) + "\n"

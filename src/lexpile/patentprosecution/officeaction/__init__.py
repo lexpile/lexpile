@@ -28,7 +28,7 @@ from .prose import prose
 from .response import Issue, Report, Response, SurveyResult, pull_up_options
 from .review import REVIEW_CERTIFICATE_WORDING, Review, normalize_reply, review  # noqa: E402  lane REVIEW
 
-__version__ = "0.3.1"
+__version__ = "0.3.2"
 
 __all__ = [
     "Absent", "Asserted", "ByAmendment", "Claim", "DefeatsReference", "DoesNotCompile", "Element",

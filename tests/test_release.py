@@ -60,3 +60,24 @@ def test_every_issue_code_the_source_raises_is_named_in_the_manual():
     missing = sorted(c for c in codes if f"`{c}`" not in doc)
     assert not missing, f"issue codes not named in docs/OFFICEACTION.md: {missing}"
     assert "`unattributed`" in doc  # the review's one tool note of its own
+
+def test_no_backslash_inside_an_f_string_replacement_field():
+    """Python 3.10 and 3.11 reject a backslash inside an f-string replacement field (0.3.1 shipped four such lines).
+    Read by tokens, which needs Python 3.12 or later; on 3.10 and 3.11 importing the package is itself the check."""
+    import io
+    import sys
+    import tokenize
+    if sys.version_info < (3, 12):
+        return
+    found = []
+    for f in sorted((ROOT / "src").rglob("*.py")):
+        depth = 0
+        for t in tokenize.generate_tokens(io.StringIO(f.read_text(encoding="utf-8-sig")).readline):
+            name = tokenize.tok_name[t.type]
+            if name == "FSTRING_START":
+                depth += 1
+            elif name == "FSTRING_END":
+                depth -= 1
+            elif depth and name != "FSTRING_MIDDLE" and "\\" in t.string:
+                found.append((f.name, t.start[0]))
+    assert not found, found

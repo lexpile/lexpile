@@ -18,7 +18,7 @@ This repository holds two things:
 
 ## Status
 
-Version 0.3.1, pre-alpha (0.3.0, the first public release, was in December 2026; changes are in
+Version 0.3.2, pre-alpha (0.3.2 only makes 0.3.1 importable on Python 3.10 and 3.11; 0.3.0, the first public release, was in December 2026; changes are in
 `CHANGELOG.md`). Read this before relying on it.
 
 - **As a checker it is close to useful.** Citation checks are exact: a quotation is matched

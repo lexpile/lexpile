@@ -4150,8 +4150,9 @@ class Response:
         for it in items:
             iid = it.id if it else None
             if iid is not None and iid in left:  # lane OUTPUT: left on purpose, reported as left, never printed
-                issues.append(Issue("item-left", "warning", f"item {iid} is left ({self.addressed[iid][1] or 'no reason '
-                                    'given'}): 37 CFR 1.111(b) asks for a reply to every ground", rej.id))
+                why_left = self.addressed[iid][1] or "no reason given"
+                issues.append(Issue("item-left", "warning", f"item {iid} is left ({why_left}): 37 CFR 1.111(b) asks for a "
+                                    f"reply to every ground", rej.id))
                 answered[iid] = "left"
                 continue
             tried = [a for r, a in self.attacks if r is rej and a.target == "item"

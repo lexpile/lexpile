@@ -7,7 +7,7 @@ from .resolve import CaseLawResolver, CourtListenerClient, Resolver, TextResolve
 from .reliance import basis, errata, standing, work_queue
 from .validate import Issue, Report, validate
 
-__version__ = "0.3.1"
+__version__ = "0.3.2"
 
 __all__ = [
     "CaseLawResolver", "CourtListenerClient", "Issue", "Pack", "PackError", "Report", "basis", "errata", "fingerprint", "load_document", "load_pack", "migrate", "new_document",
