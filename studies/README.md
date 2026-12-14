@@ -70,7 +70,7 @@ persuades an examiner, are not measured. See the paper, sections 8 and 9.
 ## Development studies cited in Warranted Reliance
 
 Three later studies, run on 10 December 2026 with OpenAI models as a second provider, are cited in the working
-paper *Warranted Reliance on AI Professional Work* (draft 0.5, footnotes 10 to 12). They are development studies.
+paper *Warranted Reliance: Toward Empirical Certification of AI-Generated Legal Work Products* (draft 0.6, notes 19 and 21 to 25). They are development studies.
 They are not the source of `data/measured-rates.json`, and publishing them changes no shipped source and no
 measured rate.
 

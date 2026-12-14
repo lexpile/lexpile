@@ -1,12 +1,12 @@
-# Verification appendix: the three studies cited in Warranted Reliance, draft 0.5
+# Verification of the three studies cited in Warranted Reliance
 
-*Warranted Reliance: Toward Empirical Certification of AI-Generated Legal Work Products*, working manuscript,
-draft 0.5 of 11 December 2026.
+Benjamin Van Adrichem, *Warranted Reliance: Toward Empirical Certification of AI-Generated Legal Work Products*,
+working paper, draft 0.6 (December 14, 2026).
 
-This page is for the author and editor of the paper. It covers footnotes 10, 11 and 12: study A
-(`ordered_reader/`), study B (`judge_openai/`) and the Astra retrospective pilot (`panel_astra_pilot/`). Every
-entry below comes from a file in those folders or in the earlier public studies, or from a command run on
-2026-12-13 on a copy of this tree. Where a value could not be read from a file it says UNKNOWN.
+This page supports notes 19 and 21 to 25 of the paper: study A (`ordered_reader/`), study B (`judge_openai/`) and
+the Astra retrospective pilot (`panel_astra_pilot/`). Every entry below comes from a file in those folders or in the
+earlier public studies, or from a command run on a copy of this tree on 13 and 14 December 2026. Where a value could
+not be read from a file it says UNKNOWN.
 
 ## 1. Models and calls
 
@@ -14,13 +14,13 @@ All Sol and Astra calls went through the Codex CLI (`codex exec`) with the comma
 shell tool and hooks disabled, approvals `never`, web search disabled, `--ignore-user-config`,
 `--sandbox read-only`, `--ephemeral`, `--json`, prompt on stdin, environment variables `OPENAI_API_KEY`,
 `CODEX_API_KEY` and `CODEX_ACCESS_TOKEN` removed. None of the Codex event logs carries a model field, so the
-provider-reported model is UNKNOWN for every Sol and Astra call. Both A reader comparison arms used Sol through
-Codex; they differ in prompt and extraction behavior, not in model.
+provider-reported model is UNKNOWN for every Sol and Astra call; the model is known as requested. Both study A
+reader arms used Sol through Codex; they differ in prompt and extraction behavior, not in model.
 
 | Study / arm | Requested model | Provider-reported model | Calling path, auth, CLI version | Effort | Reads | Prompt and per-prompt hashes | Dates (UTC) | Provenance |
 |---|---|---|---|---|---|---|---|---|
 | A, annotation (2 passes + 1 reconciliation per reply) | `gpt-6.2-sol` | UNKNOWN | `codex exec` (command in `run_reader_annotations.py`); auth UNKNOWN (not recorded for A); CLI version UNKNOWN | medium | 15 calls, 5 replies x 3 | rubric `RUBRIC` in `run_reader_annotations.py`; no version label; prompt hashes not frozen before the calls, recomputed by `verify/provenance.py` | 2026-12-10 18:03:06 to 18:24:07 | `reader-pilot-run/annotation-manifest.json`, `calls.jsonl`, event logs |
-| A, baseline reader arm | `gpt-6.2-sol` | UNKNOWN | same; auth UNKNOWN; CLI UNKNOWN | medium | 10 sections, 1 read each | library reader system text (byte-equal to `READER_SYSTEM` in release 0.3.1) + section prompt from `review()`; version label not recorded; 10 hashes in `reader-arm/freeze.json` (without the system text) and as sent in `verify/provenance.py` | 19:01:33 to 19:11:01 | `reader-pilot-run/reader-arm/freeze.json`, `calls.jsonl` |
+| A, baseline (existing) reader arm | `gpt-6.2-sol` | UNKNOWN | same; auth UNKNOWN; CLI UNKNOWN | medium | 10 sections, 1 read each | library reader system text (byte-equal to `READER_SYSTEM` in release 0.3.1) + section prompt from `review()`; version label not recorded; 10 hashes in `reader-arm/freeze.json` (without the system text) and as sent in `verify/provenance.py` | 19:01:33 to 19:11:01 | `reader-pilot-run/reader-arm/freeze.json`, `calls.jsonl` |
 | A, ordered reader arm | `gpt-6.2-sol` | UNKNOWN | same; auth UNKNOWN; CLI UNKNOWN | medium | 10 sections, 1 read each | `SYSTEM` in `run_ordered_reader.py` + `INSTRUCTIONS` in `ordered_reader.py` + sentence list; 10 hashes in `ordered-reader-arm/freeze.json` | 20:39:42 to 20:41:26 | `reader-pilot-run/ordered-reader-arm/freeze.json`, `calls.jsonl` |
 | A, paired semantic scoring | `gpt-6.2-sol` | UNKNOWN | same; auth UNKNOWN; CLI UNKNOWN | medium | 10 calls, 1 per reply and arm | `RUBRIC` in `score_ordered_comparison.py`; 10 hashes in `paired-scoring/freeze.json` | 20:47:37 to 20:49:38 | `reader-pilot-run/paired-scoring/freeze.json`, `calls.jsonl` |
 | B, Sol | `gpt-6.2-sol` | UNKNOWN | `codex exec`; "Logged in using ChatGPT"; `codex-cli 0.175.0` (all as recorded in the freeze) | medium | 1,160 items, 1 read each, no retries | judge system text SHA-256 `c64b4504…fbc` + question, sent together on stdin; 1,160 question hashes in `judge-openai-run/attempts.jsonl`; version label not recorded | 18:34:30 to 19:23:29 | `judge-openai-run/freeze.json`, `attempts.jsonl`, event logs |
@@ -30,6 +30,9 @@ Codex; they differ in prompt and extraction behavior, not in model.
 
 Dates of Codex calls are the start times carried in the UUIDv7 thread identifiers. For A they agree with the
 reservation ledgers (`calls.jsonl`) to within one second.
+
+The benchmark items of B were written by Claude Opus sub-sessions (no version recorded) and checked by other model
+sessions; see `judge_expand/PLAN.md` and `judge_expand2/PLAN.md`.
 
 ## 2. Numbers recounted from the archived records
 
@@ -55,10 +58,11 @@ numbers.
 | Original matching: span-and-proposition recovery | 169 / 286 | same | match |
 | Paired Sol scoring, raw: existing / ordered matches (paper, REPORT) | 77 / 109 | raw scorer rows, `score()` | match |
 | Paired raw precision denominators | 169 / 209 | same | match |
-| Paired raw recall difference, interval | +11.2 pp (-1.3 to +37.0) | same | match |
-| Post hoc adjudication: rows reclassified (REPORT) | 109 | `CORRECTIONS` in `audit_ordered_comparison.py`, each asserted to be a citation mismatch against a reference row with no pinpoint | match |
+| Paired raw recall difference, interval (paper, REPORT) | +11.2 pp (-1.3 to +37.0) | same | match |
+| Post hoc adjudication: rows reclassified (paper, REPORT) | 109 | `CORRECTIONS` in `audit_ordered_comparison.py`, each asserted to be a citation mismatch against a reference row with no pinpoint | match |
+| Reclassified rows from reply 18/695,072 (paper) | 97 (36 existing reader, 61 ordered reader) | `verify/reclassification-rows.tsv` | match |
 | Post hoc: existing / ordered matches (paper, REPORT) | 125 / 170 | raw rows with the 109 reclassified | match |
-| Post hoc recall difference, interval | +15.7 pp (+0.8 to +23.0) | same | match |
+| Post hoc recall difference, interval (paper, REPORT) | +15.7 pp (+0.8 to +23.0) | same | match |
 | Reference rows left unmatched by the ordered reader after the audit (paper) | 116 | 286 - 170 | match |
 
 Exact reclassification rows (scorer row numbers are 1-based rows of the scorer's JSON output in
@@ -98,8 +102,8 @@ Observed adjudications (live calls) and the replay over archived agreements are 
 | Disagreements sent to Astra (paper) | 14 | observed | match |
 | Assisted: correct on the 14, unresolved | 13, 0 | observed | match |
 | Assisted: faulty rejected, sound accepted (paper, REPORT) | 3 of 3, 10 of 11 | observed | match |
-| Blind: correct on the 14; faulty accepted (paper, REPORT) | 12; 2 of 3 | observed | match |
-| Controls correct, each arm (REPORT) | 14 of 14 | observed | match |
+| Blind: correct on the 14; sound accepted; faulty accepted (paper, REPORT) | 12; 11 of 11; 2 of 3 | observed | match |
+| Controls correct, each arm (paper, REPORT) | 14 of 14 | observed | match |
 | The remaining assisted error (REPORT) | `judge_expand-S-sy7-G` | observed | match |
 | Archived agreements kept unchanged (paper) | 1,146 | replay | match |
 | False accepts among faulty items (paper, REPORT) | 0 of 900 | replay | match |
@@ -107,7 +111,7 @@ Observed adjudications (live calls) and the replay over archived agreements are 
 | Bound for 0 of 900 (REPORT) | 0.33% | replay | match |
 | Packets rebuilt from public B records equal the frozen packets | yes | protocol | match |
 
-### Notes for the paper agent (not mismatches, but worth knowing)
+### Caveats on the records
 
 - A, runner hash: `ordered-reader-arm/freeze.json` records `run_ordered_reader.py` as `d6d058c4…`; the released
   file is `4188039c…`. The judge stub was edited after extraction for the offline replay; the launch version was
@@ -137,23 +141,17 @@ token timestamps a retrospective protocol: the B outcomes were known.
 
 - Windows 11 Pro, Python 3.14.3 (CPython, MSC v.1944, 64 bit). OpenSSL 3.5.9 and GNU `sha256sum` from Git for
   Windows. CA bundle: Git for Windows `ca-bundle.crt`.
-- The library was not installed. The scripts import it from the repository's `src/` (release 0.3.1, commit
-  7311028). Its one runtime dependency, `jsonschema`, was present (4.26.0). The extras `mcp` and `caselaw`
-  (`eyecite`) were not installed. This is not a full install.
-- No test suite was run for this appendix. Test counts: none.
+- The library was not installed. The scripts import it from the repository's `src/`. Its one runtime dependency,
+  `jsonschema`, was present (4.26.0). The extras `mcp` and `caselaw` (`eyecite`) were not installed.
+- No test suite was run for this page.
 
-## 5. Footnote links
+## 5. Where the paper cites these studies
 
-Footnote order in draft 0.5 was checked: footnote 10 cites the ordered reader report, 11 the OpenAI judge report,
-12 the Astra pilot report and the study artifact index. Candidate links, with the final public commit in place of
-the placeholder:
-
-| Footnote | Link |
+| Note | Cites |
 |---|---|
-| 10 | `https://github.com/lexpile/lexpile/blob/<FINAL-PUBLIC-SHA>/studies/ordered_reader/REPORT.md` |
-| 11 | `https://github.com/lexpile/lexpile/blob/<FINAL-PUBLIC-SHA>/studies/judge_openai/REPORT.md` |
-| 12 | `https://github.com/lexpile/lexpile/blob/<FINAL-PUBLIC-SHA>/studies/panel_astra_pilot/REPORT.md` |
-| 12, "study artifact index" | `https://github.com/lexpile/lexpile/blob/<FINAL-PUBLIC-SHA>/studies/README.md#development-studies-cited-in-warranted-reliance` (the index section for these three studies, which links each study's INVENTORY and VERIFY and this page) |
+| 19 | each study's `VERIFY.md` (models, calling paths, dates) |
+| 21, 22 | `studies/ordered_reader/` (`REPORT.md`, `REPORT-READER-PILOT.md`, `audit_ordered_comparison.py`, `verify/`) |
+| 23, 24 | `studies/judge_openai/`, with the items and Sonnet verdicts of `studies/judge_expand` and `studies/judge_expand2` |
+| 25 | `studies/panel_astra_pilot/` (`REPORT.md`, `PANEL-PILOT-PROTOCOL.md`) |
 
-The lane's own artifact index (`STUDY-ARTIFACTS.md`) is not published: it also covers internal work and other
-experiments. Each `REPORT.md` is a byte copy of the lane report it replaces in the footnote.
+Each `REPORT.md` is a byte copy of the working report written when the study was run.
