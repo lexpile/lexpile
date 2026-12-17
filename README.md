@@ -1,5 +1,7 @@
 # Lexpile
 
+[![CI](https://github.com/lexpile/lexpile/actions/workflows/ci.yml/badge.svg)](https://github.com/lexpile/lexpile/actions/workflows/ci.yml)
+
 Lexpile is a Python library for writing and checking legal documents. It links each fact, rule and conclusion to its sources or premises. Its US patent office-action tools check an existing reply against the record or let you write a response as a Python program.
 
 A draft can compile with unanswered questions, so read the report for what was checked, what a model judged and what remains for a practitioner to verify.
