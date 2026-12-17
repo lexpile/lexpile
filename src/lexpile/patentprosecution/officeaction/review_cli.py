@@ -62,9 +62,10 @@ def prompt_key(prompt: str) -> str:
 
 
 class CachedReader:
-    """A reader that answers from a file: a JSON object keyed by the prompt's sha256, or (the form the examples keep)
-    by the rejection id the section answers. A prompt the file does not hold is recorded in ``misses`` and answered
-    by ``live`` if one is given, else with nothing (the section's sentences are then unread)."""
+    """A reader that answers from a file: a JSON object keyed by the prompt's sha256. The prompt holds the reply
+    text, so a changed reply never gets an old reading. A prompt the file does not hold is recorded in ``misses``
+    (by the rejection id the section answers) and answered by ``live`` if one is given, else with nothing (the
+    section's sentences are then unread)."""
 
     def __init__(self, path: str | Path | None, live=None, name: str = ""):
         self.path = Path(path) if path else None
@@ -78,10 +79,9 @@ class CachedReader:
         k = prompt_key(prompt)
         m = _RID.search(prompt)
         rid = m[1] if m else None
-        for key in (k, rid):
-            if key and key in self.data:
-                self.hits += 1
-                return self.data[key]
+        if k in self.data:
+            self.hits += 1
+            return self.data[k]
         self.misses.append(rid or "(a section answering no single rejection)")
         if self.live is None:
             return []

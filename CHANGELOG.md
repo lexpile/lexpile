@@ -7,6 +7,9 @@
   items, compared with the original Sonnet 5.5 answers) and `panel_astra_pilot` (retrospective adjudication of
   the 14 Sol/Sonnet disagreements by GPT-6.2 Astra). Each has its report, plans, pre-call records, raw outputs,
   recount scripts, an inventory with the safety scan, and verification notes.
+- Fixed: the review command's reader cache accepted an entry keyed only by rejection id, so a changed reply
+  could be reviewed with an old reading. The cache is now keyed by the prompt hash alone
+  (`review_cli.CachedReader`); id-keyed entries are ignored.
 - Added [Warranted Reliance](papers/warranted-reliance.pdf), working paper version 1.1, with the model table
   and study counts in [the verification notes](studies/WARRANTED-RELIANCE-VERIFICATION.md).
 - The study index and `studies/MANIFEST.sha256` cover the new files.

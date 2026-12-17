@@ -283,3 +283,16 @@ def test_counts_in_the_summary_take_singular_and_plural(m):
     assert rv.result_line() == "findings: 0 integrity defects among 0 statements checked; 0 sentences not checked"
     rv1 = review("Smith teaches a hinge (Smith, 5:3-8).", m)
     assert "; 1 sentence not checked" in rv1.result_line()
+
+
+def test_cached_reader_does_not_reuse_a_reading_after_the_reply_changes(tmp_path):
+    import json
+    from lexpile.patentprosecution.officeaction.review_cli import CachedReader, prompt_key
+    old = "THE REJECTION THIS SECTION ANSWERS\n  R1: a rejection\nApplicant traverses."
+    new = "THE REJECTION THIS SECTION ANSWERS\n  R1: a rejection\nApplicant withdraws the argument."
+    reading = [{"kind": "boilerplate", "source": "Applicant traverses."}]
+    path = tmp_path / "reader.json"
+    path.write_text(json.dumps({prompt_key(old): reading, "R1": reading}), encoding="utf-8")
+    reader = CachedReader(path)
+    assert reader(old) == reading and reader.hits == 1
+    assert reader(new) == [] and reader.misses == ["R1"]

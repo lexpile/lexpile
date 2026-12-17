@@ -2,8 +2,8 @@
 
 This repository maintains the 0.3.x document format, core checker and office-action tools.
 
-A rebuild of the office-action layer is in private development and is intended to replace it.
-No date is set, and compatibility with 0.3.x is not promised.
+The office-action layer is being rebuilt in private development. Whether and when any of that
+work is published here is undecided. Compatibility with 0.3.x is not promised.
 
 Outside [test_conf.py](tests/test_conf.py), the [test fixture](tests/conftest.py)
 changes the shipped defaults. It disables the integrity threshold and treats

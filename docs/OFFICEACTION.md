@@ -1322,10 +1322,9 @@ The reply may be .txt, .md, .pdf (through the record loader's page reader) or .d
 library). `--no-model` calls nothing: readings and verdicts come from the caches, and what would have been asked
 is listed by kind and count. A live run requires `--max-calls`, and every model call is counted against it.
 
-The [reader cache](../src/lexpile/patentprosecution/officeaction/review_cli.py) tries the prompt hash first.
-If that misses, it also accepts a rejection ID made of letters, digits and underscores.
-An ID-only entry can return an old reading after the reply changes. Use prompt hashes
-alone when reusing a cache across drafts.
+The [reader cache](../src/lexpile/patentprosecution/officeaction/review_cli.py) is keyed by the hash of the
+whole reader prompt, which includes the reply text. A changed reply misses the cache and is read again
+(or left unread under `--no-model`).
 
 Cost: no live review has been run. The same reading of the 19/082,775 draft by `exegize` (about 250 sentences
 over three rejections) took 3 reader calls and about 300 judge calls. A review's own call count is not measured. A reply read with no reader gets the code
