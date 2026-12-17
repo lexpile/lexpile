@@ -70,7 +70,8 @@ persuades an examiner, are not measured. See the paper, sections 8 and 9.
 ## Development studies cited in Warranted Reliance
 
 Three later studies, run on 10 December 2026 with OpenAI models as a second provider, are cited in the working
-paper *Warranted Reliance: Toward Empirical Certification of AI-Generated Legal Work Products* (draft 0.6, notes 19 and 21 to 25). They are development studies.
+paper [*Warranted Reliance: Toward Empirical Certification of AI-Generated Legal Work Products*](../papers/warranted-reliance.pdf)
+(version 1.1, notes 83 and 86 to 92). They are development studies.
 They are not the source of `data/measured-rates.json`, and publishing them changes no shipped source and no
 measured rate.
 
@@ -89,11 +90,11 @@ stderr, raw output) is in `answers.zip`, to be unzipped in the folder. Each fold
   and why, and the safety scan.
 - `VERIFY.md`: the commands that re-check the folder, their output when run, what cannot be checked, and the
   caveats.
-- `verify/`: recount scripts that recompute every number in the report and the paper from the raw records.
+- `verify/`: recount scripts that check the study counts against the raw records.
 - `MANIFEST.sha256`: SHA-256 of every file in the folder, relative to the folder. Check it with
   `sha256sum -c MANIFEST.sha256` from inside the folder.
 
-`WARRANTED-RELIANCE-VERIFICATION.md` gathers, for the paper, the model table, the recount of every cited number,
+`WARRANTED-RELIANCE-VERIFICATION.md` gathers, for the paper, the model table, the recounted study results,
 the freeze and timestamp status, and the environment of the checks. In these folders "subsession" means a
 separate model session started by the session that ran the study, which the reports call "the parent".
 

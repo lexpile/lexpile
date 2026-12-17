@@ -8,8 +8,10 @@ figure is only as good as the error rates behind it. This page explains where th
 which are measured and which are guesses, which studies would improve the library most, and how to
 run one and publish it.
 
-The record of every study run so far is in [`studies/`](../studies/README.md). The working paper is
-[`papers/what-can-be-checked.pdf`](../papers/what-can-be-checked.pdf).
+[What Can Be Checked](../papers/what-can-be-checked.pdf) reports the planted-fault studies in
+[`studies/`](../studies/README.md). [Warranted Reliance](../papers/warranted-reliance.pdf) draws on those
+results and [three later studies](../studies/WARRANTED-RELIANCE-VERIFICATION.md) to explain why measuring
+individual checks leaves open how often an accepted response contains a material defect.
 
 ## Why measurements decide what "compiles" can mean
 
@@ -104,7 +106,7 @@ Ranked by how much each one limits the library today.
 8. **Faults that are not planted.** Every study so far plants faults by rule. Needed: a study on
    errors that drafters actually made.
 9. **Persuasion.** Whether an argument persuades an examiner is advice in this library, not part of
-   the gate, and is not measured. The paper's Part I reports a pre-registered attempt to predict
+   the gate, and is not measured. Part I of *What Can Be Checked* reports a pre-registered attempt to predict
    examiner outcomes that found nothing; treat any persuasion score as unvalidated.
 
 10. **Stability of a verdict.** In one drafted example (18/449,618) the same absence statement was
