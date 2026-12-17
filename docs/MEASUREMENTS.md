@@ -53,7 +53,7 @@ statements a paper could make, and drafters dropped true arguments to stay above
 18/792,139 the drafter left out an absence over one secondary reference and a dependent-claim point,
 because either would have taken the paper to about 0.984.
 
-So, by the operator's ruling of 9 December 2026, the rule is now:
+So, by [the maintainer’s decision of 9 December 2026](OFFICEACTION.md#compiling-structure-plus-integrity-8-and-9-december-2026), the rule is now:
 
 - **What blocks compiling:** a structural error, a failed code check, an integrity question the
   judge refused, and at file level a question nobody judged.
@@ -66,7 +66,7 @@ So, by the operator's ruling of 9 December 2026, the rule is now:
 
 ## What is measured
 
-All on planted faults, on three public US applications. Details and files: `studies/README.md`.
+All on planted faults, on three public US applications. Details and files: [study index](../studies/README.md).
 
 | Check | Planted fault passed | Sound item refused | In the shipped rates file? |
 |---|---|---|---|
@@ -84,7 +84,7 @@ Ranked by how much each one limits the library today.
    worse than the assumed 2%. With the measured rates, each guard judgment costs about 0.3% of
    integrity instead of about 0.1%, and a response with four or more guard sentences would fall under
    0.99 (an advisory now, not a compile error). Every drafted example in this repository has three to six. Needed: a better guard question
-   (the study's error cases are in `studies/judge_guard`), re-measured, then entered in the rates file.
+   (the study's error cases are in [the guard study](../studies/judge_guard/)), re-measured, then entered in the rates file.
 2. **The drafter's own error rate `p`.** Assumed 0.05 for every kind. Needed: a set of drafted
    programs whose every statement is labelled sound or bad by people who read the record, giving the
    rate per kind. This is the least glamorous and most valuable study: it scales every `q`.
@@ -130,7 +130,7 @@ contributors, not a suggestion.
 |---|---|---|
 | The integrity estimate is enforced again as a compile condition | Every integrity kind that can appear in a response has a measured rate for the judge in use, and the drafter error rate `p` has at least one measured figure | A threshold on guessed rates gates on a guess |
 | A new or reworded judge question ships as an integrity check (for example the revised guard questions) | That exact prompt version, on held-out items it was not written against | A changed prompt has no rate; development counts are optimistic |
-| A measured rate is entered in `data/measured-rates.json` | The run folder is in `studies/`, hashes verify, the configuration matches a judge the library can build | So the number can be checked by someone else |
+| A measured rate is entered in [the rates file](../src/lexpile/patentprosecution/officeaction/data/measured-rates.json) | The run folder is in `studies/`, hashes verify, the configuration matches a judge the library can build | So the number can be checked by someone else |
 | A different model, a panel, look-ups or another effort setting is described as measured | The same items re-run in that configuration | Rates bind to one configuration |
 | Any statement that a response "is X% likely to be free of error" is made outside this repository's own labelled output | `p`, and repeat-read disagreement on hard items | The Crouch case: a false statement was passed twice and counted as sound |
 | A persuasion or examiner-outcome number is shown as a forecast | A back-test against the examiner's next action that beats the posture-only baseline on held-out events; and, for any use inside a revision loop, evidence that the number changes when the reply is changed | The pre-registered test found that reading the reply did not beat the baseline, and the baseline moved 0 of 7 calls when the reply was replaced by a bare disagreement |
@@ -157,7 +157,7 @@ here before any run starts.
 | Regression after a change | After any change to judge wording, answer format or model version for `supports` or `absent`: re-read the 1,160 frozen items | about ten minutes of calls | The change itself |
 | Drafter error rate `p` | A first estimate without a labeller: (i) from drafting logs, the share of judgments refused per kind, which with the measured false-accept and false-reject rates gives `p`; (ii) public file histories where the examiner's next action says the applicant misdescribed a reference | logs on disk; no model calls for (i) | Design |
 | Action reader | Reader output against hand-made records, per field | to be sized | Design |
-| Persuasion | See the examiner prediction study; no forecast is offered. The design on file for when there is budget: balanced pairs matched on examiner and posture, scoring a reader's margin over the posture baseline | new events from the unused frame; pre-registration | Budget; a candidate that might beat the baseline |
+| Persuasion | See [the summary of the unpublished examiner prediction study](OFFICEACTION.md#amendment-cost-and-allowable-claims-taken-in-full-9-december-2026); no forecast is offered. The design on file for when there is budget: balanced pairs matched on examiner and posture, scoring a reader's margin over the posture baseline | new events from the unused frame; pre-registration | Budget; a candidate that might beat the baseline |
 
 ## How to run a study and contribute it
 
@@ -183,7 +183,7 @@ follow one pattern; copy it.
 6. **Freeze the library copy.** Record the commit you measured. A rate belongs to that prompt
    version; if the prompt changes, the rate no longer applies.
 7. **Publish the folder.** Plan, item builder, items, raw answers, tables, a short report, and a
-   manifest of SHA-256 hashes. Open a pull request that adds the folder under `studies/` and, if the
+   [manifest of SHA-256 hashes](../studies/MANIFEST.sha256). Open a pull request that adds the folder under `studies/` and, if the
    result should change a shipped rate, a proposed record for
    `src/lexpile/patentprosecution/officeaction/data/measured-rates.json` with every configuration
    field filled in.
@@ -195,8 +195,7 @@ verify, and the configuration matches a judge the library can actually build.
 
 - **Run a draft and report where it broke.** Write a response program for a public application and
   send the frictions: checks that refused something true, sentences that printed something false,
-  records the loader got wrong. The drafted examples in `examples/` each carry such a list
-  (`examples/real_<case>/drafted/NOTES-DRAFT.md`); most fixes in the library started there.
+  records the loader got wrong. See [one such list for 18/449,618](../examples/real_18449618/drafted/NOTES-DRAFT.md); most fixes in the library started there.
 - **Label one drafted example.** Read one printed response against its record and mark each
   statement sound or bad. A few hundred labelled statements would give the first real figure for `p`.
 - **Repeat a study.** Re-run an existing run folder on the same or another model and report whether

@@ -1,0 +1,81 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+env:
+  PYTHONUTF8: "1"
+
+jobs:
+  tests:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: &systems [ubuntu-latest, windows-latest]
+        python: &versions ["3.10", "3.11", "3.12", "3.13"]
+        install: [minimal, full]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-python@v6
+        with:
+          python-version: ${{ matrix.python }}
+      - if: matrix.install == 'minimal'
+        run: python -m pip install -e . pytest
+      - if: matrix.install == 'full'
+        run: python -m pip install -e ".[test]"
+      - run: python -m pip check
+      - run: python -m pytest -q -rs
+
+  wheel:
+    strategy:
+      matrix:
+        os: *systems
+        python: *versions
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-python@v6
+        with:
+          python-version: ${{ matrix.python }}
+      - shell: bash
+        run: |
+          python -m pip wheel --no-deps . -w "$RUNNER_TEMP/dist"
+          cd "$RUNNER_TEMP"
+          python -m venv smoke
+          source smoke/*/activate
+          python -m pip install dist/*.whl
+          python -c "import lexpile, lexpile.patentprosecution.officeaction; print(lexpile.__version__)"
+
+  demo:
+    strategy:
+      matrix:
+        os: *systems
+        python: *versions
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-python@v6
+        with:
+          python-version: ${{ matrix.python }}
+      - run: python -m pip install -e .
+      - run: python -m lexpile.cli validate examples/core/oa-response-102.json
+      - shell: bash
+        run: |
+          python -m lexpile.cli oa review examples/hinge/matter.json examples/hinge/draft.txt --no-model | tee review.txt
+          grep -F '[misquotation] S7:' review.txt
+
+  manifest:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+      - run: sha256sum -c studies/MANIFEST.sha256

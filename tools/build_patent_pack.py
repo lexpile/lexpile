@@ -452,7 +452,7 @@ grounds = {
         ["argue", "interview"], ["prima-facie-case-not-made", "allowable-by-dependency"], "appeal", "K: not checked this pass."),
 }
 pack["grounds"] = grounds
-pack_path.write_text(json.dumps(pack, indent=2, ensure_ascii=False) + "\n", "utf-8")
+pack_path.write_text(json.dumps(pack, indent=2, ensure_ascii=False) + "\n", "utf-8", newline="\n")
 
 # ---- pack schema: allow the new fields ----------------------------------------
 sp = root / "src/lexpile/schema/pack.schema.json"
@@ -468,7 +468,7 @@ sch["$defs"]["ground"] = {
                    "schemes": strs, "review": {"type": "string"}, "verified": {"type": "string"}},
 }
 sch["properties"]["grounds"] = {"type": "object", "additionalProperties": {"$ref": "#/$defs/ground"}}
-sp.write_text(json.dumps(sch, indent=2, ensure_ascii=False) + "\n", "utf-8")
+sp.write_text(json.dumps(sch, indent=2, ensure_ascii=False) + "\n", "utf-8", newline="\n")
 
 # ---- the human-readable map ----------------------------------------------------
 L = []
@@ -518,5 +518,5 @@ A("- Nothing yet checks that every rejection, objection and claim in the Office 
 A("\n## Completeness\n")
 A("Whether this list of situations is complete is an **open question**. It is tracked in `PATENT-COVERAGE.md`, generated from the ledger `coverage/us-patent-prosecution.json`: the example responses read so far, each move in them mapped to a scheme or recorded as a gap, and the candidate situations not yet built. Extend the ledger, not this page.")
 A("\nStill unverified: 2025-2026 eligibility and double-patenting developments reported by PatentAssist (Ex parte Desjardins, subject-matter-eligibility declarations, Ex parte Baurin).")
-(root / "PATENT-SITUATIONS.md").write_text("\n".join(L) + "\n", "utf-8")
+(root / "PATENT-SITUATIONS.md").write_text("\n".join(L) + "\n", "utf-8", newline="\n")
 print(len(schemes), "schemes;", len(grounds), "grounds")

@@ -1,3 +1,13 @@
 # The study record is hashed and timestamped: keep every byte as committed.
 studies/** -text
 papers/** -text
+
+# Keep generated packs and schemas reproducible on Windows.
+src/lexpile/packs/*.json text eol=lf
+src/lexpile/schema/*.json text eol=lf
+coverage/*.json text eol=lf
+
+# Preserve the committed bytes of records, verdicts and authority extracts.
+src/lexpile/patentprosecution/officeaction/data/** -text
+examples/**/*.json -text
+examples/**/*.txt -text

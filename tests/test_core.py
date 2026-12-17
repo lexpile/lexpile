@@ -1,6 +1,7 @@
 import asyncio
 import copy
 import json
+from importlib.util import find_spec
 from pathlib import Path
 
 import pytest
@@ -10,6 +11,13 @@ from lexpile.cli import main as cli_main
 from lexpile.ops import OpsError, Store
 from lexpile.packs import PackError
 from lexpile.render import _end_sentence, format_citation
+
+requires_mcp = pytest.mark.skipif(
+    find_spec("mcp") is None, reason="mcp missing. Install lexpile[mcp] or lexpile[test]."
+)
+requires_eyecite = pytest.mark.skipif(
+    find_spec("eyecite") is None, reason="eyecite missing. Install lexpile[caselaw] or lexpile[test]."
+)
 
 EXAMPLE = Path(__file__).parent.parent / "examples" / "core" / "oa-response-102.json"
 
@@ -268,6 +276,7 @@ def test_cli_exit_codes(capsys):
     assert "Verdegaal" in capsys.readouterr().out
 
 
+@requires_mcp
 def test_mcp_tools_registered_and_confirm_blocked(tmp_path, monkeypatch):
     monkeypatch.setenv("LEXPILE_HOME", str(tmp_path))
     from lexpile import mcp_server
@@ -655,6 +664,7 @@ def test_cli_query(capsys):
     assert cli_main(["query", "basis", str(EXAMPLE), "nope"]) == 2
 
 
+@requires_mcp
 def test_mcp_v03_tools(tmp_path, monkeypatch):
     monkeypatch.setenv("LEXPILE_HOME", str(tmp_path))
     from lexpile import mcp_server
@@ -810,6 +820,7 @@ VERDEGAAL = {"id": "verdegaal", "kind": "case",
 PIN = {"source": "verdegaal", "locator": {"scheme": "page", "page": "631"}, "quote": "each and every element"}
 
 
+@requires_eyecite
 def test_caselaw_resolver_found_and_named_correctly():
     client, post = _client(200, [{"case_name": "Verdegaal Brothers, Inc. v. Union Oil Co. of California"}])
     r = CaseLawResolver(client).check(VERDEGAAL, PIN, {})
@@ -822,6 +833,7 @@ def test_caselaw_resolver_found_and_named_correctly():
     assert full.status == "verified" and full.checks["locator"] == "pass" and full.checks["quote"] == "pass"
 
 
+@requires_eyecite
 def test_caselaw_resolver_wrong_case_name_fails_identity():
     client, _ = _client(200, [{"case_name": "Jones v. Hardy"}])
     r = CaseLawResolver(client).check(VERDEGAAL, {"source": "verdegaal"}, {})
@@ -829,6 +841,7 @@ def test_caselaw_resolver_wrong_case_name_fails_identity():
     assert "'Jones v. Hardy'" in r.note
 
 
+@requires_eyecite
 def test_caselaw_resolver_not_found_is_unresolved_not_failed():
     client, _ = _client(404)
     r = CaseLawResolver(client).check(VERDEGAAL, {"source": "verdegaal"}, {})
@@ -837,6 +850,7 @@ def test_caselaw_resolver_not_found_is_unresolved_not_failed():
     assert CaseLawResolver(client).check(VERDEGAAL, {"source": "verdegaal"}, {}).status == "failed"
 
 
+@requires_eyecite
 def test_caselaw_resolver_offline_unparseable_and_bad_pin():
     assert CaseLawResolver().check({"id": "m", "kind": "mpep", "citation": "MPEP"}, {"source": "m"}, {}) is None
     r = CaseLawResolver().check({"id": "c", "kind": "case", "citation": "Some Case, unreported"}, {"source": "c"}, {})
@@ -861,6 +875,7 @@ def test_cli_resolve(tmp_path, capsys):
     assert _link(load_document(out), "s4")["verification"]["by"] == "text-resolver"
 
 
+@requires_mcp
 def test_store_and_mcp_resolve(tmp_path, monkeypatch, doc):
     texts = tmp_path / "texts"
     texts.mkdir()
@@ -1213,6 +1228,7 @@ def test_issue_must_be_resolved(doc):
     assert {"dangling-reference", "unknown-ground"} <= c
 
 
+@requires_mcp
 def test_issue_ops_and_mcp(tmp_path, monkeypatch, doc):
     monkeypatch.setenv("LEXPILE_HOME", str(tmp_path))
     from lexpile import mcp_server

@@ -1,10 +1,10 @@
 # Lexpile Document Format — Specification v0.3 (draft)
 
-Status: working draft. Sections marked **OPEN** are deliberately unresolved. Changes from v0.2 are listed in §14. The sources behind each change are in `READING-NOTES.md`.
+Status: working draft. Sections marked **OPEN** are deliberately unresolved. Changes from v0.2 are listed in §14.
 
 ## 1. Purpose
 
-An Lexpile document is an argumentative document authored as an **ordered list of typed
+A Lexpile document is an argumentative document authored as an **ordered list of typed
 sentence objects**. Scope: rigorous thinking in general, with law as a core archetype the
 format must satisfy. Each sentence declares what kind of statement it is, and each type must
 carry the kind of support that type needs. Prose for human readers is **rendered from** the
@@ -55,7 +55,7 @@ persuasive, remain judgments.
    missing slot is reported at that step. Matching what the premises *say* to each other
    is not attempted.
 3. **Reliance (judgment, not built):** whether each source supports its sentence and each
-   step holds. How a panel of models should do this is an open experiment (QUESTIONS Q12).
+   step holds. How a panel of models should do this is an open experiment.
    Whatever does it writes its results as judgments (§8) and doubts (§7), never above `hunch`.
 
 ## 2. Document
@@ -157,8 +157,7 @@ may not be both a premise and a side premise of the same inference.
 
 Rule 3 also covers a report of someone else's position ("Searle answers that…"): it stays whole.
 
-Rules 1, 2, 3, 5 and 6 were adopted on 7 December 2026 as working rules (reasons in
-`DESIGN-OPTIONS.md` Part B). They have not been tested for how consistently people and
+Rules 1, 2, 3, 5 and 6 are working rules adopted on 7 December 2026. No one has tested how consistently people and
 models apply them.
 
 ## 4. Sources
@@ -186,8 +185,7 @@ models apply them.
 | `signal` | no | Citation signal for this link |
 | `verification` | no | Status record (§5.2) |
 
-**Each link must support its sentence on its own** (decided 7 December 2026; reasons in
-`DESIGN-OPTIONS.md` Part D). So every link is checked and confirmed separately, and if one
+**Each link must support its sentence on its own** (7 December 2026). Each link is checked and confirmed separately. If one
 source fails, a sentence with another link is weakened, not lost. Where two passages are
 needed together and the sentence cannot sensibly be split, give both links the same `group`:
 a group counts as one link. A link may carry its own `signal` ("See also", "Cf."), which
@@ -256,7 +254,7 @@ Two resolvers exist:
 | Text | Any source for which a plain-text copy is supplied as `<source id>.txt` | `exists`; `quote` (see below); `locator` for page pinpoints when the text has page markers (`*631`, `[Page 631]`) and for `[0034]`-style paragraph numbers. Column-line and section pinpoints are `unresolved`: they cannot be checked from plain text |
 | Case law | Sources of kind `case` | Parses the citation (eyecite); `exists` and `identity` from CourtListener's citation lookup. Not found is `unresolved`. Pinpoint and quote are `unresolved` unless opinion text is supplied to the text resolver |
 
-Draft quotation rules (Q9): typographic differences are ignored (curly quotes, dash
+Draft quotation rules: typographic differences are ignored (curly quotes, dash
 variants, spacing); an ellipsis splits a quote into fragments that must appear in order; a
 bracketed alteration stands for up to 80 characters of the source; everything else,
 including capitalization and final punctuation, must match.
@@ -388,10 +386,12 @@ The log is evidence of what was checked and by what. It has no effect on validat
 
 ## 10. Packs
 
-```json
+Pack fragment in pseudocode. Angle brackets, alternatives and ellipses mark placeholders.
+
+```text
 {
   "id": "us-patent-prosecution",
-  "version": "0.3.0",
+  "version": "0.3.5",
   "extends": "core",
   "source_kinds": { "<kind>": { "description": "..." } },
   "citation_templates": { "<locator scheme>": "..." },
@@ -420,6 +420,8 @@ A pack inherits everything from the pack it `extends` and may override types and
 | `{"any_of": [ <requirement>, ... ]}` | At least one listed requirement holds |
 
 ### 10.2 Schemes
+
+JSON fragment inside the pack’s `schemes` object.
 
 ```json
 "no-anticipation-missing-element": {
@@ -461,9 +463,9 @@ way, and so that agreement can be measured.
 
 A pack may declare `grounds`: a map of the situations a document in the domain answers. Each ground has a `title`, its `authority`, what the other side must show (`examiner_must_show`), the `moves` open in reply, the `schemes` that answer it, how it is reviewed, and a `verified` note saying how far the entry was checked against primary authority. Every scheme a ground names must exist. A scheme may carry `ground` and `authority`.
 
-Grounds are a map for the writer and the reviewer. The validator does not yet check that every ground raised in a document is answered; that needs the undecided `issues` proposal.
+Grounds are a map for the writer and the reviewer. The validator does not yet check that every ground raised in a document is answered; it checks the issues the author lists.
 
-The patent pack's grounds are set out in `PATENT-SITUATIONS.md`, which is generated from the pack by `tools/build_patent_pack.py`.
+See the [patent pack](../src/lexpile/packs/us-patent-prosecution.json) for its grounds. The [pack tools](CORE.md#packs) generate a local summary in `PATENT-SITUATIONS.md`.
 
 ### 10.6 Kinds
 
@@ -488,6 +490,8 @@ A pack type may declare `attributes`: named fields with a closed list of values,
 sentence through `attrs`. A value listed under `needs_answer` means the sentence must be
 relied on by an inference or challenged by another sentence; if not, the validator reports
 `unanswered` (warning while drafting, error at `file`).
+
+JSON fragment inside a type definition.
 
 ```json
 "attributes": { "mapping": { "values": ["mapped", "uncharted", "mischaracterized", "assumed"],
@@ -547,7 +551,7 @@ Failures are labelled with the ASPIC+ attack they correspond to:
   verification status, inferences, provenance and issues; then all inferences, scopes,
   doubts with their resolutions, and the size of the judgment log.
 
-The renderer is **template-only**. **OPEN (Q16):** a model-written renderer.
+The renderer is **template-only**. **OPEN:** a model-written renderer.
 
 ## 14. Changes from v0.2
 
@@ -565,11 +569,16 @@ The renderer is **template-only**. **OPEN (Q16):** a model-written renderer.
 | Resolvers: text and case law (added after the first v0.3 draft) | §5.4 |
 | `file` level also requires no gaps, no open doubts, human-closed doubts | §12 |
 
-A v0.2 document migrates with `lexpile migrate`. Nothing is removed. A `scheme` that the
+The CLI’s `migrate` subcommand upgrades a v0.2 document. Nothing is removed. A `scheme` that the
 pack does not declare, accepted silently in v0.2, is now reported.
+For the input and output options, run this from the repository root after
+[setup](CORE.md#quick-start).
+
+```sh
+python -m lexpile.cli migrate --help
+```
 
 ## 15. OPEN questions
 
-All open questions are tracked in `QUESTIONS.md`. Proposals not yet decided (outline blocks,
-rule coverage, renderer contract, verification record, evaluation plan, SACM export) are in
-`DESIGN-v0.3-proposal.md`.
+Outline blocks, rule coverage, the renderer contract, the verification record,
+the evaluation plan and SACM export remain open.

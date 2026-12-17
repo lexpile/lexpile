@@ -1,17 +1,5 @@
 # Changelog
 
-## 0.3.2 (14 December 2026)
-
-- Fix: 0.3.1 could not be imported on Python 3.10 or 3.11. Four lines used f-string forms that only Python 3.12
-  and later accept (a backslash, or a line break, inside a replacement field): `officeaction/exegize.py`,
-  `officeaction/response.py`, `officeaction/load/colline.py`, `officeaction/load/event.py` (two places). They are
-  rewritten with the same output. The test suite now runs on Python 3.10 and 3.11 as well, and a release test
-  refuses a backslash inside an f-string replacement field.
-- Fix on one of those lines: `exegize` named every element of a reading `e1` (the pattern that counted the names
-  already taken never matched). Elements are now named `e1`, `e2`, ... in order. Only the generated program text
-  of a reading with two or more element attacks changes.
-- Judge prompts, their version labels and the shipped measured rates are unchanged.
-
 ## Unreleased (draft)
 
 - Three development studies added under `studies/`: `ordered_reader` (reader pilot, ordered sentence reader,
@@ -23,6 +11,23 @@
   *Warranted Reliance* (draft 0.5).
 - The study index and `studies/MANIFEST.sha256` cover the new files.
 - No change to the library's source, tests, judge prompts or measured rates.
+
+- Corrected the core and office action examples. Documented the expected review failure,
+  the two failing response programs and the limits of forced output.
+- Added contributor instructions for minimal and full test environments and for checking
+  the study and paper hashes.
+
+## 0.3.2 (14 December 2026)
+
+- Fix: 0.3.1 could not be imported on Python 3.10 or 3.11. Four lines used f-string forms that only Python 3.12
+  and later accept (a backslash, or a line break, inside a replacement field): `officeaction/exegize.py`,
+  `officeaction/response.py`, `officeaction/load/colline.py`, `officeaction/load/event.py` (two places). They are
+  rewritten with the same output. The test suite now runs on Python 3.10 and 3.11 as well, and a release test
+  refuses a backslash inside an f-string replacement field.
+- Fix on one of those lines: `exegize` named every element of a reading `e1` (the pattern that counted the names
+  already taken never matched). Elements are now named `e1`, `e2`, ... in order. Only the generated program text
+  of a reading with two or more element attacks changes.
+- Judge prompts, their version labels and the shipped measured rates are unchanged.
 
 ## 0.3.1 (11 December 2026)
 

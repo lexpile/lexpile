@@ -86,6 +86,6 @@ if __name__ == "__main__":
     if bad:
         sys.exit("ledger problems:\n  " + "\n  ".join(bad))
     name = "PATENT-COVERAGE.md" if pid == "us-patent-prosecution" else f"COVERAGE-{pid}.md"
-    (root / name).write_text(report(ledger, pack), "utf-8")
+    (root / name).write_text(report(ledger, pack), "utf-8", newline="\n")
     st = stats(ledger, pack)
     print(f"{st['moves']} moves: {st['exact']} exact, {st['loose']} loose, {st['none']} none; {len(st['schemes_never_seen'])} schemes never seen")
