@@ -1,7 +1,8 @@
 # Examples
 
 Run these commands from the repository root with the local package installed.
-They make no model calls. The CLI commands use Python's module entry point
+The hinge, core and public-record commands below run offline without model
+calls. The CLI commands use Python's module entry point
 because Windows can block the generated console script. Use a scratch copy
 if you want to keep the saved outputs. Several scripts overwrite them.
 
@@ -34,8 +35,11 @@ These [JSON examples](core/) exercise the general document validator.
 
 ## Public application records
 
-Each `real_` directory holds a record keyed by application number. Some records
-and cached verdicts retain local paths from the machine that fetched them.
+Each `real_` directory holds a record keyed by application number.
+Existing example records and study archives retain capture paths from the
+machine that fetched them. We leave these records as captured because the
+study archives are hashed evidence. New contributions must exclude private paths
+and non-public material.
 The offline runs below use the files in this checkout. The same record can
 have both a handwritten program and a separate model draft.
 
@@ -75,7 +79,7 @@ The first five records also include drafting notes under `drafted/`.
 
 [hinge_live.py](hinge_live.py) calls models to judge, write and read a reply.
 [real_19082775_exegize.py](real_19082775_exegize.py) reads an external draft
-section by section and needs reader answers.
-[publication_texts.py](publication_texts.py) rebuilds reference text from a
-separate developer checkout and fetch cache. These inputs are outside the
-offline examples.
+section by section. It needs cached answers or calls models with `--live`.
+[publication_texts.py](publication_texts.py) makes no network requests. It
+imports the `patent_fetch` parser from a separate checkout and reads cached
+Google Patents pages. Neither the parser nor the fetch cache ships here.

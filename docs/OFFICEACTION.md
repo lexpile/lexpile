@@ -32,13 +32,10 @@ unsupported examiner positions in 19082775, claim wording mismatches in
 prose output for inspection even on failure. The core validator can accept
 that document at draft. Keep the response report and exit status with it.
 Checked-in reports record earlier runs and may show different counts.
-Older [hinge outputs](../examples/hinge/live/) use `openlaw` in filenames
-for the core document and its validation results.
 
 These runs call no model. Live mode sends questions through the Claude CLI
 and caches verdicts per case. For 19082775 the default panel uses Sonnet
 and Opus. Cache misses can cost money. Each program lists gaps in `GAPS`.
-Some historical verdicts were disputed.
 
 ## The idea
 
@@ -133,6 +130,7 @@ then compiles or fails like any other response.
 This offline reader returns hand-written items for this draft only.
 
 ```python
+import json
 from pathlib import Path
 from lexpile.patentprosecution.officeaction import Matter, exegize
 
@@ -141,7 +139,7 @@ m = Matter.from_json(folder / "matter.json")
 draft_text = (folder / "draft.txt").read_text(encoding="utf-8")
 
 def reader(prompt):
-    return (folder / "draft.items.json").read_text(encoding="utf-8")
+    return json.loads((folder / "draft.items.json").read_text(encoding="utf-8"))
 
 ex = exegize(draft_text, m, reader, reader_name="hand-written stand-in")
 print(ex.code)          # the snippet the draft amounts to
@@ -673,7 +671,7 @@ same per rejection. The old product of (1 - a) is kept only as the diagnostic `c
   `check(require_measured=True)` refuses instead (default off).
 - The absence search finds a term at the start of a word only: "duct" no longer hits inside
   "product" or "conduct". The end is open, so stems ("calibrat") and plurals still match.
-- Extraction recall is 1 for a program. For a draft read by `exegize`, citation recall is not measured.
+- Extraction recall is 1 for a program. For a draft read by `exegize`, the estimate does not measure citation recall.
 
 **What the arithmetic implies.** With pi 0.05, a 0.02 and b 0.05 (all assumed), one text judgment has
 q of about 0.0011, so about nine accepted judgments reach 0.99 and no more. A figure judgment (a 0.05, b 0.10)
@@ -709,7 +707,7 @@ compiled document carries them as `metadata.confidence.amendment`.
 - **Amendment cost.** These figures cover each independent claim the response amends and each new independent
   claim. The word counts compare the claim as examined with `claim_text(n)`: words before and after, and words
   added and deleted by a word-level diff. Element ids are listed as added, changed (`1.c -> 1.c'`) or removed.
-  The source categories for added text come from an unpublished study of examiner decisions.
+  [cost.py](../src/lexpile/patentprosecution/officeaction/cost.py) classifies the source of added words as follows.
   - `dependent claim in full` or `in part`: every element of an examined dependent claim, or some of them, occurs
     in the added words, compared as whole tokens. An incorporation counts as in full. The entry also says what the
     action said about that dependent claim: allowable, or rejected in which rejections, and whether on the same
@@ -728,10 +726,13 @@ compiled document carries them as `metadata.confidence.amendment`.
   one of: taken in full; in part (with the missing element ids); not taken; or no allowable claim indicated in the
   action. `every_rejected_independent_took_allowable_in_full` is the paper-level flag.
 
-What these are and are not: counts from code, which do not predict the examiner. In public data, amended claims
-were more often rejected again than unamended ones. A claim that took in an allowable claim in full was almost
-always allowed. Both are exploratory findings of the examiner prediction study, which is not yet published,
-and are not performance figures.
+These counts describe the amendment. In an exploratory analysis of public records, examiners
+rejected amended claims again more often than unamended claims. They almost always allowed
+claims that incorporated an allowable claim in full. The underlying analysis is outside this repository.
+
+Part I of the working paper [What Can Be Checked](../papers/what-can-be-checked.md) reports
+the pre-registered null result on predicting the examiner's next action. Adding a reader to
+procedural posture did not significantly improve prediction.
 
 ### Quoting (8 December 2026)
 
@@ -926,7 +927,7 @@ m = Matter.from_dict({
     "claims": [{"number": 1, "text": "A tool comprising: a frame; and a lever on the frame.",
                 "elements": {"a": "a frame", "b": "a lever on the frame"}}],
     "references": [], "rejections": [],
-    "interpretations": [{"kind": "112f", "claims": [1], "limitation": "a lever on the frame",
+    "interpretations": [{"id": "interp-1", "kind": "112f", "claims": [1], "limitation": "a lever on the frame",
                          "oa_page": "3", "examiner_words": "The limitation invokes 35 U.S.C. 112(f)."}],
 })
 spec = m.spec
@@ -978,7 +979,7 @@ The rules use the following sources and checks.
   "See"; each carries the exact spans it is built from.
 - **Pinned authority.** Every rule ships with a short extract of its authority in
   `src/lexpile/patentprosecution/officeaction/data/authority/<rule>.txt` (source, section revision mark, date read, sha256), cut from
-  the local verbatim MPEP and CFR cache (MPEP R-01.2024, eCFR as of 24 September 2026). Statute
+  MPEP R-01.2024 and the eCFR as of 24 September 2026. The repository omits the full source cache. Statute
   sentences are matched in the MPEP units that reproduce them; the KSR sentence is the sentence as
   transcribed from the opinion, without a fresh comparison. A test finds every span of every rule
   in its extract, with no network.
@@ -1027,11 +1028,12 @@ printed.
 ## Objections: rules, roles and the record correction (8 December 2026)
 
 **Rules with roles.** The 25 objection rules each have an extract in
-`data/authority/`, a [rule check record](../src/lexpile/patentprosecution/officeaction/data/rules-checked.json) and tests. A script cut
-the extracts from a local cache.
+the [authority directory](../src/lexpile/patentprosecution/officeaction/data/authority/),
+a [rule check record](../src/lexpile/patentprosecution/officeaction/data/rules-checked.json) and tests.
+
 - `rules.OBJECTION_RULES` gives each rule a role (`requirement`, `limit` or `burden`), its
   targets, and its counterparts. A counterpart is an MPEP section that reproduces the regulation
-  and holds the exact sentence, found by the script.
+  and contains the exact sentence.
 
 The table covers these 25 plus `drawings-show`, `no-new-matter` and `reasons-stated`. The 18
 "on demand" sentences are listed in `rules.OBJECTION_ON_DEMAND` and are **not** pinned.
@@ -1236,10 +1238,10 @@ declarations for gaps, and the judgment log, each entry pointed at the support l
 it judged. The [core tests for compiled responses](../tests/test_lexpile.py)
 exercise draft validation with and without a judge.
 
-One difference from the spec, by decision: Lexpile's own `file` level requires a human to
-confirm every support link. This package's `file` level accepts a judge's verdict instead, and
-compiles it as `hunch`. A document that compiles here is still held at `review` by Lexpile as
-SPEC.md v0.3 stands. The spec has not been changed.
+**The two file checks differ.** The patent response can pass `file` with a model
+verdict on passage support. The compiler records that judgment as `hunch`.
+[Core validation](CORE.md) at `file` requires human confirmation of every support
+link and reports `unconfirmed` for that same link.
 
 ## Reviewing someone else's response
 
@@ -1289,7 +1291,7 @@ citation-bearing sentences checked); house-rule flags only if asked; sound state
 **The review certificate** (`Review.certificate()`) is a new type, not a response certificate. Its wording is
 held in one constant, `REVIEW_CERTIFICATE_WORDING`, and is marked *proposed* pending review.
 It attests, for the reply sha256 and the record sha256, each sentence's disposition as found by this library
-version with the named reader and judge. It does not attest reader recall (not measured), that a person
+version with the named reader and judge. It does not attest reader recall, that a person
 confirmed the record (it names `parse_confirmed_by` or says the record is unconfirmed), that sentences not
 checked are true, or anything about persuasion or legal sufficiency. Its result line is `findings: N integrity
 defects among M statements checked; K sentences not checked`, with each noun singular when its count is 1. N
@@ -1320,13 +1322,23 @@ The reply may be .txt, .md, .pdf (through the record loader's page reader) or .d
 library). `--no-model` calls nothing: readings and verdicts come from the caches, and what would have been asked
 is listed by kind and count. A live run requires `--max-calls`, and every model call is counted against it.
 
+The [reader cache](../src/lexpile/patentprosecution/officeaction/review_cli.py) tries the prompt hash first.
+If that misses, it also accepts a rejection ID made of letters, digits and underscores.
+An ID-only entry can return an old reading after the reply changes. Use prompt hashes
+alone when reusing a cache across drafts.
+
 Cost: no live review has been run. The same reading of the 19/082,775 draft by `exegize` (about 250 sentences
 over three rejections) took 3 reader calls and about 300 judge calls. A review's own call count is not measured. A reply read with no reader gets the code
 checks only: quotations at pinpoints, the action's words and claim words. Its other citation-bearing sentences
 are listed as not checked.
 
-Limits: reader recall and precision are not measured (see [measurements](MEASUREMENTS.md)), so a sentence the reader did
-not place is `unread`, not sound. The section split and the quotation-to-citation pairing are heuristics in
+The shipped review reader has no established recall or precision rate.
+In the [ordered-reader pilot](../studies/ordered_reader/REPORT.md), Sol scored the existing reader and an ordered
+prototype against 286 frozen reference rows from five convenience-sampled replies.
+Recall rose from 26.9% to 38.1% in the raw comparison. A post hoc audit of penalties
+for missing optional pinpoints gave 43.7% and 59.4%. The small sample and scorer
+disagreements preclude a production estimate. See [the scoring limits](EVIDENCE.md).
+A sentence the reader did not place is `unread`. Its accuracy remains unknown. The section split and the quotation-to-citation pairing are heuristics in
 code; each pairing is shown in the JSON output (`code_checks`) so it can be checked.
 
 ## Not done, or not verified
@@ -1349,7 +1361,7 @@ code; each pairing is shown in the JSON output (`code_checks`) so it can be chec
   exact judge configuration (`data/measured-rates.json`, see "Measured rates, shipped" above); every other
   rate is an assumed placeholder (0.02 false accept / 0.05 false reject, `judge.rates`).
 - A model matched the 58 rule sentences to authority. Code repeated the match
-  against a saved MPEP R-01.2024 cache. The library counts them as verified
+  against a saved MPEP R-01.2024 cache that is outside the repository. The library counts them as verified
   despite the lack of human review or a fresh comparison with the USPTO.
   The Verdegaal, Wilson, Williamson and Kahn opinions were not read. Their
   pinpoints came from the MPEP. Two rules rely on unread subsections of

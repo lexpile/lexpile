@@ -146,9 +146,8 @@ fixed order and whitespace); documentation.
 
 ### Deferred register (as of 9 December 2026)
 
-Nothing below is to be run until its design has been reviewed and a budget is set. The design
-draft and its review are kept with the maintainers' notes; the reviewed form will be published
-here before any run starts.
+Nothing below is to be run until its design has been reviewed and a budget is set. The reviewed
+design will be published here before any run starts.
 
 | Item | What is owed | Rough size | Blocked on |
 |---|---|---|---|
@@ -157,9 +156,9 @@ here before any run starts.
 | Absence on hard items | Faults built from examiners' own mappings in public office actions, not planted by rule: the examiner says a reference teaches an element, and the applicant did not argue that element in the reply or amended around it. Includes a re-test of `absent` on the whole reference | about 150 faults | Design |
 | Repeat-read disagreement | Share of bad items that pass on at least one of three askings, and of sound items refused on at least one of three, on hard items. The 1,160 frozen items are easy for `absent` and are not the place to measure this | to be sized | Design |
 | Regression after a change | After any change to judge wording, answer format or model version for `supports` or `absent`: re-read the 1,160 frozen items | about ten minutes of calls | The change itself |
-| Drafter error rate `p` | A first estimate without a labeller: (i) from drafting logs, the share of judgments refused per kind, which with the measured false-accept and false-reject rates gives `p`; (ii) public file histories where the examiner's next action says the applicant misdescribed a reference | logs on disk; no model calls for (i) | Design |
+| Drafter error rate `p` | A first estimate without a labeller: (i) from drafting logs, the share of judgments refused per kind, which with the measured false-accept and false-reject rates gives `p`; (ii) public file histories where the examiner's next action says the applicant misdescribed a reference | Drafting logs are outside this repository. Method (i) needs no model calls. | Design |
 | Action reader | Reader output against hand-made records, per field | to be sized | Design |
-| Persuasion | See [the summary of the unpublished examiner prediction study](OFFICEACTION.md#amendment-cost-and-allowable-claims-taken-in-full-9-december-2026); no forecast is offered. The design on file for when there is budget: balanced pairs matched on examiner and posture, scoring a reader's margin over the posture baseline | new events from the unused frame; pre-registration | Budget; a candidate that might beat the baseline |
+| Persuasion | Part I of the working paper [What Can Be Checked](../papers/what-can-be-checked.md) reports a pre-registered null result on predicting the examiner's next action. The [amendment cost and allowable claim findings](OFFICEACTION.md#amendment-cost-and-allowable-claims-taken-in-full-9-december-2026) are exploratory. A follow-up could measure a reader's gain over posture alone on balanced pairs matched by examiner and posture. | New events and a pre-registered plan | Budget and a candidate that might beat the baseline |
 
 ## How to run a study and contribute it
 

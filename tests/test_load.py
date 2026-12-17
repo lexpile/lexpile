@@ -235,7 +235,7 @@ def test_real_examples_load_and_audit(app):
 
 # ------------------------------------------------------------------ the file history ("record")
 def test_record_from_wrapper_pdfs(run, tmp_path):
-    fitz = pytest.importorskip("fitz")
+    fitz = pytest.importorskip("fitz", reason="PDF test requires PyMuPDF (install the test extra)")
     w = run / "01-pack" / "matter" / "record" / "wrapper"
     w.mkdir()
 

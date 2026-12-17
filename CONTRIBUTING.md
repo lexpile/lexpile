@@ -1,8 +1,12 @@
 # Contributing to Lexpile
 
-Use public data only. For real cases, use published applications and their
+Use only public data in new contributions. For real cases, use published applications and their
 public file wrappers. Keep client matters, confidential material, credentials
 and private paths out of examples, prompts, logs and caches.
+
+Existing example records and study archives retain capture paths from the
+machine that fetched them. We leave these records as captured because the
+study archives are hashed evidence.
 
 The most useful contributions, in order, are
 

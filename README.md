@@ -28,10 +28,10 @@ The first check validates a [core document](examples/core/oa-response-102.json).
 
 ## Status
 
-[0.3.2](CHANGELOG.md) is pre-alpha. Record extraction, model judgments, scoring and prose generation are experimental. Quotation checks normalize text and allow some changes, including omissions. Reader recall is unmeasured. A review can miss statements. No live review has been run, so its model call count is unknown. The review certificate wording is provisional. See the [roadmap](ROADMAP.md).
+[0.3.2](CHANGELOG.md) is pre-alpha. Record extraction, model judgments, scoring and prose generation are experimental. Quotation checks normalize text and allow some changes, including omissions. A review can miss statements. The shipped review reader has no established recall rate. No live review has been run, so its model call count is unknown. The review certificate wording is provisional. See the [roadmap](ROADMAP.md).
 
 - **Draft** checks response structure, citations and arguments. Code errors and adverse integrity judgments block compilation. Unjudged integrity questions can remain.
-- **File** also blocks on unjudged integrity questions. Neither level establishes that the supplied record is complete. Lexpile gives no legal advice and files nothing. A registered practitioner must review and sign any filing.
+- **File** also blocks on unjudged integrity questions. The patent checker accepts a model verdict on support as a `hunch`. [Core filing validation](docs/CORE.md) requires human confirmation of every support link. Neither level establishes that the supplied record is complete. Lexpile gives no legal advice and files nothing. A registered practitioner must review and sign any filing.
 - **Estimates** are advisory by default. Most rates behind the integrity estimate are assumed. Persuasiveness is scored separately. An [earlier threshold](examples/real_18792139/drafted/NOTES-DRAFT.md) led a drafter to omit arguments.
 
 ## Tour
@@ -52,6 +52,8 @@ result on predicting the examiner's next action. The library was named `patents`
 when a practitioner can rely on automated checks. It proposes a study to measure how often accepted responses
 still contain material defects.
 
+In the [ordered-reader pilot](studies/ordered_reader/REPORT.md), a model scored two readers against 286 reference rows from five convenience-sampled replies. Recall was 26.9% for the existing reader and 38.1% for the prototype. A post hoc audit of pinpoint scoring changed those figures to 43.7% and 59.4%. The small sample and scoring disagreements limit what these results tell us about other replies.
+
 Why the measurements decide what "compiles" means, which rates are still assumed, which studies are most needed, and how to run and contribute one: [`docs/MEASUREMENTS.md`](docs/MEASUREMENTS.md). See also [`CONTRIBUTING.md`](CONTRIBUTING.md).
 
 ## Examples
@@ -60,7 +62,7 @@ The [hinge case](examples/hinge/) is fictional. The [core examples](examples/cor
 
 The `real_` folders hold public USPTO records. [Application 18/411,942](examples/real_18411942/) includes the reply as filed. Two hand-written programs deliberately remain as failing regression cases. [19/082,775](examples/real_19082775_response.py) has unsupported examiner positions. [19/658,292](examples/real_19658292_response.py) misstates claim language. Both have reversed ranges.
 
-The `drafted_` programs are model-written responses to those records. The [drafted runner](examples/drafted_run.py) replays cached verdicts. Four of seven cases have cache misses even though all ten strategies compile at draft level. The printed responses are plain and repetitive. The writer checks protected spans but cannot prove that a rewrite adds or loses nothing. In [18/695,072](examples/drafted_18695072_response.py), the judge doubts most arguments under ?101. Compare [four strategies](examples/drafted_19082775_response.py) or read [Round 4](examples/real_18449618/drafted/NOTES-DRAFT.md), where a false absence claim passed twice before the judge rejected it.
+The `drafted_` programs are model-written responses to those records. The [drafted runner](examples/drafted_run.py) replays cached verdicts. Four of seven cases have cache misses even though all ten strategies compile at draft level. The printed responses are plain and repetitive. The writer checks protected spans but cannot prove that a rewrite adds or loses nothing. In [18/695,072](examples/drafted_18695072_response.py), the judge doubts most arguments under §101. Compare [four strategies](examples/drafted_19082775_response.py) or read [Round 4](examples/real_18449618/drafted/NOTES-DRAFT.md), where a false absence claim passed twice before the judge rejected it.
 
 ## Install options
 
@@ -77,7 +79,20 @@ python -m pip install pytest
 python -m pytest -q tests/test_review.py tests/test_conf.py
 ```
 
-For the full suite, run pytest from the root with both extras installed. Eight tests fail without their dependencies. The PDF test skips without PyMuPDF. One rules test skips without a local copy of the Manual of Patent Examining Procedure. [The test fixture](tests/conftest.py) changes the persuasion and integrity settings outside the default-policy tests.
+For the full install, start in a separate fresh environment.
+
+```sh
+python -m pip install -e ".[test]"
+```
+
+Run the whole suite in either environment.
+
+```sh
+python -m pip check
+python -m pytest -q -rs
+```
+
+On Windows with Python 3.11.18, the minimal install plus pytest gave **798 passed, 10 skipped**. Four tests need MCP, four need eyecite and one needs PyMuPDF. The full install gave **807 passed, 1 skipped**. Both runs skipped a rules test that needs a local copy of the Manual of Patent Examining Procedure. [The test fixture](tests/conftest.py) changes the persuasion and integrity settings outside the default-policy tests.
 
 ## License and name
 

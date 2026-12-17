@@ -19,9 +19,9 @@ refuses a sound item.
 | [pilot_miss](../studies/pilot_miss/REPORT.md) | Haiku, Sonnet and Opus passed 16/100, 11/100 and 15/100 faulty support statements. Dropped qualifiers accounted for 40 of the 42 misses. |
 | [mech_faults](../studies/mech_faults/REPORT.md) | Citation checks caught just 18/194 wrong references to the next passage and 18/188 to the previous one. |
 | [mech_faults2](../studies/mech_faults2/REPORT.md) | On the same 6,472 faults, 147 of 972 wrong pinpoints escaped through whole-document matching. The code also refused 13/202 sound ellipsis quotes. |
-| [judge_expand](../studies/judge_expand/REPORT.md) | Sonnet 5.5 passed 0/300 false absence claims and 1/300 unsupported statements. Haiku passed 9/300 and 10/300 unsupported statements in two reads. |
+| [judge_expand](../studies/judge_expand/REPORT.md) | Sonnet 5.5 passed 0/300 false absence claims and 1/300 unsupported statements. Haiku 5.5 passed 0/300 false absence claims and 9/300 unsupported statements on read 1, then 1/300 false absence claims and 10/300 unsupported statements on read 2. |
 | [judge_expand2](../studies/judge_expand2/REPORT.md) | Sonnet passed 0/300 support faults on the second set. Pooled, it passed 1/600 faults and refused 1/200 sound statements. |
-| [judge_recheck](../studies/judge_recheck/REPORT.md) | Changing the answer format caused 0 harmful flips in 1,160 pairs. The same fault passed. No answer triggered escalation. |
+| [judge_recheck](../studies/judge_recheck/REPORT.md) | Changing the answer format caused 0 harmful flips in 1,160 pairs. Both formats passed the planted “brass nut 90” support fault (`S-sy4-t3`). No answer triggered escalation. |
 | [judge_guard](../studies/judge_guard/REPORT.md) | The guard against characterizing the applicant’s own documents failed its zero-miss target. It passed 8/300 faults and refused 10/150 sound sentences (4/144 after a post hoc ruling). |
 
 Three development studies support *Warranted Reliance*. The repository includes
@@ -30,9 +30,20 @@ These studies supplied no shipped rates.
 
 | Study | What it found |
 | --- | --- |
-| [ordered_reader](../studies/ordered_reader/REPORT.md) | Across five replies, unread units fell from 143 to 117. The scorer penalized missing pinpoints even when none was required. The raw recall gain was +11.2 percentage points, +15.7 after a post hoc audit. |
+| [ordered_reader](../studies/ordered_reader/REPORT.md) | Across five filed replies, the ordered prototype reduced unread units from 143 to 117 out of 229. The additional reported defects were not independently adjudicated. |
 | [judge_openai](../studies/judge_openai/REPORT.md) | Sol passed 2/600 support faults and refused 10/60 sound absence claims. All ten refusals concerned the same missing document. |
-| [panel_astra_pilot](../studies/panel_astra_pilot/REPORT.md) | On 14 known disagreements, assisted Astra was right on 13 and blind Astra on 12. The retrospective panel result of 0/900 false accepts does not establish a rate on new cases. |
+| [panel_astra_pilot](../studies/panel_astra_pilot/REPORT.md) | On 14 Sol/Sonnet disagreements, Astra was right on 13 when shown both anonymized assessments and on 12 with just the question and record. The retrospective panel result of 0/900 false accepts does not establish a rate on new cases. |
+
+The shipped review reader has no established recall rate. In the
+[paired comparison](../studies/ordered_reader/REPORT.md#semantic-comparison-against-the-frozen-labels),
+Sol matched the existing reader to 77 of 286 frozen reference rows (26.9%)
+and the ordered prototype to 109 (38.1%). The raw recall gain was 11.2
+percentage points (descriptive 95% interval −1.3 to +37.0). Sol sometimes
+penalized missing pinpoints where none was required. A post hoc sensitivity
+analysis corrected 109 rows, giving 125 matches (43.7%) and 170 (59.4%),
+a gain of 15.7 points (+0.8 to +23.0). Other scoring disagreements remain.
+The intervals omit uncertainty in labels and judgments. Five convenience-sampled
+replies cannot establish production performance.
 
 ## Which rates enter the estimate?
 
@@ -55,7 +66,7 @@ reply is correct or whether it will persuade the examiner.
 ## Verify the files
 
 From the repository root with `sha256sum` available, run
-`sha256sum -c studies/MANIFEST.sha256`. Expect 289 matches across the
+`sha256sum -c studies/MANIFEST.sha256`. Expect 290 matches across the
 [studies and papers](../studies/MANIFEST.sha256). This checks file contents.
 The [study guide](../studies/README.md) covers timestamp verification and
 recounting stored answers separately.

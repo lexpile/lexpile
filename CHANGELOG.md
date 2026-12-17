@@ -10,10 +10,17 @@
 - Added [Warranted Reliance](papers/warranted-reliance.pdf), working paper version 1.1, with the model table
   and study counts in [the verification notes](studies/WARRANTED-RELIANCE-VERIFICATION.md).
 - The study index and `studies/MANIFEST.sha256` cover the new files.
-- No change to the library's source, tests, judge prompts or measured rates.
-
-- Corrected the core and office action examples. Documented the expected review failure,
-  the two failing response programs and the limits of forced output.
+- The library source, judge prompts and measured rates are unchanged.
+- Added the `test` extra and expanded `dev` to match. Both install pytest, MCP,
+  eyecite, PyMuPDF and pypdf.
+- Eight tests now skip with a reason when MCP or eyecite is absent. The existing
+  PDF skip also names the test extra.
+- `tools/build_patent_pack.py` and `tools/coverage_report.py` now explicitly write LF
+  so output bytes on Windows match the shipped LF files for the pack, schema,
+  `PATENT-SITUATIONS.md` and `PATENT-COVERAGE.md`. Nothing else in the generators changed.
+- Corrected documentation and paths for the core and office-action examples.
+  Documented the planted misquotation, the two failing response programs and
+  the limits of forced output.
 - Added contributor instructions for minimal and full test environments and for checking
   the study and paper hashes.
 
