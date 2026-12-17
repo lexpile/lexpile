@@ -48,6 +48,10 @@ and items frozen and timestamped by outside authorities before the first model c
 kept). The working paper [What Can Be Checked](papers/what-can-be-checked.pdf) ([text](papers/what-can-be-checked.md)) reports them, together with a pre-registered null
 result on predicting the examiner's next action. The library was named `patents` when it was measured.
 
+[Warranted Reliance](papers/warranted-reliance.pdf) builds on those results and three later studies to ask
+when a practitioner can rely on automated checks. It proposes a study to measure how often accepted responses
+still contain material defects.
+
 Why the measurements decide what "compiles" means, which rates are still assumed, which studies are most needed, and how to run and contribute one: [`docs/MEASUREMENTS.md`](docs/MEASUREMENTS.md). See also [`CONTRIBUTING.md`](CONTRIBUTING.md).
 
 ## Examples

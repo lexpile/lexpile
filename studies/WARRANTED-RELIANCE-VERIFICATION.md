@@ -1,9 +1,9 @@
 # Verification of the three studies cited in Warranted Reliance
 
 Benjamin Van Adrichem, *Warranted Reliance: Toward Empirical Certification of AI-Generated Legal Work Products*,
-working paper, draft 0.6 (December 14, 2026).
+[working paper, version 1.1](../papers/warranted-reliance.pdf) (December 16, 2026).
 
-This page supports notes 19 and 21 to 25 of the paper: study A (`ordered_reader/`), study B (`judge_openai/`) and
+This page supports notes 83 and 86 to 92 of the paper: study A (`ordered_reader/`), study B (`judge_openai/`) and
 the Astra retrospective pilot (`panel_astra_pilot/`). Every entry below comes from a file in those folders or in the
 earlier public studies, or from a command run on a copy of this tree on 13 and 14 December 2026. Where a value could
 not be read from a file it says UNKNOWN.
@@ -39,7 +39,8 @@ sessions; see `judge_expand/PLAN.md` and `judge_expand2/PLAN.md`.
 Every number below was recomputed by the released scripts `ordered_reader/verify/recount.py`,
 `judge_openai/verify/recount.py` and `panel_astra_pilot/verify/recount.py`. Run results: A 146 checks, 0
 mismatches, 1 known deviation (a runner hash, see the notes); B 43 checks, 0 mismatches; Astra 39 checks, 0
-mismatches. No number stated in the paper or the three reports was found to differ from the records.
+mismatches. The study counts agree with the records. The paper separately calculates
+two-sided confidence intervals as described on page 26.
 
 ### Study A
 
@@ -149,9 +150,9 @@ token timestamps a retrospective protocol: the B outcomes were known.
 
 | Note | Cites |
 |---|---|
-| 19 | each study's `VERIFY.md` (models, calling paths, dates) |
-| 21, 22 | `studies/ordered_reader/` (`REPORT.md`, `REPORT-READER-PILOT.md`, `audit_ordered_comparison.py`, `verify/`) |
-| 23, 24 | `studies/judge_openai/`, with the items and Sonnet verdicts of `studies/judge_expand` and `studies/judge_expand2` |
-| 25 | `studies/panel_astra_pilot/` (`REPORT.md`, `PANEL-PILOT-PROTOCOL.md`) |
+| 83 | each study's `VERIFY.md` (models, calling paths, dates) |
+| 86, 87 | `studies/ordered_reader/` (`REPORT.md`, `REPORT-READER-PILOT.md`, `audit_ordered_comparison.py`, `verify/`) |
+| 88 to 91 | `studies/judge_openai/`, with the items and Sonnet verdicts of `studies/judge_expand` and `studies/judge_expand2` |
+| 92 | `studies/panel_astra_pilot/` (`REPORT.md`, `PANEL-PILOT-PROTOCOL.md`) |
 
 Each `REPORT.md` is a byte copy of the working report written when the study was run.

@@ -7,8 +7,8 @@
   items, compared with the original Sonnet 5.5 answers) and `panel_astra_pilot` (retrospective adjudication of
   the 14 Sol/Sonnet disagreements by GPT-6.2 Astra). Each has its report, plans, pre-call records, raw outputs,
   recount scripts, an inventory with the safety scan, and verification notes.
-- `studies/WARRANTED-RELIANCE-VERIFICATION.md`: model table and number recount for the working manuscript
-  *Warranted Reliance* (draft 0.5).
+- Added [Warranted Reliance](papers/warranted-reliance.pdf), working paper version 1.1, with the model table
+  and study counts in [the verification notes](studies/WARRANTED-RELIANCE-VERIFICATION.md).
 - The study index and `studies/MANIFEST.sha256` cover the new files.
 - No change to the library's source, tests, judge prompts or measured rates.
 
